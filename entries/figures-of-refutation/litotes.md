@@ -1,0 +1,72 @@
+---
+id: litotes
+title: Litotes
+kind: term
+in_set: "[[figures-of-refutation]]"
+names:
+  greek: [litotes, antenantiosis]
+  latin: [diminutio, extenuatio]
+  english: [the moderatour, understatement]
+description: "Deliberate understatement, especially affirming something by denying its opposite."
+answers_question: "What is litotes, and how can understatement build credibility?"
+part_of: ["[[figures-of-refutation]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[meiosis]]", "[[irony]]", "[[hyperbole]]", "[[ethos]]"]
+domain: stable
+status: draft
+sources:
+  - Rhetorica ad Herennium 4.38.50
+  - Sherry (1550) 61
+  - Peacham (1577) H2v
+  - Puttenham (1589) 195
+  - Day (1599) 84
+silva_url: https://rhetoric.byu.edu/Figures/L/litotes.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [litotes, understatement, modesty, ethos]
+date_drafted: 2026-12-16
+---
+
+# Litotes
+
+## What litotes is
+<!-- type: concept -->
+
+Litotes, from Greek for "plain" or "small," is deliberate understatement, often by denying the opposite: "not bad," "no small feat." The *Rhetorica ad Herennium* recommends it for modesty, downplaying one's own achievements to win the audience's goodwill ([[ethos]]). Puttenham called it "the moderatour."
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | li-to'-tees |
+| Greek | litotes, antenantiosis |
+| Latin | diminutio, extenuatio |
+| English | the moderatour, understatement |
+| Related | [[meiosis]], [[irony]], [[hyperbole]], [[ethos]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Litotes signals confidence and restraint. It misfires when readers take the understatement literally, which is a real risk in international or translated contexts.
+
+## Example: a project update
+<!-- type: example -->
+
+"Cutting page load time in half was not a trivial change." The understatement lets the result speak without boasting.
+
+## Machine rhetorics: lost in translation
+<!-- type: machine-rhetorics -->
+
+**Claim:** Litotes is easily flattened in machine translation and summarization, where "not insignificant" can become "insignificant."
+
+**Grounds:** Negation and understatement are known trouble spots for automated language processing, so summaries of understated text need checking.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "litotes," rhetoric.byu.edu. CC BY 3.0.
+- *Rhetorica ad Herennium* 4.38.50 ("deminutio"); Sherry (1550) 61; Peacham (1577) H2v; Puttenham (1589) 195; Day (1599) 84 (cited by Silva).
