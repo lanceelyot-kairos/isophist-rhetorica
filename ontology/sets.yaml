@@ -3,22 +3,26 @@
 # a planned entry from a broken link. Add an id here before linking to it.
 
 trees:
+  encompassing:
+    title: Encompassing terms
+    status: drafted
+    sets: [encompassing-terms]
+  persuasive-appeals:
+    title: Persuasive appeals
+    status: drafted
+    sets: [persuasive-appeals]
+  branches-of-oratory:
+    title: Branches of oratory
+    status: drafted
+    sets: [branches-of-oratory]
+  canons:
+    title: Canons of rhetoric
+    status: planned
+    sets: [canons-of-rhetoric, parts-of-an-oration, topics-of-invention]
   rhetorical-pedagogy:
     title: Rhetorical pedagogy
     status: planned
     sets: [progymnasmata, declamation, imitation]
-  canons:
-    title: Canons of rhetoric
-    status: planned
-    sets: [invention, arrangement, style, memory, delivery]
-  branches-of-oratory:
-    title: Branches of oratory
-    status: planned
-    sets: []
-  persuasive-appeals:
-    title: Persuasive appeals
-    status: planned
-    sets: []
   figures:
     title: Figures of speech, grouped by kind
     status: planned
@@ -31,8 +35,12 @@ sets:
     status: drafted
     ordered: true
   declamation: { title: Declamation, tree: rhetorical-pedagogy, status: planned }
-  arrangement: { title: Arrangement, tree: canons, status: planned }
-  invention: { title: Invention, tree: canons, status: planned }
+  encompassing-terms: { title: Encompassing terms, tree: encompassing, status: drafted, ordered: false }
+  persuasive-appeals: { title: Persuasive appeals, tree: persuasive-appeals, status: drafted, ordered: false }
+  branches-of-oratory: { title: Branches of oratory, tree: branches-of-oratory, status: drafted, ordered: false }
+  canons-of-rhetoric: { title: Canons of rhetoric, tree: canons, status: planned, ordered: true }
+  parts-of-an-oration: { title: Parts of an oration, tree: canons, status: planned, ordered: true }
+  topics-of-invention: { title: Topics of invention, tree: canons, status: planned }
   figures-of-repetition:
     title: Figures of repetition
     tree: figures
@@ -52,17 +60,20 @@ planned_terms:
   - confirmatio
   - refutatio
   - peroratio
+  # Canons
+  - canons-of-rhetoric
+  - parts-of-an-oration
+  - invention
+  - style
+  - memory
+  - delivery
+  - stasis
+  - partitio
   # Invention
   - topics-of-invention
   - in-utramque-partem
   # Branches of oratory
-  - epideictic
-  - deliberative
-  - judicial
   # Appeals
-  - ethos
-  - pathos
-  - logos
   # Figures
   - ethopoeia
   - prosopopoeia
