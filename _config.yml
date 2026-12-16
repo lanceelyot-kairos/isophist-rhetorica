@@ -1,0 +1,15 @@
+# Settings for GitHub Pages (Jekyll).
+# Folders that start with an underscore (_models, _templates, _tools, _archive)
+# are skipped automatically. The files below are agent and project-management
+# docs: they stay in the repository but are left off the published site.
+title: Isophist Rhetorica
+description: A knowledge base of rhetorical terms, organized by information type and built toward a knowledge graph.
+
+exclude:
+  - AGENTS.md
+  - CLAUDE.md
+  - TASKS.md
+  - HANDOFF.md
+  - log.md
+  - README.md
+  - .gitignore

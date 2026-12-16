@@ -27,7 +27,9 @@ The repository is public on GitHub only if Lance makes it so. Write every entry 
 | `_models/` | Content models: required fields and parts for each kind of entry | `_models/README.md` lists them |
 | `_templates/` | Blank entries that follow the models | Copy, never edit in place |
 | `_tools/` | `schema.yaml`, `lint.py`, `build_index.py` | Python 3 with PyYAML |
-| `index.md` | Generated list of entries by tree | Never edit by hand |
+| `index.md` | Home page for the published site | Edit by hand; keep links current when a set is added |
+| `contents.md` | Generated list of entries by tree | Never edit by hand |
+| `_config.yml` | GitHub Pages settings and exclude list | Add any new agent or tooling file at the root to `exclude` |
 | `TASKS.md` | Open work, in Lance's order | |
 | `HANDOFF.md` | Current state and decisions so far | Update at the end of each session |
 | `log.md` | Append-only, one line per operation | Newest at the bottom |
@@ -72,7 +74,7 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 **Follow the content models. Propose a new model or field to Lance rather than inventing one.**
 (Added 2026-12-16.)
 
-**Never hand-edit `index.md`. Run `_tools/build_index.py`.**
+**Never hand-edit `contents.md`. Run `_tools/build_index.py`.** (Changed 2026-12-16: `index.md` is now the hand-written home page.)
 (Added 2026-12-16.)
 
 **Write in Lance's style.**

@@ -20,7 +20,9 @@ The first tree in the collection is the progymnasmata, the fourteen graded compo
 | `_models/` | Content models: the fields and parts each kind of entry carries |
 | `_templates/` | Blank entries that follow the models |
 | `_tools/` | `schema.yaml`, a linter and the index builder |
-| `index.md` | Generated list of entries (do not edit by hand) |
+| `index.md` | Home page for the published site (written by hand) |
+| `contents.md` | Generated list of entries (do not edit by hand) |
+| `_config.yml` | GitHub Pages settings; keeps agent docs off the site |
 | `AGENTS.md` | Rules for AI agents working in this repository |
 
 ## Sources and attribution
