@@ -1,0 +1,61 @@
+---
+id: figures-of-summary
+title: Figures of summary
+kind: set
+names:
+  greek: []
+  latin: []
+  english: [figures of summary]
+description: "Figures that gather up what a speech or text has said, usually near its end."
+answers_question: "What are the figures of summary, and how do they differ?"
+part_of: []
+members: ["[[accumulatio]]", "[[anacephalaeosis]]", "[[epiphonema]]", "[[symperasma]]", "[[synathroesmus]]"]
+ordered: false
+domain: stable
+status: draft
+sources:
+  - Silva Rhetoricae, Figures of summary grouping page
+silva_url: https://rhetoric.byu.edu/Figures/Groupings/of%20Summary.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [summary, conclusion, peroratio, recapitulation]
+date_drafted: 2026-12-16
+---
+
+# Figures of summary
+
+## What the figures of summary are
+<!-- type: concept -->
+
+The figures of summary gather together what has been said. Most belong to the conclusion of a speech, the [[peroratio]], where a speaker reminds the audience of the case before making a final appeal. They differ in how they gather: a plain recap of facts, a forceful heap of charges, a single pointed sentence.
+
+## The terms in this set
+<!-- type: reference; part: members -->
+
+| Figure | How it sums up |
+|---|---|
+| [[anacephalaeosis]] | A plain recapitulation of the facts |
+| [[symperasma]] | A conclusion with a brief summary |
+| [[accumulatio]] | Points gathered again with force, building to a climax |
+| [[synathroesmus]] | A heaping up of words, or of points scattered through a speech |
+| [[epiphonema]] | One pithy sentence that captures what came before |
+| [[epanodos]] | Returning to the main terms (filed with the figures of repetition) |
+
+The Latin name complexio, which Silva lists here, has a stub page: [[complexio]].
+
+## Using the set today
+<!-- type: principle -->
+
+Choose the figure by what the reader needs at the end: a reminder (anacephalaeosis), momentum (accumulatio) or something to remember (epiphonema). Short texts rarely need a summary at all.
+
+## Machine rhetorics: the reflexive recap
+<!-- type: machine-rhetorics -->
+
+**Claim:** Generated texts often end with a summary whether or not one is needed, which turns a figure of summary into filler.
+
+**Grounds:** Restating closers ("In summary," "Overall") are among the most commonly flagged AI-writing patterns.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "figures of summary," rhetoric.byu.edu. CC BY 3.0.
+- Silva Rhetoricae, "Figures of Summary" grouping page.

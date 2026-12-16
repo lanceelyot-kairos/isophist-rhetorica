@@ -26,7 +26,7 @@ trees:
   figures:
     title: Figures of speech, grouped by kind
     status: planned
-    sets: [figures-of-repetition, figures-of-description, figures-of-dialogue, figures-of-amplification, figures-of-refutation, figures-of-summary]
+    sets: [figures-of-repetition, figures-of-summary, figures-of-refutation, figures-of-description, figures-of-dialogue, figures-of-amplification]
 
 sets:
   progymnasmata:
@@ -41,6 +41,8 @@ sets:
   canons-of-rhetoric: { title: Canons of rhetoric, tree: canons, status: drafted, ordered: true }
   parts-of-an-oration: { title: Parts of an oration, tree: canons, status: drafted, ordered: true }
   topics-of-invention: { title: Topics of invention, tree: canons, status: planned }
+  figures-of-summary: { title: Figures of summary, tree: figures, status: drafted, ordered: false }
+  figures-of-refutation: { title: Figures of refutation, tree: figures, status: drafted, ordered: false }
   figures-of-repetition:
     title: Figures of repetition
     tree: figures
@@ -91,5 +93,28 @@ planned_terms:
   - figures-of-description
   - figures-of-dialogue
   - figures-of-amplification
-  - figures-of-refutation
-  - figures-of-summary
+  # Second batch, figures of summary and refutation
+  - apodioxis
+  - apophasis
+  - diasyrmus
+  - dicaeologia
+  - elenchus
+  - erotema
+  - egersis
+  - litotes
+  - medela
+  - metastasis
+  - procatalepsis
+  - expeditio
+  - excitatio
+  - complexio
+  - enumeratio
+  - anacoenosis
+  - prolepsis
+  - meiosis
+  - hyperbole
+  - irony
+  - paromologia
+  - apostrophe
+  - bdelygmia
+  - figures-of-reasoning
