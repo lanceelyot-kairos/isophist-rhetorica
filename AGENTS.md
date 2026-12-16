@@ -82,7 +82,7 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 (Added 2026-12-16.)
 
 **Merge synonyms into one entry, named with the Greek term by default.**
-(Added 2026-12-16, Lance.) When Silva Rhetoricae gives one figure two names, usually Greek and Latin, write one entry under the Greek name and list the others in `names`. If the Latin or English name is clearly the one readers know, don't switch it on your own: list it for Lance to decide. Keep figures apart when Silva defines them differently, even if it calls them equivalent.
+(Added 2026-12-16, Lance.) When Silva Rhetoricae gives one figure two names, usually Greek and Latin, write one entry under the Greek name and list the others in `names`. If the Latin or English name is clearly the one readers know, don't switch it on your own: list it for Lance to decide. Keep figures apart when Silva defines them differently, even if it calls them equivalent. Exceptions Lance approved on 2026-12-16, which keep their names: alliteration, assonance, consonance, conduplicatio, traductio, repotia, commoratio and pleonasm.
 
 **Give every merged alternate name a stub page.**
 (Added 2026-12-16, Lance.) A stub (`kind: stub`, from `_templates/stub.md`) says in two or three sentences what the name is and links to the main entry with `see`. Stubs are not set members and are not counted as entries; the linter checks them separately.

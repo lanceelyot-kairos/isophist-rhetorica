@@ -24,6 +24,5 @@ Current state, for whoever picks up the work next.
 - The relation set in `ontology/relations.yaml`.
 - Whether Example stays as its own part outside the five information types.
 - The Latin names (from Priscian) in the set entry.
-- Names that break the Greek-first rule (Latin or English main entries) in the figures of repetition: his call.
 - Whether to convert `[[wikilinks]]` to Markdown links for GitHub Pages (asked, unanswered).
 - No other tree starts until he says so.

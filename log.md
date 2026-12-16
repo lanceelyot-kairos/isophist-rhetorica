@@ -9,3 +9,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-16 | Claude | Removed type labels from headings (hidden type markers instead); home page now holds the contents; added information-types.md; updated models, template, lint, AGENTS.md.
 2026-12-16 | Claude | Drafted the figures-of-repetition set page and 38 figure entries in four batches; merged four synonym pairs; updated ontology/sets.yaml; lint 0 errors.
 2026-12-16 | Claude | Added stub pages for 5 alternate names (adnominatio, antistasis, palilogia, expolitio, disjunctio); stub kind in schema, lint and template; standing rules on Greek-first naming and stubs.
+2026-12-16 | Claude | Lance kept eight non-Greek figure names; exception recorded in AGENTS.md.
