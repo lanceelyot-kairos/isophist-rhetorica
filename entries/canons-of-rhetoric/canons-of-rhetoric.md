@@ -1,0 +1,65 @@
+---
+id: canons-of-rhetoric
+title: Canons of rhetoric
+kind: set
+names:
+  greek: []
+  latin: [officia oratoris]
+  english: [canons of rhetoric, the five canons]
+description: "The five traditional divisions of rhetoric: invention, arrangement, style, memory and delivery."
+answers_question: "What are the five canons of rhetoric, and what are they used for?"
+part_of: []
+members: ["[[invention]]", "[[arrangement]]", "[[style]]", "[[memory]]", "[[delivery]]", "[[stasis]]"]
+ordered: true
+domain: stable
+status: draft
+sources:
+  - Cicero, De Inventione 1.7
+  - Cicero, De Oratore 1.31.142
+  - Quintilian 3.3
+  - Melanchthon A8v
+silva_url: https://rhetoric.byu.edu/Canons/Canons.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [canons, invention, arrangement, style, memory, delivery]
+date_drafted: 2026-12-16
+---
+
+# Canons of rhetoric
+
+## What the canons of rhetoric are
+<!-- type: concept -->
+
+Rhetoric has long been divided into five canons, roughly the stages of preparing and giving a speech: finding what to say, ordering it, putting it into words, holding it in mind and performing it. The canons serve two purposes. They give a template for criticizing discourse, and a pattern for rhetorical education.
+
+Treatises across the centuries were organized by these five, though memory and delivery usually received less attention. Rhetoric shared invention and arrangement with dialectic, and when the two disciplines competed, rhetoric was sometimes reduced to style alone. This set also holds [[stasis]], the procedure within invention for finding the point at issue.
+
+## The terms in this set
+<!-- type: reference; part: members -->
+
+| Canon | Latin | Concerns |
+|---|---|---|
+| 1. [[invention]] | inventio | Finding what to say |
+| 2. [[arrangement]] | dispositio | Ordering it |
+| 3. [[style]] | elocutio | Putting it into words |
+| 4. [[memory]] | memoria | Holding material in mind |
+| 5. [[delivery]] | actio, pronuntiatio | Presenting it |
+
+Within invention: [[stasis]], the questions that locate the point at issue.
+
+## Using the set today
+<!-- type: principle -->
+
+The canons map well onto a modern writing process: research, outline, draft, manage knowledge, publish. Our reading: memory, the most neglected canon, returns in knowledge management, where what a writer or organization has stored shapes what it can say.
+
+## Machine rhetorics: the canons in an AI workflow
+<!-- type: machine-rhetorics -->
+
+**Claim:** AI-assisted writing workflows can be analyzed canon by canon, and each canon fails differently.
+
+**Grounds:** Models are often used for invention (brainstorming) and style (drafting and revising), while arrangement suffers in long outputs, memory depends on what the model is given and delivery depends on where the text is published.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "canons of rhetoric," rhetoric.byu.edu. CC BY 3.0.
+- Cicero, *De Inventione* 1.7; *De Oratore* 1.31.142; Quintilian 3.3; Melanchthon A8v ("officia") (cited by Silva).

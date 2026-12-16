@@ -38,8 +38,8 @@ sets:
   encompassing-terms: { title: Encompassing terms, tree: encompassing, status: drafted, ordered: false }
   persuasive-appeals: { title: Persuasive appeals, tree: persuasive-appeals, status: drafted, ordered: false }
   branches-of-oratory: { title: Branches of oratory, tree: branches-of-oratory, status: drafted, ordered: false }
-  canons-of-rhetoric: { title: Canons of rhetoric, tree: canons, status: planned, ordered: true }
-  parts-of-an-oration: { title: Parts of an oration, tree: canons, status: planned, ordered: true }
+  canons-of-rhetoric: { title: Canons of rhetoric, tree: canons, status: drafted, ordered: true }
+  parts-of-an-oration: { title: Parts of an oration, tree: canons, status: drafted, ordered: true }
   topics-of-invention: { title: Topics of invention, tree: canons, status: planned }
   figures-of-repetition:
     title: Figures of repetition
@@ -53,22 +53,9 @@ planned_terms:
   - rhetorical-pedagogy
   - declamation
   - imitation
+  - copia
   # Parts of an oration (arrangement)
-  - arrangement
-  - exordium
-  - narratio
-  - confirmatio
-  - refutatio
-  - peroratio
   # Canons
-  - canons-of-rhetoric
-  - parts-of-an-oration
-  - invention
-  - style
-  - memory
-  - delivery
-  - stasis
-  - partitio
   # Invention
   - topics-of-invention
   - in-utramque-partem
