@@ -7,8 +7,8 @@ names:
   greek: [homoioteleuton, homoeoteleuton]
   latin: [similiter desinens]
   english: [like loose, like endings]
-description: Similar endings on adjacent or parallel words, as in a run of words that all end in the same suffix.
-answers_question: What is homoioteleuton, and when does a run of matching endings help or hurt?
+description: "Similar endings on adjacent or parallel words, as in a run of words that all end in the same suffix."
+answers_question: "What is homoioteleuton, and when does a run of matching endings help or hurt?"
 groups: [sound]
 part_of: ["[[figures-of-repetition]]"]
 precedes: []

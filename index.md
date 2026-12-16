@@ -39,7 +39,7 @@ The collection is a draft, and it grows one set of terms at a time.
 
 ### Figures of speech, grouped by kind
 
-- [Figures of repetition](entries/figures-of-repetition/figures-of-repetition.md): The figures of speech that repeat a sound, word, phrase or idea, grouped by what they repeat. (9 entries, draft)
+- [Figures of repetition](entries/figures-of-repetition/figures-of-repetition.md): The figures of speech that repeat a sound, word, phrase or idea, grouped by what they repeat. (19 entries, draft)
 - Figures of description (planned)
 - Figures of dialogue (planned)
 - Figures of amplification (planned)

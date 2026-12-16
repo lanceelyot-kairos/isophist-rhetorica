@@ -7,8 +7,8 @@ names:
   greek: [homoioptoton, homeoeptoton]
   latin: [similiter cadens]
   english: [like inflections]
-description: The repetition of similar case endings in adjacent words or in words in parallel position.
-answers_question: What is homoioptoton, and what happens to it in English?
+description: "The repetition of similar case endings in adjacent words or in words in parallel position."
+answers_question: "What is homoioptoton, and what happens to it in English?"
 groups: [sound]
 part_of: ["[[figures-of-repetition]]"]
 precedes: []

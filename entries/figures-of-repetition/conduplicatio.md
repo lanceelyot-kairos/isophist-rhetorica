@@ -7,8 +7,8 @@ names:
   greek: []
   latin: [conduplicatio]
   english: [doubling]
-description: The repetition of a word or words, especially in neighboring phrases or clauses, to amplify a point or show feeling.
-answers_question: What is conduplicatio, and how does it differ from other figures of word repetition?
+description: "The repetition of a word or words, especially in neighboring phrases or clauses, to amplify a point or show feeling."
+answers_question: "What is conduplicatio, and how does it differ from other figures of word repetition?"
 groups: [general, word]
 part_of: ["[[figures-of-repetition]]"]
 precedes: []

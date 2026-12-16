@@ -7,8 +7,8 @@ names:
   greek: []
   latin: [alliteratio]
   english: [figure of like letter]
-description: The repetition of the same letter or sound in nearby words, most often their opening consonants.
-answers_question: What is alliteration, and when does it help rather than distract?
+description: "The repetition of the same letter or sound in nearby words, most often their opening consonants."
+answers_question: "What is alliteration, and when does it help rather than distract?"
 groups: [sound]
 part_of: ["[[figures-of-repetition]]"]
 precedes: []

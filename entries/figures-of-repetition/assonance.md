@@ -7,8 +7,8 @@ names:
   greek: []
   latin: []
   english: []
-description: The repetition of similar vowel sounds in the stressed syllables of nearby words, with different consonants around them.
-answers_question: What is assonance, and how does it differ from rhyme and alliteration?
+description: "The repetition of similar vowel sounds in the stressed syllables of nearby words, with different consonants around them."
+answers_question: "What is assonance, and how does it differ from rhyme and alliteration?"
 groups: [sound]
 part_of: ["[[figures-of-repetition]]"]
 precedes: []

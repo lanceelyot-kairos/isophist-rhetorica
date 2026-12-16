@@ -7,8 +7,8 @@ names:
   greek: [ploce, ploke, ploche]
   latin: []
   english: [the doubler]
-description: A general term for repeating a single word for emphasis, sometimes used in place of more specific figures of repetition.
-answers_question: What is ploce, and how does it relate to polyptoton and antanaclasis?
+description: "A general term for repeating a single word for emphasis, sometimes used in place of more specific figures of repetition."
+answers_question: "What is ploce, and how does it relate to polyptoton and antanaclasis?"
 groups: [general, word]
 part_of: ["[[figures-of-repetition]]"]
 precedes: []

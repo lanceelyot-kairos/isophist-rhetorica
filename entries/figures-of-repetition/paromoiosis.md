@@ -7,8 +7,8 @@ names:
   greek: [paromoiosis, paromoeosis]
   latin: []
   english: []
-description: A parallel of sound between adjacent clauses of equal or nearly equal length, combining isocolon with assonance.
-answers_question: What is paromoiosis, and how do length and sound work together in it?
+description: "A parallel of sound between adjacent clauses of equal or nearly equal length, combining isocolon with assonance."
+answers_question: "What is paromoiosis, and how do length and sound work together in it?"
 groups: [sound]
 part_of: ["[[figures-of-repetition]]"]
 precedes: []

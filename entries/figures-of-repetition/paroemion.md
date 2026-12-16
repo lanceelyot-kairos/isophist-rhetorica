@@ -7,8 +7,8 @@ names:
   greek: [paroemion, paromoeon]
   latin: []
   english: [figure of like letter]
-description: Alliteration taken to an extreme, where nearly every word in a sentence starts with the same consonant.
-answers_question: What is paroemion, and why did older rhetoric treat it as a fault?
+description: "Alliteration taken to an extreme, where nearly every word in a sentence starts with the same consonant."
+answers_question: "What is paroemion, and why did older rhetoric treat it as a fault?"
 groups: [sound]
 part_of: ["[[figures-of-repetition]]"]
 precedes: []

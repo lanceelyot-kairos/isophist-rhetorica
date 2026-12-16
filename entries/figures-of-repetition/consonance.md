@@ -7,8 +7,8 @@ names:
   greek: []
   latin: []
   english: []
-description: The repetition of consonant sounds in nearby words, especially at the ends of words, while the vowels differ.
-answers_question: What is consonance, and how does it relate to alliteration and assonance?
+description: "The repetition of consonant sounds in nearby words, especially at the ends of words, while the vowels differ."
+answers_question: "What is consonance, and how does it relate to alliteration and assonance?"
 groups: [sound]
 part_of: ["[[figures-of-repetition]]"]
 precedes: []

@@ -1,0 +1,89 @@
+---
+id: epistrophe
+title: Epistrophe
+kind: term
+in_set: "[[figures-of-repetition]]"
+names:
+  greek: [epistrophe, antistrophe, epiphora]
+  latin: [conversio]
+  english: [the counter turn, conversion]
+description: "Ending a series of lines, phrases, clauses or sentences with the same word or words."
+answers_question: "What is epistrophe, and how does it differ from anaphora?"
+groups: [word, clause]
+part_of: ["[[figures-of-repetition]]"]
+precedes: []
+follows: []
+opposes: ["[[anaphora]]"]
+prepares_for: []
+employs: []
+related: ["[[anaphora]]", "[[symploce]]", "[[coenotes]]"]
+domain: stable
+status: draft
+sources:
+  - Rhetorica ad Herennium 4.13.19
+  - Sherry (1550) 47
+  - Peacham (1577) I1v
+  - Fraunce (1588) 1.20
+  - Puttenham (1589) 208
+  - Day (1599) 85
+  - Hoskins (1599) 13
+silva_url: https://rhetoric.byu.edu/Figures/E/epistrophe.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [epistrophe, conversio, endings, end weight, naming]
+date_drafted: 2026-12-16
+---
+
+# Epistrophe
+
+## What epistrophe is
+<!-- type: concept -->
+
+Epistrophe repeats the ending of successive lines, clauses or sentences. Because English sentences tend to put their stress near the end, the repeated word becomes the point the reader hears again and again.
+
+It is the opposite of [[anaphora]], which repeats openings, and half of [[symploce]], which repeats both. A familiar English instance is the close of the Gettysburg Address: "of the people, by the people, for the people."
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | e-pis'-tro-fee |
+| Greek | epistrophe, antistrophe, epiphora |
+| Latin | conversio |
+| English | the counter turn, conversion |
+| Group | Repetition of words; Repetition of clauses and phrases |
+| Related figures | [[anaphora]], [[symploce]], [[coenotes]] |
+
+## How to use epistrophe
+<!-- type: task -->
+
+1. Find the word or phrase that every clause should land on.
+2. Write each clause so it ends there.
+3. Vary the openings so the repetition stays at the end.
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Epistrophe keeps one idea in the stressed position, which makes it good for insisting on a single value or outcome. Like anaphora, it is strong medicine and works best once per piece.
+
+## Example: a set of policy names
+<!-- type: example -->
+
+A handbook with sections titled "Access policy," "Retention policy" and "Device policy" uses a mild epistrophe: the shared final word tells readers these are the same kind of document, and the first word tells them which one.
+
+## Machine rhetorics: shared endings as a naming pattern
+<!-- type: machine-rhetorics -->
+
+**Claim:** Consistent endings in names and headings help both readers and machines group related items.
+
+**Grounds:** Search, sorting and extraction tools rely on stable patterns in labels. A set of headings that share a final term ("… policy," "… guide," "… checklist") signals type in a way both a skimming reader and a parser can use.
+
+> [!principle]
+> When naming a family of documents, sections or fields, put the type word in the same position every time, usually at the end.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "epistrophe," rhetoric.byu.edu. CC BY 3.0.
+- *Rhetorica ad Herennium* 4.13.19; Sherry (1550) 47; Peacham (1577) I1v; Fraunce (1588) 1.20; Puttenham (1589) 208; Day (1599) 85; Hoskins (1599) 13 (cited by Silva).
+- Lincoln, Gettysburg Address (1863), for the familiar instance.
