@@ -7,3 +7,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-16 | Claude | Drafted the progymnasmata set entry and all 14 exercise entries; lint 0 errors; built index.md. Stopped for Lance's review.
 2026-12-16 | Claude | Added home page (index.md) and _config.yml for GitHub Pages; generated list moved to contents.md with relative links.
 2026-12-16 | Claude | Removed type labels from headings (hidden type markers instead); home page now holds the contents; added information-types.md; updated models, template, lint, AGENTS.md.
+2026-12-16 | Claude | Drafted the figures-of-repetition set page and 38 figure entries in four batches; merged four synonym pairs; updated ontology/sets.yaml; lint 0 errors.
