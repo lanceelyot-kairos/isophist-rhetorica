@@ -1,0 +1,38 @@
+# Checkable rules for entries. Human-readable version: _models/.
+
+kinds:
+  term:
+    required: [id, title, kind, in_set, names, description, answers_question, part_of,
+               domain, status, sources, keywords, date_drafted]
+    required_parts:
+      - "^## Concept: "
+      - "^## Reference: names and place"
+      - "^## Principle: "
+      - "^## Example: "
+      - "^## Machine rhetorics: "
+      - "^## Reference: sources"
+  set:
+    required: [id, title, kind, names, description, answers_question, members, ordered,
+               domain, status, sources, keywords, date_drafted]
+    required_parts:
+      - "^## Concept: "
+      - "^## Reference: members"
+      - "^## Principle: "
+      - "^## Machine rhetorics: "
+      - "^## Reference: sources"
+
+allowed:
+  kind: [term, set]
+  domain: [stable, disputed]
+  status: [idea, draft, review, ready, published, retired]
+
+# Headings at level 2 must start with one of these labels.
+part_labels: [Concept, Reference, Principle, Process, Task, Example, Machine rhetorics]
+
+link_fields: [in_set, part_of, precedes, follows, opposes, prepares_for, employs, related, members]
+
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+
+# Extra parts required for terms in sets of exercises.
+exercise_sets: [progymnasmata]
+exercise_parts: ["^## Task: "]

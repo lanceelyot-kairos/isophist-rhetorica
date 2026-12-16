@@ -1,0 +1,37 @@
+# Relation vocabulary for entry frontmatter.
+# Each relation: definition, inverse (if any), symmetric flag, and mappings for export.
+
+part_of:
+  definition: The subject is a member or component of the object (an exercise is part of the progymnasmata).
+  inverse: has_part
+  maps_to: { schema: isPartOf, skos: broader }
+
+precedes:
+  definition: In an ordered set, the subject comes directly before the object.
+  inverse: follows
+  maps_to: { schema: null, owl: "custom ObjectProperty, transitive closure not implied" }
+
+follows:
+  definition: In an ordered set, the subject comes directly after the object.
+  inverse: precedes
+  maps_to: { schema: null }
+
+opposes:
+  definition: The subject does the contrary job of the object (refutation and confirmation; encomium and vituperation).
+  symmetric: true
+  maps_to: { schema: null, owl: "custom SymmetricProperty" }
+
+prepares_for:
+  definition: The subject is practice for the object, which a student meets later (the narrative exercise prepares for the narratio of a speech).
+  inverse: builds_on
+  maps_to: { schema: null }
+
+employs:
+  definition: Doing the subject regularly calls on the object, usually a figure or a topic of invention (impersonation employs ethopoeia).
+  inverse: employed_by
+  maps_to: { schema: null }
+
+related:
+  definition: A looser association that none of the relations above captures.
+  symmetric: true
+  maps_to: { schema: mentions, skos: related }

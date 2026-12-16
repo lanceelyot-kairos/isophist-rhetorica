@@ -1,0 +1,75 @@
+# Trees and term sets. status: drafted | planned
+# planned_terms lists ids that entries already link to, so the linter can tell
+# a planned entry from a broken link. Add an id here before linking to it.
+
+trees:
+  rhetorical-pedagogy:
+    title: Rhetorical pedagogy
+    status: planned
+    sets: [progymnasmata, declamation, imitation]
+  canons:
+    title: Canons of rhetoric
+    status: planned
+    sets: [invention, arrangement, style, memory, delivery]
+  branches-of-oratory:
+    title: Branches of oratory
+    status: planned
+    sets: []
+  persuasive-appeals:
+    title: Persuasive appeals
+    status: planned
+    sets: []
+  figures:
+    title: Figures of speech, grouped by kind
+    status: planned
+    sets: [figures-of-description, figures-of-dialogue, figures-of-amplification, figures-of-refutation, figures-of-summary]
+
+sets:
+  progymnasmata:
+    title: Progymnasmata
+    tree: rhetorical-pedagogy
+    status: drafted
+    ordered: true
+  declamation: { title: Declamation, tree: rhetorical-pedagogy, status: planned }
+  arrangement: { title: Arrangement, tree: canons, status: planned }
+  invention: { title: Invention, tree: canons, status: planned }
+
+planned_terms:
+  # Rhetorical pedagogy
+  - rhetorical-pedagogy
+  - declamation
+  - imitation
+  # Parts of an oration (arrangement)
+  - arrangement
+  - exordium
+  - narratio
+  - confirmatio
+  - refutatio
+  - peroratio
+  # Invention
+  - topics-of-invention
+  - in-utramque-partem
+  # Branches of oratory
+  - epideictic
+  - deliberative
+  - judicial
+  # Appeals
+  - ethos
+  - pathos
+  - logos
+  # Figures
+  - ethopoeia
+  - prosopopoeia
+  - sermocinatio
+  - enargia
+  - ekphrasis
+  - hypotyposis
+  - effictio
+  - maxim
+  - sententia
+  - antithesis
+  - parallelism
+  - exergasia
+  - expolitio
+  - encomium
+  - amplification

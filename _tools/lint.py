@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Check entries against _tools/schema.yaml and ontology/. Run from the repository root.
+
+Errors make the exit code 1. Warnings are printed but do not fail.
+"""
+import re
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+SCHEMA = yaml.safe_load((ROOT / "_tools/schema.yaml").read_text())
+SETS = yaml.safe_load((ROOT / "ontology/sets.yaml").read_text())
+RELS = yaml.safe_load((ROOT / "ontology/relations.yaml").read_text())
+LINK = re.compile(r"\[\[([^\]|#]+)(?:[#|][^\]]*)?\]\]")
+
+
+def load(path):
+    text = path.read_text(encoding="utf-8")
+    if not text.startswith("---\n"):
+        return None, text
+    fm, _, body = text[4:].partition("\n---\n")
+    return yaml.safe_load(fm) or {}, body
+
+
+def links(value):
+    vals = value if isinstance(value, list) else [value]
+    out = []
+    for v in vals:
+        if isinstance(v, str):
+            out += [m.strip() for m in LINK.findall(v)]
+    return out
+
+
+def main():
+    errors, warnings = [], []
+    entries = {}
+    for path in sorted((ROOT / "entries").rglob("*.md")):
+        fm, body = load(path)
+        if fm is None:
+            errors.append(f"{path.relative_to(ROOT)}: no frontmatter")
+            continue
+        entries[path.stem] = (path, fm, body)
+
+    planned = set(SETS.get("planned_terms", []))
+    for stem, (path, fm, body) in entries.items():
+        rel = path.relative_to(ROOT)
+        kind = fm.get("kind")
+        if kind not in SCHEMA["kinds"]:
+            errors.append(f"{rel}: kind '{kind}' not allowed")
+            continue
+        spec = SCHEMA["kinds"][kind]
+        for field in spec["required"]:
+            if fm.get(field) in (None, "", []) and field not in ("ordered",):
+                errors.append(f"{rel}: missing required field '{field}'")
+        for field, allowed in SCHEMA["allowed"].items():
+            if field in fm and fm[field] not in allowed:
+                errors.append(f"{rel}: {field} '{fm[field]}' not in {allowed}")
+        if fm.get("id") != stem:
+            errors.append(f"{rel}: id '{fm.get('id')}' does not match file name")
+        if fm.get("silva_url") and fm.get("attribution") != SCHEMA["attribution"]:
+            errors.append(f"{rel}: silva_url set but attribution line missing or changed")
+        for pattern in spec["required_parts"]:
+            if not re.search(pattern, body, re.M):
+                errors.append(f"{rel}: missing part matching '{pattern}'")
+        in_set = links(fm.get("in_set", ""))
+        if kind == "term" and in_set and in_set[0] in SCHEMA.get("exercise_sets", []):
+            for pattern in SCHEMA["exercise_parts"]:
+                if not re.search(pattern, body, re.M):
+                    errors.append(f"{rel}: exercise entry missing part matching '{pattern}'")
+        for heading in re.findall(r"^## (.+)$", body, re.M):
+            if not any(heading.startswith(label + ":") for label in SCHEMA["part_labels"]):
+                warnings.append(f"{rel}: heading '## {heading}' has no type label")
+        # Links in frontmatter and body
+        all_links = []
+        for field in SCHEMA["link_fields"]:
+            all_links += links(fm.get(field, []))
+        all_links += [m.strip() for m in LINK.findall(body)]
+        for target in sorted(set(all_links)):
+            if target in entries:
+                continue
+            if target in planned:
+                warnings.append(f"{rel}: links to planned entry '{target}' (not written yet)")
+            else:
+                errors.append(f"{rel}: broken link '[[{target}]]' (not an entry or a planned term)")
+
+    # Inverse consistency for precedes/follows
+    for stem, (path, fm, _) in entries.items():
+        for target in links(fm.get("precedes", [])):
+            if target in entries and stem not in links(entries[target][1].get("follows", [])):
+                errors.append(f"{stem} precedes {target}, but {target} does not list it under follows")
+        for target in links(fm.get("opposes", [])):
+            if target in entries and stem not in links(entries[target][1].get("opposes", [])):
+                warnings.append(f"opposes is symmetric: {target} should list {stem}")
+
+    # Set membership
+    for stem, (path, fm, _) in entries.items():
+        if fm.get("kind") == "set":
+            for m in links(fm.get("members", [])):
+                if m in entries and stem not in links(entries[m][1].get("in_set", "")):
+                    errors.append(f"{m} is a member of {stem} but in_set does not say so")
+
+    for w in sorted(set(warnings)):
+        print("warning:", w)
+    for e in errors:
+        print("error:", e)
+    print(f"{len(entries)} entries, {len(errors)} errors, {len(set(warnings))} warnings")
+    sys.exit(1 if errors else 0)
+
+
+if __name__ == "__main__":
+    main()
