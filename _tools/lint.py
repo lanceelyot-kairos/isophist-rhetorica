@@ -29,7 +29,7 @@ def links(value):
     out = []
     for v in vals:
         if isinstance(v, str):
-            out += [m.strip() for m in LINK.findall(v)]
+            out += [m.strip().rstrip("\\") for m in LINK.findall(v)]
     return out
 
 
@@ -76,7 +76,7 @@ def main():
         all_links = []
         for field in SCHEMA["link_fields"]:
             all_links += links(fm.get(field, []))
-        all_links += [m.strip() for m in LINK.findall(body)]
+        all_links += [m.strip().rstrip("\\") for m in LINK.findall(body)]
         for target in sorted(set(all_links)):
             if target in entries:
                 continue
