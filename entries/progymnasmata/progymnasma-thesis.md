@@ -30,7 +30,8 @@ date_drafted: 2026-12-16
 
 # Thesis
 
-## Concept: what the exercise is
+## What the thesis exercise is
+<!-- type: concept -->
 
 A thesis is a general question argued from both sides. The questions were either practical, such as "Should one marry?" or "Should the city be walled?", or speculative, such as "Is the heaven spherical?" Silva calls it the first exercise to argue both sides of a question in full.
 
@@ -38,7 +39,8 @@ A thesis is a general question argued from both sides. The questions were either
 
 It is also the first exercise built on the full structure of a speech: introduction, statement of facts, proof, refutation and conclusion. Earlier exercises practiced these parts separately.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -52,7 +54,8 @@ It is also the first exercise built on the full structure of a speech: introduct
 | Headings | legality, justice, expediency, practicability, decency, consequences |
 | Speech parts | [[exordium]], [[narratio]], [[confirmatio]], [[refutatio]], [[peroratio]] |
 
-## Task: how to write one
+## How to argue a thesis
+<!-- type: task -->
 
 1. Open with an introduction.
 2. Add a statement of facts, if the question needs one.
@@ -61,13 +64,15 @@ It is also the first exercise built on the full structure of a speech: introduct
 5. Close with a conclusion.
 6. Throughout, draw arguments from the six headings: legality, justice, expediency, practicability, decency and consequences.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 The thesis works when the question is truly open. A question with an obvious answer gives the refutation nothing to answer.
 
 It also depends on keeping the question general. Once the writer slips into a particular case, the argument turns on facts about that case, and the student is writing a hypothesis without having set one up.
 
 ## Example: a general question about AI disclosure
+<!-- type: example -->
 
 Question: should writers disclose when AI tools helped produce a text?
 
@@ -76,6 +81,7 @@ For: readers use authorship to judge reliability, so they have a claim to know h
 The question stays general. Whether one writer should disclose one use in one article would be a hypothesis.
 
 ## Machine rhetorics: both sides, not the middle
+<!-- type: machine-rhetorics -->
 
 **Claim:** Asked about a disputed question, language models often give a balanced overview instead of a thesis, so the exercise is a useful corrective.
 
@@ -86,7 +92,8 @@ The question stays general. Whether one writer should disclose one use in one ar
 > [!task]
 > Prompt pattern: "Argue this general question from one side, using an introduction, proof, refutation of the strongest opposing argument, and a conclusion. Draw arguments from legality, justice, expediency, practicability, decency and consequences. Then do the same for the other side."
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: thesis or theme," rhetoric.byu.edu. CC BY 3.0.
 - Quintilian, *Institutio Oratoria* 2.4.24-25 (cited by Silva).

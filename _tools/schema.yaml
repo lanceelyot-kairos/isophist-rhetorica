@@ -4,30 +4,24 @@ kinds:
   term:
     required: [id, title, kind, in_set, names, description, answers_question, part_of,
                domain, status, sources, keywords, date_drafted]
-    required_parts:
-      - "^## Concept: "
-      - "^## Reference: names and place"
-      - "^## Principle: "
-      - "^## Example: "
-      - "^## Machine rhetorics: "
-      - "^## Reference: sources"
+    required_parts: [concept, reference/names, principle, example, machine-rhetorics, reference/sources]
   set:
     required: [id, title, kind, names, description, answers_question, members, ordered,
                domain, status, sources, keywords, date_drafted]
-    required_parts:
-      - "^## Concept: "
-      - "^## Reference: members"
-      - "^## Principle: "
-      - "^## Machine rhetorics: "
-      - "^## Reference: sources"
+    required_parts: [concept, reference/members, principle, machine-rhetorics, reference/sources]
 
 allowed:
   kind: [term, set]
   domain: [stable, disputed]
   status: [idea, draft, review, ready, published, retired]
 
-# Headings at level 2 must start with one of these labels.
-part_labels: [Concept, Reference, Principle, Process, Task, Example, Machine rhetorics]
+# Every level-2 heading is followed on the next line by a hidden marker:
+#   <!-- type: concept -->   or   <!-- type: reference; part: sources -->
+# The heading itself shows no type label; its wording signals the type.
+# Required parts above are written as type or type/part.
+part_types: [concept, reference, principle, process, task, example, machine-rhetorics]
+# Visible labels that headings should no longer start with.
+old_labels: [Concept, Reference, Principle, Process, Task]
 
 link_fields: [in_set, part_of, precedes, follows, opposes, prepares_for, employs, related, members]
 
@@ -35,4 +29,4 @@ attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young U
 
 # Extra parts required for terms in sets of exercises.
 exercise_sets: [progymnasmata]
-exercise_parts: ["^## Task: "]
+exercise_parts: [task]

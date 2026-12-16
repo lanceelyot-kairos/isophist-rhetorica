@@ -45,7 +45,8 @@ date_drafted: 2026-12-16
 
 # Progymnasmata
 
-## Concept: what the progymnasmata are
+## What the progymnasmata are
+<!-- type: concept -->
 
 The progymnasmata ("exercises before the exercises") were a fixed series of short compositions that prepared students for declamation, the practice speech that capped a rhetorical education. Each exercise taught one move, such as retelling a story, expanding a saying, praising a person or arguing a general question, and each one reused the moves practised before it. A student who reached the last exercise had already written, in miniature, most of the parts of a full speech.
 
@@ -53,7 +54,8 @@ The sequence took shape in Greek schools of the Hellenistic and Roman periods. T
 
 Our reading: the progymnasmata work like a library of composition patterns. Each exercise has a name, a purpose, a fixed set of headings and a model example, which is close to what a content strategist would call a content model.
 
-## Reference: members
+## The fourteen exercises
+<!-- type: reference; part: members -->
 
 | # | Exercise | Greek | Latin (Priscian) | What the student does |
 |---|---|---|---|---|
@@ -75,7 +77,8 @@ Our reading: the progymnasmata work like a library of composition patterns. Each
 > [!note] For Lance
 > The Greek names follow Silva Rhetoricae. The Latin names are Priscian's, from his *Praeexercitamina*, and are not on the Silva pages. Please check them before this entry moves past draft.
 
-## Process: how the sequence builds
+## How the sequence builds
+<!-- type: process -->
 
 The fourteen exercises fall into six groups, and each group leans on the one before it.
 
@@ -90,15 +93,17 @@ The fourteen exercises fall into six groups, and each group leans on the one bef
 
 Several exercises line up with the parts of a classical speech: the narrative with the [[narratio]], refutation and confirmation with the [[refutatio]] and [[confirmatio]]. Declamation then joins the parts into one speech on a specific case.
 
-## Principle: using the set today
+## Using the set today
+<!-- type: principle -->
 
 Keep the order, at least loosely. Later exercises assume the earlier ones: the comparison is two encomia written together, and the thesis borrows the headings of the commonplace.
 
 Practise one move at a time. Each exercise isolates a skill so it can be repeated until it becomes habit; combining several in one assignment hides which one went wrong.
 
-Treat the headings as a checklist, not a script. Ancient teachers already allowed writers to drop or reorder headings that did not suit the material.
+Treat the headings as a checklist, not a script. Our reading: a heading that adds nothing for this audience can be dropped or moved.
 
 ## Machine rhetorics: patterns for writing with AI
+<!-- type: machine-rhetorics -->
 
 **Claim:** The progymnasmata suit writing with and for AI systems better than most modern composition sequences do.
 
@@ -111,7 +116,8 @@ Treat the headings as a checklist, not a script. Ancient teachers already allowe
 
 This layer reflects Lance Cummings's work on machine rhetorics (Cummings, "Machine Rhetorics in the Classroom: Teaching Students to Write for AI," *Pedagogy* 26.3, 2026).
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata," rhetoric.byu.edu. CC BY 3.0. Silva cites *Rhetorica ad Alexandrum* 1436a26, Theon, Aphthonius, Hermogenes, Quintilian ("primae exercitationes") and Rainolde (1563).
 - Kennedy, George A., trans. *Progymnasmata: Greek Textbooks of Prose Composition and Rhetoric*. Society of Biblical Literature, 2003. English translations of Theon, Hermogenes, Aphthonius and Nicolaus.

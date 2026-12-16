@@ -30,13 +30,15 @@ date_drafted: 2026-12-16
 
 # Encomium
 
-## Concept: what the exercise is
+## What the encomium exercise is
+<!-- type: concept -->
 
 An encomium praises a particular person, and sometimes a thing, place or animal. Where the [[progymnasma-commonplace]] amplified a general quality, the encomium applies amplification to one subject. It is the classroom form of epideictic rhetoric, the speech of praise and blame given at funerals, festivals and ceremonies.
 
 The handbooks gave a fixed order of headings, from where the subject came from to what they did. Following the order taught students where praise can come from and which sources carry the most weight.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -47,7 +49,8 @@ The handbooks gave a fixed order of headings, from where the subject came from t
 | Opposite | [[progymnasma-vituperation]], which uses the same headings to blame |
 | Leads to | [[epideictic]] oratory; [[progymnasma-comparison]] doubles it |
 
-## Task: how to write one
+## How to write an encomium
+<!-- type: task -->
 
 1. Open with an introduction suited to the subject.
 2. Describe the subject's origins: people, homeland, ancestors and parents.
@@ -56,19 +59,22 @@ The handbooks gave a fixed order of headings, from where the subject came from t
 5. Compare the subject favorably with others.
 6. Close with an epilogue that urges the audience to imitate the subject, or with a prayer.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 The handbooks put deeds at the center, and the order matters. Origins and fortune are things the subject did not choose; deeds show character. An encomium that dwells on background and skims the deeds praises luck.
 
 Praise also needs specifics. Adjectives tell the audience what to feel; a described action lets them reach the feeling themselves.
 
 ## Example: a retirement tribute
+<!-- type: example -->
 
 Subject: a technical editor retiring after many years.
 
 She came to editing from lab science, and kept a scientist's patience with evidence (origins). She learned the trade on a print manual that went through nine editions (upbringing). She rewrote the team's style guide so that a new hire could use it on day one, and she answered every question in the review queue with an example, not a rule (deeds). Other editors corrected sentences; she taught writers to correct their own (comparison). If any of us leaves a page clearer than we found it, that is her work continuing (epilogue).
 
 ## Machine rhetorics: praise and sycophancy
+<!-- type: machine-rhetorics -->
 
 **Claim:** Unprompted praise in AI output is a misplaced encomium: the headings of praise applied where the user asked for evaluation.
 
@@ -79,7 +85,8 @@ She came to editing from lab science, and kept a scientist's patience with evide
 > [!principle]
 > Ask for praise and critique separately, and require that any praise point to a specific feature of the work.
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: encomium," rhetoric.byu.edu. CC BY 3.0.
 - Quintilian, *Institutio Oratoria* 2.4.20 (cited by Silva).

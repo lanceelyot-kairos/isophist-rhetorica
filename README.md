@@ -1,6 +1,6 @@
 # Isophist Rhetorica
 
-A structured knowledge base of rhetorical terms, built for people and for machines. Each term is a schema.org `DefinedTerm`, each group of terms is a `DefinedTermSet`, and every entry is split into chunks typed by information type (Concept, Reference, Principle, Process, Task). The aim is a clean path from Markdown files today to an ontology and a knowledge graph later, without a rebuild.
+A structured knowledge base of rhetorical terms, built for people and for machines. Each term is a schema.org `DefinedTerm`, each group of terms is a `DefinedTermSet`, and every entry is split into chunks typed by information type (Concept, Reference, Principle, Process, Task). Headings read naturally; the type sits in a hidden marker under each one. The aim is a clean path from Markdown files today to an ontology and a knowledge graph later, without a rebuild.
 
 The first tree in the collection is the progymnasmata, the fourteen graded composition exercises of classical and Renaissance schooling. Other trees (canons, appeals, branches of oratory, stasis, figures by kind) come later.
 
@@ -20,8 +20,8 @@ The first tree in the collection is the progymnasmata, the fourteen graded compo
 | `_models/` | Content models: the fields and parts each kind of entry carries |
 | `_templates/` | Blank entries that follow the models |
 | `_tools/` | `schema.yaml`, a linter and the index builder |
-| `index.md` | Home page for the published site (written by hand) |
-| `contents.md` | Generated list of entries (do not edit by hand) |
+| `index.md` | Home page: table of contents (generated block) and context |
+| `information-types.md` | How the collection uses information types |
 | `_config.yml` | GitHub Pages settings; keeps agent docs off the site |
 | `AGENTS.md` | Rules for AI agents working in this repository |
 

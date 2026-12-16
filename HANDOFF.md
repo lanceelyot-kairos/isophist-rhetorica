@@ -4,8 +4,9 @@ Current state, for whoever picks up the work next.
 
 ## State (2026-12-16)
 - Repository structure and agent docs created.
-- Progymnasmata pilot drafted: the set entry plus all 14 exercise entries in `entries/progymnasmata/`, status draft. Lint passes with 0 errors; the 61 warnings are links to planned entries not yet written. `contents.md` built.
-- Home page `index.md` and `_config.yml` added for GitHub Pages (2026-12-16). Pages is not turned on; that is Lance's step. Entries still use Obsidian `[[wikilinks]]`, which Pages shows as plain text.
+- Progymnasmata pilot drafted: the set entry plus all 14 exercise entries in `entries/progymnasmata/`, status draft. Lint passes with 0 errors; the 61 warnings are links to planned entries not yet written. home-page contents block built.
+- Home page `index.md` is now the table of contents plus context; progymnasmata has its own page (the set entry); `information-types.md` added; type labels removed from headings in favor of hidden markers (2026-12-16, Lance's request).
+- `_config.yml` added for GitHub Pages (2026-12-16). Pages is not turned on; that is Lance's step. Entries still use Obsidian `[[wikilinks]]`, which Pages shows as plain text.
 - Source pages fetched from Silva Rhetoricae with a plain script; raw HTML kept outside the repository.
 - Every entry has `> [!note] For Lance` callouts where a decision or check is his. Search for "For Lance" to find them.
 

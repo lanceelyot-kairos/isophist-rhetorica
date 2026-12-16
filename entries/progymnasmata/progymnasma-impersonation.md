@@ -30,13 +30,15 @@ date_drafted: 2026-12-16
 
 # Impersonation
 
-## Concept: what the exercise is
+## What the impersonation exercise is
+<!-- type: concept -->
 
 Impersonation asks the student to write what a particular person would say in a particular situation. The name ethopoeia means making character: the speech has to sound like the speaker. Silva compares it to the modern dramatic monologue. The speaker might be historical, legendary or invented, living or dead.
 
 This is the first exercise that is dramatic in form. Until now the student spoke as themselves about a subject. Here they speak as someone else, so they have to judge what that person knows, wants and feels at that moment.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -51,7 +53,8 @@ This is the first exercise that is dramatic in form. Until now the student spoke
 > [!note] For Lance
 > The handbooks do not agree on where ethopoeia ends and prosopopoeia begins. I put both names on this entry and left the distinction to the figure entries, [[ethopoeia]] and [[prosopopoeia]], when they are written.
 
-## Task: how to write one
+## How to write a speech in character
+<!-- type: task -->
 
 1. Choose the speaker and the situation.
 2. Decide what the speaker would feel and want at that moment.
@@ -59,13 +62,15 @@ This is the first exercise that is dramatic in form. Until now the student spoke
 4. Fit the style to the speaker: clear or ornate, brief or full, polished or rough.
 5. Move through time: the present situation, what led to it, and what the speaker expects next.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 Impersonation works when the speech could only come from that speaker. If the words would fit anyone in the same situation, the writer has described the situation, not the character.
 
 The style list matters. A plain-spoken character given ornate sentences breaks the illusion, so restraint can be the right choice. The exercise trained judgment about decorum, fitting words to speaker and moment.
 
 ## Example: a support engineer at 2 a.m.
+<!-- type: example -->
 
 Speaker and situation: an on-call engineer writing to the team after a night spent restoring a failed service.
 
@@ -74,6 +79,7 @@ Speaker and situation: an on-call engineer writing to the team after a night spe
 The speech is plain, short and a little rough, which fits the speaker and the hour. It moves from present to past to future.
 
 ## Machine rhetorics: personas and system prompts
+<!-- type: machine-rhetorics -->
 
 **Claim:** Writing a persona or system prompt for a language model is a form of ethopoeia: the writer specifies a character so that generated speech fits it.
 
@@ -84,7 +90,8 @@ The speech is plain, short and a little rough, which fits the speaker and the ho
 > [!task]
 > Persona checklist: name the speaker, the situation, what they want, the style qualities (plain or ornate, brief or full) and what they know of the past and expect of the future. Then test sample output by asking whether anyone else could have said it.
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: impersonation," rhetoric.byu.edu. CC BY 3.0.
 - Aphthonius and Hermogenes, *Progymnasmata*, on ethopoeia. Translation in Kennedy, *Progymnasmata* (2003).

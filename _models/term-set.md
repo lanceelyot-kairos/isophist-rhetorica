@@ -16,11 +16,13 @@ Same as the term entry, with these differences:
 
 ## Parts
 
-| Part | Heading | Type | Required |
+As in term entries, headings show no type label, and a hidden marker on the next line records the type.
+
+| Part | Heading pattern | Hidden marker | Required |
 |---|---|---|---|
-| What the set is | `## Concept: …` | Concept | yes |
-| Members | `## Reference: members` | Reference (table) | yes |
-| How the set works | `## Process: …` | Process | if `ordered` is true |
-| Using the set | `## Principle: …` | Principle | yes |
-| Machine rhetorics | `## Machine rhetorics: …` | Mixed | yes |
-| Sources | `## Reference: sources` | Reference | yes |
+| What the set is | `## What the … are` | `<!-- type: concept -->` | yes |
+| Members | `## The … exercises` (a table) | `<!-- type: reference; part: members -->` | yes |
+| How the set works | `## How the sequence builds` | `<!-- type: process -->` | if `ordered` is true |
+| Using the set | `## Using the set today` | `<!-- type: principle -->` | yes |
+| Machine rhetorics | `## Machine rhetorics: …` | `<!-- type: machine-rhetorics -->` | yes |
+| Sources | `## Sources` | `<!-- type: reference; part: sources -->` | yes |

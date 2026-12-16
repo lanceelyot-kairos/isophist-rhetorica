@@ -30,13 +30,15 @@ date_drafted: 2026-12-16
 
 # Description
 
-## Concept: what the exercise is
+## What the description exercise is
+<!-- type: concept -->
 
 Description, ekphrasis in Greek, is writing that brings its subject "clearly before the eyes." The subjects were the same as for the encomium: people, actions, times, places, animals and plants. The goal was vividness, so that a listener seems to see the thing.
 
 Later the word ekphrasis narrowed to mean the description of a work of art. In the progymnasmata it covers any subject. A complete description followed a natural order: a person from head to foot, an action from its start to its results.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -49,7 +51,8 @@ Later the word ekphrasis narrowed to mean the description of a work of art. In t
 | Classical example | the acropolis of Alexandria (Aphthonius) |
 | Related figures | [[enargia]], [[hypotyposis]], [[effictio]] |
 
-## Task: how to write one
+## How to write a description
+<!-- type: task -->
 
 1. Choose the subject and the order that fits it: spatial for a person or place, temporal for an action.
 2. Move through the subject in that order without skipping back.
@@ -57,13 +60,15 @@ Later the word ekphrasis narrowed to mean the description of a work of art. In t
 4. Draw on figures of vividness where they help the reader see.
 5. Stop when the picture is complete.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 Description works when the order is one the reader can follow. A reader building a picture needs to know where they are in it, so an orderly path does most of the work.
 
 It misfires when vividness becomes the goal in itself. A description serves the argument or narrative around it; one that runs on for its own sake loses the reader the handbooks wanted to hold.
 
 ## Example: an alt-text description
+<!-- type: example -->
 
 Subject: a chart on a product page.
 
@@ -72,6 +77,7 @@ Subject: a chart on a product page.
 The description moves in the order the chart is read, left to right, and ends on the result that matters.
 
 ## Machine rhetorics: alt text and image descriptions
+<!-- type: machine-rhetorics -->
 
 **Claim:** Alt text is a working form of ekphrasis, and the exercise's two rules, natural order and a complete picture, are good tests for machine-generated image descriptions.
 
@@ -80,7 +86,8 @@ The description moves in the order the chart is read, left to right, and ends on
 > [!task]
 > Review pattern for generated alt text: does it move through the image in an order a listener can follow, and does it end on what the image is there to show? Revise if either answer is no.
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: description," rhetoric.byu.edu. CC BY 3.0.
 - Aphthonius and Theon, *Progymnasmata*, on description. Translation in Kennedy, *Progymnasmata* (2003).

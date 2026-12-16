@@ -30,7 +30,8 @@ date_drafted: 2026-12-16
 
 # Commonplace
 
-## Concept: what the exercise is
+## What the commonplace exercise is
+<!-- type: concept -->
 
 The commonplace amplifies a fault that belongs to no one person: theft, gambling, tyranny, or the faults of a type such as the tyrant or the traitor. It was first described as amplifying either a virtue or a vice, but in practice students mostly attacked vices.
 
@@ -38,7 +39,8 @@ The exercise sits just before [[progymnasma-encomium]] and [[progymnasma-vituper
 
 The word causes confusion. "Commonplace" also names the [[topics-of-invention]], and older writers used it for proverbs, maxims and sententiae. This entry covers only the exercise.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -50,7 +52,8 @@ The word causes confusion. "Commonplace" also names the [[topics-of-invention]],
 | Headings | legality, justice, expediency, practicability, decency, consequences |
 | Not to be confused with | [[topics-of-invention]], also called commonplaces |
 
-## Task: how to write one
+## How to write a commonplace
+<!-- type: task -->
 
 1. Open with the contrary of the vice, or a contradiction it involves.
 2. Compare something better with the vice under attack.
@@ -59,19 +62,22 @@ The word causes confusion. "Commonplace" also names the [[topics-of-invention]],
 5. Reject any appeal for pity.
 6. Work through the headings: is it lawful, just, expedient, practicable, decent, and what follows from it.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 The commonplace teaches amplification, and amplification needs a target the audience already agrees is bad. Its strength in a classroom, safe practice at intensity, is its weakness elsewhere: a commonplace persuades the already persuaded.
 
 Step four, the speculation about the wrongdoer's past, fit a classroom game. In professional writing, guessing at motives or history without evidence damages the writer's credibility, so the step belongs to the history of the exercise more than to its modern use.
 
 ## Example: the reply-all
+<!-- type: example -->
 
 Vice: replying to all when one person needed the answer.
 
 Brevity is a courtesy to people's time; the reply-all spends it freely (contrary). A direct reply reaches the one person who asked, quickly and without noise (comparison). The proverb "silence is golden" was never truer than in a forty-person thread (proverb). Ask whether any company policy encourages it (legality), whether it is fair to the thirty-nine people who did not ask (justice), whether it moves the work forward (expediency), whether a direct reply is easy (practicability), whether it respects colleagues (decency), and what follows when everyone does it (consequences).
 
 ## Machine rhetorics: the pull toward the general
+<!-- type: machine-rhetorics -->
 
 **Claim:** Language model output tends to drift toward the commonplace in the ordinary sense: general statements that apply to any case.
 
@@ -82,7 +88,8 @@ Brevity is a courtesy to people's time; the reply-all spends it freely (contrary
 > [!principle]
 > When a draft states a general truth, follow it with the specific case it explains, or cut it.
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: commonplace," rhetoric.byu.edu. CC BY 3.0.
 - Quintilian, *Institutio Oratoria* 2.4.22 (cited by Silva).

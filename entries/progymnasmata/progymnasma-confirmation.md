@@ -30,13 +30,15 @@ date_drafted: 2026-12-16
 
 # Confirmation
 
-## Concept: what the exercise is
+## What the confirmation exercise is
+<!-- type: concept -->
 
 Confirmation defends a story or claim. It uses the same structure as refutation with every criterion reversed: where refutation calls an account obscure, confirmation shows it is clear; where refutation calls it impossible, confirmation shows it could happen.
 
 Our reading: because the two exercises share one structure, a student can confirm the same story they have just refuted. Doing so shows that a claim's strength depends on the case made for it, and it prepares the student to anticipate the other side. Silva reserves full two-sided argument for the [[progymnasma-thesis]].
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -47,7 +49,8 @@ Our reading: because the two exercises share one structure, a student can confir
 | Paired with | [[progymnasma-refutation]] |
 | Criteria (Aphthonius) | manifest, probable, possible, logical, fitting, profitable |
 
-## Task: how to write one
+## How to confirm a story
+<!-- type: task -->
 
 1. Speak well of the people who tell the story.
 2. Summarize the story.
@@ -58,13 +61,15 @@ Our reading: because the two exercises share one structure, a student can confir
 7. Show that it is fitting.
 8. Show that it serves a good purpose.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 Confirmation is harder than refutation. Finding one weak point in a story is easier than showing that every part holds. A confirmation that only answers the obvious objections leaves the reader to find the others.
 
 The paired criteria also make the limits of each exercise visible. A writer who can confirm and refute the same claim learns which criteria carry the weight in a given case, usually credibility and consistency.
 
 ## Example: the same case study, confirmed
+<!-- type: example -->
 
 Claim to confirm: the vendor case study from [[progymnasma-refutation]].
 
@@ -73,6 +78,7 @@ The study names the team and the measurement period (manifest). Teams that stop 
 Set beside the refutation, the example shows that the dispute turns on one question: what the figure measures.
 
 ## Machine rhetorics: argue it, then check it
+<!-- type: machine-rhetorics -->
 
 **Claim:** Asking a model to confirm and then refute the same claim exposes the weak points faster than asking it for a balanced view.
 
@@ -81,7 +87,8 @@ Set beside the refutation, the example shows that the dispute turns on one quest
 > [!task]
 > Prompt pattern: "Make the strongest case that this claim is true, testing it against clarity, probability, possibility, consistency, fit and usefulness. Then make the strongest case that it is false, using the opposite tests. Do not reconcile them."
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: confirmation," rhetoric.byu.edu. CC BY 3.0.
 - Aphthonius and Hermogenes, *Progymnasmata*, on confirmation. Translation in Kennedy, *Progymnasmata* (2003).

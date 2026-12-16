@@ -31,13 +31,15 @@ date_drafted: 2026-12-16
 
 # Fable
 
-## Concept: what the exercise is
+## What the fable exercise is
+<!-- type: concept -->
 
 The fable exercise opened the sequence. A teacher gave students a short fable, usually one of Aesop's, and asked for two versions: one expanded, one cut down to its bones. Some teachers also had students write a fresh fable in Aesop's manner. Handbooks advised turning reported speech into direct speech, so that the animals talk instead of being talked about.
 
 The fable came first for practical reasons. The material is short and familiar, the moral is already given, and the student's whole attention can go to the telling.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -48,7 +50,8 @@ The fable came first for practical reasons. The material is short and familiar, 
 | Next exercise | [[progymnasma-narrative]] |
 | Prepares for | [[progymnasma-impersonation]] (speech in character), [[progymnasma-description]] (vivid detail) |
 
-## Task: how to write one
+## How to retell a fable
+<!-- type: task -->
 
 1. Choose a short fable and write its moral as one sentence.
 2. Write the bare version: who acts, what happens and how it ends, in three or four sentences.
@@ -56,13 +59,15 @@ The fable came first for practical reasons. The material is short and familiar, 
 4. Cut the expanded version back to the bare one, keeping every element the moral needs.
 5. If you have time, write a new fable on the same moral with new characters.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 The exercise works when the moral stays visible in both versions. Each speech or detail added in the long version should push toward that moral; if a reader could delete it without loss, it is padding.
 
 It misfires in two familiar ways. Expansion turns into decoration, with adjectives piled where action should be. Or the moral is announced at the end without the story having earned it. Hold the short version to a strict standard: anything it keeps, the moral must need.
 
 ## Example: a workplace fable, short and long
+<!-- type: example -->
 
 Moral: tagging content late costs more than tagging it as you go.
 
@@ -73,6 +78,7 @@ Moral: tagging content late costs more than tagging it as you go.
 The expanded version gives the editor a line of direct speech and an image (the unlabeled boxes) that the bare version does not need.
 
 ## Machine rhetorics: expanding and condensing on request
+<!-- type: machine-rhetorics -->
 
 **Claim:** Expanding and condensing are among the edits writers most often ask an AI system to make, and the fable exercise trains the judgment both edits need.
 
@@ -86,7 +92,8 @@ The expanded version gives the editor a line of direct speech and an image (the 
 > [!task]
 > Prompt pattern: "This passage must make one point: [moral]. Expand it to about [length] by adding direct speech and concrete detail. Do not add new claims or a closing moral of your own."
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: fable," rhetoric.byu.edu. CC BY 3.0.
 - Hermogenes (attributed), *Progymnasmata*, on fable. Silva cites his example of the monkeys who debate founding a city, given first as a bare narrative and then amplified with speeches.

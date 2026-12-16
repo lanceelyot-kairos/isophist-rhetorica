@@ -14,6 +14,7 @@ SCHEMA = yaml.safe_load((ROOT / "_tools/schema.yaml").read_text())
 SETS = yaml.safe_load((ROOT / "ontology/sets.yaml").read_text())
 RELS = yaml.safe_load((ROOT / "ontology/relations.yaml").read_text())
 LINK = re.compile(r"\[\[([^\]|#]+)(?:[#|][^\]]*)?\]\]")
+MARKER = re.compile(r"^<!-- type: ([a-z-]+)(?:; part: ([a-z-]+))? -->$")
 
 
 def load(path):
@@ -61,17 +62,33 @@ def main():
             errors.append(f"{rel}: id '{fm.get('id')}' does not match file name")
         if fm.get("silva_url") and fm.get("attribution") != SCHEMA["attribution"]:
             errors.append(f"{rel}: silva_url set but attribution line missing or changed")
-        for pattern in spec["required_parts"]:
-            if not re.search(pattern, body, re.M):
-                errors.append(f"{rel}: missing part matching '{pattern}'")
+        found = set()
+        lines = body.split("\n")
+        for i, line in enumerate(lines):
+            if not line.startswith("## "):
+                continue
+            heading = line[3:]
+            if any(heading.startswith(label + ":") for label in SCHEMA["old_labels"]):
+                warnings.append(f"{rel}: heading '## {heading}' shows a type label; let the wording signal the type")
+            nxt = lines[i + 1].strip() if i + 1 < len(lines) else ""
+            m = MARKER.match(nxt)
+            if not m:
+                errors.append(f"{rel}: heading '## {heading}' has no type marker on the next line")
+                continue
+            ptype, part = m.group(1), m.group(2)
+            if ptype not in SCHEMA["part_types"]:
+                errors.append(f"{rel}: heading '## {heading}' has unknown type '{ptype}'")
+            found.add(ptype)
+            if part:
+                found.add(f"{ptype}/{part}")
+        for req in spec["required_parts"]:
+            if req not in found:
+                errors.append(f"{rel}: missing required part '{req}'")
         in_set = links(fm.get("in_set", ""))
         if kind == "term" and in_set and in_set[0] in SCHEMA.get("exercise_sets", []):
-            for pattern in SCHEMA["exercise_parts"]:
-                if not re.search(pattern, body, re.M):
-                    errors.append(f"{rel}: exercise entry missing part matching '{pattern}'")
-        for heading in re.findall(r"^## (.+)$", body, re.M):
-            if not any(heading.startswith(label + ":") for label in SCHEMA["part_labels"]):
-                warnings.append(f"{rel}: heading '## {heading}' has no type label")
+            for req in SCHEMA["exercise_parts"]:
+                if req not in found:
+                    errors.append(f"{rel}: exercise entry missing required part '{req}'")
         # Links in frontmatter and body
         all_links = []
         for field in SCHEMA["link_fields"]:

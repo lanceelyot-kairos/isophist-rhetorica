@@ -31,13 +31,15 @@ date_drafted: 2026-12-16
 
 # Refutation
 
-## Concept: what the exercise is
+## What the refutation exercise is
+<!-- type: concept -->
 
 Refutation asks the student to overturn a story or claim that others accept. The classic targets were myths and legends, such as the story of Daphne turning into a laurel to escape Apollo. The student did not simply deny the story. They tested it, point by point, against criteria for what a believable account must be.
 
 Refutation and confirmation are paired. Together they rehearse the two halves of the argument that a speaker later combines in the [[progymnasma-thesis]] and in a full speech.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -50,7 +52,8 @@ Refutation and confirmation are paired. Together they rehearse the two halves of
 
 Silva notes that from Hermogenes onward, refutation comes before confirmation in the sequence.
 
-## Task: how to write one
+## How to refute a story
+<!-- type: task -->
 
 1. Discredit the people who tell or believe the story.
 2. Summarize the story fairly.
@@ -61,19 +64,22 @@ Silva notes that from Hermogenes onward, refutation comes before confirmation in
 7. Show that it is unfitting, out of keeping with the people or gods involved.
 8. Show that it serves no good purpose.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 Refutation works when the summary in step two is fair. A refutation of a straw version persuades only readers who already agreed.
 
 The first step deserves caution in modern use. Discrediting the teller was standard in the handbooks, but in professional writing an attack on the source reads as evasion unless the source's reliability is the actual question. Use the content criteria first.
 
 ## Example: a vendor case study
+<!-- type: example -->
 
 Claim to refute: a vendor case study says a team "cut documentation time by 80 percent" after adopting an AI writing tool.
 
 The case study is unclear about what counted as documentation time (obscure). An 80 percent cut with no change in review steps is hard to believe (incredible). The figure would require reviewers to read four times faster (near impossible). The study measured drafting time but reports a saving on the whole cycle (illogical). A vendor-written study is a poor fit for a neutral claim (unfitting). And adopting a process on the strength of one unverified figure helps no one (unprofitable).
 
 ## Machine rhetorics: a rubric for checking output
+<!-- type: machine-rhetorics -->
 
 **Claim:** The six criteria make a usable checklist for reviewing AI-generated text, which often fails on credibility and internal logic while reading smoothly.
 
@@ -85,7 +91,8 @@ The case study is unclear about what counted as documentation time (obscure). An
 > [!note] For Lance
 > This entry and [[progymnasma-confirmation]] could share one machine-rhetorics rubric. I kept them separate for now so each entry stands alone.
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: refutation," rhetoric.byu.edu. CC BY 3.0.
 - Quintilian, *Institutio Oratoria* 2.4.18-19 (cited by Silva).

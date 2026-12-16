@@ -28,9 +28,11 @@ date_drafted:
 
 # Title
 
-## Concept: what it is
+## What the [term] exercise is
+<!-- type: concept -->
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -40,16 +42,21 @@ date_drafted:
 | Set and position | |
 | Prepares for | |
 
-## Task: how to write one
+## How to [do it]
+<!-- type: task -->
 
 1. 
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 ## Example: 
+<!-- type: example -->
 
 ## Machine rhetorics: 
+<!-- type: machine-rhetorics -->
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "[page]," rhetoric.byu.edu. CC BY 3.0.

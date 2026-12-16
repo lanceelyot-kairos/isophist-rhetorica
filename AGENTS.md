@@ -27,15 +27,15 @@ The repository is public on GitHub only if Lance makes it so. Write every entry 
 | `_models/` | Content models: required fields and parts for each kind of entry | `_models/README.md` lists them |
 | `_templates/` | Blank entries that follow the models | Copy, never edit in place |
 | `_tools/` | `schema.yaml`, `lint.py`, `build_index.py` | Python 3 with PyYAML |
-| `index.md` | Home page for the published site | Edit by hand; keep links current when a set is added |
-| `contents.md` | Generated list of entries by tree | Never edit by hand |
+| `index.md` | Home page: table of contents plus context | Edit by hand, except the contents block, which `build_index.py` writes |
+| `information-types.md` | Public page explaining how the collection uses information types | Edit by hand; keep in step with `_models/` |
 | `_config.yml` | GitHub Pages settings and exclude list | Add any new agent or tooling file at the root to `exclude` |
 | `TASKS.md` | Open work, in Lance's order | |
 | `HANDOFF.md` | Current state and decisions so far | Update at the end of each session |
 | `log.md` | Append-only, one line per operation | Newest at the bottom |
 | `_archive/` | Retired files | Nothing is deleted outright |
 
-Entry format: YAML frontmatter as defined in `_models/term-entry.md`, then typed parts with headings in the form `## Concept: what it is`. Information types label parts, never whole files.
+Entry format: YAML frontmatter as defined in `_models/term-entry.md`, then typed parts. Headings show no type label; their wording signals the type ("What the fable exercise is", "How to retell a fable"). The type is recorded in a hidden marker on the line under each heading, such as `<!-- type: concept -->`. Information types label parts, never whole files.
 
 Skills Lance uses elsewhere that apply here, when the agent has them:
 
@@ -74,7 +74,11 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 **Follow the content models. Propose a new model or field to Lance rather than inventing one.**
 (Added 2026-12-16.)
 
-**Never hand-edit `contents.md`. Run `_tools/build_index.py`.** (Changed 2026-12-16: `index.md` is now the hand-written home page.)
+**Never hand-edit the contents block in `index.md`. Run `_tools/build_index.py`.** (Changed 2026-12-16: the generated list now lives on the home page.)
+
+### No type labels in headings
+
+(Added 2026-12-16, Lance.) Don't start a heading with an information-type label such as "Concept:". Write the heading so its wording tells the reader what kind of part it is, and put the type in the hidden marker under it, as `_models/term-entry.md` shows. The linter errors on a missing marker and warns on a visible label.
 (Added 2026-12-16.)
 
 **Write in Lance's style.**

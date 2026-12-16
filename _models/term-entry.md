@@ -34,18 +34,20 @@ Fixed credit line for `attribution`:
 
 ## Parts
 
-Parts appear in this order. Each heading starts with its information type, then a colon and a plain label. Re-run the Decision Guide on every part.
+Parts appear in this order. A heading shows no information-type label. Its wording tells the reader what kind of part it is: "What the fable exercise is" reads as a definition, "How to retell a fable" as steps, "When it works and when it misfires" as guidance. The type stays machine-readable in a hidden marker on the line right after the heading, which the linter checks and a later export to RDF can read. Re-run the Decision Guide on every part.
 
-| Part | Heading | Type | Required |
+| Part | Heading pattern | Hidden marker | Required |
 |---|---|---|---|
-| What it is | `## Concept: …` | Concept | yes |
-| Names and place | `## Reference: names and place` | Reference | yes |
-| How to do it | `## Task: …` | Task | yes for exercises; optional for other terms |
-| When it works and when it misfires | `## Principle: …` | Principle | yes |
-| How it unfolds | `## Process: …` | Process | only when the term describes something a reader watches happen |
-| Example | `## Example: …` | Illustration of the Task or Concept | yes |
-| Machine rhetorics | `## Machine rhetorics: …` | Mixed; see below | yes |
-| Sources | `## Reference: sources` | Reference | yes |
+| What it is | `## What the … is` | `<!-- type: concept -->` | yes |
+| Names and place | `## Names and place in the sequence` | `<!-- type: reference; part: names -->` | yes |
+| How to do it | `## How to …` | `<!-- type: task -->` | yes for exercises; optional for other terms |
+| When it works and when it misfires | `## When it works and when it misfires` | `<!-- type: principle -->` | yes |
+| How it unfolds | `## How … unfolds` or similar | `<!-- type: process -->` | only when the term describes something a reader watches happen |
+| Example | `## Example: …` | `<!-- type: example -->` | yes |
+| Machine rhetorics | `## Machine rhetorics: …` | `<!-- type: machine-rhetorics -->` | yes |
+| Sources | `## Sources` | `<!-- type: reference; part: sources -->` | yes |
+
+Write the heading as a phrase a reader would recognize, specific to the term where it helps. Keep the marker exactly as shown, on its own line, directly under the heading.
 
 **Example.** Examples come from professional and digital writing. A classical example from a primary source may be cited by name in the Sources part; it is not reproduced at length.
 

@@ -31,13 +31,15 @@ date_drafted: 2026-12-16
 
 # Comparison
 
-## Concept: what the exercise is
+## What the comparison exercise is
+<!-- type: concept -->
 
 Comparison combines the two exercises before it. The student either writes a double encomium, praising two subjects, or pairs an encomium with a vituperation, praising one and blaming the other. The headings are the same: origins, upbringing, deeds, epilogue.
 
 The handbooks insisted on one rule above the others. The two subjects are treated together, heading by heading, not one after the other. A comparison written as two separate portraits leaves the reader to do the comparing.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -49,7 +51,8 @@ The handbooks insisted on one rule above the others. The two subjects are treate
 | Classical models | Achilles and Hector (Aphthonius); Plutarch's paired *Lives*, such as Demosthenes and Cicero |
 | Related figures | [[parallelism]], [[antithesis]] |
 
-## Task: how to write one
+## How to write a comparison
+<!-- type: task -->
 
 1. Open with an introduction.
 2. Compare the two subjects' origins: people, country, ancestors, parents.
@@ -59,19 +62,22 @@ The handbooks insisted on one rule above the others. The two subjects are treate
 
 At every step, set the two side by side in the same sentence or paragraph.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 Comparison works when the two subjects share enough to be measured on the same headings. Comparing unlike things produces a list of differences with no conclusion.
 
 Parallel treatment does the persuasive work. When the reader sees the same question answered for both subjects in one place, the difference becomes visible without the writer having to assert it.
 
 ## Example: two onboarding guides
+<!-- type: example -->
 
 Subjects: a long onboarding manual and a short checklist with links.
 
 The manual was written by a committee over several years; the checklist by one writer in a week (origins). The manual grew by adding a chapter for every new tool; the checklist by removing any step that new hires skipped (upbringing). New hires read the first chapter of the manual and then asked colleagues; they finished the checklist on day one and asked better questions (deeds). Keep the manual as reference, and hand people the checklist first (epilogue).
 
 ## Machine rhetorics: tables and parallel treatment
+<!-- type: machine-rhetorics -->
 
 **Claim:** The comparison table, a common form in AI-assisted writing, is the synkrisis rule made visual, and it fails in the same way the exercise warned against when the rows do not share headings.
 
@@ -80,7 +86,8 @@ The manual was written by a committee over several years; the checklist by one w
 > [!task]
 > Prompt pattern: "Compare A and B on these headings, in this order, in a table with one row per heading. After the table, state in two sentences which one fits [situation] better and why."
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: comparison," rhetoric.byu.edu. CC BY 3.0.
 - Quintilian, *Institutio Oratoria* 2.4.21 (cited by Silva).

@@ -31,13 +31,15 @@ date_drafted: 2026-12-16
 
 # Chreia
 
-## Concept: what the exercise is
+## What the chreia exercise is
+<!-- type: concept -->
 
 A chreia is a short, pointed anecdote about a named person, told because it teaches something. The name comes from a Greek word for "useful." The anecdote may report a saying, an action or both. In the exercise, the student took a chreia and expanded it into a short essay by working through a fixed series of headings.
 
 The chreia is the first exercise in which the student argues rather than retells. The headings move from the person to the saying, then to reasons, contrasts, examples and authorities, which is a small version of the movement of a full argument.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -49,7 +51,8 @@ The chreia is the first exercise in which the student argues rather than retells
 | Previous and next | [[progymnasma-narrative]], [[progymnasma-proverb]] |
 | Headings (Aphthonius) | praise, paraphrase, cause, contrast, comparison, example, testimony, epilogue |
 
-## Task: how to write one
+## How to expand a chreia
+<!-- type: task -->
 
 1. Praise the person who spoke or acted, or praise the saying itself.
 2. Paraphrase the saying or action in your own words.
@@ -60,19 +63,22 @@ The chreia is the first exercise in which the student argues rather than retells
 7. Support it with the testimony of others.
 8. Close with a brief conclusion.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 A chreia works when the anecdote is short and sharp enough to carry eight headings without strain. Our reading: treat the headings as available moves, not a form to fill, and drop the ones that add nothing for this audience.
 
 Two steps misfire most often. Praise of the person slides into flattery that has nothing to do with the saying. And the testimony step tempts writers to borrow authority they have not checked. A quotation attributed to the wrong person undoes everything else in the piece.
 
 ## Example: Pascal on length
+<!-- type: example -->
 
 Blaise Pascal ended the sixteenth of his *Provincial Letters* (1656) by apologizing that the letter was long only because he had not had time to make it shorter.
 
 A sketch through the headings: Pascal, a mathematician as well as a writer, knew what compression costs (praise). Short writing takes longer than long writing (paraphrase), because cutting means deciding what matters (cause). A writer who never cuts hands those decisions to the reader (contrast). Editing a draft is like packing a small suitcase (comparison). A two-page proposal that went through four drafts gets read; a ten-page one sent on the first pass does not (example). Style guides from Strunk onward say the same (testimony). So the hour spent cutting is time given back to the reader (epilogue).
 
 ## Machine rhetorics: attribution and amplification
+<!-- type: machine-rhetorics -->
 
 **Claim:** The testimony step is where AI-assisted chreiai most often go wrong, because language models can produce quotations and attributions that sound right and are not.
 
@@ -86,7 +92,8 @@ The chreia's headings also make a sturdy outline for a quote-led post or short e
 > [!task]
 > Prompt pattern: "Expand this verified quotation into a short post using these moves, in order, dropping any that do not fit: paraphrase, reason, contrast, comparison, example, conclusion. Do not add other quotations."
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: chreia," rhetoric.byu.edu. CC BY 3.0. Silva gives a passage from Plato's *Republic* (Cephalus recalling Sophocles on old age) as an example of a chreia used in literature.
 - Quintilian, *Institutio Oratoria* 2.4.26 (cited by Silva).

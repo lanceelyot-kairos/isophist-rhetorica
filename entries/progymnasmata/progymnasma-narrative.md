@@ -31,13 +31,15 @@ date_drafted: 2026-12-16
 
 # Narrative
 
-## Concept: what the exercise is
+## What the narrative exercise is
+<!-- type: concept -->
 
 In the narrative exercise a student took a story from the poets or historians and retold it in their own words, aiming above all at clear facts. Quintilian counts retelling among the first things a young student should do, and he describes variations: telling a story from the end back to the start, or from the middle in either direction.
 
 The exercise matters for what follows it. Several later progymnasmata need a short account inside them, and a full speech needs a [[narratio]], the part that sets out the facts of the case before the argument begins.
 
-## Reference: names and place
+## Names and place in the sequence
+<!-- type: reference; part: names -->
 
 | | |
 |---|---|
@@ -49,7 +51,8 @@ The exercise matters for what follows it. Several later progymnasmata need a sho
 | Prepares for | [[narratio]], the statement of facts in a speech |
 | The six elements | who acted, what was done, when, where, how, why |
 
-## Task: how to write one
+## How to write a narrative
+<!-- type: task -->
 
 1. Choose an event, from history, the news or your own work.
 2. Answer the six questions in notes: who acted, what was done, when, where, how and why.
@@ -57,19 +60,22 @@ The exercise matters for what follows it. Several later progymnasmata need a sho
 4. Write the account plainly, one fact per sentence where you can.
 5. Check that a reader who knows nothing of the event could answer all six questions from your text alone.
 
-## Principle: when it works and when it misfires
+## When it works and when it misfires
+<!-- type: principle -->
 
 Theon names three qualities a narrative should have: clarity, conciseness and credibility. They still make a good test. A clear account leaves no doubt about who did what. A concise one includes only what the reader needs for what comes next. A credible one gives causes and circumstances that fit.
 
 The exercise misfires when the writer argues inside the account. Facts arranged to persuade are the job of the speech's later parts; the narrative should let a reader follow events before deciding what they mean.
 
 ## Example: an incident summary
+<!-- type: example -->
 
 > On Tuesday afternoon the help center returned error pages for about forty minutes. A configuration change, made by the platform team during routine maintenance, removed the redirect rules for older article addresses. Readers following links from support emails hit dead pages. The team restored the rules once the first reports came in and has added a check that blocks the same change.
 
 Each of the six questions has an answer in that paragraph. The account saves its judgment (what should change) for later.
 
 ## Machine rhetorics: accounts a machine can reuse
+<!-- type: machine-rhetorics -->
 
 **Claim:** A narrative that answers the six questions explicitly is easier for retrieval systems to split, store and cite than one that leaves them implied.
 
@@ -82,7 +88,8 @@ Each of the six questions has an answer in that paragraph. The account saves its
 > [!principle]
 > Give the model the facts for all six questions, and ask it to mark any gap rather than fill it.
 
-## Reference: sources
+## Sources
+<!-- type: reference; part: sources -->
 
 - Silva Rhetoricae, "Progymnasmata: narrative," rhetoric.byu.edu. CC BY 3.0.
 - Quintilian, *Institutio Oratoria* 2.4.2 and 2.4.15; *Rhetorica ad Herennium* 1.8.12-13 (both cited by Silva).
