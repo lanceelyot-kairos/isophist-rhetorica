@@ -36,7 +36,7 @@ def main():
         for sid in tree.get("sets", []):
             title = (sets_info.get(sid) or {}).get("title") or sid.replace("-", " ").capitalize()
             if sid in entries and entries[sid].get("kind") == "set":
-                count = sum(1 for fm in entries.values() if fm.get("in_set") == f"[[{sid}]]")
+                count = sum(1 for fm in entries.values() if fm.get("kind") == "term" and fm.get("in_set") == f"[[{sid}]]")
                 rel = paths[sid].relative_to(ROOT).as_posix()
                 rows.append(f"- [{entries[sid].get('title', title)}]({rel}): {entries[sid].get('description', '')} ({count} entries, {entries[sid].get('status', '')})")
             else:
@@ -50,7 +50,7 @@ def main():
         sys.exit("index.md has no contents markers")
     home = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda m: block, home, flags=re.S)
     HOME.write_text(home, encoding="utf-8")
-    print(f"index.md contents: {len(entries)} entries")
+    print(f"index.md contents: {sum(1 for fm in entries.values() if fm.get('kind') != 'stub')} entries")
 
 
 if __name__ == "__main__":

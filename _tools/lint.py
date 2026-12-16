@@ -91,7 +91,7 @@ def main():
                     errors.append(f"{rel}: exercise entry missing required part '{req}'")
         # Links in frontmatter and body
         all_links = []
-        for field in SCHEMA["link_fields"]:
+        for field in SCHEMA["link_fields"] + ["see"]:
             all_links += links(fm.get(field, []))
         all_links += [m.strip().rstrip("\\") for m in LINK.findall(body)]
         for target in sorted(set(all_links)):
@@ -111,6 +111,19 @@ def main():
             if target in entries and stem not in links(entries[target][1].get("opposes", [])):
                 warnings.append(f"opposes is symmetric: {target} should list {stem}")
 
+    # Stubs point to a written term that lists the stub's name
+    for stem, (path, fm, _) in entries.items():
+        if fm.get("kind") != "stub":
+            continue
+        targets = links(fm.get("see", ""))
+        if len(targets) != 1 or targets[0] not in entries or entries[targets[0]][1].get("kind") != "term":
+            errors.append(f"{stem}: stub 'see' must link to one written term entry")
+            continue
+        tnames = entries[targets[0]][1].get("names") or {}
+        flat = [n.lower() for v in tnames.values() for n in (v or [])]
+        if stem.replace("-", " ") not in flat:
+            warnings.append(f"{stem}: stub name not listed in the names of {targets[0]}")
+
     # Set membership
     for stem, (path, fm, _) in entries.items():
         if fm.get("kind") == "set":
@@ -122,7 +135,8 @@ def main():
         print("warning:", w)
     for e in errors:
         print("error:", e)
-    print(f"{len(entries)} entries, {len(errors)} errors, {len(set(warnings))} warnings")
+    n_stubs = sum(1 for _, fm, _ in entries.values() if fm.get("kind") == "stub")
+    print(f"{len(entries) - n_stubs} entries, {n_stubs} stubs, {len(errors)} errors, {len(set(warnings))} warnings")
     sys.exit(1 if errors else 0)
 
 

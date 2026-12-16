@@ -9,9 +9,13 @@ kinds:
     required: [id, title, kind, names, description, answers_question, members, ordered,
                domain, status, sources, keywords, date_drafted]
     required_parts: [concept, reference/members, principle, machine-rhetorics, reference/sources]
+  stub:
+    # A page for an alternate name (usually Latin) that points to the main entry.
+    required: [id, title, kind, see, names, description, status, date_drafted]
+    required_parts: []
 
 allowed:
-  kind: [term, set]
+  kind: [term, set, stub]
   domain: [stable, disputed]
   status: [idea, draft, review, ready, published, retired]
 

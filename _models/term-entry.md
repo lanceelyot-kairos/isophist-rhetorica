@@ -32,7 +32,9 @@ Fixed credit line for `attribution`:
 
 > Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0.
 
-**Figures.** Entries in a figures set add `groups` (one or more of the set's groups, such as `sound` or `word`) and leave `position`, `precedes` and `follows` empty, since figures are not a sequence. Synonyms share one entry: the other names go in `names`, and the set page says where each one points.
+**Figures.** Entries in a figures set add `groups` (one or more of the set's groups, such as `sound` or `word`) and leave `position`, `precedes` and `follows` empty, since figures are not a sequence. Synonyms share one entry: the other names go in `names`, and the set page says where each one points. The main entry takes the Greek name by default.
+
+**Stubs.** Each alternate name that Silva Rhetoricae gives its own page also gets a stub: `kind: stub`, with `id`, `title`, `see` (one link to the main entry), `names`, `description`, `status`, `date_drafted`, and `silva_url` plus the attribution line. The body is two or three sentences saying what the name is and where the full entry lives. Stubs have no typed parts, are not set members and are not counted as entries. `_templates/stub.md` is the starting point.
 
 ## Parts
 

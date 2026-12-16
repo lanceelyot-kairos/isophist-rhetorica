@@ -81,6 +81,12 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 (Added 2026-12-16, Lance.) Don't start a heading with an information-type label such as "Concept:". Write the heading so its wording tells the reader what kind of part it is, and put the type in the hidden marker under it, as `_models/term-entry.md` shows. The linter errors on a missing marker and warns on a visible label.
 (Added 2026-12-16.)
 
+**Merge synonyms into one entry, named with the Greek term by default.**
+(Added 2026-12-16, Lance.) When Silva Rhetoricae gives one figure two names, usually Greek and Latin, write one entry under the Greek name and list the others in `names`. If the Latin or English name is clearly the one readers know, don't switch it on your own: list it for Lance to decide. Keep figures apart when Silva defines them differently, even if it calls them equivalent.
+
+**Give every merged alternate name a stub page.**
+(Added 2026-12-16, Lance.) A stub (`kind: stub`, from `_templates/stub.md`) says in two or three sentences what the name is and links to the main entry with `see`. Stubs are not set members and are not counted as entries; the linter checks them separately.
+
 **Write in Lance's style.**
 (Added 2026-12-16.) Sentence-case headings. Bullets only for short items; use tables for longer comparable items. Vary sentence structure. Avoid AI-tell words (delve, crucial, robust, seamless, tapestry, landscape) and stock phrases ("it's important to note"). AI does not "think"; content "shapes" models rather than "training" them. Let facts carry the weight.
 

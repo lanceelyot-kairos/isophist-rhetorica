@@ -8,7 +8,7 @@ Current state, for whoever picks up the work next.
 - Home page `index.md` is now the table of contents plus context; progymnasmata has its own page (the set entry); `information-types.md` added; type labels removed from headings in favor of hidden markers (2026-12-16, Lance's request).
 - `_config.yml` added for GitHub Pages (2026-12-16). Pages is not turned on; that is Lance's step. Entries still use Obsidian `[[wikilinks]]`, which Pages shows as plain text.
 - Source pages fetched from Silva Rhetoricae with a plain script; raw HTML kept outside the repository.
-- Figures of repetition drafted (2026-12-16, Lance's request): the set page plus 38 figure entries in `entries/figures-of-repetition/`, from Silva's 42 linked names. Four synonym pairs merged (adnominatio into polyptoton, antistasis into antanaclasis, palilogia into epizeuxis, expolitio into exergasia); disjunctio is filed under diazeugma. Commoratio and epimone kept separate. Lint 0 errors.
+- Figures of repetition drafted (2026-12-16, Lance's request): the set page plus 38 figure entries in `entries/figures-of-repetition/`, from Silva's 42 linked names. Four synonym pairs merged (adnominatio into polyptoton, antistasis into antanaclasis, palilogia into epizeuxis, expolitio into exergasia); disjunctio is filed under diazeugma. Commoratio and epimone kept separate. Lance confirmed the merges and asked for stubs and Greek-first naming (2026-12-16); five stub pages added. Lint 0 errors.
 - Every entry has `> [!note] For Lance` callouts where a decision or check is his. Search for "For Lance" to find them.
 
 ## Decisions so far
@@ -24,6 +24,6 @@ Current state, for whoever picks up the work next.
 - The relation set in `ontology/relations.yaml`.
 - Whether Example stays as its own part outside the five information types.
 - The Latin names (from Priscian) in the set entry.
-- Whether to keep the synonym merges in the figures of repetition, and whether commoratio and epimone should merge too.
+- Names that break the Greek-first rule (Latin or English main entries) in the figures of repetition: his call.
 - Whether to convert `[[wikilinks]]` to Markdown links for GitHub Pages (asked, unanswered).
 - No other tree starts until he says so.

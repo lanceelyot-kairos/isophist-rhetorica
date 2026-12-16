@@ -38,11 +38,11 @@ Silva Rhetoricae groups these figures by what they repeat: sounds, words, clause
 |---|---|
 | General terms | [[conduplicatio]], [[ploce]] |
 | Letters, syllables and sounds | [[alliteration]], [[assonance]], [[consonance]], [[homoioptoton]], [[homoioteleuton]], [[paroemion]], [[paromoiosis]] |
-| Words | adnominatio (see [[polyptoton]]), [[anadiplosis]], [[anaphora]], [[antanaclasis]], antistasis (see [[antanaclasis]]), [[conduplicatio]], [[diacope]], [[diaphora]], [[epanalepsis]], [[epistrophe]], [[epizeuxis]], [[mesarchia]], [[mesodiplosis]], palilogia (see [[epizeuxis]]), [[paregmenon]], [[ploce]], [[polyptoton]], [[polysyndeton]], [[symploce]] |
+| Words | [[adnominatio]] (see [[polyptoton]]), [[anadiplosis]], [[anaphora]], [[antanaclasis]], [[antistasis]] (see [[antanaclasis]]), [[conduplicatio]], [[diacope]], [[diaphora]], [[epanalepsis]], [[epistrophe]], [[epizeuxis]], [[mesarchia]], [[mesodiplosis]], [[palilogia]] (see [[epizeuxis]]), [[paregmenon]], [[ploce]], [[polyptoton]], [[polysyndeton]], [[symploce]] |
 | Clauses and phrases | [[anaphora]], [[coenotes]], [[epistrophe]], [[isocolon]], [[mesarchia]], [[mesodiplosis]], [[repotia]] |
-| Ideas | [[commoratio]], [[diazeugma]] (disjunctio), [[epanodos]], [[epimone]], [[exergasia]], expolitio (see [[exergasia]]), [[homiologia]], [[hypozeuxis]], palilogia (see [[epizeuxis]]), [[pleonasm]], [[scesis-onomaton\|scesis onomaton]], [[synonymia]], [[tautologia]], [[traductio]] |
+| Ideas | [[commoratio]], [[disjunctio]] (see [[diazeugma]]), [[epanodos]], [[epimone]], [[exergasia]], [[expolitio]] (see [[exergasia]]), [[homiologia]], [[hypozeuxis]], [[palilogia]] (see [[epizeuxis]]), [[pleonasm]], [[scesis-onomaton\|scesis onomaton]], [[synonymia]], [[tautologia]], [[traductio]] |
 
-Four names on Silva's list share an entry with a closer synonym: adnominatio with [[polyptoton]], antistasis with [[antanaclasis]], palilogia with [[epizeuxis]] and expolitio with [[exergasia]]. Disjunctio, which Silva lists under ideas, is covered by its Greek name, [[diazeugma]].
+Four names on Silva's list share an entry with a closer synonym: adnominatio with [[polyptoton]], antistasis with [[antanaclasis]], palilogia with [[epizeuxis]] and expolitio with [[exergasia]]. Disjunctio, which Silva lists under ideas, is covered by its Greek name, [[diazeugma]]. Each alternate name has a short stub page that points to the main entry, so a search for it still lands somewhere.
 
 > [!note] For Lance
 > Merging synonyms into one entry follows the ontology approach: one concept, several names, which maps to SKOS preferred and alternative labels. If you would rather have a separate short entry for each of Silva's names, the merged names are listed in each entry's frontmatter and can be split out.
