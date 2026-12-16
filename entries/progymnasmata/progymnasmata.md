@@ -26,7 +26,7 @@ members:
   - "[[progymnasma-law]]"
 part_of: ["[[rhetorical-pedagogy]]"]
 prepares_for: ["[[declamation]]"]
-related: ["[[arrangement]]", "[[amplification]]", "[[exergasia]]", "[[expolitio]]"]
+related: ["[[arrangement]]", "[[amplification]]", "[[exergasia]]"]
 domain: stable
 status: draft
 sources:

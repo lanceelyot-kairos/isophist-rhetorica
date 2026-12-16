@@ -32,6 +32,8 @@ Fixed credit line for `attribution`:
 
 > Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0.
 
+**Figures.** Entries in a figures set add `groups` (one or more of the set's groups, such as `sound` or `word`) and leave `position`, `precedes` and `follows` empty, since figures are not a sequence. Synonyms share one entry: the other names go in `names`, and the set page says where each one points.
+
 ## Parts
 
 Parts appear in this order. A heading shows no information-type label. Its wording tells the reader what kind of part it is: "What the fable exercise is" reads as a definition, "How to retell a fable" as steps, "When it works and when it misfires" as guidance. The type stays machine-readable in a hidden marker on the line right after the heading, which the linter checks and a later export to RDF can read. Re-run the Decision Guide on every part.
@@ -39,8 +41,8 @@ Parts appear in this order. A heading shows no information-type label. Its wordi
 | Part | Heading pattern | Hidden marker | Required |
 |---|---|---|---|
 | What it is | `## What the … is` | `<!-- type: concept -->` | yes |
-| Names and place | `## Names and place in the sequence` | `<!-- type: reference; part: names -->` | yes |
-| How to do it | `## How to …` | `<!-- type: task -->` | yes for exercises; optional for other terms |
+| Names and place | `## Names and place in the sequence` (exercises) or `## Names and related figures` (figures) | `<!-- type: reference; part: names -->` | yes |
+| How to do it | `## How to …` (figures: `## How to use …`) | `<!-- type: task -->` | yes for exercises; optional for other terms |
 | When it works and when it misfires | `## When it works and when it misfires` | `<!-- type: principle -->` | yes |
 | How it unfolds | `## How … unfolds` or similar | `<!-- type: process -->` | only when the term describes something a reader watches happen |
 | Example | `## Example: …` | `<!-- type: example -->` | yes |

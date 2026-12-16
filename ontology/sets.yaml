@@ -22,7 +22,7 @@ trees:
   figures:
     title: Figures of speech, grouped by kind
     status: planned
-    sets: [figures-of-description, figures-of-dialogue, figures-of-amplification, figures-of-refutation, figures-of-summary]
+    sets: [figures-of-repetition, figures-of-description, figures-of-dialogue, figures-of-amplification, figures-of-refutation, figures-of-summary]
 
 sets:
   progymnasmata:
@@ -33,6 +33,12 @@ sets:
   declamation: { title: Declamation, tree: rhetorical-pedagogy, status: planned }
   arrangement: { title: Arrangement, tree: canons, status: planned }
   invention: { title: Invention, tree: canons, status: planned }
+  figures-of-repetition:
+    title: Figures of repetition
+    tree: figures
+    status: drafted
+    ordered: false
+    groups: [general, sound, word, clause, idea]
 
 planned_terms:
   # Rhetorical pedagogy
@@ -69,7 +75,48 @@ planned_terms:
   - sententia
   - antithesis
   - parallelism
-  - exergasia
-  - expolitio
   - encomium
   - amplification
+  # Figures named in the figures-of-repetition entries, not yet written
+  - zeugma
+  - paronomasia
+  - chiasmus
+  - antimetabole
+  - homoeoprophoron
+  - perissologia
+  - battologia
+  - figures-of-description
+  - figures-of-dialogue
+  - figures-of-amplification
+  - figures-of-refutation
+  - figures-of-summary
+  # Figures of repetition still being drafted (remove as each is written)
+  - anadiplosis
+  - anaphora
+  - antanaclasis
+  - diacope
+  - diaphora
+  - epanalepsis
+  - epistrophe
+  - epizeuxis
+  - mesarchia
+  - mesodiplosis
+  - paregmenon
+  - polyptoton
+  - polysyndeton
+  - symploce
+  - coenotes
+  - isocolon
+  - repotia
+  - commoratio
+  - diazeugma
+  - epanodos
+  - epimone
+  - exergasia
+  - homiologia
+  - hypozeuxis
+  - pleonasm
+  - scesis-onomaton
+  - synonymia
+  - tautologia
+  - traductio
