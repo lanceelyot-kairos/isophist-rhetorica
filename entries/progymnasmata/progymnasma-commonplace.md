@@ -1,0 +1,89 @@
+---
+id: progymnasma-commonplace
+title: Commonplace
+kind: term
+in_set: "[[progymnasmata]]"
+names:
+  greek: [koinos topos]
+  latin: [communis locus]
+  english: [commonplace]
+description: The seventh progymnasma, in which a student amplifies a general vice or virtue, usually a vice, rather than the qualities of one person.
+answers_question: What was the commonplace exercise, and how does it differ from the topics of invention also called commonplaces?
+position: 7
+part_of: ["[[progymnasmata]]"]
+precedes: ["[[progymnasma-encomium]]"]
+follows: ["[[progymnasma-confirmation]]"]
+opposes: []
+prepares_for: ["[[progymnasma-encomium]]", "[[progymnasma-vituperation]]"]
+employs: ["[[amplification]]", "[[maxim]]"]
+related: ["[[topics-of-invention]]", "[[progymnasma-proverb]]", "[[sententia]]"]
+domain: stable
+status: draft
+sources:
+  - Quintilian, Institutio Oratoria 2.4.22
+  - Aphthonius, Progymnasmata, on commonplace
+silva_url: https://rhetoric.byu.edu/Pedagogy/Progymnasmata/Commonplace.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [commonplace, koinos topos, amplification, vice]
+date_drafted: 2026-12-16
+---
+
+# Commonplace
+
+## Concept: what the exercise is
+
+The commonplace amplifies a fault that belongs to no one person: theft, gambling, tyranny, or the faults of a type such as the tyrant or the traitor. It was first described as amplifying either a virtue or a vice, but in practice students mostly attacked vices.
+
+The exercise sits just before [[progymnasma-encomium]] and [[progymnasma-vituperation]], which praise or blame one person. The commonplace practices the same moves at the level of the general type, so the student learns to build intensity before applying it to a named target.
+
+The word causes confusion. "Commonplace" also names the [[topics-of-invention]], and older writers used it for proverbs, maxims and sententiae. This entry covers only the exercise.
+
+## Reference: names and place
+
+| | |
+|---|---|
+| Greek | koinos topos |
+| Latin | communis locus (Priscian) |
+| Set and position | [[progymnasmata]], 7 of 14 |
+| Previous and next | [[progymnasma-confirmation]], [[progymnasma-encomium]] |
+| Typical subjects | theft, gambling, adultery, tyranny |
+| Headings | legality, justice, expediency, practicability, decency, consequences |
+| Not to be confused with | [[topics-of-invention]], also called commonplaces |
+
+## Task: how to write one
+
+1. Open with the contrary of the vice, or a contradiction it involves.
+2. Compare something better with the vice under attack.
+3. Bring in a proverb that condemns the motive behind it.
+4. Digress with a damaging guess about the past life of someone who commits it.
+5. Reject any appeal for pity.
+6. Work through the headings: is it lawful, just, expedient, practicable, decent, and what follows from it.
+
+## Principle: when it works and when it misfires
+
+The commonplace teaches amplification, and amplification needs a target the audience already agrees is bad. Its strength in a classroom, safe practice at intensity, is its weakness elsewhere: a commonplace persuades the already persuaded.
+
+Step four, the speculation about the wrongdoer's past, fit a classroom game. In professional writing, guessing at motives or history without evidence damages the writer's credibility, so the step belongs to the history of the exercise more than to its modern use.
+
+## Example: the reply-all
+
+Vice: replying to all when one person needed the answer.
+
+Brevity is a courtesy to people's time; the reply-all spends it freely (contrary). A direct reply reaches the one person who asked, quickly and without noise (comparison). The proverb "silence is golden" was never truer than in a forty-person thread (proverb). Ask whether any company policy encourages it (legality), whether it is fair to the thirty-nine people who did not ask (justice), whether it moves the work forward (expediency), whether a direct reply is easy (practicability), whether it respects colleagues (decency), and what follows when everyone does it (consequences).
+
+## Machine rhetorics: the pull toward the general
+
+**Claim:** Language model output tends to drift toward the commonplace in the ordinary sense: general statements that apply to any case.
+
+**Grounds:** Generated text often states broad truths about a subject instead of facts about the case at hand. The ancient exercise started general on purpose and then moved, in the next exercises, to one person and one occasion.
+
+**Warrant:** A general claim earns its place only when the writing then applies it to something specific.
+
+> [!principle]
+> When a draft states a general truth, follow it with the specific case it explains, or cut it.
+
+## Reference: sources
+
+- Silva Rhetoricae, "Progymnasmata: commonplace," rhetoric.byu.edu. CC BY 3.0.
+- Quintilian, *Institutio Oratoria* 2.4.22 (cited by Silva).
+- Aphthonius, *Progymnasmata*, on commonplace. Translation in Kennedy, *Progymnasmata* (2003).

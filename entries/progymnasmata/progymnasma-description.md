@@ -1,0 +1,86 @@
+---
+id: progymnasma-description
+title: Description
+kind: term
+in_set: "[[progymnasmata]]"
+names:
+  greek: [ekphrasis]
+  latin: [descriptio]
+  english: [description]
+description: The twelfth progymnasma, in which a student describes a person, place, action or thing so vividly that it seems to stand before the audience's eyes.
+answers_question: What made a description successful in the progymnasmata, and how was it ordered?
+position: 12
+part_of: ["[[progymnasmata]]"]
+precedes: ["[[progymnasma-thesis]]"]
+follows: ["[[progymnasma-impersonation]]"]
+opposes: []
+prepares_for: ["[[narratio]]"]
+employs: ["[[enargia]]", "[[hypotyposis]]", "[[effictio]]"]
+related: ["[[ekphrasis]]", "[[progymnasma-narrative]]"]
+domain: stable
+status: draft
+sources:
+  - Aphthonius, Progymnasmata, on description
+  - Theon, Progymnasmata, on ekphrasis
+silva_url: https://rhetoric.byu.edu/Pedagogy/Progymnasmata/Description.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [description, ekphrasis, enargia, vividness, alt text]
+date_drafted: 2026-12-16
+---
+
+# Description
+
+## Concept: what the exercise is
+
+Description, ekphrasis in Greek, is writing that brings its subject "clearly before the eyes." The subjects were the same as for the encomium: people, actions, times, places, animals and plants. The goal was vividness, so that a listener seems to see the thing.
+
+Later the word ekphrasis narrowed to mean the description of a work of art. In the progymnasmata it covers any subject. A complete description followed a natural order: a person from head to foot, an action from its start to its results.
+
+## Reference: names and place
+
+| | |
+|---|---|
+| Greek | ekphrasis |
+| Latin | descriptio (Priscian) |
+| Set and position | [[progymnasmata]], 12 of 14 |
+| Previous and next | [[progymnasma-impersonation]], [[progymnasma-thesis]] |
+| Subjects | persons, actions, times, places, animals, plants |
+| Order | person: head to foot; action: start to results |
+| Classical example | the acropolis of Alexandria (Aphthonius) |
+| Related figures | [[enargia]], [[hypotyposis]], [[effictio]] |
+
+## Task: how to write one
+
+1. Choose the subject and the order that fits it: spatial for a person or place, temporal for an action.
+2. Move through the subject in that order without skipping back.
+3. Use concrete, sensory detail.
+4. Draw on figures of vividness where they help the reader see.
+5. Stop when the picture is complete.
+
+## Principle: when it works and when it misfires
+
+Description works when the order is one the reader can follow. A reader building a picture needs to know where they are in it, so an orderly path does most of the work.
+
+It misfires when vividness becomes the goal in itself. A description serves the argument or narrative around it; one that runs on for its own sake loses the reader the handbooks wanted to hold.
+
+## Example: an alt-text description
+
+Subject: a chart on a product page.
+
+"Line chart of monthly support tickets from January to December. The line starts near 400 in January, climbs to a peak of about 900 in May, the month of the redesign, then falls steadily to about 300 by December, below where it began."
+
+The description moves in the order the chart is read, left to right, and ends on the result that matters.
+
+## Machine rhetorics: alt text and image descriptions
+
+**Claim:** Alt text is a working form of ekphrasis, and the exercise's two rules, natural order and a complete picture, are good tests for machine-generated image descriptions.
+
+**Grounds:** Accessibility guidance asks image descriptions to convey what the image shows and why it is there. Generated descriptions often list objects without an order or miss the point of the image, as in describing a chart's colors but not its trend.
+
+> [!task]
+> Review pattern for generated alt text: does it move through the image in an order a listener can follow, and does it end on what the image is there to show? Revise if either answer is no.
+
+## Reference: sources
+
+- Silva Rhetoricae, "Progymnasmata: description," rhetoric.byu.edu. CC BY 3.0.
+- Aphthonius and Theon, *Progymnasmata*, on description. Translation in Kennedy, *Progymnasmata* (2003).

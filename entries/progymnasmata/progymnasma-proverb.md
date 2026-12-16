@@ -68,7 +68,7 @@ The exercise also corrects a common habit. Writers often end a piece with a maxi
 
 Maxim: write for the reader who skims.
 
-A sketch through the headings: the advice is old in journalism and still underused in documentation (praise). Most readers scan for the part they need (paraphrase), because they arrive with a task, not an afternoon (cause). A page written for the reader who reads every word fails the many who do not (contrast). A good page works like a hardware store aisle, with labels you can read from the end (comparison). A setup guide rebuilt with task headings and one-line summaries cuts support tickets (example). Usability research on how people read on screens points the same way (testimony). Write the headings first, then the paragraphs (epilogue).
+A sketch through the headings: the advice is old in journalism and still underused in documentation (praise). Most readers scan for the part they need (paraphrase), because they arrive with a task, not an afternoon (cause). A page written for the reader who reads every word fails the many who do not (contrast). A good page works like a hardware store aisle, with labels you can read from the end (comparison). A setup guide rebuilt with task headings and one-line summaries cuts support tickets (example). Nielsen Norman Group's eye-tracking studies of web reading point the same way (testimony). Write the headings first, then the paragraphs (epilogue).
 
 ## Machine rhetorics: the unearned maxim
 

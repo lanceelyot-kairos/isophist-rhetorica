@@ -4,7 +4,9 @@ Current state, for whoever picks up the work next.
 
 ## State (2026-12-16)
 - Repository structure and agent docs created.
-- Progymnasmata pilot in progress. Source pages fetched from Silva Rhetoricae with a plain script; raw HTML kept outside the repository.
+- Progymnasmata pilot drafted: the set entry plus all 14 exercise entries in `entries/progymnasmata/`, status draft. Lint passes with 0 errors; the 61 warnings are links to planned entries not yet written. `index.md` built.
+- Source pages fetched from Silva Rhetoricae with a plain script; raw HTML kept outside the repository.
+- Every entry has `> [!note] For Lance` callouts where a decision or check is his. Search for "For Lance" to find them.
 
 ## Decisions so far
 - Formal knowledge base, separate from kb2, aimed at an ontology and a knowledge graph (Lance, 2026-12-16).
@@ -15,3 +17,8 @@ Current state, for whoever picks up the work next.
 ## Waiting on Lance
 - License choice.
 - Review of the content model and the pilot entries.
+- Field names, and the `progymnasma-` id prefix used to avoid clashes with future figure entries (encomium, proverb, ekphrasis).
+- The relation set in `ontology/relations.yaml`.
+- Whether Example stays as its own part outside the five information types.
+- The Latin names (from Priscian) in the set entry.
+- No other tree starts until he says so.

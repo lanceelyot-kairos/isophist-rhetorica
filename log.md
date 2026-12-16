@@ -4,3 +4,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 
 2026-12-16 | Claude | Created repository structure, README, AGENTS.md, TASKS.md, HANDOFF.md and log.
 2026-12-16 | Claude | Added content models, entry template, ontology (sets, relations) and tools (schema, lint, index builder).
+2026-12-16 | Claude | Drafted the progymnasmata set entry and all 14 exercise entries; lint 0 errors; built index.md. Stopped for Lance's review.

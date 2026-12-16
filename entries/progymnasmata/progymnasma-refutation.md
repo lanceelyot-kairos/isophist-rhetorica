@@ -1,0 +1,92 @@
+---
+id: progymnasma-refutation
+title: Refutation
+kind: term
+in_set: "[[progymnasmata]]"
+names:
+  greek: [anaskeue]
+  latin: [refutatio]
+  english: [refutation]
+description: The fifth progymnasma, in which a student argues that a story or claim is false or improbable, testing it against a fixed list of criteria.
+answers_question: How did students refute a narrative, and what criteria did they test it against?
+position: 5
+part_of: ["[[progymnasmata]]"]
+precedes: ["[[progymnasma-confirmation]]"]
+follows: ["[[progymnasma-proverb]]"]
+opposes: ["[[progymnasma-confirmation]]"]
+prepares_for: ["[[progymnasma-thesis]]", "[[refutatio]]"]
+employs: []
+related: ["[[progymnasma-narrative]]", "[[in-utramque-partem]]"]
+domain: stable
+status: draft
+sources:
+  - Quintilian, Institutio Oratoria 2.4.18-19
+  - Aphthonius, Progymnasmata, on refutation
+  - Hermogenes (attributed), Progymnasmata, on refutation
+silva_url: https://rhetoric.byu.edu/Pedagogy/Progymnasmata/Refutation.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [refutation, anaskeue, criteria, credibility]
+date_drafted: 2026-12-16
+---
+
+# Refutation
+
+## Concept: what the exercise is
+
+Refutation asks the student to overturn a story or claim that others accept. The classic targets were myths and legends, such as the story of Daphne turning into a laurel to escape Apollo. The student did not simply deny the story. They tested it, point by point, against criteria for what a believable account must be.
+
+Refutation and confirmation are paired. Together they rehearse the two halves of the argument that a speaker later combines in the [[progymnasma-thesis]] and in a full speech.
+
+## Reference: names and place
+
+| | |
+|---|---|
+| Greek | anaskeue |
+| Latin | refutatio (Priscian) |
+| Set and position | [[progymnasmata]], 5 of 14 |
+| Previous and next | [[progymnasma-proverb]], [[progymnasma-confirmation]] |
+| Paired with | [[progymnasma-confirmation]], which uses the opposite criteria |
+| Criteria (Aphthonius) | obscure, incredible, impossible, illogical, unfitting, unprofitable |
+
+Silva notes that from Hermogenes onward, refutation comes before confirmation in the sequence.
+
+## Task: how to write one
+
+1. Discredit the people who tell or believe the story.
+2. Summarize the story fairly.
+3. Show that it is unclear.
+4. Show that it is not credible.
+5. Show that it is impossible.
+6. Show that it does not hang together logically.
+7. Show that it is unfitting, out of keeping with the people or gods involved.
+8. Show that it serves no good purpose.
+
+## Principle: when it works and when it misfires
+
+Refutation works when the summary in step two is fair. A refutation of a straw version persuades only readers who already agreed.
+
+The first step deserves caution in modern use. Discrediting the teller was standard in the handbooks, but in professional writing an attack on the source reads as evasion unless the source's reliability is the actual question. Use the content criteria first.
+
+## Example: a vendor case study
+
+Claim to refute: a vendor case study says a team "cut documentation time by 80 percent" after adopting an AI writing tool.
+
+The case study is unclear about what counted as documentation time (obscure). An 80 percent cut with no change in review steps is hard to believe (incredible). The figure would require reviewers to read four times faster (near impossible). The study measured drafting time but reports a saving on the whole cycle (illogical). A vendor-written study is a poor fit for a neutral claim (unfitting). And adopting a process on the strength of one unverified figure helps no one (unprofitable).
+
+## Machine rhetorics: a rubric for checking output
+
+**Claim:** The six criteria make a usable checklist for reviewing AI-generated text, which often fails on credibility and internal logic while reading smoothly.
+
+**Grounds:** Fluent output can hide claims that do not follow from each other or figures with no source. Smoothness is not one of the six criteria; the criteria ask about the content.
+
+> [!task]
+> Review pattern: for each factual claim in a draft, ask whether it is clear, credible, possible, consistent with the rest of the draft, fitting for the source and the audience, and useful. Mark any claim that fails one test for checking.
+
+> [!note] For Lance
+> This entry and [[progymnasma-confirmation]] could share one machine-rhetorics rubric. I kept them separate for now so each entry stands alone.
+
+## Reference: sources
+
+- Silva Rhetoricae, "Progymnasmata: refutation," rhetoric.byu.edu. CC BY 3.0.
+- Quintilian, *Institutio Oratoria* 2.4.18-19 (cited by Silva).
+- Aphthonius and Hermogenes, *Progymnasmata*, on refutation. Translation in Kennedy, *Progymnasmata* (2003).

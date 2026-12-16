@@ -1,0 +1,88 @@
+---
+id: progymnasma-comparison
+title: Comparison
+kind: term
+in_set: "[[progymnasmata]]"
+names:
+  greek: [synkrisis]
+  latin: [comparatio]
+  english: [comparison]
+description: The tenth progymnasma, in which a student sets two subjects side by side, praising both or praising one and blaming the other, point by point.
+answers_question: How did students write a comparison, and why must the two subjects be treated together?
+position: 10
+part_of: ["[[progymnasmata]]"]
+precedes: ["[[progymnasma-impersonation]]"]
+follows: ["[[progymnasma-vituperation]]"]
+opposes: []
+prepares_for: ["[[epideictic]]", "[[deliberative]]"]
+employs: ["[[parallelism]]", "[[antithesis]]"]
+related: ["[[progymnasma-encomium]]", "[[progymnasma-vituperation]]"]
+domain: stable
+status: draft
+sources:
+  - Quintilian, Institutio Oratoria 2.4.21
+  - Aphthonius, Progymnasmata, on comparison
+  - Plutarch, Parallel Lives, comparison of Demosthenes and Cicero
+silva_url: https://rhetoric.byu.edu/Pedagogy/Progymnasmata/Comparison.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [comparison, synkrisis, parallelism, evaluation]
+date_drafted: 2026-12-16
+---
+
+# Comparison
+
+## Concept: what the exercise is
+
+Comparison combines the two exercises before it. The student either writes a double encomium, praising two subjects, or pairs an encomium with a vituperation, praising one and blaming the other. The headings are the same: origins, upbringing, deeds, epilogue.
+
+The handbooks insisted on one rule above the others. The two subjects are treated together, heading by heading, not one after the other. A comparison written as two separate portraits leaves the reader to do the comparing.
+
+## Reference: names and place
+
+| | |
+|---|---|
+| Greek | synkrisis |
+| Latin | comparatio (Priscian) |
+| Set and position | [[progymnasmata]], 10 of 14 |
+| Previous and next | [[progymnasma-vituperation]], [[progymnasma-impersonation]] |
+| Built from | [[progymnasma-encomium]] and [[progymnasma-vituperation]] |
+| Classical models | Achilles and Hector (Aphthonius); Plutarch's paired *Lives*, such as Demosthenes and Cicero |
+| Related figures | [[parallelism]], [[antithesis]] |
+
+## Task: how to write one
+
+1. Open with an introduction.
+2. Compare the two subjects' origins: people, country, ancestors, parents.
+3. Compare their upbringing: education, training, laws.
+4. Compare their deeds, as results of qualities of mind, body and fortune.
+5. Close with an epilogue that urges the audience to imitate one, or both, or with a prayer.
+
+At every step, set the two side by side in the same sentence or paragraph.
+
+## Principle: when it works and when it misfires
+
+Comparison works when the two subjects share enough to be measured on the same headings. Comparing unlike things produces a list of differences with no conclusion.
+
+Parallel treatment does the persuasive work. When the reader sees the same question answered for both subjects in one place, the difference becomes visible without the writer having to assert it.
+
+## Example: two onboarding guides
+
+Subjects: a long onboarding manual and a short checklist with links.
+
+The manual was written by a committee over several years; the checklist by one writer in a week (origins). The manual grew by adding a chapter for every new tool; the checklist by removing any step that new hires skipped (upbringing). New hires read the first chapter of the manual and then asked colleagues; they finished the checklist on day one and asked better questions (deeds). Keep the manual as reference, and hand people the checklist first (epilogue).
+
+## Machine rhetorics: tables and parallel treatment
+
+**Claim:** The comparison table, a common form in AI-assisted writing, is the synkrisis rule made visual, and it fails in the same way the exercise warned against when the rows do not share headings.
+
+**Grounds:** A table forces each subject to answer the same questions, which is the parallel treatment the handbooks required. Generated comparisons in prose, by contrast, often describe one option fully and then the other, leaving the reader to line them up.
+
+> [!task]
+> Prompt pattern: "Compare A and B on these headings, in this order, in a table with one row per heading. After the table, state in two sentences which one fits [situation] better and why."
+
+## Reference: sources
+
+- Silva Rhetoricae, "Progymnasmata: comparison," rhetoric.byu.edu. CC BY 3.0.
+- Quintilian, *Institutio Oratoria* 2.4.21 (cited by Silva).
+- Aphthonius, *Progymnasmata*, on comparison. Translation in Kennedy, *Progymnasmata* (2003).
+- Plutarch, *Parallel Lives*, comparison of Demosthenes and Cicero (cited by Silva).

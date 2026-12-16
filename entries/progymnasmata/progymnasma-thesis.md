@@ -1,0 +1,93 @@
+---
+id: progymnasma-thesis
+title: Thesis
+kind: term
+in_set: "[[progymnasmata]]"
+names:
+  greek: [thesis]
+  latin: [positio]
+  english: [thesis, theme]
+description: The thirteenth progymnasma, in which a student argues a general question from both sides, using the parts of a full speech and the six headings.
+answers_question: What was the thesis exercise, and how does a general thesis differ from a specific case?
+position: 13
+part_of: ["[[progymnasmata]]"]
+precedes: ["[[progymnasma-law]]"]
+follows: ["[[progymnasma-description]]"]
+opposes: []
+prepares_for: ["[[declamation]]", "[[deliberative]]"]
+employs: ["[[antithesis]]", "[[exordium]]", "[[narratio]]", "[[confirmatio]]", "[[refutatio]]", "[[peroratio]]"]
+related: ["[[in-utramque-partem]]", "[[progymnasma-refutation]]", "[[progymnasma-confirmation]]", "[[progymnasma-commonplace]]"]
+domain: stable
+status: draft
+sources:
+  - Quintilian, Institutio Oratoria 2.4.24-25
+  - Aphthonius, Progymnasmata, on thesis
+silva_url: https://rhetoric.byu.edu/Pedagogy/Progymnasmata/Thesis.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [thesis, theme, two sides, general question, hypothesis]
+date_drafted: 2026-12-16
+---
+
+# Thesis
+
+## Concept: what the exercise is
+
+A thesis is a general question argued from both sides. The questions were either practical, such as "Should one marry?" or "Should the city be walled?", or speculative, such as "Is the heaven spherical?" Silva calls it the first exercise to argue both sides of a question in full.
+
+"General" is the key word. A thesis asks whether one should marry, not whether this person should marry this other person. A question tied to particular people and circumstances is a hypothesis, the material of [[declamation]]. The thesis borrows its headings from the [[progymnasma-commonplace]], which also worked at the level of the general.
+
+It is also the first exercise built on the full structure of a speech: introduction, statement of facts, proof, refutation and conclusion. Earlier exercises practiced these parts separately.
+
+## Reference: names and place
+
+| | |
+|---|---|
+| Greek | thesis |
+| Latin | positio (Priscian) |
+| English | thesis, theme |
+| Set and position | [[progymnasmata]], 13 of 14 |
+| Previous and next | [[progymnasma-description]], [[progymnasma-law]] |
+| Kinds | practical (political) and speculative (theoretical) |
+| Contrast | hypothesis, a question about specific people and circumstances |
+| Headings | legality, justice, expediency, practicability, decency, consequences |
+| Speech parts | [[exordium]], [[narratio]], [[confirmatio]], [[refutatio]], [[peroratio]] |
+
+## Task: how to write one
+
+1. Open with an introduction.
+2. Add a statement of facts, if the question needs one.
+3. Give the arguments for your side.
+4. Answer the arguments against it.
+5. Close with a conclusion.
+6. Throughout, draw arguments from the six headings: legality, justice, expediency, practicability, decency and consequences.
+
+## Principle: when it works and when it misfires
+
+The thesis works when the question is truly open. A question with an obvious answer gives the refutation nothing to answer.
+
+It also depends on keeping the question general. Once the writer slips into a particular case, the argument turns on facts about that case, and the student is writing a hypothesis without having set one up.
+
+## Example: a general question about AI disclosure
+
+Question: should writers disclose when AI tools helped produce a text?
+
+For: readers use authorship to judge reliability, so they have a claim to know how a text was made (justice); many publishers and courses now require it (legality); disclosure is a sentence at the end (practicability). Against the opposing case: the objection that every tool, from spellcheck to search, shapes writing proves too much, because these tools generate content rather than correct it (refutation). Consequences cut both ways, and the conclusion has to weigh them.
+
+The question stays general. Whether one writer should disclose one use in one article would be a hypothesis.
+
+## Machine rhetorics: both sides, not the middle
+
+**Claim:** Asked about a disputed question, language models often give a balanced overview instead of a thesis, so the exercise is a useful corrective.
+
+**Grounds:** A survey of views reports that a question is disputed but argues neither side. The thesis demands a position, a full case for it and a direct answer to the other side.
+
+**Qualifier:** A balanced overview has its uses, as a starting point. It is not an argument.
+
+> [!task]
+> Prompt pattern: "Argue this general question from one side, using an introduction, proof, refutation of the strongest opposing argument, and a conclusion. Draw arguments from legality, justice, expediency, practicability, decency and consequences. Then do the same for the other side."
+
+## Reference: sources
+
+- Silva Rhetoricae, "Progymnasmata: thesis or theme," rhetoric.byu.edu. CC BY 3.0.
+- Quintilian, *Institutio Oratoria* 2.4.24-25 (cited by Silva).
+- Aphthonius, *Progymnasmata*, on thesis. Translation in Kennedy, *Progymnasmata* (2003).
