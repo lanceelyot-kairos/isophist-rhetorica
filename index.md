@@ -53,8 +53,8 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of parallelism](entries/figures-of-parallelism/figures-of-parallelism.md): Figures built on similar structure across words, phrases or clauses. (3 entries, draft)
 - [Figures of sound](entries/figures-of-sound/figures-of-sound.md): Figures that work through the sound of language. (1 entries, draft)
 - [Figures of definition](entries/figures-of-definition/figures-of-definition.md): Figures that define, redefine or describe a thing in place of naming it. (4 entries, draft)
-- Figures of division (planned)
-- Figures of interruption (planned)
+- [Figures of division](entries/figures-of-division/figures-of-division.md): Figures that divide a whole into parts, a genus into species, or a choice into alternatives, plus the zeugma figures that let one word govern several parts. (13 entries, draft)
+- [Figures of interruption](entries/figures-of-interruption/figures-of-interruption.md): Figures that break the expected flow of a sentence, by inserting material or by not finishing what the grammar began. (6 entries, draft)
 
 <!-- contents:end -->
 

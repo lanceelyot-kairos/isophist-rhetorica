@@ -1,0 +1,71 @@
+---
+id: hendiadys
+title: Hendiadys
+kind: term
+in_set: "[[figures-of-division]]"
+names:
+  greek: [hendiadys]
+  latin: []
+  english: [figure of twins, two for one]
+description: "Expressing a single idea with two nouns joined by and, instead of a noun and its modifier."
+answers_question: "What is hendiadys, and what does it add?"
+part_of: ["[[figures-of-division]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[polysyndeton]]", "[[anthimeria]]", "[[paradiastole]]"]
+domain: stable
+status: draft
+sources:
+  - Peacham (1577) H4r
+  - Puttenham (1589) 188
+  - Day (1599) 83
+silva_url: https://rhetoric.byu.edu/Figures/H/hendiadys.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [hendiadys, two for one, nouns, amplification]
+date_drafted: 2026-12-17
+---
+
+# Hendiadys
+
+## What hendiadys is
+<!-- type: concept -->
+
+Hendiadys, Greek for "one through two," expresses one idea with two nouns joined by "and" instead of a noun and its modifier: "the rain and weather" for "the rainy weather." Puttenham called it the "figure of twins." Silva explains the force of the move: turning the modifier into a noun puts it on equal footing with the thing it modified, so the meaning seems doubled. Silva relates it to [[anthimeria]], the change of one part of speech into another, and to [[polysyndeton]].
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | hen-di'-a-dis |
+| Greek | hendiadys |
+| Latin | None recorded |
+| English | figure of twins, two for one |
+| Topic of invention | Division, in [[topics-of-invention]] |
+| Related | [[polysyndeton]], [[anthimeria]], [[paradiastole]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Hendiadys gives weight to a quality by making it a thing. "Pomp and circumstance" is grander than "pompous circumstance." In plain prose it can also read as redundancy, so it needs a reason.
+
+## Example: a value statement
+<!-- type: example -->
+
+"We work with care and precision" gives each quality its own weight, where "with careful precision" makes care a mere modifier.
+
+## Machine rhetorics: doublets
+<!-- type: machine-rhetorics -->
+
+**Claim:** Generated prose often pairs near-synonyms ("clear and concise," "fast and efficient") that read as hendiadys without its purpose.
+
+**Grounds:** Our reading: a reviser can ask whether each pair names two things; if it names one, keep one word.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "hendiadys," rhetoric.byu.edu. CC BY 3.0.
+- Peacham (1577) H4r; Puttenham (1589) 188 ("endiadis," "figure of twinnes"); Day (1599) 83 (cited by Silva).

@@ -73,15 +73,15 @@ planned_terms:
   # Branches of oratory
   # Appeals
   # Figures
-  - distributio
-  - figures-of-division
-  - appositio
+  - anthimeria
+  - paradiastole
+  - ellipsis
+  - epitheton
+  - anastrophe
+  - hyperbaton
   - anesis
-  - figures-of-interruption
   - euphemism
-  - syllepsis
   - metanoia
-  - parenthesis
   - epitrochasmus
   - anapodoton
   - personification
@@ -94,7 +94,6 @@ planned_terms:
   - encomium
   - amplification
   # Figures named in the figures-of-repetition entries, not yet written
-  - zeugma
   - paronomasia
   - chiasmus
   - antimetabole
