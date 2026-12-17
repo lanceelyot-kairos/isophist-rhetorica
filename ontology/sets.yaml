@@ -86,14 +86,12 @@ planned_terms:
   # Branches of oratory
   # Appeals
   # Figures
-  - figures-of-vice
+  - epenthesis
+  - paragoge
   - metaplasm
-  - cacozelia
   - aporia
   - allegory
   - metalepsis
-  - barbarism
-  - catachresis
   - paradiastole
   - epitheton
   - anesis
@@ -106,9 +104,6 @@ planned_terms:
   - encomium
   - amplification
   # Figures named in the figures-of-repetition entries, not yet written
-  - homoeoprophoron
-  - perissologia
-  - battologia
   - figures-of-dialogue
   # Second batch, figures of summary and refutation
   - anacoenosis

@@ -1,0 +1,70 @@
+---
+id: cacemphaton
+title: Cacemphaton
+kind: term
+in_set: "[[figures-of-vice]]"
+names:
+  greek: [cacemphaton, aischrologia, cacophonia]
+  latin: [turpiloquium, turpis loquutio, scurra]
+  english: [foul speech, ill-sounding expression]
+description: "An expression that is foul, such as crude language, or ill-sounding, such as from excessive alliteration."
+answers_question: "What is cacemphaton?"
+part_of: ["[[figures-of-vice]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[paroemion]]", "[[cacozelia]]", "[[cacosyntheton]]"]
+domain: stable
+status: draft
+sources:
+  - Quintilian 8.3.44-47
+  - Susenbrotus (1540) 36
+  - Sherry (1550) 34
+silva_url: https://rhetoric.byu.edu/Figures/C/cacemphaton.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [cacemphaton, cacophony, crude language, unfortunate sound, vice]
+date_drafted: 2026-12-17
+---
+
+# Cacemphaton
+
+## What cacemphaton is
+<!-- type: concept -->
+
+Cacemphaton, Greek for "ill-sounding," names an expression that is either deliberately foul, such as crude language, or ugly in sound, such as from excessive alliteration ([[paroemion]]). Quintilian's example is a Latin word whose last syllables could be heard as a crude word for breaking wind, so that an innocent phrase invites a laugh. Silva lists several alternate names, including aischrologia and cacophonia.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | ka-kem'-fa-ton |
+| Greek | cacemphaton, aischrologia, cacophonia |
+| Latin | turpiloquium, turpis loquutio, scurra |
+| English | foul speech, ill-sounding expression |
+| Related | [[paroemion]], [[cacozelia]], [[cacosyntheton]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+An unintended double meaning or a harsh run of sounds takes the audience out of the message. Writers check for it by reading aloud, because the problem is in the ear more than on the page.
+
+## Example: a product name
+<!-- type: example -->
+
+A team proposes "Analytics Suite Service" for a new tool, until someone says the acronym aloud. The fix takes one meeting; the alternative is a launch the audience remembers for the wrong reason.
+
+## Machine rhetorics: acronyms and sound
+<!-- type: machine-rhetorics -->
+
+**Claim:** Models generating names and acronyms do not reliably check how they sound or what they spell.
+
+**Grounds:** Our reading: reading generated names aloud, and checking initialisms, is a simple review step that catches cacemphaton.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "cacemphaton," rhetoric.byu.edu. CC BY 3.0.
+- Quintilian 8.3.44-47; Susenbrotus (1540) 36; Sherry (1550) 34 ("aschrologia," "turpis loquutio") (cited by Silva).

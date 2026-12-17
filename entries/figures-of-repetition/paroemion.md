@@ -4,7 +4,7 @@ title: Paroemion
 kind: term
 in_set: "[[figures-of-repetition]]"
 names:
-  greek: [paroemion, paromoeon]
+  greek: [paroemion, paromoeon, homoeoprophoron]
   latin: []
   english: [figure of like letter]
 description: "Alliteration taken to an extreme, where nearly every word in a sentence starts with the same consonant."

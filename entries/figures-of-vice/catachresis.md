@@ -1,0 +1,80 @@
+---
+id: catachresis
+title: Catachresis
+kind: term
+in_set: "[[figures-of-vice]]"
+names:
+  greek: [catachresis]
+  latin: [abusio]
+  english: [the figure of abuse, abusion]
+description: "Using a word in a context different from its proper application, often because no proper word exists."
+answers_question: "What is catachresis, and when is a stretched word a vice or a necessity?"
+part_of: ["[[figures-of-vice]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[metaphor]]", "[[acyron]]", "[[metalepsis]]", "[[acyrologia]]"]
+domain: stable
+status: draft
+sources:
+  - Rhetorica ad Herennium 4.33.35
+  - Quintilian 8.2.6; 8.6.34-36
+  - Susenbrotus (1540) 11
+  - Sherry (1550) 41
+  - Wilson (1560) 200
+  - Peacham (1577) C4r
+  - Puttenham (1589) 190
+  - Day (1599) 79
+  - Hoskins (1599) 11
+  - Butler B1r-v
+silva_url: https://rhetoric.byu.edu/Figures/C/catachresis.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [catachresis, abusio, misapplied word, metaphor, vice]
+date_drafted: 2026-12-17
+---
+
+# Catachresis
+
+## What catachresis is
+<!-- type: concept -->
+
+Catachresis, Greek for "misuse," applies a word to a context different from its proper one. It is generally called a vice, but Quintilian defends it as the way a language adapts existing words where no proper term exists. Silva's examples: "the elbow of his nose"; "parricide," literally a father-killer, stretched to the killing of a mother or brother; ordering music "sight unseen"; a podcast's "soundseeing tour." Puttenham called it "the figure of abuse." It sits close to [[metaphor]], but a metaphor substitutes one term for another available term, while catachresis often fills a gap.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | kat-a-kree'-sis |
+| Greek | catachresis |
+| Latin | abusio |
+| English | the figure of abuse, abusion |
+| Topic of invention | Comparison, in [[topics-of-invention]] |
+| Related | [[metaphor]], [[acyron]], [[metalepsis]], [[acyrologia]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+When no word exists, catachresis is how vocabulary grows: the "leg" of a table, the "mouse" of a computer. When a proper word exists and the writer strains past it, the result is a mixed or forced figure that distracts.
+
+## Example: software vocabulary
+<!-- type: example -->
+
+A product team names the space where content waits for review a "parking lot," then talks about content "idling" there. The first borrowing filled a gap; the second strains it.
+
+## Machine rhetorics: new terms for new things
+<!-- type: machine-rhetorics -->
+
+**Claim:** Much of the vocabulary around AI is catachresis: "hallucination," "memory," "reasoning" stretched from human use to machine processes.
+
+**Grounds:** Each term filled a gap when the processes were new.
+
+**Warrant:** Our reading: the stretched word carries assumptions from its original context, so a writer should decide whether the borrowed sense helps or misleads the reader. This collection avoids saying models "think" for that reason.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "catachresis," rhetoric.byu.edu. CC BY 3.0.
+- *Rhetorica ad Herennium* 4.33.35 ("abusio"); Quintilian 8.2.6, 8.6.34-36; Susenbrotus (1540) 11; Sherry (1550) 41; Wilson (1560) 200 ("abusion"); Peacham (1577) C4r; Puttenham (1589) 190 ("figure of abuse"); Day (1599) 79; Hoskins (1599) 11; Butler B1r-v (cited by Silva).

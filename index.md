@@ -66,7 +66,7 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of place](entries/figures-of-place/figures-of-place.md): Figures and terms tied to place: vivid descriptions of places, and the short sayings that serve as commonplaces. (2 entries, draft)
 - [Figures of time](entries/figures-of-time/figures-of-time.md): Figures that handle time: depicting it, disordering it, anticipating it, or naming things out of time. (2 entries, draft)
 - [Figures of rhythm](entries/figures-of-rhythm/figures-of-rhythm.md): Figures that shape the pace and cadence of prose through the length and joining of its parts. (2 entries, draft)
-- Stylistic vices (planned)
+- [Stylistic vices](entries/figures-of-vice/figures-of-vice.md): Names for faults of style: wordiness, wrong words, foreign affectation, ugly sound, obscurity and the like. (19 entries, draft)
 - Metaplasm (planned)
 
 <!-- contents:end -->

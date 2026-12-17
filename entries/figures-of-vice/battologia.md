@@ -1,0 +1,68 @@
+---
+id: battologia
+title: Battologia
+kind: term
+in_set: "[[figures-of-vice]]"
+names:
+  greek: [battologia]
+  latin: []
+  english: [vain repetition]
+description: "Vain repetition: saying the same thing over without adding anything."
+answers_question: "What is battologia?"
+part_of: ["[[figures-of-vice]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[tautologia]]", "[[homiologia]]", "[[perissologia]]"]
+domain: stable
+status: draft
+sources:
+  - Silva Rhetoricae (no primary sources listed)
+silva_url: https://rhetoric.byu.edu/Figures/B/battologia.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [battologia, vain repetition, babbling, repetition, vice]
+date_drafted: 2026-12-17
+---
+
+# Battologia
+
+## What battologia is
+<!-- type: concept -->
+
+Battologia, Greek for "vain repetition," is the fault of repeating without purpose. Silva gives only the definition. The word is the one used in the Greek of Matthew 6:7, where the King James Version renders it "use not vain repetitions." It belongs with [[tautologia]] and [[homiologia]] among the repetition vices, and stands as the fault that the deliberate repetition figures avoid.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | bat-to-log'-i-a |
+| Greek | battologia |
+| Latin | None recorded |
+| English | vain repetition |
+| Related | [[tautologia]], [[homiologia]], [[perissologia]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Repetition earns its place when each return adds emphasis, structure or a new angle. Battologia is repetition that adds nothing, and readers feel it as being talked at.
+
+## Example: a status update
+<!-- type: example -->
+
+An update says the migration is "on track" in its first, third and last paragraphs, with no new information each time. One sentence with the date would carry the same message.
+
+## Machine rhetorics: repeated reassurance
+<!-- type: machine-rhetorics -->
+
+**Claim:** Generated summaries often restate their main point at the start, middle and end.
+
+**Grounds:** Our reading: the habit comes from essay conventions and reads as battologia in short professional text. Cutting the restatements is usually safe.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "battologia," rhetoric.byu.edu. CC BY 3.0.
+- Silva lists no primary sources for battologia.
