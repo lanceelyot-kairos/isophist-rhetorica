@@ -12,7 +12,7 @@ answers_question: "What is climax as a figure, and how does it relate to anadipl
 part_of: ["[[figures-of-amplification]]", "[[figures-of-balance]]"]
 precedes: []
 follows: []
-opposes: []
+opposes: ["[[catacosmesis]]"]
 prepares_for: []
 employs: []
 related: ["[[anadiplosis]]", "[[auxesis]]", "[[isocolon]]", "[[congeries]]"]

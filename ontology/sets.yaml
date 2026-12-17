@@ -26,7 +26,7 @@ trees:
   figures:
     title: Figures of speech, grouped by kind
     status: planned
-    sets: [figures-of-repetition, figures-of-summary, figures-of-refutation, figures-of-description, figures-of-reasoning, figures-of-pathos, figures-of-dialogue, figures-of-amplification, figures-of-balance, figures-of-parallelism, figures-of-sound, figures-of-definition, figures-of-division, figures-of-interruption]
+    sets: [figures-of-repetition, figures-of-summary, figures-of-refutation, figures-of-description, figures-of-reasoning, figures-of-pathos, figures-of-dialogue, figures-of-amplification, figures-of-balance, figures-of-parallelism, figures-of-sound, figures-of-definition, figures-of-division, figures-of-interruption, figures-of-order, figures-of-omission, figures-of-grammar, figures-of-substitution, figures-of-comparison, figures-of-wordplay, figures-of-semantic-inversion]
 
 sets:
   progymnasmata:
@@ -53,6 +53,13 @@ sets:
   figures-of-definition: { title: Figures of definition, tree: figures, status: drafted, ordered: false }
   figures-of-division: { title: Figures of division, tree: figures, status: drafted, ordered: false }
   figures-of-interruption: { title: Figures of interruption, tree: figures, status: drafted, ordered: false }
+  figures-of-order: { title: Figures of order, tree: figures, status: drafted, ordered: false }
+  figures-of-omission: { title: Figures of omission, tree: figures, status: drafted, ordered: false }
+  figures-of-grammar: { title: Figures of grammar, tree: figures, status: drafted, ordered: false }
+  figures-of-substitution: { title: Tropes of substitution, tree: figures, status: drafted, ordered: false }
+  figures-of-comparison: { title: Tropes of comparison, tree: figures, status: drafted, ordered: false }
+  figures-of-wordplay: { title: Figures of wordplay, tree: figures, status: drafted, ordered: false }
+  figures-of-semantic-inversion: { title: Semantic inversions, tree: figures, status: drafted, ordered: false }
   figures-of-repetition:
     title: Figures of repetition
     tree: figures
@@ -73,12 +80,12 @@ planned_terms:
   # Branches of oratory
   # Appeals
   # Figures
+  - metonymy
+  - catachresis
   - anthimeria
   - paradiastole
   - ellipsis
   - epitheton
-  - anastrophe
-  - hyperbaton
   - anesis
   - euphemism
   - metanoia
@@ -95,8 +102,6 @@ planned_terms:
   - amplification
   # Figures named in the figures-of-repetition entries, not yet written
   - paronomasia
-  - chiasmus
-  - antimetabole
   - homoeoprophoron
   - perissologia
   - battologia

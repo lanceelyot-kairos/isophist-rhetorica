@@ -1,0 +1,74 @@
+---
+id: hyperbaton
+title: Hyperbaton
+kind: term
+in_set: "[[figures-of-order]]"
+names:
+  greek: [hyperbaton]
+  latin: [transgressio]
+  english: [the trespasser, transposition]
+description: "Inverting normal word order, as a general term for the figures of transposition."
+answers_question: "What is hyperbaton, and what does inversion do?"
+part_of: ["[[figures-of-order]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[anastrophe]]", "[[hysteron-proteron]]", "[[hypallage]]", "[[hysterologia]]", "[[parenthesis]]", "[[tmesis]]", "[[synchysis]]", "[[metathesis]]"]
+domain: stable
+status: draft
+sources:
+  - Rhetorica ad Herennium 4.32.44
+  - Quintilian 8.6.62-67
+  - Bede 614-15
+  - Susenbrotus (1540) 31
+  - Sherry (1550) 30
+  - Peacham (1577) F3v
+  - Puttenham (1589) 180
+silva_url: https://rhetoric.byu.edu/Figures/H/hyperbaton.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [hyperbaton, inversion, word order, transposition]
+date_drafted: 2026-12-17
+---
+
+# Hyperbaton
+
+## What hyperbaton is
+<!-- type: concept -->
+
+Hyperbaton, Greek for "stepping over," inverts normal word order. Silva treats it as the general term for the figures of transposition, sometimes synonymous with [[anastrophe]], and gives Adriana's line from *The Comedy of Errors*: "Why should their liberty than ours be more?" Puttenham called it "the trespasser." Silva notes a second sense: adding a word or thought to a sentence that is already complete, to stress the addition.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | hy-per'-ba-ton |
+| Greek | hyperbaton |
+| Latin | transgressio |
+| English | the trespasser, transposition |
+| Related | [[anastrophe]], [[hysteron-proteron]], [[hypallage]], [[hysterologia]], [[parenthesis]], [[tmesis]], [[synchysis]], [[metathesis]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Inversion moves a word into a stressed position, usually the start or end of a sentence, so the reader notices it. Used once, it adds emphasis or a formal voice; used often, it reads as archaic or as Yoda.
+
+## Example: a keynote line
+<!-- type: example -->
+
+"Simple it isn't, but worth it, every time." The inverted order puts "simple" and "worth it" in the stressed positions.
+
+## Machine rhetorics: inversion as a human move
+<!-- type: machine-rhetorics -->
+
+**Claim:** Models rarely invert word order unless asked to sound poetic.
+
+**Grounds:** Our reading: a single deliberate inversion can break the even rhythm of generated prose, which is why it shows up in Lance's figure-swap revisions.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "hyperbaton," rhetoric.byu.edu. CC BY 3.0.
+- *Rhetorica ad Herennium* 4.32.44 ("transgressio"); Quintilian 8.6.62-67; Bede 614-15; Susenbrotus (1540) 31; Sherry (1550) 30; Peacham (1577) F3v; Puttenham (1589) 180 ("trespasser") (cited by Silva).

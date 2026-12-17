@@ -12,7 +12,7 @@ answers_question: "What is litotes, and how can understatement build credibility
 part_of: ["[[figures-of-refutation]]"]
 precedes: []
 follows: []
-opposes: [hyperbole]
+opposes: ["[[hyperbole]]"]
 prepares_for: []
 employs: []
 related: ["[[meiosis]]", "[[irony]]", "[[hyperbole]]", "[[ethos]]"]

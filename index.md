@@ -55,6 +55,13 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of definition](entries/figures-of-definition/figures-of-definition.md): Figures that define, redefine or describe a thing in place of naming it. (4 entries, draft)
 - [Figures of division](entries/figures-of-division/figures-of-division.md): Figures that divide a whole into parts, a genus into species, or a choice into alternatives, plus the zeugma figures that let one word govern several parts. (13 entries, draft)
 - [Figures of interruption](entries/figures-of-interruption/figures-of-interruption.md): Figures that break the expected flow of a sentence, by inserting material or by not finishing what the grammar began. (6 entries, draft)
+- [Figures of order](entries/figures-of-order/figures-of-order.md): Figures that arrange or rearrange ideas, words or letters for effect, and the vices of disorder. (13 entries, draft)
+- Figures of omission (planned)
+- Figures of grammar (planned)
+- Tropes of substitution (planned)
+- Tropes of comparison (planned)
+- Figures of wordplay (planned)
+- Semantic inversions (planned)
 
 <!-- contents:end -->
 

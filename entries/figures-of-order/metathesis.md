@@ -1,0 +1,72 @@
+---
+id: metathesis
+title: Metathesis
+kind: term
+in_set: "[[figures-of-order]]"
+names:
+  greek: [metathesis]
+  latin: [transpositio]
+  english: [transposition]
+description: "Transposing letters within a word."
+answers_question: "What is metathesis?"
+part_of: ["[[figures-of-order]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[paronomasia]]", "[[hyperbaton]]"]
+domain: stable
+status: draft
+sources:
+  - Isidore 2.21.34
+  - Mosellanus a4r
+  - Susenbrotus (1540) 23
+  - Sherry (1550) 2
+  - Peacham (1577) E3v
+silva_url: https://rhetoric.byu.edu/Figures/M/metathesis.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [metathesis, letters, spelling, metaplasm]
+date_drafted: 2026-12-17
+---
+
+# Metathesis
+
+## What metathesis is
+<!-- type: concept -->
+
+Metathesis, Greek for "transposition," swaps letters within a word. Silva calls it a kind of metaplasm, the general term for changes to a word's spelling, and sometimes a kind of [[paronomasia]]. Its examples are a joke ("Elvis Lives in Evil Levis," built from transposed letters) and American spelling ("theatre" to "theater," "centre" to "center").
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | me-ta'-the-sis |
+| Greek | metathesis |
+| Latin | transpositio |
+| English | transposition |
+| Related | [[paronomasia]], [[hyperbaton]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+As wordplay, metathesis makes anagrams and spoonerisms. In professional writing, it matters mostly as the difference between regional spellings, which a style guide settles once.
+
+## Example: a style guide rule
+<!-- type: example -->
+
+"Use American spelling: center, theater, fiber." The rule fixes one direction of a metathesis that readers otherwise see as inconsistency.
+
+## Machine rhetorics: spelling variants
+<!-- type: machine-rhetorics -->
+
+**Claim:** Generated text mixes regional spellings when its sources do.
+
+**Grounds:** Our reading: naming the spelling convention in the prompt or style sheet prevents most of it.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "metathesis," rhetoric.byu.edu. CC BY 3.0.
+- Isidore 2.21.34; Mosellanus a4r; Susenbrotus (1540) 23; Sherry (1550) 2 ("transposicio"); Peacham (1577) E3v (cited by Silva).

@@ -1,0 +1,71 @@
+---
+id: hypallage
+title: Hypallage
+kind: term
+in_set: "[[figures-of-order]]"
+names:
+  greek: [hypallage]
+  latin: [submutatio]
+  english: [the changeling, transferred epithet]
+description: "Shifting words onto the wrong partners, so that each modifies or goes with what another should."
+answers_question: "What is hypallage, and what is a transferred epithet?"
+part_of: ["[[figures-of-order]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[metonymy]]", "[[catachresis]]", "[[hyperbaton]]"]
+domain: stable
+status: draft
+sources:
+  - Quintilian 8.6.23
+  - Isidore 1.36.22
+  - Day (1599) 83
+  - Puttenham (1589) 182
+silva_url: https://rhetoric.byu.edu/Figures/H/hypallage.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [hypallage, transferred epithet, word order, changeling]
+date_drafted: 2026-12-17
+---
+
+# Hypallage
+
+## What hypallage is
+<!-- type: concept -->
+
+Hypallage, Greek for "interchange," shifts the application of words so that they attach to the wrong partners. Angel Day's "darksome wandering by the solitary night" swaps the adjectives of "solitary wandering by the darksome night." Bottom's garbled scripture in *A Midsummer Night's Dream* ("The eye of man hath not heard, the ear of man hath not seen") does the same with senses. Puttenham called it "the changeling." Silva notes Quintilian used the term as a synonym for [[metonymy]], and that it can be a vice.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | hy-pal'-la-gee |
+| Greek | hypallage |
+| Latin | submutatio |
+| English | the changeling, transferred epithet |
+| Related | [[metonymy]], [[catachresis]], [[hyperbaton]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+The modern "transferred epithet" ("a sleepless night," "a nervous cigarette") is a mild, accepted hypallage: the adjective belongs to a person but lands on a thing. It compresses a feeling into an object. Stronger swaps are comic, as Bottom's are.
+
+## Example: a product review
+<!-- type: example -->
+
+"It was a long, angry hour on hold." The anger belongs to the caller, not the hour, and the transferred adjective carries it.
+
+## Machine rhetorics: stock transferred epithets
+<!-- type: machine-rhetorics -->
+
+**Claim:** Generated prose uses a stock set of transferred epithets ("a quiet confidence," "a restless energy").
+
+**Grounds:** Our reading: the familiar ones have stopped working as figures; a reviser can keep the fresh ones and replace the rest with plain statements.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "hypallage," rhetoric.byu.edu. CC BY 3.0.
+- Quintilian 8.6.23 (as a synonym for metonymy); Isidore 1.36.22; Day (1599) 83; Puttenham (1589) 182 ("hipallage," "the changeling") (cited by Silva).
