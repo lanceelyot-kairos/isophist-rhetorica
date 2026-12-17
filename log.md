@@ -13,3 +13,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-16 | Claude | Batch 2: 50 entries and 3 stubs across encompassing terms, appeals, branches, canons, parts of an oration, figures of summary and refutation; lint 0 errors.
 2026-12-17 | Claude | Batch 3: 52 entries and 2 stubs across figures of description, reasoning and pathos; lint 0 errors; 156 entries, 10 stubs.
 2026-12-17 | Claude | Batch 4: 47 entries and 3 stubs across seven figure sets (amplification, balance, parallelism, sound, definition, division, interruption); lint 0 errors; 203 entries, 13 stubs.
+2026-12-17 | Claude | Batch 5: 44 entries and 2 stubs across seven figure sets (order, omission, grammar, comparison, substitution, wordplay, semantic inversions); lint 0 errors; 247 entries, 15 stubs.
