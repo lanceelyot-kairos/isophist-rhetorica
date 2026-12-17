@@ -60,8 +60,8 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of grammar](entries/figures-of-grammar/figures-of-grammar.md): Figures that manipulate grammatical elements or bend grammatical conventions for effect. (4 entries, draft)
 - [Tropes of substitution](entries/figures-of-substitution/figures-of-substitution.md): Tropes that substitute one part of speech, name or description for another. (2 entries, draft)
 - [Tropes of comparison](entries/figures-of-comparison/figures-of-comparison.md): Tropes that refer to one thing as another: by likeness, by a part or attribute, or by giving a thing a person's qualities. (5 entries, draft)
-- Figures of wordplay (planned)
-- Semantic inversions (planned)
+- [Figures of wordplay](entries/figures-of-wordplay/figures-of-wordplay.md): Figures that play on the sound and sense of words: puns, double meanings and witty replies. (2 entries, draft)
+- [Semantic inversions](entries/figures-of-semantic-inversion/figures-of-semantic-inversion.md): Tropes that turn meaning against the words: irony and its kinds, rhetorical questions, and joined contraries. (8 entries, draft)
 
 <!-- contents:end -->
 

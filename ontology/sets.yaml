@@ -80,6 +80,7 @@ planned_terms:
   # Branches of oratory
   # Appeals
   # Figures
+  - aporia
   - allegory
   - metalepsis
   - barbarism
@@ -98,7 +99,6 @@ planned_terms:
   - encomium
   - amplification
   # Figures named in the figures-of-repetition entries, not yet written
-  - paronomasia
   - homoeoprophoron
   - perissologia
   - battologia
@@ -106,5 +106,4 @@ planned_terms:
   # Second batch, figures of summary and refutation
   - anacoenosis
   - prolepsis
-  - irony
   - bdelygmia

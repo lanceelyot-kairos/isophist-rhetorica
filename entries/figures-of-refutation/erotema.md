@@ -6,7 +6,7 @@ in_set: "[[figures-of-refutation]]"
 names:
   greek: [erotema]
   latin: [interrogatio, interrogatum, rogatio]
-  english: [the rhetorical question, the questioner]
+  english: [rhetorical question, the questioner]
 description: "The rhetorical question: affirming or denying a point strongly by asking it."
 answers_question: "What is erotema, and when does a rhetorical question work?"
 part_of: ["[[figures-of-refutation]]"]
