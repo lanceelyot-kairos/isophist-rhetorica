@@ -1,0 +1,72 @@
+---
+id: exuscitatio
+title: Exuscitatio
+kind: term
+in_set: "[[figures-of-pathos]]"
+names:
+  greek: []
+  latin: [exuscitatio]
+  english: [stirring, rousing]
+description: "Stirring others through one's own strong feeling, often with rhetorical questions and often to rouse anger."
+answers_question: "What is exuscitatio?"
+part_of: ["[[figures-of-pathos]]", "[[figures-of-amplification]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[pathopoeia]]", "[[erotema]]", "[[egersis]]"]
+domain: stable
+status: draft
+sources:
+  - Peacham (1577) U1r
+  - Day (1599) 99
+silva_url: https://rhetoric.byu.edu/Figures/E/exuscitatio.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [exuscitatio, rousing, anger, rhetorical question]
+date_drafted: 2026-12-17
+---
+
+# Exuscitatio
+
+## What exuscitatio is
+<!-- type: concept -->
+
+Exuscitatio, from the Latin for "to rouse," stirs others by displaying the speaker's own strong feeling. It often uses rhetorical questions ([[erotema]]) and often aims at anger: "Can I stand by and let this continue? Can any of us?" Silva also lists it with the figures of ethos and amplification.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | ex-us-ci-ta'-ti-o |
+| Greek | None recorded |
+| Latin | exuscitatio |
+| English | stirring, rousing |
+| Related | [[pathopoeia]], [[erotema]], [[egersis]] |
+
+> [!note] For Lance
+> Exuscitatio keeps its Latin name; Silva gives no Greek equivalent. It is distinct from egersis (excitatio), which rouses an inattentive audience rather than an angry one.
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Shared feeling builds solidarity, and anger is the easiest feeling to share. That is why exuscitatio is powerful and why it can push an audience past what the facts support.
+
+## Example: a union newsletter
+<!-- type: example -->
+
+"We were told the overtime cap was temporary. That was two years ago. How many more weekends are we supposed to give?" The writer's frustration invites the reader's.
+
+## Machine rhetorics: outrage by request
+<!-- type: machine-rhetorics -->
+
+**Claim:** Models can produce exuscitatio on demand, which makes outrage cheap to manufacture.
+
+**Grounds:** Rousing questions are a common pattern in persuasive writing. Our reading: the ethical question is not whether the figure works but whether the anger is warranted, which only the writer can judge.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "exuscitatio," rhetoric.byu.edu. CC BY 3.0.
+- Peacham (1577) U1r; Day (1599) 99 (cited by Silva).
