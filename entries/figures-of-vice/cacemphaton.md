@@ -4,7 +4,7 @@ title: Cacemphaton
 kind: term
 in_set: "[[figures-of-vice]]"
 names:
-  greek: [cacemphaton, aischrologia, cacophonia]
+  greek: [cacemphaton, aischrologia, cacophonia, aeschrologia]
   latin: [turpiloquium, turpis loquutio, scurra]
   english: [foul speech, ill-sounding expression]
 description: "An expression that is foul, such as crude language, or ill-sounding, such as from excessive alliteration."
@@ -41,7 +41,7 @@ Cacemphaton, Greek for "ill-sounding," names an expression that is either delibe
 | | |
 |---|---|
 | Pronunciation | ka-kem'-fa-ton |
-| Greek | cacemphaton, aischrologia, cacophonia |
+| Greek | cacemphaton, aischrologia, cacophonia, aeschrologia |
 | Latin | turpiloquium, turpis loquutio, scurra |
 | English | foul speech, ill-sounding expression |
 | Related | [[paroemion]], [[cacozelia]], [[cacosyntheton]] |

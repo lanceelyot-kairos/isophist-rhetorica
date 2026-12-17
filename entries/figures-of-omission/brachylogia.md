@@ -6,7 +6,7 @@ in_set: "[[figures-of-omission]]"
 names:
   greek: [brachylogia]
   latin: [articulus]
-  english: [the cut comma]
+  english: [the cut comma, the cutted comma]
 description: "Leaving out the conjunctions between single words, for a broken, hurried delivery."
 answers_question: "What is brachylogia, and how does it differ from asyndeton?"
 part_of: ["[[figures-of-omission]]"]
@@ -43,7 +43,7 @@ Brachylogia, Greek for "short speech," omits conjunctions between single words, 
 | Pronunciation | brak-y-lo'-gi-a |
 | Greek | brachylogia |
 | Latin | articulus |
-| English | the cut comma |
+| English | the cut comma, the cutted comma |
 | Related | [[asyndeton]], [[polysyndeton]] |
 
 ## When it works and when it misfires

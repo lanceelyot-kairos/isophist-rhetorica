@@ -5,7 +5,7 @@ kind: stub
 see: "[[meiosis]]"
 names:
   greek: [tapinosis]
-  english: [humiliation, debasing]
+  english: [humiliation, debasing, the abbaser]
 description: "A synonym for meiosis in Silva Rhetoricae: naming something with a term smaller than it deserves."
 status: draft
 silva_url: https://rhetoric.byu.edu/Figures/T/tapinosis.htm

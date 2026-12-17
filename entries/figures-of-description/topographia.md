@@ -6,7 +6,7 @@ in_set: "[[figures-of-description]]"
 names:
   greek: [topographia]
   latin: []
-  english: [counterfeit place, description of place]
+  english: [counterfeit place, description of place, counterfait place]
 description: "The description of a real place."
 answers_question: "What is topographia?"
 part_of: ["[[figures-of-description]]", "[[enargia]]"]
@@ -43,7 +43,7 @@ Topographia, "writing about a place," describes a place so the audience can pict
 | Pronunciation | top-o-graf'-i-a |
 | Greek | topographia |
 | Latin | None recorded |
-| English | counterfeit place, description of place |
+| English | counterfeit place, description of place, counterfait place |
 | Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
 | Related | [[topothesia]], [[chorographia]], [[enargia]] |
 

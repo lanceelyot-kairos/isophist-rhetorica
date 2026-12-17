@@ -41,7 +41,7 @@ Enallage, Greek for "change," substitutes one grammatical construction for anoth
 | | |
 |---|---|
 | Pronunciation | e-nal'-la-gee |
-| Greek | enallage, allage |
+| Greek | enallage, allage, alleotheta, allotheta, alloeosis |
 | Latin | None recorded |
 | English | figure of exchange |
 | Related | [[antiptosis]], [[anthimeria]], [[copia]] |

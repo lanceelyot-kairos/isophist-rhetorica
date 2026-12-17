@@ -6,7 +6,7 @@ in_set: "[[figures-of-wordplay]]"
 names:
   greek: [asteismus]
   latin: [urbanitas, facetia]
-  english: [the merry scoff, civil jest, urbanity]
+  english: [the merry scoff, civil jest, urbanity, the civille jest]
 description: "Polite mockery, especially a reply that catches a word and throws it back with an unexpected twist."
 answers_question: "What is asteismus?"
 part_of: ["[[figures-of-wordplay]]"]
@@ -45,7 +45,7 @@ Asteismus, from the Greek for "of the city," is urbane, polite mockery. More spe
 | Pronunciation | as-te-is'-mus |
 | Greek | asteismus |
 | Latin | urbanitas, facetia |
-| English | the merry scoff, civil jest, urbanity |
+| English | the merry scoff, civil jest, urbanity, the civille jest |
 | Topic of invention | Notation and conjugates, in [[topics-of-invention]] |
 | Related | [[paronomasia]], [[sarcasmus]], [[irony]], [[antanaclasis]] |
 

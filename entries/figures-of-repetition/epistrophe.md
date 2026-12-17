@@ -6,7 +6,7 @@ in_set: "[[figures-of-repetition]]"
 names:
   greek: [epistrophe, antistrophe, epiphora]
   latin: [conversio]
-  english: [the counter turn, conversion]
+  english: [the counter turn, conversion, counter turne]
 description: "Ending a series of lines, phrases, clauses or sentences with the same word or words."
 answers_question: "What is epistrophe, and how does it differ from anaphora?"
 groups: [word, clause]
@@ -50,7 +50,7 @@ It is the opposite of [[anaphora]], which repeats openings, and half of [[symplo
 | Pronunciation | e-pis'-tro-fee |
 | Greek | epistrophe, antistrophe, epiphora |
 | Latin | conversio |
-| English | the counter turn, conversion |
+| English | the counter turn, conversion, counter turne |
 | Group | Repetition of words; Repetition of clauses and phrases |
 | Related figures | [[anaphora]], [[symploce]], [[coenotes]] |
 

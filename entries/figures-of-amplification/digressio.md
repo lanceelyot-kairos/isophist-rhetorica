@@ -41,7 +41,7 @@ Digressio, Latin for "a stepping aside," departs from the logical progression of
 |---|---|
 | Pronunciation | di-gres'-si-o |
 | Greek | None recorded |
-| Latin | digressio |
+| Latin | digressio, excursus |
 | English | digression |
 | Related | [[epanodos]], [[metabasis]], [[narratio]] |
 

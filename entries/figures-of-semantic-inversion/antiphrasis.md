@@ -6,7 +6,7 @@ in_set: "[[figures-of-semantic-inversion]]"
 names:
   greek: [antiphrasis]
   latin: [dictio contrarium significans]
-  english: [the broad flout]
+  english: [the broad flout, the broad floute]
 description: "Irony in a single word, often a derisive, obvious contradiction."
 answers_question: "What is antiphrasis?"
 part_of: ["[[figures-of-semantic-inversion]]"]
@@ -47,7 +47,7 @@ Antiphrasis, Greek for "expressing by the opposite," is irony packed into one wo
 | Pronunciation | an-tif'-ra-sis |
 | Greek | antiphrasis |
 | Latin | dictio contrarium significans |
-| English | the broad flout |
+| English | the broad flout, the broad floute |
 | Topic of invention | Contraries and contradictions, in [[topics-of-invention]] |
 | Related | [[irony]], [[meiosis]], [[auxesis]], [[hyperbole]], [[paralipsis]] |
 

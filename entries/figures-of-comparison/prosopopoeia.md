@@ -6,7 +6,7 @@ in_set: "[[figures-of-comparison]]"
 names:
   greek: [prosopopoeia, prosopeia]
   latin: [conformatio, personae confictio]
-  english: [personification, the counterfeit in personation]
+  english: [personification, the counterfeit in personation, counterfait in personation]
 description: "Giving human qualities, abilities or speech to abstractions or inanimate things."
 answers_question: "What is prosopopoeia, and how is it used in professional writing?"
 part_of: ["[[figures-of-comparison]]"]
@@ -45,7 +45,7 @@ Prosopopoeia, from the Greek for "making a face" or "making a person," gives hum
 | Pronunciation | pro-so-po-pee'-a |
 | Greek | prosopopoeia, prosopeia |
 | Latin | conformatio, personae confictio |
-| English | personification, the counterfeit in personation |
+| English | personification, the counterfeit in personation, counterfait in personation |
 | Related | [[ethopoeia]], [[prosopographia]], [[apostrophe]], [[enargia]], [[progymnasma-impersonation]], [[sermocinatio]] |
 
 > [!note] For Lance

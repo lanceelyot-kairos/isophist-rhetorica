@@ -4,7 +4,7 @@ title: Asyndeton
 kind: term
 in_set: "[[figures-of-omission]]"
 names:
-  greek: [asyndeton, dialyton]
+  greek: [asyndeton, dialyton, brachiepia]
   latin: [dissolutio, dissolutum, articulus]
   english: [loose language]
 description: "Leaving out the conjunctions between clauses, for a hurried or forceful rhythm."
@@ -45,7 +45,7 @@ Asyndeton, Greek for "unconnected," omits the conjunctions between clauses, whic
 | | |
 |---|---|
 | Pronunciation | a-syn'-de-ton |
-| Greek | asyndeton, dialyton |
+| Greek | asyndeton, dialyton, brachiepia |
 | Latin | dissolutio, dissolutum, articulus |
 | English | loose language |
 | Related | [[polysyndeton]], [[brachylogia]], [[isocolon]], [[homoioteleuton]], [[tricolon]] |

@@ -6,7 +6,7 @@ in_set: "[[figures-of-dialogue]]"
 names:
   greek: [aporia, diaporesis]
   latin: [dubitatio, addubitatio]
-  english: [doubt, the doubtful]
+  english: [doubt, the doubtful, the doubtfull]
 description: "Deliberating aloud as though in doubt about something, especially about how best to approach it."
 answers_question: "What is aporia, and how does feigned doubt persuade?"
 part_of: ["[[figures-of-dialogue]]"]
@@ -48,7 +48,7 @@ Aporia, from the Greek *aporos*, "without a passage," deliberates as though in d
 | Pronunciation | a-po'-ri-a |
 | Greek | aporia, diaporesis |
 | Latin | dubitatio, addubitatio |
-| English | doubt, the doubtful |
+| English | doubt, the doubtful, the doubtfull |
 | See also | Rhetorical questions: [[erotema]] |
 | Related | [[epanorthosis]], [[erotema]], [[anacoenosis]] |
 

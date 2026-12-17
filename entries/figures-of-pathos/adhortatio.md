@@ -39,7 +39,7 @@ Adhortatio, Latin for "exhortation," is a command, promise or exhortation design
 | | |
 |---|---|
 | Pronunciation | ad-hor-ta'-ti-o |
-| Greek | None recorded |
+| Greek | protrope |
 | Latin | adhortatio |
 | English | exhortation |
 | Related | [[apagoresis]], [[deliberative]] |

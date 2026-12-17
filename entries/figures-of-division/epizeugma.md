@@ -5,7 +5,7 @@ kind: term
 in_set: "[[figures-of-division]]"
 names:
   greek: [epizeugma, epizeugmenon]
-  latin: [adiunctio]
+  latin: [adiunctio, adjunctio]
   english: [joined at the top]
 description: "Placing the verb that holds a whole sentence together at its very beginning or very end."
 answers_question: "What is epizeugma?"
@@ -40,7 +40,7 @@ Epizeugma, "yoking upon," places the verb that holds the whole sentence together
 |---|---|
 | Pronunciation | ep-i-zoog'-ma |
 | Greek | epizeugma, epizeugmenon |
-| Latin | adiunctio |
+| Latin | adiunctio, adjunctio |
 | English | joined at the top |
 | Related | [[zeugma]], [[prozeugma]], [[hypozeugma]] |
 

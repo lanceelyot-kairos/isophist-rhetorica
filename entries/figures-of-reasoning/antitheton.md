@@ -6,7 +6,7 @@ in_set: "[[figures-of-reasoning]]"
 names:
   greek: [antitheton]
   latin: [compositum ex contrariis, contentio]
-  english: [the quarreller, the renconter, contention]
+  english: [the quarreller, the renconter, contention, contencion]
 description: "A proof or composition built from contraries."
 answers_question: "What is antitheton, and how does it differ from antithesis?"
 part_of: ["[[figures-of-reasoning]]"]
@@ -45,7 +45,7 @@ Antitheton, from the Greek *anti*, "against," and *tithenai*, "to set," is a pro
 | Pronunciation | an-tith'-e-ton |
 | Greek | antitheton |
 | Latin | compositum ex contrariis, contentio |
-| English | the quarreller, the renconter, contention |
+| English | the quarreller, the renconter, contention, contencion |
 | Related | [[antithesis]], [[enantiosis]], [[antilogy]], [[in-utramque-partem]] |
 
 ## When it works and when it misfires

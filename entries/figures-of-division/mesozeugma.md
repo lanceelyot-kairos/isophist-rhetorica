@@ -5,7 +5,7 @@ kind: term
 in_set: "[[figures-of-division]]"
 names:
   greek: [mesozeugma, synzeugma]
-  latin: []
+  latin: [conjunctio]
   english: [middle marcher]
 description: "A zeugma in which the shared verb stands in the middle of the construction."
 answers_question: "What is mesozeugma?"
@@ -43,7 +43,7 @@ Mesozeugma, "yoking in the middle," places one verb shared by several subjects i
 |---|---|
 | Pronunciation | me-so-zoog'-ma |
 | Greek | mesozeugma, synzeugma |
-| Latin | None recorded |
+| Latin | conjunctio |
 | English | middle marcher |
 | Related | [[zeugma]], [[prozeugma]], [[hypozeugma]], [[diazeugma]], [[hypozeuxis]] |
 

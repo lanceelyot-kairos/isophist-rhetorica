@@ -6,7 +6,7 @@ in_set: "[[figures-of-vice]]"
 names:
   greek: [amphibologia, amphibology]
   latin: [ambiguitas]
-  english: [the ambiguous]
+  english: [the ambiguous, ambiguous]
 description: "Ambiguity of grammatical structure, often caused by punctuation."
 answers_question: "What is amphibologia, and how does sentence structure create ambiguity?"
 part_of: ["[[figures-of-vice]]"]
@@ -42,7 +42,7 @@ Amphibologia, from the Greek for "thrown on both sides," is ambiguity of grammat
 | Pronunciation | am'-fi-bo-lo'-gi-a |
 | Greek | amphibologia, amphibology |
 | Latin | ambiguitas |
-| English | the ambiguous |
+| English | the ambiguous, ambiguous |
 | Related | [[cacosyntheton]], [[hyperbaton]], [[skotison]] |
 
 ## When it works and when it misfires

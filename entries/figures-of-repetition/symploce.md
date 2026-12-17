@@ -6,7 +6,7 @@ in_set: "[[figures-of-repetition]]"
 names:
   greek: [symploce, symploche, symploke]
   latin: [complexio, conplexio]
-  english: [the figure of reply]
+  english: [the figure of reply, adjunct]
 description: "The combination of anaphora and epistrophe: successive clauses share both an opening and an ending."
 answers_question: "What is symploce, and how does it combine anaphora and epistrophe?"
 groups: [word]
@@ -50,7 +50,7 @@ It combines [[anaphora]] and [[epistrophe]]. When whole phrases rather than word
 | Pronunciation | sim'-plo-see or sim'-plo-kee |
 | Greek | symploce, symploche, symploke |
 | Latin | complexio, conplexio |
-| English | the figure of reply |
+| English | the figure of reply, adjunct |
 | Group | Repetition of words |
 | Related figures | [[anaphora]], [[epistrophe]], [[coenotes]] |
 

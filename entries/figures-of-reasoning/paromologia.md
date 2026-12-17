@@ -40,7 +40,7 @@ Paromologia, from the Greek for "partial agreement," admits a weaker point to ma
 | | |
 |---|---|
 | Pronunciation | par-o-mo-lo'-gi-a |
-| Greek | paromologia, paramologia |
+| Greek | paromologia, paramologia, synchoresis, epichoresis |
 | Latin | concessio, confessio |
 | English | the figure of admittance, confession |
 | Related | [[dicaeologia]], [[procatalepsis]], [[concessio]] |

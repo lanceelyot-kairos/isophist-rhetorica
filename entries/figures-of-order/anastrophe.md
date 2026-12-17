@@ -4,7 +4,7 @@ title: Anastrophe
 kind: term
 in_set: "[[figures-of-order]]"
 names:
-  greek: [anastrophe, parallage]
+  greek: [anastrophe, parallage, syncategorema]
   latin: [inversio, reversio, trajectio]
   english: [reversal]
 description: "Departing from normal word order for emphasis, often by moving a single word."
@@ -39,7 +39,7 @@ Anastrophe, Greek for "turning back," departs from normal word order for emphasi
 | | |
 |---|---|
 | Pronunciation | an-as'-tro-phee |
-| Greek | anastrophe, parallage |
+| Greek | anastrophe, parallage, syncategorema |
 | Latin | inversio, reversio, trajectio |
 | English | reversal |
 | Related | [[hyperbaton]], [[synchysis]], [[hysterologia]] |
