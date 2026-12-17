@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[metanoia]]", "[[correctio]]", "[[parenthesis]]"]
+related: ["[[correctio]]", "[[parenthesis]]"]
 domain: stable
 status: draft
 sources:
@@ -43,7 +43,7 @@ Epanorthosis, from the Greek for "setting straight again," amends what was just 
 | Greek | epanorthosis, prodiorthosis, metanoia |
 | Latin | correctio, praecedens correctio |
 | English | correction |
-| Related | [[metanoia]], [[correctio]], [[parenthesis]] |
+| Related | [[correctio]], [[parenthesis]] |
 
 > [!note] For Lance
 > Silva gives correctio and metanoia their own pages; for now they are listed as names here, and may get stubs or entries in a later batch.

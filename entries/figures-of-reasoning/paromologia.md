@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[dicaeologia]]", "[[procatalepsis]]", "[[concessio]]"]
+related: ["[[dicaeologia]]", "[[procatalepsis]]"]
 domain: stable
 status: draft
 sources:
@@ -43,7 +43,7 @@ Paromologia, from the Greek for "partial agreement," admits a weaker point to ma
 | Greek | paromologia, paramologia, synchoresis, epichoresis |
 | Latin | concessio, confessio |
 | English | the figure of admittance, confession |
-| Related | [[dicaeologia]], [[procatalepsis]], [[concessio]] |
+| Related | [[dicaeologia]], [[procatalepsis]] |
 
 ## When it works and when it misfires
 <!-- type: principle -->

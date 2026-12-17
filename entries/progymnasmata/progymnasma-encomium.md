@@ -16,7 +16,7 @@ follows: ["[[progymnasma-commonplace]]"]
 opposes: ["[[progymnasma-vituperation]]"]
 prepares_for: ["[[epideictic]]", "[[progymnasma-comparison]]"]
 employs: ["[[amplification]]"]
-related: ["[[encomium]]", "[[progymnasma-commonplace]]"]
+related: ["[[special-topics-epideictic]]", "[[progymnasma-commonplace]]"]
 domain: stable
 status: draft
 sources:
