@@ -1,0 +1,68 @@
+---
+id: anapodoton
+title: Anapodoton
+kind: term
+in_set: "[[figures-of-grammar]]"
+names:
+  greek: [anapodoton]
+  latin: []
+  english: [without the main clause]
+description: "Starting a subordinate clause that implies a main clause, then never supplying it."
+answers_question: "What is anapodoton?"
+part_of: ["[[figures-of-grammar]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[anacoluthon]]", "[[aposiopesis]]", "[[ellipsis]]", "[[epanorthosis]]"]
+domain: stable
+status: draft
+sources:
+  - Peacham (1577) F1v
+silva_url: https://rhetoric.byu.edu/Figures/A/anapodoton.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [anapodoton, subordinate clause, anacoluthon, unfinished]
+date_drafted: 2026-12-17
+---
+
+# Anapodoton
+
+## What anapodoton is
+<!-- type: concept -->
+
+Anapodoton, Greek for "without the apodosis" (the main clause), opens with a subordinate clause that implies a main clause, and the main clause never comes: "If you think I'm going to sit here and take your insults..." Silva calls it a kind of [[anacoluthon]]. When the sentence simply trails off, the narrower name is anantapodoton. Silva also notes a second use: the speaker breaks off to revise, leaving the first clause unresolved but recasting its content in a new, complete sentence.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | an-a-po'-do-ton |
+| Greek | anapodoton |
+| Latin | None recorded |
+| English | without the main clause |
+| Related | [[anacoluthon]], [[aposiopesis]], [[ellipsis]], [[epanorthosis]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+The reader supplies the missing consequence, and the one they supply is often stronger than any the speaker could state. That makes anapodoton a figure of threat and of restraint, close to [[aposiopesis]].
+
+## Example: a pointed status note
+<!-- type: example -->
+
+"If the vendor misses one more deadline..." The team knows what follows, and the note does not have to say it.
+
+## Machine rhetorics: finished sentences
+<!-- type: machine-rhetorics -->
+
+**Claim:** Models nearly always complete their conditional clauses.
+
+**Grounds:** Our reading: anapodoton is a human move; in generated drafts, an unfinished conditional more often signals a truncated output than a figure.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "anapodoton," rhetoric.byu.edu. CC BY 3.0.
+- Peacham (1577) F1v (cited by Silva).

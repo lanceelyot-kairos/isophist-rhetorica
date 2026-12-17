@@ -1,0 +1,72 @@
+---
+id: solecism
+title: Solecism
+kind: term
+in_set: "[[figures-of-grammar]]"
+names:
+  greek: [soloecismus, solecismos]
+  latin: [inconveniens structura]
+  english: [speaking incorrectly]
+description: "The vice of a grammatical error in speech or writing."
+answers_question: "What is a solecism, and where did the name come from?"
+part_of: ["[[figures-of-grammar]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[barbarism]]", "[[enallage]]", "[[antiptosis]]"]
+domain: stable
+status: draft
+sources:
+  - Quintilian 1.5.34, 8.3.55
+  - Sherry (1550) 36
+silva_url: https://rhetoric.byu.edu/Figures/S/solecism.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [solecism, grammar, error, vice]
+date_drafted: 2026-12-17
+---
+
+# Solecism
+
+## What solecism is
+<!-- type: concept -->
+
+A solecism is a grammatical error. The Greek name refers to the people of Soloi, whose Greek was considered imperfect. Silva notes that, like barbarisms (errors in individual words), solecisms can occur through any of the four categories of change: adding, subtracting, transposing or substituting. Silva lists it among the vices.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | so'-le-sizm |
+| Greek | soloecismus, solecismos |
+| Latin | inconveniens structura |
+| English | speaking incorrectly |
+| Related | [[barbarism]], [[enallage]], [[antiptosis]] |
+
+> [!note] For Lance
+> The id uses the common English form, solecism, which is also Silva's page title; the Latin and Greek forms are listed as names.
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+The difference between a solecism and a figure of grammar is intent and effect. The same "me" for "I" is antiptosis in a character's mouth and a solecism in a cover letter.
+
+## Example: a job application
+<!-- type: example -->
+
+A cover letter that says "Me and the team delivered the project" will read as an error to many hiring managers, even though the same phrase sounds natural in speech.
+
+## Machine rhetorics: no errors, no voice
+<!-- type: machine-rhetorics -->
+
+**Claim:** Generated text almost never contains solecisms, which is one reason it can sound unlike any particular speaker.
+
+**Grounds:** Our reading: correctness is not the same as voice; a writer revising for voice may restore constructions a grammar checker would call solecisms.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "solecism," rhetoric.byu.edu. CC BY 3.0.
+- Quintilian 1.5.34 and following, 8.3.55; Sherry (1550) 36 ("solecismus," "inconveniens structura") (cited by Silva).

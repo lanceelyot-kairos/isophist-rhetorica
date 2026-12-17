@@ -80,17 +80,16 @@ planned_terms:
   # Branches of oratory
   # Appeals
   # Figures
+  - barbarism
   - metonymy
   - catachresis
   - anthimeria
   - paradiastole
-  - ellipsis
   - epitheton
   - anesis
   - euphemism
   - metanoia
   - epitrochasmus
-  - anapodoton
   - personification
   - concessio
   - parabola
@@ -105,7 +104,6 @@ planned_terms:
   - homoeoprophoron
   - perissologia
   - battologia
-  - asyndeton
   - figures-of-dialogue
   # Second batch, figures of summary and refutation
   - anacoenosis
