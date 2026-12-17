@@ -40,7 +40,7 @@ sets:
   branches-of-oratory: { title: Branches of oratory, tree: branches-of-oratory, status: drafted, ordered: false }
   canons-of-rhetoric: { title: Canons of rhetoric, tree: canons, status: drafted, ordered: true }
   parts-of-an-oration: { title: Parts of an oration, tree: canons, status: drafted, ordered: true }
-  topics-of-invention: { title: Topics of invention, tree: canons, status: planned }
+  topics-of-invention: { title: Topics of invention, tree: canons, status: drafted, ordered: false }
   figures-of-summary: { title: Figures of summary, tree: figures, status: drafted, ordered: false }
   figures-of-refutation: { title: Figures of refutation, tree: figures, status: drafted, ordered: false }
   figures-of-description: { title: Figures of description, tree: figures, status: drafted, ordered: false }
@@ -85,7 +85,6 @@ planned_terms:
   # Parts of an oration (arrangement)
   # Canons
   # Invention
-  - topics-of-invention
   # Branches of oratory
   # Appeals
   # Figures

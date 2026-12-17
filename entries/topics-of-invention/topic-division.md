@@ -1,0 +1,77 @@
+---
+id: topic-division
+title: Topic of division
+kind: term
+in_set: "[[topics-of-invention]]"
+names:
+  greek: []
+  latin: [divisio, partitio]
+  english: [division, whole and parts, subject and adjuncts]
+description: "Finding arguments by dividing a whole into its parts, or by separating what is essential to a thing from what accompanies it."
+answers_question: "How does the topic of division generate arguments?"
+part_of: ["[[topics-of-invention]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[topic-definition]]", "[[partitio]]", "[[merismus]]", "[[distributio]]", "[[peristasis]]", "[[enargia]]", "[[progymnasma-encomium]]"]
+domain: stable
+status: draft
+sources:
+  - Silva Rhetoricae (no primary sources listed)
+silva_url: https://rhetoric.byu.edu/Canons/Invention/topics_of_invention/Division.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [division, whole and parts, subject and adjuncts, analysis]
+date_drafted: 2026-12-17
+---
+
+# Topic of division
+
+## What the topic of topic of division is
+<!-- type: concept -->
+
+The topic of division has two forms in Silva. Whole and parts amplifies or clarifies by describing a whole and its parts, or the parts that make it up; Thomas Wilson's example divides living creatures into those with reason and those without. It differs from [[topic-definition]] in that it does not classify the thing as a species in a genus. Subject and adjuncts considers what is essential to a thing (the subject) and what is accidental or characteristic (its adjuncts), as when the signs of spring, greening grass and singing birds, are used to argue that spring has come. Speeches of praise and blame used subject and adjuncts to list a person's characteristics (see [[progymnasma-encomium]]).
+
+## Names, subtopics and related terms
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Greek | None recorded |
+| Latin | divisio, partitio |
+| English | division, whole and parts, subject and adjuncts |
+| Subtopics | Whole and parts; subject and adjuncts |
+| Related figures | [[figures-of-division]], [[merismus]], [[distributio]], [[taxis]], [[peristasis]], [[enargia]], [[epitheton]] |
+| Related | [[topic-definition]], [[partitio]], [[merismus]], [[distributio]], [[peristasis]], [[enargia]], [[progymnasma-encomium]] |
+
+## How to use the topic to find arguments
+<!-- type: task -->
+
+1. Break the subject into its parts, and check that the parts are complete and do not overlap.
+2. Decide which parts carry your argument and which can be passed over.
+3. Separate what is essential to the subject from what merely accompanies it.
+4. Use adjuncts as signs: argue from visible characteristics to the thing they indicate.
+
+## When the topic helps and when it misleads
+<!-- type: principle -->
+
+Division makes a large claim manageable by showing its parts, and it persuades through apparent completeness. It misleads when the division leaves out a part, or when an adjunct is treated as proof of a subject it does not always accompany.
+
+## Example: scoping a project
+<!-- type: example -->
+
+"The migration has three parts: content, links and redirects. Content is done; links are half done; redirects have not started." Division turns a vague status into a checkable one.
+
+## Machine rhetorics: see the set page
+<!-- type: machine-rhetorics -->
+
+**Claim:** Models divide subjects readily, often into tidy groups of three whether or not the subject has three parts.
+
+**Grounds:** Our reading: a division should follow the subject. Checking for missing or overlapping parts is the writer's job.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "Division," rhetoric.byu.edu. CC BY 3.0.
+- Silva quotes Thomas Wilson for whole and parts; no primary sources listed for subject and adjuncts.

@@ -1,0 +1,65 @@
+---
+id: topics-of-invention
+title: Topics of invention
+kind: set
+names:
+  greek: [topoi]
+  latin: [loci, loci communes]
+  english: [topics of invention, commonplaces, places of argument]
+description: "Categories of relationship among ideas that serve as heuristics for finding things to say about a subject."
+answers_question: "What are the topics of invention, and how do they help a writer find arguments?"
+part_of: ["[[invention]]"]
+members: ["[[topic-definition]]", "[[topic-division]]", "[[topic-comparison]]", "[[topic-relationship]]", "[[topic-circumstances]]", "[[topic-testimony]]", "[[topic-notation]]", "[[special-topics-judicial]]", "[[special-topics-deliberative]]", "[[special-topics-epideictic]]"]
+ordered: false
+domain: stable
+status: draft
+sources:
+  - Aristotle, Rhetoric 2.23
+  - Cicero, Topica 1.2 and passim
+silva_url: https://rhetoric.byu.edu/Canons/Invention/topics_of_invention/topics.HTM
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [topics of invention, topoi, invention, heuristics, commonplaces]
+date_drafted: 2026-12-17
+---
+
+# Topics of invention
+
+## What the topics of invention are
+<!-- type: concept -->
+
+The topics of invention, Greek *topoi* and Latin *loci*, are basic categories of relationship among ideas. Each works as a template for discovering what to say about a subject; "topic" means "place," so the topics are places to look for arguments. Aristotle divided them into common topics, usable on any subject, and special topics, tied to each of the three [[branches-of-oratory]]. Silva adds a caution worth keeping: from antiquity to the seventeenth century, [[imitation]] was at least as important a source of material and models as the topics, and may better explain how rhetorical composition actually happened.
+
+## The terms in this set
+<!-- type: reference; part: members -->
+
+| Topic | The question it asks |
+|---|---|
+| [[topic-definition]] | What is it, and what larger class does it belong to? |
+| [[topic-division]] | What are its parts, and what is essential or incidental to it? |
+| [[topic-comparison]] | What is it like or unlike, and is it more or less? |
+| [[topic-relationship]] | What causes it, what follows from it, what opposes or contradicts it? |
+| [[topic-circumstances]] | Is it possible, and what does the past suggest about the future? |
+| [[topic-testimony]] | What do authorities, witnesses, documents and law say? |
+| [[topic-notation]] | What do the words for it suggest? |
+| [[special-topics-judicial]] | Was it just or unjust? |
+| [[special-topics-deliberative]] | Is it good and advantageous, or unworthy and harmful? |
+| [[special-topics-epideictic]] | Is it virtuous or base? |
+
+Silva notes that some figures of thought match particular topics; [[antitheton]], for example, is the topic of contraries working as a figure.
+
+## Using the set today
+<!-- type: principle -->
+
+The topics turn "I have nothing to say" into a checklist of questions. They are most useful early, when a writer is generating material, and least useful as a template for the finished text, which should keep only the arguments that fit the audience.
+
+## Machine rhetorics: topics as prompts
+<!-- type: machine-rhetorics -->
+
+**Claim:** The topics of invention map directly onto prompting: each topic is a question a writer can put to a model to generate material.
+
+**Grounds:** Our reading: asking a model for "definitions, comparisons and consequences of X" works better than asking for "ideas about X," because the topics give the request structure. The writer still has to judge which generated arguments are true and fit the audience.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "topics of invention," rhetoric.byu.edu. CC BY 3.0.
