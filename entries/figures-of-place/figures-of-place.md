@@ -1,0 +1,60 @@
+---
+id: figures-of-place
+title: Figures of place
+kind: set
+names:
+  greek: []
+  latin: []
+  english: [figures of place, commonplaces and sayings]
+description: "Figures and terms tied to place: vivid descriptions of places, and the short sayings that serve as commonplaces."
+answers_question: "How does rhetoric use place, and which figures belong to it?"
+part_of: []
+members: ["[[paroemia]]", "[[apothegm]]"]
+ordered: false
+domain: stable
+status: draft
+sources:
+  - Silva Rhetoricae, Groupings of Figures: Place
+silva_url: https://rhetoric.byu.edu/Figures/Groupings/of%20Place.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [place, commonplace, proverb, topographia, figures of place]
+date_drafted: 2026-12-17
+---
+
+# Figures of place
+
+## What the figures of place are
+<!-- type: concept -->
+
+Silva treats place as a concern of rhetoric both literally and figuratively. Literally, several figures describe places vividly, all of them kinds of [[enargia]]. Figuratively, the *topoi* or "places" of invention are the commonplaces a speaker draws arguments from, and short pithy sayings are commonplaces in compact form. Aristotle also tied each of the [[branches-of-oratory]] to a place: the law court, the assembly, the ceremony. This set files the sayings; the description figures live in [[figures-of-description]].
+
+## The terms in this set
+<!-- type: reference; part: members -->
+
+| Term | What it is |
+|---|---|
+| [[paroemia]] | The proverb: a traditional saying in common use |
+| [[apothegm]] | A pointed saying, usually attributed to a known person |
+| [[adage]] | Stub: the Latin-derived name for paroemia |
+| [[proverb]] | Stub: the English name for paroemia |
+| [[maxim]] | Stub: points to [[gnome]] |
+| [[sententia]] | Stub: points to [[gnome]] |
+
+Silva also lists these, filed in other sets here: [[topographia]], [[topothesia]], [[chorographia]] and [[geographia]] ([[figures-of-description]]); [[gnome]] ([[figures-of-amplification]]); [[kairos]]; and the progymnasmata [[progymnasma-commonplace]], [[progymnasma-proverb]], [[progymnasma-description]], [[progymnasma-encomium]] and [[progymnasma-vituperation]].
+
+## Using the set today
+<!-- type: principle -->
+
+Silva gives seven names for the short saying and says they are close to synonyms. This collection keeps two full entries: [[paroemia]] for the anonymous traditional saying and [[apothegm]] for the attributed one, with [[gnome]] as the general term. The distinction that matters in practice is whether the saying's force comes from tradition or from a named speaker.
+
+## Machine rhetorics: sayings as compressed arguments
+<!-- type: machine-rhetorics -->
+
+**Claim:** A proverb is a commonplace compressed into one line, which makes it attractive to generated text.
+
+**Grounds:** Our reading: models reach for familiar sayings to close paragraphs, and a closing proverb is now a recognizable pattern of machine prose. A saying works when it carries the argument, not when it decorates the end of one.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "Figures of place," rhetoric.byu.edu. CC BY 3.0.

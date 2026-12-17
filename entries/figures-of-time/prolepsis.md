@@ -1,0 +1,69 @@
+---
+id: prolepsis
+title: Prolepsis
+kind: term
+in_set: "[[figures-of-time]]"
+names:
+  greek: [prolepsis]
+  latin: [prolepsie]
+  english: [anticipation, the propounder]
+description: "Speaking of something in the future as though it were already done or existing."
+answers_question: "What is prolepsis, and what does treating the future as present accomplish?"
+part_of: ["[[figures-of-time]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[procatalepsis]]", "[[ampliatio]]", "[[enallage]]"]
+domain: stable
+status: draft
+sources:
+  - Quintilian 9.2.16-17
+  - Mosellanus a4r
+silva_url: https://rhetoric.byu.edu/Figures/P/prolepsis.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [prolepsis, anticipation, future as present, figure of time]
+date_drafted: 2026-12-17
+---
+
+# Prolepsis
+
+## What prolepsis is
+<!-- type: concept -->
+
+Prolepsis, from the Greek for "a preconception," is a figure of anticipation. Silva gives it two senses. The first is a synonym for [[procatalepsis]], anticipating and answering an objection, which this collection files under that name. The second, filed here, speaks of something future as already done or existing: "Oh, I am a dead man!" refers less to the present moment than to what is about to happen. Silva's scriptural example says of Christ's final victory, "Thou hast put all things in subjection under his feet" (Hebrews 2:8).
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | pro-lep'-sis |
+| Greek | prolepsis |
+| Latin | prolepsie |
+| English | anticipation, the propounder |
+| Related | [[procatalepsis]], [[ampliatio]], [[enallage]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Speaking of the future as present makes an outcome feel certain, which can rally an audience or overstate a plan. The figure is honest when the speaker has grounds for that certainty and misleading when the past tense hides a forecast.
+
+## Example: a launch memo
+<!-- type: example -->
+
+"By March, every support article will have an owner and a review date." The writer uses the future tense, then shifts: "Customers find current answers; agents stop guessing." The second sentence is proleptic, describing the finished state as fact to make the goal concrete.
+
+## Machine rhetorics: see the set page
+<!-- type: machine-rhetorics -->
+
+**Claim:** Models tend to describe intended features in the present tense when asked for marketing or announcement copy.
+
+**Grounds:** Our reading: that default produces prolepsis without the writer deciding on it. Ask which sentences describe what exists now.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "prolepsis," rhetoric.byu.edu. CC BY 3.0.
+- Quintilian 9.2.16-17 (sense 1); Mosellanus a4r (cited by Silva).

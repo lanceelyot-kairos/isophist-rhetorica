@@ -62,6 +62,12 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Tropes of comparison](entries/figures-of-comparison/figures-of-comparison.md): Tropes that refer to one thing as another: by likeness, by a part or attribute, or by giving a thing a person's qualities. (5 entries, draft)
 - [Figures of wordplay](entries/figures-of-wordplay/figures-of-wordplay.md): Figures that play on the sound and sense of words: puns, double meanings and witty replies. (2 entries, draft)
 - [Semantic inversions](entries/figures-of-semantic-inversion/figures-of-semantic-inversion.md): Tropes that turn meaning against the words: irony and its kinds, rhetorical questions, and joined contraries. (8 entries, draft)
+- [Figures of ethos](entries/figures-of-ethos/figures-of-ethos.md): Figures that build or damage the speaker's credibility. (1 entries, draft)
+- [Figures of place](entries/figures-of-place/figures-of-place.md): Figures and terms tied to place: vivid descriptions of places, and the short sayings that serve as commonplaces. (2 entries, draft)
+- [Figures of time](entries/figures-of-time/figures-of-time.md): Figures that handle time: depicting it, disordering it, anticipating it, or naming things out of time. (2 entries, draft)
+- [Figures of rhythm](entries/figures-of-rhythm/figures-of-rhythm.md): Figures that shape the pace and cadence of prose through the length and joining of its parts. (2 entries, draft)
+- Stylistic vices (planned)
+- Metaplasm (planned)
 
 <!-- contents:end -->
 

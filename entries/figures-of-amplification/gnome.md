@@ -5,7 +5,7 @@ kind: term
 in_set: "[[figures-of-amplification]]"
 names:
   greek: [gnome]
-  latin: []
+  latin: [sententia]
   english: [director, maxim, saying]
 description: "A short, pithy saying."
 answers_question: "What is a gnome, and how does it relate to maxims, proverbs and sententiae?"
