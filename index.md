@@ -44,7 +44,7 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of repetition](entries/figures-of-repetition/figures-of-repetition.md): The figures of speech that repeat a sound, word, phrase or idea, grouped by what they repeat. (38 entries, draft)
 - [Figures of summary](entries/figures-of-summary/figures-of-summary.md): Figures that gather up what a speech or text has said, usually near its end. (5 entries, draft)
 - [Figures of refutation](entries/figures-of-refutation/figures-of-refutation.md): Figures for answering, rejecting or turning an opponent's arguments and charges. (15 entries, draft)
-- Figures of description (planned)
+- [Figures of description](entries/figures-of-description/figures-of-description.md): Figures that make a person, place, time, action or thing vivid enough for the audience to see it. (18 entries, draft)
 - Figures of dialogue (planned)
 - Figures of amplification (planned)
 

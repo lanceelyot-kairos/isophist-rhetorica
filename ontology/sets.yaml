@@ -43,6 +43,7 @@ sets:
   topics-of-invention: { title: Topics of invention, tree: canons, status: planned }
   figures-of-summary: { title: Figures of summary, tree: figures, status: drafted, ordered: false }
   figures-of-refutation: { title: Figures of refutation, tree: figures, status: drafted, ordered: false }
+  figures-of-description: { title: Figures of description, tree: figures, status: drafted, ordered: false }
   figures-of-repetition:
     title: Figures of repetition
     tree: figures
@@ -64,13 +65,12 @@ planned_terms:
   # Branches of oratory
   # Appeals
   # Figures
-  - ethopoeia
+  - onomatopoeia
+  - energia
+  - parabola
+  - paradigma
   - prosopopoeia
   - sermocinatio
-  - enargia
-  - ekphrasis
-  - hypotyposis
-  - effictio
   - maxim
   - sententia
   - antithesis
@@ -90,7 +90,6 @@ planned_terms:
   - tricolon
   - climax
   - digressio
-  - figures-of-description
   - figures-of-dialogue
   - figures-of-amplification
   # Second batch, figures of summary and refutation
