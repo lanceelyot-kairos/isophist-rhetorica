@@ -58,8 +58,8 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of order](entries/figures-of-order/figures-of-order.md): Figures that arrange or rearrange ideas, words or letters for effect, and the vices of disorder. (13 entries, draft)
 - [Figures of omission](entries/figures-of-omission/figures-of-omission.md): Schemes that leave out words a reader can supply: implied words and missing conjunctions. (3 entries, draft)
 - [Figures of grammar](entries/figures-of-grammar/figures-of-grammar.md): Figures that manipulate grammatical elements or bend grammatical conventions for effect. (4 entries, draft)
-- Tropes of substitution (planned)
-- Tropes of comparison (planned)
+- [Tropes of substitution](entries/figures-of-substitution/figures-of-substitution.md): Tropes that substitute one part of speech, name or description for another. (2 entries, draft)
+- [Tropes of comparison](entries/figures-of-comparison/figures-of-comparison.md): Tropes that refer to one thing as another: by likeness, by a part or attribute, or by giving a thing a person's qualities. (5 entries, draft)
 - Figures of wordplay (planned)
 - Semantic inversions (planned)
 
