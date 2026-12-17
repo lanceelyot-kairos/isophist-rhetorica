@@ -5,8 +5,8 @@ Open work, in the order Lance sets. Nothing here starts without his say.
 ## Now
 - [ ] Lance reviews the progymnasmata pilot and the content model.
 - [ ] Lance reviews the figures of repetition.
-- [ ] Lance reviews the batch 2 to 5 naming defaults in HANDOFF.md.
-- [ ] Batch 6 of Silva figures, on Lance's go (about 50 entries).
+- [ ] Lance reviews the batch 2 to 6 naming defaults in HANDOFF.md.
+- [ ] Batch 7 of Silva figures, on Lance's go (about 50 entries).
 - [ ] Lance chooses a license (must keep CC BY 3.0 attribution for Silva-derived material).
 
 ## Next (proposed, not approved)
