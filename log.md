@@ -15,3 +15,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-17 | Claude | Batch 4: 47 entries and 3 stubs across seven figure sets (amplification, balance, parallelism, sound, definition, division, interruption); lint 0 errors; 203 entries, 13 stubs.
 2026-12-17 | Claude | Batch 5: 44 entries and 2 stubs across seven figure sets (order, omission, grammar, comparison, substitution, wordplay, semantic inversions); lint 0 errors; 247 entries, 15 stubs.
 2026-12-17 | Claude | Batch 6: 44 entries and 5 stubs across six sets (ethos, place, time, rhythm, stylistic vices, metaplasm); lint 0 errors; 291 entries, 20 stubs.
+2026-12-17 | Claude | Batch 7: 44 entries and 2 stubs (obscuring, Gorgianic, audience and dialogue sets; ungrouped pathos and ethos figures); lint 0 errors; 335 entries, 22 stubs.
