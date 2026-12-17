@@ -1,0 +1,74 @@
+---
+id: aetiologia
+title: Aetiologia
+kind: term
+in_set: "[[figures-of-reasoning]]"
+names:
+  greek: [aetiologia, etiologia, apodeixis]
+  latin: [redditio causae, ratiocinatio]
+  english: [etiology, the reason rend, the tell cause, cause shown]
+description: "Giving a cause or reason for a statement, often in a brief explanatory clause."
+answers_question: "What is aetiologia, and why does a reason make a claim more persuasive?"
+part_of: ["[[figures-of-reasoning]]", "[[figures-of-amplification]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[enthymeme]]", "[[ratiocinatio]]", "[[prosapodosis]]", "[[proecthesis]]"]
+domain: stable
+status: draft
+sources:
+  - Rhetorica ad Herennium 4.16.23-24
+  - Peacham (1577) S4r
+  - Puttenham (1589) 236
+  - Day (1599) 95
+silva_url: https://rhetoric.byu.edu/Figures/A/aetiologia.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [aetiologia, cause, reason, because]
+date_drafted: 2026-12-17
+---
+
+# Aetiologia
+
+## What aetiologia is
+<!-- type: concept -->
+
+Aetiologia, from the Greek *aitia*, "cause," and *logos*, attributes a cause to a statement, often in a short explanatory clause: "I do not mistrust the judges, for they are just." Puttenham called it "the reason rend" and "the tell cause." It is the simplest figure of reasoning and the base of the [[enthymeme]].
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | ae-ti-o-log'-i-a |
+| Greek | aetiologia, etiologia, apodeixis |
+| Latin | redditio causae, ratiocinatio |
+| English | etiology, the reason rend, the tell cause, cause shown |
+| Related | [[enthymeme]], [[ratiocinatio]], [[prosapodosis]], [[proecthesis]] |
+
+> [!note] For Lance
+> Silva lists ratiocinatio among aetiologia's Latin names but also gives ratiocinatio its own page with a distinct sense (reasoning by asking and answering). Both are kept as entries.
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+A claim with a reason is more persuasive than a bare claim, even when the reason is thin. That makes aetiologia powerful and easy to abuse: a reason that sounds like a reason may not be one.
+
+## Example: a code review comment
+<!-- type: example -->
+
+"Let's move this query out of the loop, since it runs once per row and the table has fifty thousand rows." The suggestion carries its own justification.
+
+## Machine rhetorics: because as filler
+<!-- type: machine-rhetorics -->
+
+**Claim:** Generated text often attaches reasons that restate the claim ("this is important because it matters").
+
+**Grounds:** The form of aetiologia is easy to imitate. Our reading: a reviewer can check whether the reason adds information the claim did not already contain.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "aetiologia," rhetoric.byu.edu. CC BY 3.0.
+- *Rhetorica ad Herennium* 4.16.23-24 ("ratiocinatio"); Peacham (1577) S4r; Puttenham (1589) 236 ("etiologia," "the reason rend," "the tell cause"); Day (1599) 95 (cited by Silva).

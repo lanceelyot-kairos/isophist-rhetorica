@@ -26,7 +26,7 @@ trees:
   figures:
     title: Figures of speech, grouped by kind
     status: planned
-    sets: [figures-of-repetition, figures-of-summary, figures-of-refutation, figures-of-description, figures-of-dialogue, figures-of-amplification]
+    sets: [figures-of-repetition, figures-of-summary, figures-of-refutation, figures-of-description, figures-of-reasoning, figures-of-pathos, figures-of-dialogue, figures-of-amplification]
 
 sets:
   progymnasmata:
@@ -44,6 +44,7 @@ sets:
   figures-of-summary: { title: Figures of summary, tree: figures, status: drafted, ordered: false }
   figures-of-refutation: { title: Figures of refutation, tree: figures, status: drafted, ordered: false }
   figures-of-description: { title: Figures of description, tree: figures, status: drafted, ordered: false }
+  figures-of-reasoning: { title: Figures of reasoning, tree: figures, status: drafted, ordered: false }
   figures-of-repetition:
     title: Figures of repetition
     tree: figures
@@ -65,6 +66,8 @@ planned_terms:
   # Branches of oratory
   # Appeals
   # Figures
+  - concessio
+  - aposiopesis
   - onomatopoeia
   - energia
   - parabola
@@ -99,7 +102,5 @@ planned_terms:
   - meiosis
   - hyperbole
   - irony
-  - paromologia
   - apostrophe
   - bdelygmia
-  - figures-of-reasoning
