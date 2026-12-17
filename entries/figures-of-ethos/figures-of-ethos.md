@@ -9,7 +9,7 @@ names:
 description: "Figures that build or damage the speaker's credibility."
 answers_question: "Which figures build a speaker's credibility, and which damage it?"
 part_of: []
-members: ["[[anamnesis]]"]
+members: ["[[anamnesis]]", "[[comprobatio]]", "[[protherapeia]]", "[[philophronesis]]", "[[charientismus]]", "[[martyria]]", "[[asphalia]]", "[[euche]]", "[[eustathia]]", "[[orcos]]", "[[eucharistia]]", "[[benedictio]]", "[[eulogia]]", "[[insinuatio]]", "[[epicrisis]]"]
 ordered: false
 domain: stable
 status: draft
@@ -37,6 +37,25 @@ Almost any figure can raise or lower an audience's trust in the speaker, Silva n
 | [[anamnesis]] | Builds it: the speaker shows command of past authorities |
 
 Silva also lists these, filed in other sets here: [[litotes]] ([[figures-of-refutation]]), which the *Rhetorica ad Herennium* recommends for modesty; [[cacozelia]] ([[figures-of-vice]]), affected diction that costs credibility; and [[paronomasia]] ([[figures-of-wordplay]]), which can sound artificial when overused. Every vice in [[figures-of-vice]] damages ethos to some degree.
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[comprobatio]] | Commends a virtue, especially in the hearers |
+| [[protherapeia]] | Prepares the audience with conciliating words |
+| [[philophronesis]] | Pacifies an adversary with mild speech or promises |
+| [[charientismus]] | Softens harsh words with a gentle mock |
+| [[martyria]] | Confirms a claim from the speaker's own experience |
+| [[asphalia]] | Offers the speaker as a guarantee |
+| [[euche]] | Vows to keep a promise |
+| [[eustathia]] | Promises constancy |
+| [[orcos]] | Swears that a statement is true |
+| [[eucharistia]] | Gives thanks for a benefit |
+| [[benedictio]] | Blesses |
+| [[eulogia]] | Blesses a person for their goodness |
+| [[insinuatio]] | Wins goodwill indirectly in the opening |
+| [[epicrisis]] | Quotes a passage and comments on it |
 
 ## Using the set today
 <!-- type: principle -->

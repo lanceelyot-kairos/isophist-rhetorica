@@ -1,0 +1,68 @@
+---
+id: inopinatum
+title: Inopinatum
+kind: term
+in_set: "[[figures-of-pathos]]"
+names:
+  greek: []
+  latin: [inopinatum, paradoxum]
+  english: [the wonderer]
+description: "Expressing one's inability to believe or conceive of something, a kind of feigned wonder."
+answers_question: "What is inopinatum?"
+part_of: ["[[figures-of-pathos]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[thaumasmus]]", "[[aporia]]", "[[erotema]]", "[[paradox]]"]
+domain: stable
+status: draft
+sources:
+  - Melanchthon, Institutiones Rhetoricae C8r
+silva_url: https://rhetoric.byu.edu/Figures/I/inopinaturm.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [inopinatum, disbelief, feigned wonder, paradoxum]
+date_drafted: 2026-12-17
+---
+
+# Inopinatum
+
+## What inopinatum is
+<!-- type: concept -->
+
+Inopinatum, Latin for "unexpected," expresses the speaker's inability to believe or conceive of something. Silva calls it a kind of faux wondering and a type of [[paradox]], one that works much like [[aporia]] or a rhetorical question ([[erotema]]). Its example: "It is unthinkable that this nation could compromise itself so quickly." Melanchthon gives it the names paradoxum and inopinatum. Silva's page sits at a misspelled address, inopinaturm.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | in-o-pi-na'-tum |
+| Greek | None recorded |
+| Latin | inopinatum, paradoxum |
+| English | the wonderer |
+| Related | [[thaumasmus]], [[aporia]], [[erotema]], [[paradox]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Declaring something unthinkable puts it outside the range of acceptable conduct before anyone has argued that it should be. The figure persuades an audience that shares the speaker's norms and sounds naive or theatrical to one that does not.
+
+## Example: a policy memo
+<!-- type: example -->
+
+"It is hard to imagine that a records team would delete source files before the archive copy is verified." The disbelief sets the standard the memo then asks everyone to follow.
+
+## Machine rhetorics: see the set page
+<!-- type: machine-rhetorics -->
+
+**Claim:** "It's unthinkable that" and similar disbelief formulas are cheap for models to produce.
+
+**Grounds:** Our reading: the figure only works when the audience recognizes the norm being violated, which the writer has to establish.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "inopinatum," rhetoric.byu.edu. CC BY 3.0.
+- Melanchthon, *Institutiones Rhetoricae* C8r ("paradoxum," "inopinatum") (cited by Silva). Silva's URL spells the page inopinaturm.

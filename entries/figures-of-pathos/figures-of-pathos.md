@@ -9,7 +9,7 @@ names:
 description: "Figures that move an audience's feelings: exclamations, threats, appeals, laments, sudden silences and turns of address."
 answers_question: "What are the figures of pathos, and how do they carry emotion in language?"
 part_of: []
-members: ["[[pathopoeia]]", "[[exuscitatio]]", "[[ecphonesis]]", "[[aganactesis]]", "[[paenismus]]", "[[epiplexis]]", "[[apostrophe]]", "[[inter-se-pugnantia]]", "[[aposiopesis]]", "[[adynaton]]", "[[epanorthosis]]", "[[congeries]]", "[[energia]]", "[[adhortatio]]", "[[apagoresis]]", "[[deesis]]", "[[mempsis]]", "[[epitrope]]", "[[cataplexis]]", "[[ominatio]]", "[[perclusio]]"]
+members: ["[[pathopoeia]]", "[[exuscitatio]]", "[[ecphonesis]]", "[[aganactesis]]", "[[paenismus]]", "[[epiplexis]]", "[[apostrophe]]", "[[inter-se-pugnantia]]", "[[aposiopesis]]", "[[adynaton]]", "[[epanorthosis]]", "[[congeries]]", "[[energia]]", "[[adhortatio]]", "[[apagoresis]]", "[[deesis]]", "[[mempsis]]", "[[epitrope]]", "[[cataplexis]]", "[[ominatio]]", "[[perclusio]]", "[[ara]]", "[[bdelygmia]]", "[[exouthenismos]]", "[[onedismus]]", "[[deprecatio]]", "[[oeonismus]]", "[[thaumasmus]]", "[[inopinatum]]", "[[paramythia]]", "[[paraenesis]]", "[[dehortatio]]", "[[proclees]]", "[[apocarteresis]]"]
 ordered: false
 domain: stable
 status: draft
@@ -59,6 +59,24 @@ Silva's grouping also includes figures filed elsewhere in this collection, which
 | [[descriptio]] | Stub: description of consequences, filed under enargia |
 
 Silva also lists these figures of pathos, filed in other sets here: [[conduplicatio]], [[diacope]], [[epimone]] and [[synonymia]] ([[figures-of-repetition]]); [[egersis]] ([[figures-of-refutation]]); and [[enargia]] ([[figures-of-description]]).
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[ara]] | Curses a person or thing for the evils they bring |
+| [[bdelygmia]] | Expresses hatred and abhorrence |
+| [[exouthenismos]] | Expresses contempt |
+| [[onedismus]] | Reproaches someone for impiety or ingratitude |
+| [[deprecatio]] | Prays for an evil to be removed |
+| [[oeonismus]] | Expresses a wish, often ardently |
+| [[thaumasmus]] | Marvels at something instead of stating it |
+| [[inopinatum]] | Declares something unbelievable |
+| [[paramythia]] | Consoles and encourages |
+| [[paraenesis]] | Warns of impending evil |
+| [[dehortatio]] | Dissuades |
+| [[proclees]] | Challenges the adversary |
+| [[apocarteresis]] | Turns all hope from one source to another |
 
 ## Using the set today
 <!-- type: principle -->

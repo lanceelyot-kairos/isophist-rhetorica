@@ -4,7 +4,7 @@ title: Adhortatio
 kind: term
 in_set: "[[figures-of-pathos]]"
 names:
-  greek: []
+  greek: [protrope]
   latin: [adhortatio]
   english: [exhortation]
 description: "A command, promise or exhortation meant to move someone's consent or desire."
@@ -12,7 +12,7 @@ answers_question: "What is adhortatio?"
 part_of: ["[[figures-of-pathos]]"]
 precedes: []
 follows: []
-opposes: []
+opposes: ["[[dehortatio]]"]
 prepares_for: []
 employs: []
 related: ["[[apagoresis]]", "[[deliberative]]"]
