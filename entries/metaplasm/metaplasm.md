@@ -1,0 +1,70 @@
+---
+id: metaplasm
+title: Metaplasm
+kind: set
+names:
+  greek: [metaplasmos]
+  latin: [metaplasmus]
+  english: [metaplasm, changes to the spelling of words]
+description: "The general term for deliberate changes to the letters or syllables of a word: adding, omitting, transposing or substituting."
+answers_question: "What is metaplasm, and what are its kinds?"
+part_of: []
+members: ["[[prothesis]]", "[[epenthesis]]", "[[paragoge]]", "[[diastole]]", "[[aphaeresis]]", "[[syncope]]", "[[apocope]]", "[[ecthlipsis]]", "[[synaloepha]]", "[[synaeresis]]", "[[systole]]", "[[antisthecon]]"]
+ordered: false
+domain: stable
+status: draft
+sources:
+  - Mosellanus a3r-a4r
+  - Peacham (1577) E1v
+  - Silva Rhetoricae, The Four Categories of Change
+silva_url: https://rhetoric.byu.edu/Figures/M/metaplasm.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [metaplasm, orthographical figures, elision, contraction, four categories of change]
+date_drafted: 2026-12-17
+---
+
+# Metaplasm
+
+## What the metaplasm are
+<!-- type: concept -->
+
+Metaplasm, from the Greek *metaplasso*, "to mold differently," is Silva's general term for orthographical figures: changes to the letters or syllables of a single word. They follow the four categories of change the tradition used for all figures: addition, omission, transposition and substitution. Rhetoricians treated metaplasms as conscious choices made for eloquence or meter. Grammarians discussed the same changes, made by accident, as faults (see [[barbarism]]). The difference is intent and effect, not the change itself.
+
+## The terms in this set
+<!-- type: reference; part: members -->
+
+| Figure | The change | Where in the word |
+|---|---|---|
+| [[prothesis]] | Adds a letter or syllable | Beginning |
+| [[epenthesis]] | Adds a letter or syllable | Middle |
+| [[paragoge]] | Adds a letter or syllable | End |
+| [[diastole]] | Lengthens a vowel or syllable | Any |
+| [[aphaeresis]] | Omits a letter or syllable | Beginning |
+| [[syncope]] | Omits a letter or syllable | Middle |
+| [[apocope]] | Omits a letter or syllable | End |
+| [[ecthlipsis]] | Elides letters for meter (Latin) | Word ending |
+| [[synaloepha]] | Merges two vowels across words | Between words |
+| [[synaeresis]] | Contracts two syllables into one | Any |
+| [[systole]] | Shortens a long vowel | Any |
+| [[antisthecon]] | Substitutes one sound or letter for another | Any |
+
+Silva also lists these, filed in other sets here: [[diaeresis]] ([[figures-of-division]]), [[ellipsis]] ([[figures-of-omission]]) and [[metathesis]] ([[figures-of-order]]), the metaplasm by transposition.
+
+## Using the set today
+<!-- type: principle -->
+
+The metaplasms come in pairs of opposites by position: [[prothesis]] and [[aphaeresis]] at the beginning, [[epenthesis]] and [[syncope]] in the middle, [[paragoge]] and [[apocope]] at the end, [[diastole]] and [[systole]] for length. Seeing them as a grid makes them easy to learn and shows that the same tool serves verse, dialect, wordplay and, by accident, error.
+
+## Machine rhetorics: string changes
+<!-- type: machine-rhetorics -->
+
+**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+
+**Grounds:** Our reading: a metaplasm turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+
+**Qualifier:** Brand names and informal registers use metaplasm on purpose ("Flickr," "gonna"), and models reproduce those forms well when they appear in their sources.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "metaplasm," rhetoric.byu.edu. CC BY 3.0.

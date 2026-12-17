@@ -1,0 +1,73 @@
+---
+id: prothesis
+title: Prothesis
+kind: term
+in_set: "[[metaplasm]]"
+names:
+  greek: [prothesis, prosthesis]
+  latin: [appositio]
+  english: [apposition, addition at the first]
+description: "Adding a letter or syllable to the beginning of a word."
+answers_question: "What is prothesis?"
+part_of: ["[[metaplasm]]"]
+precedes: []
+follows: []
+opposes: ["[[aphaeresis]]"]
+prepares_for: []
+employs: []
+related: ["[[aphaeresis]]", "[[epenthesis]]", "[[paragoge]]"]
+domain: stable
+status: draft
+sources:
+  - Isidore 1.35.2
+  - Mosellanus a3r
+  - Susenbrotus (1540) 20
+  - Sherry (1550) 26
+  - Wilson (1560) 202
+  - Peacham (1577) E2r
+silva_url: https://rhetoric.byu.edu/Figures/P/prothesis.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [prothesis, prosthesis, added prefix, metaplasm]
+date_drafted: 2026-12-17
+---
+
+# Prothesis
+
+## What prothesis is
+<!-- type: concept -->
+
+Prothesis, from the Greek for "placing before," adds a letter or syllable to the beginning of a word. Silva's examples include "Adown we tumbled" and Shakespeare's "to enlard his fat-already pride" (*Troilus and Cressida* 2.3.194-195), where "enlard" adds a syllable to "lard." Its opposite is [[aphaeresis]], which removes from the beginning.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | pro'-thes-is |
+| Greek | prothesis, prosthesis |
+| Latin | appositio |
+| English | apposition, addition at the first |
+| Related | [[aphaeresis]], [[epenthesis]], [[paragoge]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+An added syllable at the front can fit a meter, mark an archaic or regional voice, or intensify a word. Out of those settings it reads as a mistake or an affectation.
+
+## Example: a product voice
+<!-- type: example -->
+
+A hiking app's copy says "Let's go a-wandering." The added "a-" gives an old, storybook tone that the brand wants; the same move in an error message would be noise.
+
+## Machine rhetorics: see the set page
+<!-- type: machine-rhetorics -->
+
+**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+
+**Grounds:** Our reading: a prothesis turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "prothesis," rhetoric.byu.edu. CC BY 3.0.
+- Isidore 1.35.2; Mosellanus a3r ("prothesis," "appositio"); Susenbrotus (1540) 20; Sherry (1550) 26 ("prosthesis," "appositio"); Wilson (1560) 202 ("addition at the first"); Peacham (1577) E2r (cited by Silva).
