@@ -2,7 +2,7 @@
 
 Current state, for whoever picks up the work next.
 
-## State (2026-12-16)
+## State (2026-12-17)
 - Repository structure and agent docs created.
 - Progymnasmata pilot drafted: the set entry plus all 14 exercise entries in `entries/progymnasmata/`, status draft. Lint passes with 0 errors; the 61 warnings are links to planned entries not yet written. home-page contents block built.
 - Home page `index.md` is now the table of contents plus context; progymnasmata has its own page (the set entry); `information-types.md` added; type labels removed from headings in favor of hidden markers (2026-12-16, Lance's request).
@@ -11,7 +11,10 @@ Current state, for whoever picks up the work next.
 - Figures of repetition drafted (2026-12-16, Lance's request): the set page plus 38 figure entries in `entries/figures-of-repetition/`, from Silva's 42 linked names. Four synonym pairs merged (adnominatio into polyptoton, antistasis into antanaclasis, palilogia into epizeuxis, expolitio into exergasia); disjunctio is filed under diazeugma. Commoratio and epimone kept separate. Lance confirmed the merges and asked for stubs and Greek-first naming (2026-12-16); five stub pages added. Lint 0 errors.
 - Second batch (2026-12-16, Lance: "get everything into GitHub, edit later"): 50 entries and 3 stubs. Encompassing terms (set + 5), persuasive appeals (set + 3), branches of oratory (set + 3), canons of rhetoric (set + 5 canons + stasis), parts of an oration (set + 6), figures of summary (set + 5), figures of refutation (set + 15). Entries are leaner than the pilot. Lint 0 errors; 104 entries, 8 stubs.
 - Defaults chosen without asking, open to Lance's review: stasis sits in the canons set as part of invention; egersis used over the Latin excitatio (Greek-first), with a stub; expeditio merged into apophasis (Silva's cross-reference), and the modern "mention by not mentioning" sense of apophasis left for paralipsis; synathroesmus kept apart from accumulatio; accumulatio keeps its Latin headword (Silva gives no Greek synonym of its own); epanodos stays in the repetition set and is listed on the summary set page.
-- Remaining after batch 2: 362 of Silva's 426 figure pages, plus roughly 60 non-figure pages (topics of invention, style subdivisions, pedagogy, rhetorical ability, categories of change). Generator for any set: /home/claude/scripts/figs/gen2.py (outside the repo; ephemeral).
+- Third batch (2026-12-17, Lance: "Same depth. One batch at a time."): 52 entries and 2 stubs. Figures of description (set + 18, hypotyposis stub), figures of reasoning (set + 10), figures of pathos (set + 21, descriptio stub). Lint 0 errors; 156 entries, 10 stubs.
+- Batch 3 defaults, open to Lance's review: hypotyposis and descriptio are stubs under enargia (Silva calls both synonyms); the entry id is ekphrasis (the spelling the progymnasmata already linked), with Silva's ecphrasis listed as a name; ratiocinatio kept separate from aetiologia, and congeries kept separate from synathroesmus, though Silva says each overlaps; Latin headwords kept where Silva gives no Greek (effictio, contrarium, dirimens copulatio, exuscitatio, adhortatio, inter se pugnantia, ominatio, perclusio); kinds of enargia carry part_of both their set and enargia; figures Silva files in several groups are written once and listed on the other set pages.
+- Remaining after batch 3: 312 of Silva's 426 figure pages, plus roughly 60 non-figure pages. Next figure groups in Silva's list: amplification, balance, definition, division, interruption, omission, order, parallelism, sound, substitution, wordplay, vices, and others. Stop after each batch for Lance's go.
+- Remaining after batch 2 (superseded): 362 of Silva's 426 figure pages, plus roughly 60 non-figure pages (topics of invention, style subdivisions, pedagogy, rhetorical ability, categories of change). Generator for any set: /home/claude/scripts/figs/gen2.py (outside the repo; ephemeral).
 - Every entry has `> [!note] For Lance` callouts where a decision or check is his. Search for "For Lance" to find them.
 
 ## Decisions so far
