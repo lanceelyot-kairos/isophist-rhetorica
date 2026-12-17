@@ -26,7 +26,7 @@ trees:
   figures:
     title: Figures of speech, grouped by kind
     status: planned
-    sets: [figures-of-repetition, figures-of-summary, figures-of-refutation, figures-of-description, figures-of-reasoning, figures-of-pathos, figures-of-dialogue, figures-of-amplification]
+    sets: [figures-of-repetition, figures-of-summary, figures-of-refutation, figures-of-description, figures-of-reasoning, figures-of-pathos, figures-of-dialogue, figures-of-amplification, figures-of-balance, figures-of-parallelism, figures-of-sound, figures-of-definition, figures-of-division, figures-of-interruption]
 
 sets:
   progymnasmata:
@@ -46,6 +46,13 @@ sets:
   figures-of-description: { title: Figures of description, tree: figures, status: drafted, ordered: false }
   figures-of-reasoning: { title: Figures of reasoning, tree: figures, status: drafted, ordered: false }
   figures-of-pathos: { title: Figures of pathos, tree: figures, status: drafted, ordered: false }
+  figures-of-amplification: { title: Figures of amplification, tree: figures, status: drafted, ordered: false }
+  figures-of-balance: { title: Figures of balance, tree: figures, status: drafted, ordered: false }
+  figures-of-parallelism: { title: Figures of parallelism, tree: figures, status: drafted, ordered: false }
+  figures-of-sound: { title: Figures of sound, tree: figures, status: drafted, ordered: false }
+  figures-of-definition: { title: Figures of definition, tree: figures, status: drafted, ordered: false }
+  figures-of-division: { title: Figures of division, tree: figures, status: drafted, ordered: false }
+  figures-of-interruption: { title: Figures of interruption, tree: figures, status: drafted, ordered: false }
   figures-of-repetition:
     title: Figures of repetition
     tree: figures
@@ -63,26 +70,27 @@ planned_terms:
   # Canons
   # Invention
   - topics-of-invention
-  - in-utramque-partem
   # Branches of oratory
   # Appeals
   # Figures
+  - distributio
+  - figures-of-division
+  - appositio
+  - anesis
+  - figures-of-interruption
+  - euphemism
+  - syllepsis
   - metanoia
-  - correctio
   - parenthesis
   - epitrochasmus
   - anapodoton
   - personification
   - concessio
-  - onomatopoeia
   - parabola
   - paradigma
   - prosopopoeia
-  - sermocinatio
   - maxim
   - sententia
-  - antithesis
-  - parallelism
   - encomium
   - amplification
   # Figures named in the figures-of-repetition entries, not yet written
@@ -94,16 +102,9 @@ planned_terms:
   - perissologia
   - battologia
   - asyndeton
-  - tricolon
-  - climax
-  - digressio
   - figures-of-dialogue
-  - figures-of-amplification
   # Second batch, figures of summary and refutation
-  - enumeratio
   - anacoenosis
   - prolepsis
-  - meiosis
-  - hyperbole
   - irony
   - bdelygmia

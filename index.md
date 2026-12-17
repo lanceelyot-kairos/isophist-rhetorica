@@ -48,7 +48,13 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of reasoning](entries/figures-of-reasoning/figures-of-reasoning.md): Figures that carry an argument: a claim joined to its reason, a conclusion left for the audience, a chain of inferences. (10 entries, draft)
 - [Figures of pathos](entries/figures-of-pathos/figures-of-pathos.md): Figures that move an audience's feelings: exclamations, threats, appeals, laments, sudden silences and turns of address. (21 entries, draft)
 - Figures of dialogue (planned)
-- Figures of amplification (planned)
+- [Figures of amplification](entries/figures-of-amplification/figures-of-amplification.md): Figures that enlarge a subject: making it seem bigger, more important or more fully treated, by adding, building, ordering and explaining. (11 entries, draft)
+- [Figures of balance](entries/figures-of-balance/figures-of-balance.md): Figures that set ideas against or beside each other in equal measure: contrast, both-sides arguing, qualified pairs. (2 entries, draft)
+- [Figures of parallelism](entries/figures-of-parallelism/figures-of-parallelism.md): Figures built on similar structure across words, phrases or clauses. (3 entries, draft)
+- [Figures of sound](entries/figures-of-sound/figures-of-sound.md): Figures that work through the sound of language. (1 entries, draft)
+- [Figures of definition](entries/figures-of-definition/figures-of-definition.md): Figures that define, redefine or describe a thing in place of naming it. (4 entries, draft)
+- Figures of division (planned)
+- Figures of interruption (planned)
 
 <!-- contents:end -->
 
