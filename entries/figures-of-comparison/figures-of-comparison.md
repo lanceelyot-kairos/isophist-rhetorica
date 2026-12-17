@@ -9,7 +9,7 @@ names:
 description: "Tropes that refer to one thing as another: by likeness, by a part or attribute, or by giving a thing a person's qualities."
 answers_question: "What are the tropes that refer to one thing as another?"
 part_of: []
-members: ["[[metaphor]]", "[[simile]]", "[[synecdoche]]", "[[metonymy]]", "[[prosopopoeia]]"]
+members: ["[[metaphor]]", "[[simile]]", "[[synecdoche]]", "[[metonymy]]", "[[prosopopoeia]]", "[[conceit]]", "[[homoeosis]]", "[[parabola]]", "[[paradigma]]", "[[apologue]]", "[[metalepsis]]"]
 ordered: false
 domain: stable
 status: draft
@@ -39,6 +39,17 @@ A trope, in Silva's definition, is an artful deviation from the ordinary meaning
 | [[metonymy]] | By an associated attribute |
 | [[prosopopoeia]] | By giving a thing or idea human qualities |
 | [[personification]] | Stub: the English name for prosopopoeia |
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[conceit]] | Extends one metaphor across many qualities |
+| [[homoeosis]] | The general term for comparison |
+| [[parabola]] | Draws a parallel between unlike things |
+| [[paradigma]] | Argues from example |
+| [[apologue]] | Compares through a fable |
+| [[metalepsis]] | Refers through a chain of associations |
 
 ## Using the set today
 <!-- type: principle -->

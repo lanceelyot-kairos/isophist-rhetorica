@@ -12,7 +12,7 @@ answers_question: "What is prosopopoeia, and how is it used in professional writ
 part_of: ["[[figures-of-comparison]]"]
 precedes: []
 follows: []
-opposes: []
+opposes: ["[[antiprosopopoeia]]"]
 prepares_for: []
 employs: []
 related: ["[[ethopoeia]]", "[[prosopographia]]", "[[apostrophe]]", "[[enargia]]", "[[progymnasma-impersonation]]", "[[sermocinatio]]"]

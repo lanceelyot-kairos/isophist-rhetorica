@@ -9,7 +9,7 @@ names:
 description: "Tropes that substitute one part of speech, name or description for another."
 answers_question: "What are the tropes of substitution?"
 part_of: []
-members: ["[[anthimeria]]", "[[antonomasia]]"]
+members: ["[[anthimeria]]", "[[antonomasia]]", "[[acoloutha]]", "[[anacoloutha]]", "[[metallage]]", "[[antiprosopopoeia]]", "[[anthropopatheia]]", "[[euphemismus]]", "[[paradiastole]]"]
 ordered: false
 domain: stable
 status: draft
@@ -38,6 +38,18 @@ Silva's tropes of substitution put one thing in another's place: a different par
 | [[antonomasia]] | A description for a proper name, or a name for a quality |
 
 Silva also lists these, filed in other sets here: [[periphrasis]] ([[figures-of-definition]]); [[metonymy]] ([[figures-of-comparison]]); [[onomatopoeia]] ([[figures-of-sound]]); and [[enallage]] and [[antiptosis]] ([[figures-of-grammar]]), which substitute grammatical forms.
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[acoloutha]] | Substitutes words that could swap back |
+| [[anacoloutha]] | Substitutes words that could not swap back |
+| [[metallage]] | Treats a word or phrase as an object |
+| [[antiprosopopoeia]] | Represents persons as objects |
+| [[anthropopatheia]] | Ascribes human traits to God |
+| [[euphemismus]] | Substitutes a gentler term |
+| [[paradiastole]] | Calls a vice a virtue |
 
 ## Using the set today
 <!-- type: principle -->
