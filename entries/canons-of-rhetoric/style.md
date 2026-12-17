@@ -16,7 +16,7 @@ follows: ["[[arrangement]]"]
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[decorum]]", "[[content-and-form]]", "[[figures-of-repetition]]"]
+related: ["[[decorum]]", "[[content-and-form]]", "[[figures-of-repetition]]", "[[virtues-of-style]]", "[[levels-of-style]]", "[[qualities-of-style]]"]
 domain: stable
 status: draft
 sources:

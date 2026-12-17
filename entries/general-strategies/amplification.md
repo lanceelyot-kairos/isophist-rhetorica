@@ -1,0 +1,79 @@
+---
+id: amplification
+title: Amplification
+kind: term
+in_set: "[[general-strategies]]"
+names:
+  greek: []
+  latin: [amplificatio, dilatatio sermonis]
+  english: [amplification, expansion]
+description: "The general strategy of expanding on a subject, both a family of figures and a basic method of rhetorical training."
+answers_question: "What does amplification mean as a general rhetorical strategy?"
+part_of: ["[[general-strategies]]"]
+precedes: []
+follows: []
+opposes: ["[[abbreviation]]"]
+prepares_for: []
+employs: []
+related: ["[[figures-of-amplification]]", "[[copia]]", "[[addition]]", "[[auxesis]]", "[[rhetorical-exercises]]"]
+domain: stable
+status: draft
+sources:
+  - Cicero, De Oratore 3.26.104-3.27.105
+  - Sherry (1550) 70
+  - Peacham (1577) N2r
+  - Vives (dilatatio sermonis) 112-117
+silva_url: https://rhetoric.byu.edu/General_Rhetorical_Strategies/Amplification.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [amplification, amplificatio, expansion, copia, general strategies]
+date_drafted: 2026-12-17
+---
+
+# Amplification
+
+## What amplification is
+<!-- type: concept -->
+
+As a general strategy, amplification names three things. It is a family of figures, gathered here as the [[figures-of-amplification]]. It is a basic method of [[rhetorical-pedagogy]], closely tied to [[copia]] and paired with its companion strategy, [[abbreviation]]. And it is a general figure by which any subject is expanded. Amplification sometimes carried the narrower sense of heightening emotional appeal, but in the schools it more often meant composing variously on a theme taken from a model.
+
+## Names and related terms
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Greek | None recorded |
+| Latin | amplificatio, dilatatio sermonis |
+| English | amplification, expansion |
+| Three senses | A family of figures; a training method paired with abbreviation; any expansion of a subject |
+| Narrow sense | Heightening pathos; see [[auxesis]] |
+| Related | [[figures-of-amplification]], [[copia]], [[addition]], [[auxesis]], [[rhetorical-exercises]] |
+
+## How to use amplification
+<!-- type: task -->
+
+1. Take a short model passage or claim.
+2. Expand it by addition: definitions, causes, examples, comparisons, consequences.
+3. Use the [[topics-of-invention]] as a checklist for what to add.
+4. Cut back to the expansions that serve the audience.
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Amplification gives a point the space and weight it deserves. It becomes padding when the expansion serves the writer's word count instead of the reader's understanding.
+
+## Example: amplifying a single claim
+<!-- type: example -->
+
+"The new search is faster" becomes a paragraph: what was measured, how much faster, which users notice it most and what they can now do that they could not before.
+
+## Machine rhetorics: amplification as default output
+<!-- type: machine-rhetorics -->
+
+**Claim:** Language models amplify by default, which makes abbreviation the more valuable instruction.
+
+**Grounds:** Our reading: asked to "write about" a topic, models expand with examples, caveats and summary. Writers get more control by supplying the claim and asking for one specific kind of amplification (a cause, an example, a consequence).
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "Amplification," rhetoric.byu.edu. CC BY 3.0.

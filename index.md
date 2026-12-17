@@ -29,15 +29,18 @@ The collection is a draft, and it grows one set of terms at a time.
 
 ### Canons of rhetoric
 
-- [Canons of rhetoric](entries/canons-of-rhetoric/canons-of-rhetoric.md): The five traditional divisions of rhetoric: invention, arrangement, style, memory and delivery. (6 entries, draft)
+- [Canons of rhetoric](entries/canons-of-rhetoric/canons-of-rhetoric.md): The five traditional divisions of rhetoric: invention, arrangement, style, memory and delivery. (9 entries, draft)
 - [Parts of an oration](entries/parts-of-an-oration/parts-of-an-oration.md): The six parts of a classical oration, from introduction to conclusion. (6 entries, draft)
 - [Topics of invention](entries/topics-of-invention/topics-of-invention.md): Categories of relationship among ideas that serve as heuristics for finding things to say about a subject. (10 entries, draft)
 
 ### Rhetorical pedagogy
 
+- [Rhetorical pedagogy](entries/rhetorical-pedagogy/rhetorical-pedagogy.md): How rhetoric has been taught: analysis of models, imitation, graded exercises and practice speeches, built on natural ability. (6 entries, draft)
 - [Progymnasmata](entries/progymnasmata/progymnasmata.md): The fourteen graded writing exercises that classical and Renaissance students worked through before composing full speeches. (14 entries, draft)
-- Declamation (planned)
-- Imitation (planned)
+
+### General rhetorical strategies
+
+- [General rhetorical strategies](entries/general-strategies/general-strategies.md): Basic operations for changing discourse at any level: addition, subtraction, transposition and substitution, with amplification and abbreviation. (6 entries, draft)
 
 ### Figures of speech, grouped by kind
 

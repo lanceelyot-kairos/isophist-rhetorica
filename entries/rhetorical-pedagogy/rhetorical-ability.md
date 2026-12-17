@@ -1,0 +1,68 @@
+---
+id: rhetorical-ability
+title: Rhetorical ability
+kind: term
+in_set: "[[rhetorical-pedagogy]]"
+names:
+  greek: []
+  latin: [natura, ingenium, doctrina, ars, exercitatio, imitatio]
+  english: [rhetorical ability]
+description: "The long debate over whether skill in speaking comes from natural talent, from theory or from practice."
+answers_question: "Where does rhetorical skill come from: talent, theory or practice?"
+part_of: ["[[rhetorical-pedagogy]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[rhetorical-pedagogy]]", "[[rhetorical-exercises]]", "[[imitation]]"]
+domain: stable
+status: draft
+sources:
+  - Cicero, De Oratore 1.25, 31-32, 48; 2.18-21
+  - Quintilian 2.11-12, 2.17-20
+silva_url: https://rhetoric.byu.edu/Rhetorical_Ability/ability.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [ability, talent, theory, practice, natura, ars, exercitatio]
+date_drafted: 2026-12-17
+---
+
+# Rhetorical ability
+
+## What rhetorical ability is
+<!-- type: concept -->
+
+How rhetorical skill comes about has been argued since the beginning of the discipline. In Cicero's *De Oratore* the speakers weigh three sources: natural ability or talent (*natura*, *ingenium*), theory or art (*doctrina*, *ars*) and practice (*exercitatio*, *imitatio*). The question matters for [[rhetorical-pedagogy]] because every curriculum has to decide how much theory and how much practice to give, and both have to meet whatever talent students arrive with.
+
+## Names and related terms
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Greek | None recorded |
+| Latin | natura, ingenium, doctrina, ars, exercitatio, imitatio |
+| English | rhetorical ability |
+| The three sources | Talent (natura, ingenium); theory (doctrina, ars); practice (exercitatio, imitatio) |
+| Related | [[rhetorical-pedagogy]], [[rhetorical-exercises]], [[imitation]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+Most of the tradition settles on all three working together, with practice doing more than either side of the old argument usually admits. Silva's sample analysis makes the point with Lincoln: his limited schooling invites talk of homespun genius, but the Gettysburg Address is better explained by long years of speaking to crowds and learning what worked.
+
+## Example: a new technical writer
+<!-- type: example -->
+
+A new hire writes clear sentences (talent), learns the team's style guide and information types (theory) and drafts fifty task topics under review in the first quarter (practice). By the end of the quarter, the practice is what shows in the work.
+
+## Machine rhetorics: ability and the tool
+<!-- type: machine-rhetorics -->
+
+**Claim:** Generative AI reopens Cicero's question: if a model supplies fluent prose, which of the three sources is the writer still developing?
+
+**Grounds:** Our reading: the model covers some surface fluency, so theory (knowing what a genre needs) and practice in judging and revising carry more of the load. **Qualifier:** this holds for writers who still compose and revise; writers who only accept outputs develop little of any of the three.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "rhetorical ability," rhetoric.byu.edu. CC BY 3.0.

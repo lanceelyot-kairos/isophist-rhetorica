@@ -9,7 +9,7 @@ names:
 description: "The five traditional divisions of rhetoric: invention, arrangement, style, memory and delivery."
 answers_question: "What are the five canons of rhetoric, and what are they used for?"
 part_of: []
-members: ["[[invention]]", "[[arrangement]]", "[[style]]", "[[memory]]", "[[delivery]]", "[[stasis]]"]
+members: ["[[invention]]", "[[arrangement]]", "[[style]]", "[[memory]]", "[[delivery]]", "[[stasis]]", "[[virtues-of-style]]", "[[levels-of-style]]", "[[qualities-of-style]]"]
 ordered: true
 domain: stable
 status: draft
@@ -44,7 +44,7 @@ Treatises across the centuries were organized by these five, though memory and d
 | 4. [[memory]] | memoria | Holding material in mind |
 | 5. [[delivery]] | actio, pronuntiatio | Presenting it |
 
-Within invention: [[stasis]], the questions that locate the point at issue.
+Within invention: [[stasis]], the questions that locate the point at issue. Within style: [[virtues-of-style]], [[levels-of-style]] and [[qualities-of-style]].
 
 ## Using the set today
 <!-- type: principle -->

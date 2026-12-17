@@ -17,12 +17,16 @@ trees:
     sets: [branches-of-oratory]
   canons:
     title: Canons of rhetoric
-    status: planned
+    status: drafted
     sets: [canons-of-rhetoric, parts-of-an-oration, topics-of-invention]
   rhetorical-pedagogy:
     title: Rhetorical pedagogy
-    status: planned
-    sets: [progymnasmata, declamation, imitation]
+    status: drafted
+    sets: [rhetorical-pedagogy, progymnasmata]
+  general-strategies:
+    title: General rhetorical strategies
+    status: drafted
+    sets: [general-strategies]
   figures:
     title: Figures of speech, grouped by kind
     status: planned
@@ -34,7 +38,8 @@ sets:
     tree: rhetorical-pedagogy
     status: drafted
     ordered: true
-  declamation: { title: Declamation, tree: rhetorical-pedagogy, status: planned }
+  rhetorical-pedagogy: { title: Rhetorical pedagogy, tree: rhetorical-pedagogy, status: drafted, ordered: false }
+  general-strategies: { title: General rhetorical strategies, tree: general-strategies, status: drafted, ordered: false }
   encompassing-terms: { title: Encompassing terms, tree: encompassing, status: drafted, ordered: false }
   persuasive-appeals: { title: Persuasive appeals, tree: persuasive-appeals, status: drafted, ordered: false }
   branches-of-oratory: { title: Branches of oratory, tree: branches-of-oratory, status: drafted, ordered: false }
@@ -78,10 +83,6 @@ sets:
 
 planned_terms:
   # Rhetorical pedagogy
-  - rhetorical-pedagogy
-  - declamation
-  - imitation
-  - copia
   # Parts of an oration (arrangement)
   # Canons
   # Invention
