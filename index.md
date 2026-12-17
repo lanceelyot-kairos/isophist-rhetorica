@@ -46,7 +46,7 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of refutation](entries/figures-of-refutation/figures-of-refutation.md): Figures for answering, rejecting or turning an opponent's arguments and charges. (15 entries, draft)
 - [Figures of description](entries/figures-of-description/figures-of-description.md): Figures that make a person, place, time, action or thing vivid enough for the audience to see it. (18 entries, draft)
 - [Figures of reasoning](entries/figures-of-reasoning/figures-of-reasoning.md): Figures that carry an argument: a claim joined to its reason, a conclusion left for the audience, a chain of inferences. (10 entries, draft)
-- Figures of pathos (planned)
+- [Figures of pathos](entries/figures-of-pathos/figures-of-pathos.md): Figures that move an audience's feelings: exclamations, threats, appeals, laments, sudden silences and turns of address. (21 entries, draft)
 - Figures of dialogue (planned)
 - Figures of amplification (planned)
 

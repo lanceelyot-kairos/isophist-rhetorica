@@ -45,6 +45,7 @@ sets:
   figures-of-refutation: { title: Figures of refutation, tree: figures, status: drafted, ordered: false }
   figures-of-description: { title: Figures of description, tree: figures, status: drafted, ordered: false }
   figures-of-reasoning: { title: Figures of reasoning, tree: figures, status: drafted, ordered: false }
+  figures-of-pathos: { title: Figures of pathos, tree: figures, status: drafted, ordered: false }
   figures-of-repetition:
     title: Figures of repetition
     tree: figures
@@ -66,10 +67,14 @@ planned_terms:
   # Branches of oratory
   # Appeals
   # Figures
+  - metanoia
+  - correctio
+  - parenthesis
+  - epitrochasmus
+  - anapodoton
+  - personification
   - concessio
-  - aposiopesis
   - onomatopoeia
-  - energia
   - parabola
   - paradigma
   - prosopopoeia
@@ -87,7 +92,6 @@ planned_terms:
   - antimetabole
   - homoeoprophoron
   - perissologia
-  - congeries
   - battologia
   - asyndeton
   - tricolon
@@ -102,5 +106,4 @@ planned_terms:
   - meiosis
   - hyperbole
   - irony
-  - apostrophe
   - bdelygmia
