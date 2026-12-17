@@ -1,0 +1,68 @@
+---
+id: permutatio
+title: Permutatio
+kind: term
+in_set: "[[figures-of-obscuring]]"
+names:
+  greek: []
+  latin: [permutatio]
+  english: [exchange, substitution]
+description: "The Latin term for allegory; also, in the Rhetorica ad Herennium, comparisons that magnify or mock."
+answers_question: "What is permutatio, and how does it extend allegory?"
+part_of: ["[[figures-of-obscuring]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[allegory]]", "[[metaphor]]", "[[periphrasis]]", "[[auxesis]]", "[[meiosis]]", "[[irony]]"]
+domain: stable
+status: draft
+sources:
+  - Rhetorica ad Herennium 4.34.46
+silva_url: https://rhetoric.byu.edu/Figures/P/permutatio.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [permutatio, allegory, comparison, Rhetorica ad Herennium]
+date_drafted: 2026-12-17
+---
+
+# Permutatio
+
+## What permutatio is
+<!-- type: concept -->
+
+Permutatio, Latin for "exchange" or "substitution," is sometimes simply the Latin term for [[allegory]]. The *Rhetorica ad Herennium* defines three kinds. Permutatio by comparison uses several metaphors from the same domain together, as in a sentence about "the dogs of war" barking up the wrong tree. Permutatio by argument draws a comparison to magnify or lessen: "Senator, you're no Jack Kennedy." Permutatio by contrast makes a mocking comparison, as when a penny-pincher is thanked for "your philanthropy." The second relates to [[auxesis]] and [[meiosis]], the third to [[irony]]. This collection keeps the Latin headword because the second and third senses go beyond allegoria.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | per-mu-ta'-ti-o |
+| Greek | None recorded |
+| Latin | permutatio |
+| English | exchange, substitution |
+| Related | [[allegory]], [[metaphor]], [[periphrasis]], [[auxesis]], [[meiosis]], [[irony]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+The three kinds share one move: saying one thing through another. Comparison builds a picture, argument ranks the subject against a known figure, and contrast mocks by naming the opposite. The second is the most persuasive in debate because one name carries the whole comparison.
+
+## Example: a product review
+<!-- type: example -->
+
+"This isn't a content platform; it's a filing cabinet with a login screen." Permutatio by argument: the comparison lowers the product by naming something plainer.
+
+## Machine rhetorics: see the set page
+<!-- type: machine-rhetorics -->
+
+**Claim:** Comparisons of the "you're no X" kind need a referent the audience knows, which generated text often gets wrong for a specific audience.
+
+**Grounds:** Our reading: a comparison to a public figure lands only when the audience shares the reference; checking that is the writer's job.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "permutatio," rhetoric.byu.edu. CC BY 3.0.
+- *Rhetorica ad Herennium* 4.34.46 (cited by Silva).

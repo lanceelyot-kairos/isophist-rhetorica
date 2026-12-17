@@ -47,7 +47,7 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of description](entries/figures-of-description/figures-of-description.md): Figures that make a person, place, time, action or thing vivid enough for the audience to see it. (18 entries, draft)
 - [Figures of reasoning](entries/figures-of-reasoning/figures-of-reasoning.md): Figures that carry an argument: a claim joined to its reason, a conclusion left for the audience, a chain of inferences. (10 entries, draft)
 - [Figures of pathos](entries/figures-of-pathos/figures-of-pathos.md): Figures that move an audience's feelings: exclamations, threats, appeals, laments, sudden silences and turns of address. (21 entries, draft)
-- Figures of dialogue (planned)
+- [Figures of audience and dialogue](entries/figures-of-dialogue/figures-of-dialogue.md): Figures that bring the audience into the speech: asking their judgment, posing questions, and staging dialogue. (5 entries, draft)
 - [Figures of amplification](entries/figures-of-amplification/figures-of-amplification.md): Figures that enlarge a subject: making it seem bigger, more important or more fully treated, by adding, building, ordering and explaining. (11 entries, draft)
 - [Figures of balance](entries/figures-of-balance/figures-of-balance.md): Figures that set ideas against or beside each other in equal measure: contrast, both-sides arguing, qualified pairs. (2 entries, draft)
 - [Figures of parallelism](entries/figures-of-parallelism/figures-of-parallelism.md): Figures built on similar structure across words, phrases or clauses. (3 entries, draft)
@@ -68,6 +68,8 @@ The collection is a draft, and it grows one set of terms at a time.
 - [Figures of rhythm](entries/figures-of-rhythm/figures-of-rhythm.md): Figures that shape the pace and cadence of prose through the length and joining of its parts. (2 entries, draft)
 - [Stylistic vices](entries/figures-of-vice/figures-of-vice.md): Names for faults of style: wordiness, wrong words, foreign affectation, ugly sound, obscurity and the like. (19 entries, draft)
 - [Metaplasm](entries/metaplasm/metaplasm.md): The general term for deliberate changes to the letters or syllables of a word: adding, omitting, transposing or substituting. (12 entries, draft)
+- [Figures of obscuring](entries/figures-of-obscuring/figures-of-obscuring.md): Figures meant to make understanding difficult: riddles, veiled meanings, subtle double senses and sustained metaphor. (7 entries, draft)
+- [Gorgianic figures](entries/gorgianic-figures/gorgianic-figures.md): Figures of repetition and contrast associated with Gorgias of Leontini, who adapted poetic artistry to prose. (2 entries, draft)
 
 <!-- contents:end -->
 

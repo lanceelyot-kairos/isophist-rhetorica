@@ -1,0 +1,58 @@
+---
+id: gorgianic-figures
+title: Gorgianic figures
+kind: set
+names:
+  greek: []
+  latin: []
+  english: [Gorgianic figures, Gorgian schemes]
+description: "Figures of repetition and contrast associated with Gorgias of Leontini, who adapted poetic artistry to prose."
+answers_question: "What are the Gorgianic figures?"
+part_of: []
+members: ["[[parechesis]]", "[[parisosis]]"]
+ordered: false
+domain: stable
+status: draft
+sources:
+  - Silva Rhetoricae, Rhetoricians: Gorgias of Leontini
+silva_url: https://rhetoric.byu.edu/Figures/Groupings/Gorgianic%20Figures.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [Gorgias, Gorgianic figures, antithesis, isocolon, sophists]
+date_drafted: 2026-12-17
+---
+
+# Gorgianic figures
+
+## What the gorgianic figures are
+<!-- type: concept -->
+
+Gorgias of Leontini (fifth century BCE) was among the earliest Greek orators and an influential theorist of oratory. He brought the artistry of poetry into prose, and his speeches, including the *Encomium of Helen*, lean on figures that combine repetition with contrast. Silva lists those figures as "Gorgianic." Most are filed in other sets here. Two that Silva names without pages of their own, parechesis and parisosis, are filed in this set, so it works both as a home for them and as a cross-reference to a historical style.
+
+## The terms in this set
+<!-- type: reference; part: members -->
+
+| Figure | Where it is filed |
+|---|---|
+| [[antithesis]] | [[figures-of-balance]] |
+| [[paronomasia]] | [[figures-of-wordplay]] |
+| [[anadiplosis]] | [[figures-of-repetition]] |
+| [[parechesis]], with [[alliteration]] | this set; alliteration in [[figures-of-repetition]] |
+| [[homoioteleuton]] | [[figures-of-repetition]] |
+| [[parisosis]] and [[isocolon]] | this set; isocolon in [[figures-of-repetition]] |
+
+## Using the set today
+<!-- type: principle -->
+
+The Gorgianic style shows what happens when sound and symmetry carry an argument: it dazzles and it invites suspicion. Plato's attacks on the sophists are partly attacks on this style. Used sparingly, the same figures give a line weight; stacked, they read as performance.
+
+## Machine rhetorics: symmetry by default
+<!-- type: machine-rhetorics -->
+
+**Claim:** Generated prose overuses Gorgianic figures, especially antithesis and balanced clauses.
+
+**Grounds:** Our reading: "not X but Y" constructions and matched pairs are among the most recognized patterns in machine text. Gorgias is the ancestor of a pattern readers now associate with machines.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "Gorgianic figures," rhetoric.byu.edu. CC BY 3.0.

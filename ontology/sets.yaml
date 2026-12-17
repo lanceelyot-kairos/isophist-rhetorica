@@ -26,7 +26,7 @@ trees:
   figures:
     title: Figures of speech, grouped by kind
     status: planned
-    sets: [figures-of-repetition, figures-of-summary, figures-of-refutation, figures-of-description, figures-of-reasoning, figures-of-pathos, figures-of-dialogue, figures-of-amplification, figures-of-balance, figures-of-parallelism, figures-of-sound, figures-of-definition, figures-of-division, figures-of-interruption, figures-of-order, figures-of-omission, figures-of-grammar, figures-of-substitution, figures-of-comparison, figures-of-wordplay, figures-of-semantic-inversion, figures-of-ethos, figures-of-place, figures-of-time, figures-of-rhythm, figures-of-vice, metaplasm]
+    sets: [figures-of-repetition, figures-of-summary, figures-of-refutation, figures-of-description, figures-of-reasoning, figures-of-pathos, figures-of-dialogue, figures-of-amplification, figures-of-balance, figures-of-parallelism, figures-of-sound, figures-of-definition, figures-of-division, figures-of-interruption, figures-of-order, figures-of-omission, figures-of-grammar, figures-of-substitution, figures-of-comparison, figures-of-wordplay, figures-of-semantic-inversion, figures-of-ethos, figures-of-place, figures-of-time, figures-of-rhythm, figures-of-vice, metaplasm, figures-of-obscuring, gorgianic-figures]
 
 sets:
   progymnasmata:
@@ -66,6 +66,9 @@ sets:
   figures-of-rhythm: { title: Figures of rhythm, tree: figures, status: drafted, ordered: false }
   figures-of-vice: { title: Stylistic vices, tree: figures, status: drafted, ordered: false }
   metaplasm: { title: Metaplasm, tree: figures, status: drafted, ordered: false }
+  figures-of-dialogue: { title: Figures of audience and dialogue, tree: figures, status: drafted, ordered: false }
+  figures-of-obscuring: { title: Figures of obscuring, tree: figures, status: drafted, ordered: false }
+  gorgianic-figures: { title: Gorgianic figures, tree: figures, status: drafted, ordered: false }
   figures-of-repetition:
     title: Figures of repetition
     tree: figures
@@ -86,8 +89,8 @@ planned_terms:
   # Branches of oratory
   # Appeals
   # Figures
-  - aporia
-  - allegory
+  - conceit
+  - synchoresis
   - metalepsis
   - paradiastole
   - epitheton
@@ -101,7 +104,5 @@ planned_terms:
   - encomium
   - amplification
   # Figures named in the figures-of-repetition entries, not yet written
-  - figures-of-dialogue
   # Second batch, figures of summary and refutation
-  - anacoenosis
   - bdelygmia

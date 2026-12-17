@@ -1,0 +1,61 @@
+---
+id: figures-of-obscuring
+title: Figures of obscuring
+kind: set
+names:
+  greek: []
+  latin: []
+  english: [figures of obscuring, figures of concealment]
+description: "Figures meant to make understanding difficult: riddles, veiled meanings, subtle double senses and sustained metaphor."
+answers_question: "Which figures deliberately obscure meaning, and why would a speaker want that?"
+part_of: []
+members: ["[[enigma]]", "[[schematismus]]", "[[noema]]", "[[adianoeta]]", "[[ennoia]]", "[[allegory]]", "[[permutatio]]"]
+ordered: false
+domain: stable
+status: draft
+sources:
+  - Silva Rhetoricae, Groupings of Figures: Obscuring
+silva_url: https://rhetoric.byu.edu/Figures/Groupings/of%20Obscuring.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [obscurity, riddle, allegory, double meaning, figures of obscuring]
+date_drafted: 2026-12-17
+---
+
+# Figures of obscuring
+
+## What the figures of obscuring are
+<!-- type: concept -->
+
+Any figure obscures meaning a little, Silva notes, since every figure departs from plain statement. Some figures are meant to make understanding difficult or impossible. Silva's group names the riddle, concealment through figures, subtle speech, allegory and purposeful obscurity. This collection adds two figures Silva relates to them, the double-meaning [[adianoeta]] and the hinting [[ennoia]], and [[permutatio]], the *Rhetorica ad Herennium*'s term for allegory and related comparisons.
+
+## The terms in this set
+<!-- type: reference; part: members -->
+
+| Figure | How it obscures |
+|---|---|
+| [[enigma]] | A riddle, or metaphors that challenge the audience to decode them |
+| [[schematismus]] | Figurative language used to conceal a meaning |
+| [[noema]] | Obscure, subtle speech |
+| [[adianoeta]] | A plain meaning with a second, hidden one |
+| [[ennoia]] | Holding back information while hinting at it |
+| [[allegory]] | A metaphor sustained through a passage or whole work |
+| [[permutatio]] | The Latin term for allegory, with two kinds of pointed comparison |
+
+Silva also lists [[skotison]], purposeful obscurity, filed with the [[figures-of-vice]].
+
+## Using the set today
+<!-- type: principle -->
+
+Obscurity has uses: it protects a speaker who cannot speak openly, rewards an audience that decodes it, and makes a point stick through the effort of understanding. It fails whenever the audience needed the plain meaning, which in professional writing is most of the time.
+
+## Machine rhetorics: decoding and encoding
+<!-- type: machine-rhetorics -->
+
+**Claim:** Models decode familiar allegory and riddles well and encode new ones poorly.
+
+**Grounds:** Our reading: a fresh riddle depends on knowing what this audience will and will not see, which is a judgment about people the model does not have. Generated allegory tends toward the stock vehicles: journeys, ships, gardens.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "Figures of obscuring," rhetoric.byu.edu. CC BY 3.0.

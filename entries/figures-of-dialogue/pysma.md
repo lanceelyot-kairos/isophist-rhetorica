@@ -1,0 +1,71 @@
+---
+id: pysma
+title: Pysma
+kind: term
+in_set: "[[figures-of-dialogue]]"
+names:
+  greek: [pysma]
+  latin: [quaesitio, quaesitum]
+  english: [the questioner in series]
+description: "Asking several questions in a row that together would need a complex answer."
+answers_question: "What is pysma?"
+part_of: ["[[figures-of-dialogue]]"]
+precedes: []
+follows: []
+opposes: []
+prepares_for: []
+employs: []
+related: ["[[erotema]]", "[[aporia]]", "[[anthypophora]]"]
+domain: stable
+status: draft
+sources:
+  - Aquila Romanus 12
+  - Melanchthon, Institutiones rhetoricae C7r
+  - Peacham (1577) L4r
+silva_url: https://rhetoric.byu.edu/Figures/P/pysma.htm
+attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
+keywords: [pysma, multiple questions, rhetorical question, interrogation]
+date_drafted: 2026-12-17
+---
+
+# Pysma
+
+## What pysma is
+<!-- type: concept -->
+
+Pysma, Greek for "question," asks several questions in succession, which together would require a complex reply. Silva calls it a rhetorical use of the question and relates it to [[erotema]]. Where erotema asks one question that implies its answer, pysma piles up questions so that the weight of them, more than any answer, makes the point.
+
+## Names and related figures
+<!-- type: reference; part: names -->
+
+| | |
+|---|---|
+| Pronunciation | pys'-ma |
+| Greek | pysma |
+| Latin | quaesitio, quaesitum |
+| English | the questioner in series |
+| See also | Rhetorical questions: [[erotema]] |
+| Related | [[erotema]], [[aporia]], [[anthypophora]] |
+
+## When it works and when it misfires
+<!-- type: principle -->
+
+A run of questions creates pressure: the audience feels how much is unanswered. It works against an opponent who has no good answers and fails when the questions are answerable, because then the opponent simply answers them.
+
+## Example: a postmortem
+<!-- type: example -->
+
+"Who approved the release? When did we know the tests were failing? Why did no one escalate? What would have stopped it?" The questions map the failure before anyone answers one.
+
+## Machine rhetorics: see the set page
+<!-- type: machine-rhetorics -->
+
+**Claim:** A string of questions is a common opener in generated blog posts.
+
+**Grounds:** Our reading: three rhetorical questions before the first sentence of substance is a recognized pattern of machine prose. One question, or none, usually serves better.
+
+## Sources
+<!-- type: reference; part: sources -->
+
+- Silva Rhetoricae, "pysma," rhetoric.byu.edu. CC BY 3.0.
+- Aquila Romanus 12 ("pysma," "quaesitum"); Melanchthon, *Institutiones rhetoricae* C7r; Peacham (1577) L4r (cited by Silva).
