@@ -9,7 +9,7 @@ names:
 description: "Figures that set ideas against or beside each other in equal measure: contrast, both-sides arguing, qualified pairs."
 answers_question: "What are the figures of balance?"
 part_of: []
-members: ["[[antithesis]]", "[[in-utramque-partem]]"]
+members: ["[[antithesis]]", "[[in-utramque-partem]]", "[[antimetathesis]]"]
 ordered: false
 domain: stable
 status: draft
@@ -37,6 +37,12 @@ Figures of balance weigh one thing against another. Silva notes that some are sc
 | [[in-utramque-partem]] | Both sides of a question, argued in turn |
 
 Silva also lists these figures of balance, filed in other sets here: [[climax]] ([[figures-of-amplification]]); [[parallelism]] and [[tricolon]] ([[figures-of-parallelism]]); [[isocolon]] ([[figures-of-repetition]]); and [[dirimens-copulatio]] ([[figures-of-reasoning]]).
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[antimetathesis]] | Inverts the members of an antithesis |
 
 ## Using the set today
 <!-- type: principle -->

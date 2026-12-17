@@ -9,7 +9,7 @@ names:
 description: "Tropes that turn meaning against the words: irony and its kinds, rhetorical questions, and joined contraries."
 answers_question: "What are the semantic inversions?"
 part_of: []
-members: ["[[irony]]", "[[antiphrasis]]", "[[paralipsis]]", "[[sarcasmus]]", "[[mycterismus]]", "[[oxymoron]]", "[[synoeciosis]]", "[[paradox]]"]
+members: ["[[irony]]", "[[antiphrasis]]", "[[paralipsis]]", "[[sarcasmus]]", "[[mycterismus]]", "[[oxymoron]]", "[[synoeciosis]]", "[[paradox]]", "[[proslepsis]]", "[[cataphasis]]"]
 ordered: false
 domain: stable
 status: draft
@@ -44,6 +44,13 @@ Silva's semantic inversions are tropes in which the words say one thing and the 
 | [[rhetorical-question]] | Stub: points to [[erotema]] |
 
 Silva also lists [[erotema]] ([[figures-of-refutation]]) and [[epitrope]] ([[figures-of-pathos]]) here.
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[proslepsis]] | Details what it claims to pass over |
+| [[cataphasis]] | Names faults it claims to pass over |
 
 ## Using the set today
 <!-- type: principle -->

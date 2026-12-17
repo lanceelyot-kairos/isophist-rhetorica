@@ -9,7 +9,7 @@ names:
 description: "Figures that arrange or rearrange ideas, words or letters for effect, and the vices of disorder."
 answers_question: "What are the figures of order?"
 part_of: []
-members: ["[[parecbasis]]", "[[chiasmus]]", "[[antimetabole]]", "[[hysteron-proteron]]", "[[catacosmesis]]", "[[synthesis]]", "[[hyperbaton]]", "[[anastrophe]]", "[[hypallage]]", "[[acrostic]]", "[[metathesis]]", "[[cacosyntheton]]", "[[synchysis]]"]
+members: ["[[parecbasis]]", "[[chiasmus]]", "[[antimetabole]]", "[[hysteron-proteron]]", "[[catacosmesis]]", "[[synthesis]]", "[[hyperbaton]]", "[[anastrophe]]", "[[hypallage]]", "[[acrostic]]", "[[metathesis]]", "[[cacosyntheton]]", "[[synchysis]]", "[[abecedarian]]"]
 ordered: false
 domain: stable
 status: draft
@@ -48,6 +48,12 @@ Silva describes the figures of order as the ways sounds, letters, words or ideas
 | [[synchysis]] | Vice: word order confused past understanding |
 
 Silva also lists these figures of order, filed in other sets here: [[eutrepismus]], [[enumeratio]] and [[climax]] ([[figures-of-amplification]]); [[taxis]] and [[merismus]] ([[figures-of-division]]); [[parallelism]] ([[figures-of-parallelism]]); [[hysterologia]], [[parenthesis]] and [[tmesis]] ([[figures-of-interruption]]).
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[abecedarian]] | Orders items alphabetically |
 
 ## Using the set today
 <!-- type: principle -->

@@ -9,7 +9,7 @@ names:
 description: "Figures that enlarge a subject: making it seem bigger, more important or more fully treated, by adding, building, ordering and explaining."
 answers_question: "What are the figures of amplification, and how does a writer make a point bigger without making it longer for nothing?"
 part_of: []
-members: ["[[auxesis]]", "[[climax]]", "[[hyperbole]]", "[[epitasis]]", "[[enumeratio]]", "[[eutrepismus]]", "[[metabasis]]", "[[epexegesis]]", "[[digressio]]", "[[gnome]]", "[[sermocinatio]]"]
+members: ["[[auxesis]]", "[[climax]]", "[[hyperbole]]", "[[epitasis]]", "[[enumeratio]]", "[[eutrepismus]]", "[[metabasis]]", "[[epexegesis]]", "[[digressio]]", "[[gnome]]", "[[sermocinatio]]", "[[diaskeue]]", "[[emphasis]]", "[[epitheton]]", "[[restrictio]]", "[[epitrochasmus]]", "[[epergesis]]", "[[affirmatio]]", "[[paradiegesis]]", "[[anesis]]"]
 ordered: false
 domain: stable
 status: draft
@@ -48,6 +48,20 @@ Silva's grouping is wide, and many of its members are filed with other sets here
 | [[sermocinatio]] | Speaking in someone else's voice |
 
 Silva also lists these figures of amplification, filed in other sets here: [[congeries]], [[exuscitatio]] ([[figures-of-pathos]]); [[synonymia]], [[exergasia]], [[commoratio]] ([[figures-of-repetition]]); [[synathroesmus]], [[epiphonema]] ([[figures-of-summary]]); [[procatalepsis]], [[apophasis]] ([[figures-of-refutation]]); [[aetiologia]], [[enthymeme]], [[paromologia]], [[dirimens-copulatio]] ([[figures-of-reasoning]]); [[peristasis]] ([[figures-of-description]]); and [[correctio]], a stub for [[epanorthosis]].
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[diaskeue]] | Describes circumstances vividly to move emotion |
+| [[emphasis]] | Makes one quality stand for the whole |
+| [[epitheton]] | Adds a descriptive quality |
+| [[restrictio]] | Adds an exception to a statement |
+| [[epitrochasmus]] | Runs quickly over many points |
+| [[epergesis]] | Adds a clarifying apposition |
+| [[affirmatio]] | States a point as if answering a doubt |
+| [[paradiegesis]] | Opens with a story on the way to the point |
+| [[anesis]] | Ends by diminishing what came before |
 
 ## Using the set today
 <!-- type: principle -->

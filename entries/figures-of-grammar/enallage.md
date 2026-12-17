@@ -4,7 +4,7 @@ title: Enallage
 kind: term
 in_set: "[[figures-of-grammar]]"
 names:
-  greek: [enallage, allage]
+  greek: [enallage, allage, alleotheta, allotheta, alloeosis]
   latin: []
   english: [figure of exchange]
 description: "Substituting a grammatically different but equivalent construction."

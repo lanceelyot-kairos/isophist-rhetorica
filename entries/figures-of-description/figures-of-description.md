@@ -9,7 +9,7 @@ names:
 description: "Figures that make a person, place, time, action or thing vivid enough for the audience to see it."
 answers_question: "What are the figures of description, and how do they divide the work of making things vivid?"
 part_of: []
-members: ["[[enargia]]", "[[ekphrasis]]", "[[topographia]]", "[[topothesia]]", "[[chorographia]]", "[[geographia]]", "[[hydrographia]]", "[[anemographia]]", "[[dendrographia]]", "[[astrothesia]]", "[[chronographia]]", "[[pragmatographia]]", "[[prosopographia]]", "[[characterismus]]", "[[ethopoeia]]", "[[effictio]]", "[[icon]]", "[[peristasis]]"]
+members: ["[[enargia]]", "[[ekphrasis]]", "[[topographia]]", "[[topothesia]]", "[[chorographia]]", "[[geographia]]", "[[hydrographia]]", "[[anemographia]]", "[[dendrographia]]", "[[astrothesia]]", "[[chronographia]]", "[[pragmatographia]]", "[[prosopographia]]", "[[characterismus]]", "[[ethopoeia]]", "[[effictio]]", "[[icon]]", "[[peristasis]]", "[[mimesis]]"]
 ordered: false
 domain: stable
 status: draft
@@ -54,6 +54,12 @@ Description also connects to invention. Silva ties nearly every figure here to t
 | [[effictio]] | A person's body, head to foot |
 | [[icon]] | A person's likeness, through imagery |
 | [[peristasis]] | The circumstances around a person or event |
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[mimesis]] | Imitates another's words or manner |
 
 ## Using the set today
 <!-- type: principle -->

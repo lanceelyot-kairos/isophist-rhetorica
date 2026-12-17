@@ -5,7 +5,7 @@ kind: term
 in_set: "[[figures-of-amplification]]"
 names:
   greek: []
-  latin: [digressio]
+  latin: [digressio, excursus]
   english: [digression]
 description: "A departure from the logical line of a speech, ideally one that leads back to it."
 answers_question: "What is digressio, and how can a digression help an argument?"

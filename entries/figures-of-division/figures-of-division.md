@@ -9,7 +9,7 @@ names:
 description: "Figures that divide a whole into parts, a genus into species, or a choice into alternatives, plus the zeugma figures that let one word govern several parts."
 answers_question: "What are the figures of division?"
 part_of: []
-members: ["[[merismus]]", "[[diaeresis]]", "[[distributio]]", "[[taxis]]", "[[dialysis]]", "[[dilemma]]", "[[hendiadys]]", "[[zeugma]]", "[[prozeugma]]", "[[mesozeugma]]", "[[hypozeugma]]", "[[epizeugma]]", "[[syllepsis]]"]
+members: ["[[merismus]]", "[[diaeresis]]", "[[distributio]]", "[[taxis]]", "[[dialysis]]", "[[dilemma]]", "[[hendiadys]]", "[[zeugma]]", "[[prozeugma]]", "[[mesozeugma]]", "[[hypozeugma]]", "[[epizeugma]]", "[[syllepsis]]", "[[syntheton]]"]
 ordered: false
 domain: stable
 status: draft
@@ -50,6 +50,12 @@ Our reading: the set has two halves that share a principle. The first half divid
 | [[syllepsis]] | One word, in a different sense for each part |
 
 Silva also lists these figures of division, filed in other sets here: [[eutrepismus]] and [[enumeratio]] ([[figures-of-amplification]]); [[expeditio]] ([[figures-of-refutation]]); [[prosapodosis]] ([[figures-of-reasoning]]); [[diazeugma]] and [[hypozeuxis]] ([[figures-of-repetition]]).
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[syntheton]] | Joins a conventional pair of words |
 
 ## Using the set today
 <!-- type: principle -->

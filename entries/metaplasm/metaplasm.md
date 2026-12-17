@@ -9,7 +9,7 @@ names:
 description: "The general term for deliberate changes to the letters or syllables of a word: adding, omitting, transposing or substituting."
 answers_question: "What is metaplasm, and what are its kinds?"
 part_of: []
-members: ["[[prothesis]]", "[[epenthesis]]", "[[paragoge]]", "[[diastole]]", "[[aphaeresis]]", "[[syncope]]", "[[apocope]]", "[[ecthlipsis]]", "[[synaloepha]]", "[[synaeresis]]", "[[systole]]", "[[antisthecon]]"]
+members: ["[[prothesis]]", "[[epenthesis]]", "[[paragoge]]", "[[diastole]]", "[[aphaeresis]]", "[[syncope]]", "[[apocope]]", "[[ecthlipsis]]", "[[synaloepha]]", "[[synaeresis]]", "[[systole]]", "[[antisthecon]]", "[[episynaloephe]]"]
 ordered: false
 domain: stable
 status: draft
@@ -49,6 +49,12 @@ Metaplasm, from the Greek *metaplasso*, "to mold differently," is Silva's genera
 | [[antisthecon]] | Substitutes one sound or letter for another | Any |
 
 Silva also lists these, filed in other sets here: [[diaeresis]] ([[figures-of-division]]), [[ellipsis]] ([[figures-of-omission]]) and [[metathesis]] ([[figures-of-order]]), the metaplasm by transposition.
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[episynaloephe]] | Blends two syllables into one |
 
 ## Using the set today
 <!-- type: principle -->

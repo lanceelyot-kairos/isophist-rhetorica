@@ -12,7 +12,7 @@ answers_question: "What is epitasis?"
 part_of: ["[[figures-of-amplification]]"]
 precedes: []
 follows: []
-opposes: []
+opposes: ["[[anesis]]"]
 prepares_for: []
 employs: []
 related: ["[[epiphonema]]", "[[anesis]]"]

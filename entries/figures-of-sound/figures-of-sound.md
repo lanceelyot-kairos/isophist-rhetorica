@@ -9,7 +9,7 @@ names:
 description: "Figures that work through the sound of language."
 answers_question: "What are the figures of sound?"
 part_of: []
-members: ["[[onomatopoeia]]"]
+members: ["[[onomatopoeia]]", "[[tasis]]"]
 ordered: false
 domain: stable
 status: draft
@@ -36,6 +36,12 @@ Many figures rely on the aural qualities of language. Most of Silva's figures of
 | [[onomatopoeia]] | A word whose sound imitates what it names |
 
 Silva also lists these figures of sound, filed in [[figures-of-repetition]]: [[alliteration]], [[assonance]], [[consonance]], [[paroemion]] and [[paromoiosis]].
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[tasis]] | Lingers on a word for its sound |
 
 ## Using the set today
 <!-- type: principle -->

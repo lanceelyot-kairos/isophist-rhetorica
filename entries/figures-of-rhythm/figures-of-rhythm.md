@@ -9,7 +9,7 @@ names:
 description: "Figures that shape the pace and cadence of prose through the length and joining of its parts."
 answers_question: "Which figures shape prose rhythm?"
 part_of: []
-members: ["[[membrum]]", "[[articulus]]"]
+members: ["[[membrum]]", "[[articulus]]", "[[period]]"]
 ordered: false
 domain: stable
 status: draft
@@ -38,6 +38,12 @@ Silva's rhythm group lists six figures without commentary. Taken together they d
 | [[articulus]] | Short phrases or words joined without conjunctions, for speed |
 
 Silva also lists these, filed in other sets here: [[isocolon]], [[polysyndeton]] and [[homoioteleuton]] ([[figures-of-repetition]]), and [[asyndeton]] ([[figures-of-omission]]).
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[period]] | Suspends the sense until the end |
 
 ## Using the set today
 <!-- type: principle -->
