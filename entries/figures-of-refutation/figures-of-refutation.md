@@ -9,7 +9,7 @@ names:
 description: "Figures for answering, rejecting or turning an opponent's arguments and charges."
 answers_question: "What are the figures of refutation, and how do they answer an opponent?"
 part_of: []
-members: ["[[accismus]]", "[[anthypophora]]", "[[anticategoria]]", "[[antirrhesis]]", "[[apodioxis]]", "[[apophasis]]", "[[diasyrmus]]", "[[dicaeologia]]", "[[elenchus]]", "[[erotema]]", "[[egersis]]", "[[litotes]]", "[[medela]]", "[[metastasis]]", "[[procatalepsis]]"]
+members: ["[[accismus]]", "[[anthypophora]]", "[[anticategoria]]", "[[antirrhesis]]", "[[apodioxis]]", "[[apophasis]]", "[[diasyrmus]]", "[[dicaeologia]]", "[[elenchus]]", "[[erotema]]", "[[egersis]]", "[[litotes]]", "[[medela]]", "[[metastasis]]", "[[procatalepsis]]", "[[categoria]]", "[[apoplanesis]]", "[[aphorismus]]", "[[antanagoge]]"]
 ordered: false
 domain: stable
 status: draft
@@ -40,6 +40,15 @@ The figures of refutation answer an opponent. They belong especially to the [[re
 | Admitting and excusing | [[dicaeologia]], [[medela]] |
 | Questioning and understating | [[erotema]], [[litotes]] |
 | Managing the audience or oneself | [[egersis]] (Latin excitatio, see [[excitatio]]), [[accismus]] |
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[categoria]] | Exposes an adversary's hidden wrongs |
+| [[apoplanesis]] | Dodges an issue by digression |
+| [[aphorismus]] | Questions whether a word fits |
+| [[antanagoge]] | Balances a fault with a compensating good |
 
 ## Using the set today
 <!-- type: principle -->

@@ -4,7 +4,7 @@ title: Paromologia
 kind: term
 in_set: "[[figures-of-reasoning]]"
 names:
-  greek: [paromologia, paramologia]
+  greek: [paromologia, paramologia, synchoresis, epichoresis]
   latin: [concessio, confessio]
   english: [the figure of admittance, confession]
 description: "Admitting a weaker point in order to make a stronger one."

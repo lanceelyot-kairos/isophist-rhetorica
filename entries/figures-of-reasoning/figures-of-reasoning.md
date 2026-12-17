@@ -9,7 +9,7 @@ names:
 description: "Figures that carry an argument: a claim joined to its reason, a conclusion left for the audience, a chain of inferences."
 answers_question: "What are the figures of reasoning, and how do they put logos into the shape of a sentence?"
 part_of: []
-members: ["[[enthymeme]]", "[[sorites]]", "[[syllogismus]]", "[[aetiologia]]", "[[ratiocinatio]]", "[[contrarium]]", "[[proecthesis]]", "[[prosapodosis]]", "[[paromologia]]", "[[dirimens-copulatio]]"]
+members: ["[[enthymeme]]", "[[sorites]]", "[[syllogismus]]", "[[aetiologia]]", "[[ratiocinatio]]", "[[contrarium]]", "[[proecthesis]]", "[[prosapodosis]]", "[[paromologia]]", "[[dirimens-copulatio]]", "[[anangeon]]", "[[apodixis]]", "[[antitheton]]", "[[enantiosis]]", "[[antilogy]]", "[[epilogus]]", "[[pareuresis]]", "[[antisagoge]]"]
 ordered: false
 domain: stable
 status: draft
@@ -47,6 +47,19 @@ Silva groups these figures under the persuasive appeal of logos, beside the figu
 | [[dirimens-copulatio]] | Balancing a statement with a qualifying contrary |
 
 Silva also lists [[anthypophora]] and [[apophasis]] (filed with the [[figures-of-refutation]]) and [[commoratio]] (filed with the [[figures-of-repetition]]) as figures of reasoning.
+
+Silva does not group these figures; this collection files them here by function:
+
+| Figure | What it does |
+|---|---|
+| [[anangeon]] | Argues from necessity |
+| [[apodixis]] | Proves from common experience |
+| [[antitheton]] | Proves from contraries |
+| [[enantiosis]] | Joins contrary descriptions |
+| [[antilogy]] | Holds that both sides can be argued |
+| [[epilogus]] | Infers what will follow |
+| [[pareuresis]] | Offers a convincing excuse |
+| [[antisagoge]] | Sets out reward and punishment |
 
 ## Using the set today
 <!-- type: principle -->

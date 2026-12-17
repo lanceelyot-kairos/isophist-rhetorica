@@ -43,9 +43,9 @@ The collection is a draft, and it grows one set of terms at a time.
 
 - [Figures of repetition](entries/figures-of-repetition/figures-of-repetition.md): The figures of speech that repeat a sound, word, phrase or idea, grouped by what they repeat. (38 entries, draft)
 - [Figures of summary](entries/figures-of-summary/figures-of-summary.md): Figures that gather up what a speech or text has said, usually near its end. (5 entries, draft)
-- [Figures of refutation](entries/figures-of-refutation/figures-of-refutation.md): Figures for answering, rejecting or turning an opponent's arguments and charges. (15 entries, draft)
+- [Figures of refutation](entries/figures-of-refutation/figures-of-refutation.md): Figures for answering, rejecting or turning an opponent's arguments and charges. (19 entries, draft)
 - [Figures of description](entries/figures-of-description/figures-of-description.md): Figures that make a person, place, time, action or thing vivid enough for the audience to see it. (18 entries, draft)
-- [Figures of reasoning](entries/figures-of-reasoning/figures-of-reasoning.md): Figures that carry an argument: a claim joined to its reason, a conclusion left for the audience, a chain of inferences. (10 entries, draft)
+- [Figures of reasoning](entries/figures-of-reasoning/figures-of-reasoning.md): Figures that carry an argument: a claim joined to its reason, a conclusion left for the audience, a chain of inferences. (18 entries, draft)
 - [Figures of pathos](entries/figures-of-pathos/figures-of-pathos.md): Figures that move an audience's feelings: exclamations, threats, appeals, laments, sudden silences and turns of address. (34 entries, draft)
 - [Figures of audience and dialogue](entries/figures-of-dialogue/figures-of-dialogue.md): Figures that bring the audience into the speech: asking their judgment, posing questions, and staging dialogue. (5 entries, draft)
 - [Figures of amplification](entries/figures-of-amplification/figures-of-amplification.md): Figures that enlarge a subject: making it seem bigger, more important or more fully treated, by adding, building, ordering and explaining. (11 entries, draft)
