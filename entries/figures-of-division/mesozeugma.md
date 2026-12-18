@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What mesozeugma is
 <!-- type: concept -->
 
-Mesozeugma, "yoking in the middle," places one verb shared by several subjects in the middle of the construction: "First the door locked, and then his jaw." Puttenham called it the "middle marcher." It is the [[zeugma]] with the governing verb in the middle.
+Mesozeugma, "yoking in the middle," places one verb shared by several subjects in the middle of the construction: "First the door locked, and then his jaw." Puttenham called it the "middle marcher." It is the [zeugma](zeugma.md) with the governing verb in the middle.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Mesozeugma, "yoking in the middle," places one verb shared by several subjects i
 | Greek | mesozeugma, synzeugma |
 | Latin | conjunctio |
 | English | middle marcher |
-| Related | [[zeugma]], [[prozeugma]], [[hypozeugma]], [[diazeugma]], [[hypozeuxis]] |
+| Related | [Zeugma](zeugma.md), [prozeugma](prozeugma.md), [hypozeugma](hypozeugma.md), [diazeugma](../figures-of-repetition/diazeugma.md), [hypozeuxis](../figures-of-repetition/hypozeuxis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

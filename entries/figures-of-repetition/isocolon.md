@@ -38,7 +38,7 @@ date_drafted: 2026-12-16
 
 Isocolon is a series of parallel phrases or clauses of equal length. The repeated element is not a word but a shape: each member has the same structure and roughly the same number of syllables. Puttenham called it "the figure of even." Julius Caesar's "Veni, vidi, vici" is the stock example.
 
-It is a kind of [[parallelism]], and it often joins with other figures, such as [[homoioteleuton]] and alliteration. When the series has three members, it is also a tricolon.
+It is a kind of [parallelism](../figures-of-parallelism/parallelism.md), and it often joins with other figures, such as [homoioteleuton](homoioteleuton.md) and alliteration. When the series has three members, it is also a tricolon.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +50,7 @@ It is a kind of [[parallelism]], and it often joins with other figures, such as 
 | Latin | compar, conpar |
 | English | the figure of even |
 | Group | Repetition of clauses and phrases |
-| Related figures | [[parallelism]], [[antithesis]], [[tricolon]], [[paromoiosis]], [[homoioteleuton]] |
+| Related figures | [Parallelism](../figures-of-parallelism/parallelism.md), [antithesis](../figures-of-balance/antithesis.md), [tricolon](../figures-of-parallelism/tricolon.md), [paromoiosis](paromoiosis.md), [homoioteleuton](homoioteleuton.md) |
 
 ## How to use isocolon
 <!-- type: task -->

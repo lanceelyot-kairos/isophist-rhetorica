@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 
 In diazeugma a single subject drives a run of verbs or verb phrases, usually in parallel and usually saying related things. The name means "disjoining," and the Latin name is *disjunctio*. Silva's example from the *Rhetorica ad Herennium* has "the Romans" destroy, raze, obliterate and overthrow four cities in turn.
 
-It is the opposite of [[zeugma]], where one verb serves several subjects or objects. Silva also lists it among the figures of division. This collection files the Latin name, disjunctio, under this entry.
+It is the opposite of [zeugma](../figures-of-division/zeugma.md), where one verb serves several subjects or objects. Silva also lists it among the figures of division. This collection files the Latin name, disjunctio, under this entry.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ It is the opposite of [[zeugma]], where one verb serves several subjects or obje
 | Latin | disjunctio, disiunctio |
 | English | None recorded |
 | Group | Repetition of ideas |
-| Related figures | [[zeugma]], [[hypozeuxis]], [[isocolon]] |
+| Related figures | [Zeugma](../figures-of-division/zeugma.md), [hypozeuxis](hypozeuxis.md), [isocolon](isocolon.md) |
 
 ## How to use diazeugma
 <!-- type: task -->

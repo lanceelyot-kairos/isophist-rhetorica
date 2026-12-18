@@ -27,21 +27,21 @@ date_drafted: 2026-12-17
 ## What the general rhetorical strategies are
 <!-- type: concept -->
 
-Addition, subtraction, transposition and substitution, Quintilian's *quadripartita ratio*, are the four categories of change: basic operations for manipulating and varying discourse at every scale, from letters in a word to whole speeches. The tradition has used them to classify changes to word forms as [[figures-of-vice]] or as [[metaplasm]]; as ways of generating material in [[invention]]; as a map of both tropes and schemes; as exercises for building [[copia]] (see [[rhetorical-exercises]]); and as methods of [[imitation]] that turn a model into something new.
+Addition, subtraction, transposition and substitution, Quintilian's *quadripartita ratio*, are the four categories of change: basic operations for manipulating and varying discourse at every scale, from letters in a word to whole speeches. The tradition has used them to classify changes to word forms as [stylistic vices](../figures-of-vice/figures-of-vice.md) or as [metaplasm](../metaplasm/metaplasm.md); as ways of generating material in [invention](../canons-of-rhetoric/invention.md); as a map of both tropes and schemes; as exercises for building [copia](../rhetorical-pedagogy/copia.md) (see [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md)); and as methods of [imitation](../rhetorical-pedagogy/imitation.md) that turn a model into something new.
 
-Silva groups two further strategies with them. [[amplification]] expands a subject and [[abbreviation]] condenses it; the pair was a standard exercise in rhetorical schooling. Taken together, these operations offer another way of mapping rhetoric: they show the same habit of mind at work in spelling, syntax, figures and composition.
+Silva groups two further strategies with them. [Amplification](amplification.md) expands a subject and [abbreviation](abbreviation.md) condenses it; the pair was a standard exercise in rhetorical schooling. Taken together, these operations offer another way of mapping rhetoric: they show the same habit of mind at work in spelling, syntax, figures and composition.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Strategy | Latin | The change |
 |---|---|---|
-| [[addition]] | adiectio | Put something in |
-| [[subtraction]] | detractio | Take something out |
-| [[transposition]] | transmutatio | Change the order |
-| [[substitution]] | immutatio | Put one thing in place of another |
-| [[amplification]] | amplificatio | Expand a subject |
-| [[abbreviation]] | | Condense a subject |
+| [Addition](addition.md) | adiectio | Put something in |
+| [Subtraction](subtraction.md) | detractio | Take something out |
+| [Transposition](transposition.md) | transmutatio | Change the order |
+| [Substitution](substitution.md) | immutatio | Put one thing in place of another |
+| [Amplification](amplification.md) | amplificatio | Expand a subject |
+| [Abbreviation](abbreviation.md) | | Condense a subject |
 
 ## Using the set today
 <!-- type: principle -->

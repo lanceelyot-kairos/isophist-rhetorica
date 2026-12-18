@@ -17,6 +17,6 @@ date_drafted: 2026-12-17
 
 Assumptio, Latin for "taking to," introduces a point to be considered, especially an extraneous argument. Silva refers it to proslepsis.
 
-See **[[proslepsis]]** for the full entry.
+See **[proslepsis](proslepsis.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/A/assumptio.htm), adapted under CC BY 3.0.

@@ -32,7 +32,7 @@ date_drafted: 2026-12-16
 ## What paromoiosis is
 <!-- type: concept -->
 
-Paromoiosis joins two figures. Its clauses are equal or nearly equal in length, as in [[isocolon]], and their words echo each other in sound, as in [[assonance]]. The result is a pair of phrases that match in shape and in sound.
+Paromoiosis joins two figures. Its clauses are equal or nearly equal in length, as in [isocolon](isocolon.md), and their words echo each other in sound, as in [assonance](assonance.md). The result is a pair of phrases that match in shape and in sound.
 
 The figure is common in verse, where line lengths are already fixed, and in slogans, where two short matching halves are easy to remember.
 
@@ -46,7 +46,7 @@ The figure is common in verse, where line lengths are already fixed, and in slog
 | Latin | None recorded |
 | English | None recorded |
 | Group | Repetition of letters, syllables and sounds |
-| Related figures | [[isocolon]], [[assonance]] |
+| Related figures | [Isocolon](isocolon.md), [assonance](assonance.md) |
 
 ## How to use paromoiosis
 <!-- type: task -->

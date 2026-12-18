@@ -37,7 +37,7 @@ date_drafted: 2026-12-17
 ## What enigma is
 <!-- type: concept -->
 
-Enigma, from the Greek *ainos*, "fable," hides meaning in a riddle or in metaphors that dare the audience to understand. Silva describes three forms. It can be a paradox: "Those hunger most who are most full." It can list attributes and leave the audience to guess what has them, as in a short poem whose answer is a rainbow. Or it can stack tropes that are each clear alone but obscure together, as in "Elizabeth Taylor, twice Cleopatra to her Anthony, never quite reconciled her Marilyn Monroe with her Scarlett O'Hara," where [[periphrasis]] repeats until the sentence teases.
+Enigma, from the Greek *ainos*, "fable," hides meaning in a riddle or in metaphors that dare the audience to understand. Silva describes three forms. It can be a paradox: "Those hunger most who are most full." It can list attributes and leave the audience to guess what has them, as in a short poem whose answer is a rainbow. Or it can stack tropes that are each clear alone but obscure together, as in "Elizabeth Taylor, twice Cleopatra to her Anthony, never quite reconciled her Marilyn Monroe with her Scarlett O'Hara," where [periphrasis](../figures-of-definition/periphrasis.md) repeats until the sentence teases.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,7 +48,7 @@ Enigma, from the Greek *ainos*, "fable," hides meaning in a riddle or in metapho
 | Greek | enigma, aenigma |
 | Latin | aenigma, sermo obscurus |
 | English | the riddle, dark saying |
-| Related | [[paradox]], [[metaphor]], [[noema]], [[schematismus]], [[allegory]], [[periphrasis]] |
+| Related | [Paradox](../figures-of-semantic-inversion/paradox.md), [metaphor](../figures-of-comparison/metaphor.md), [noema](noema.md), [schematismus](schematismus.md), [allegory](allegory.md), [periphrasis](../figures-of-definition/periphrasis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

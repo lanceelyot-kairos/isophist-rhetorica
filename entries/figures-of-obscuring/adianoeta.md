@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What adianoeta is
 <!-- type: concept -->
 
-Adianoeta carries an obvious meaning and a second, subtle one, often at odds with the first. Silva's example comes from Quintilian: "The man laid upon himself," which only hints that a man tore at his own limbs. Silva calls it a kind of [[irony]], with a difference: irony usually wants one meaning understood, while adianoeta counts on both, playing on how different audiences will hear the same words. In that it resembles [[allegory]], which also keeps a literal and a symbolic sense.
+Adianoeta carries an obvious meaning and a second, subtle one, often at odds with the first. Silva's example comes from Quintilian: "The man laid upon himself," which only hints that a man tore at his own limbs. Silva calls it a kind of [irony](../figures-of-semantic-inversion/irony.md), with a difference: irony usually wants one meaning understood, while adianoeta counts on both, playing on how different audiences will hear the same words. In that it resembles [allegory](allegory.md), which also keeps a literal and a symbolic sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Adianoeta carries an obvious meaning and a second, subtle one, often at odds wit
 | Greek | adianoeta |
 | Latin | None recorded |
 | English | double meaning |
-| Related | [[irony]], [[allegory]], [[schematismus]], [[noema]] |
+| Related | [Irony](../figures-of-semantic-inversion/irony.md), [allegory](allegory.md), [schematismus](schematismus.md), [noema](noema.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

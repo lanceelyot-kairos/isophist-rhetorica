@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What sermocinatio is
 <!-- type: concept -->
 
-Sermocinatio, Latin for "conversation," speaks in the first person for someone else, giving them words that fit their character and the speaker's purpose. It can extend to a whole dramatized scene with several voices. Silva's example, from the *Rhetorica ad Herennium*, acts out a soldier breaking into a house and the wife pleading with him. In oratory it blended readily with the [[narratio]].
+Sermocinatio, Latin for "conversation," speaks in the first person for someone else, giving them words that fit their character and the speaker's purpose. It can extend to a whole dramatized scene with several voices. Silva's example, from the *Rhetorica ad Herennium*, acts out a soldier breaking into a house and the wife pleading with him. In oratory it blended readily with the [narratio](../parts-of-an-oration/narratio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Sermocinatio, Latin for "conversation," speaks in the first person for someone e
 | Greek | dialogismus |
 | Latin | sermocinatio |
 | English | dialogue, imagined speech |
-| Related | [[ethopoeia]], [[prosopopoeia]], [[narratio]], [[progymnasma-impersonation]] |
+| Related | [Ethopoeia](../figures-of-description/ethopoeia.md), [prosopopoeia](../figures-of-comparison/prosopopoeia.md), [narratio](../parts-of-an-oration/narratio.md), [impersonation](../progymnasmata/progymnasma-impersonation.md) |
 
 > [!note] For Lance
 > Sermocinatio keeps its Latin headword because the progymnasmata entries already link it and Silva files the definition here; Day gives dialogismus as a Greek name, and Silva has a separate dialogismus page not yet read. A later batch may merge them under dialogismus with a stub.

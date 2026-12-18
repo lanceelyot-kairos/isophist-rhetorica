@@ -14,8 +14,8 @@ date_drafted: 2026-12-17
 
 # Sententia
 
-Sententia, Latin for "judgment" or "maxim," is one of Silva Rhetoricae's terms for a short, pithy saying. Puttenham called it "the sage sayer." The *Rhetorica ad Herennium* (4.17.24) treats it as a saying drawn from life that shows what is or ought to be. Under this collection's Greek-first rule, the full entry is [[gnome]].
+Sententia, Latin for "judgment" or "maxim," is one of Silva Rhetoricae's terms for a short, pithy saying. Puttenham called it "the sage sayer." The *Rhetorica ad Herennium* (4.17.24) treats it as a saying drawn from life that shows what is or ought to be. Under this collection's Greek-first rule, the full entry is [gnome](../figures-of-amplification/gnome.md).
 
-See **[[gnome]]** for the full entry.
+See **[gnome](../figures-of-amplification/gnome.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/S/sententia.htm), adapted under CC BY 3.0.

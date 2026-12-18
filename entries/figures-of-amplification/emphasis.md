@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What emphasis is
 <!-- type: concept -->
 
-Emphasis, from the Greek *phainein*, "to show," gives a quality prominence by treating it as the very substance of the thing that has it. Puttenham calls it "the renforcer." Quintilian's sense is close to implication: the words suggest more than they say, as when a person is called "a man" to mean "a real man." Silva relates it to [[hyperbole]] and [[sarcasmus]]. Our reading: "she is kindness itself" is emphasis, since the quality stands in for the person.
+Emphasis, from the Greek *phainein*, "to show," gives a quality prominence by treating it as the very substance of the thing that has it. Puttenham calls it "the renforcer." Quintilian's sense is close to implication: the words suggest more than they say, as when a person is called "a man" to mean "a real man." Silva relates it to [hyperbole](hyperbole.md) and [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md). Our reading: "she is kindness itself" is emphasis, since the quality stands in for the person.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Emphasis, from the Greek *phainein*, "to show," gives a quality prominence by tr
 | Greek | emphasis |
 | Latin | None recorded |
 | English | the renforcer |
-| Related | [[hyperbole]], [[sarcasmus]], [[antonomasia]] |
+| Related | [Hyperbole](hyperbole.md), [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md), [antonomasia](../figures-of-substitution/antonomasia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

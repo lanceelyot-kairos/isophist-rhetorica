@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What prolepsis is
 <!-- type: concept -->
 
-Prolepsis, from the Greek for "a preconception," is a figure of anticipation. Silva gives it two senses. The first is a synonym for [[procatalepsis]], anticipating and answering an objection, which this collection files under that name. The second, filed here, speaks of something future as already done or existing: "Oh, I am a dead man!" refers less to the present moment than to what is about to happen. Silva's scriptural example says of Christ's final victory, "Thou hast put all things in subjection under his feet" (Hebrews 2:8).
+Prolepsis, from the Greek for "a preconception," is a figure of anticipation. Silva gives it two senses. The first is a synonym for [procatalepsis](../figures-of-refutation/procatalepsis.md), anticipating and answering an objection, which this collection files under that name. The second, filed here, speaks of something future as already done or existing: "Oh, I am a dead man!" refers less to the present moment than to what is about to happen. Silva's scriptural example says of Christ's final victory, "Thou hast put all things in subjection under his feet" (Hebrews 2:8).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Prolepsis, from the Greek for "a preconception," is a figure of anticipation. Si
 | Greek | prolepsis |
 | Latin | prolepsie |
 | English | anticipation, the propounder |
-| Related | [[procatalepsis]], [[ampliatio]], [[enallage]] |
+| Related | [Procatalepsis](../figures-of-refutation/procatalepsis.md), [ampliatio](ampliatio.md), [enallage](../figures-of-grammar/enallage.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

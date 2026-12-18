@@ -33,9 +33,9 @@ date_drafted: 2026-12-17
 ## What imitation is
 <!-- type: concept -->
 
-Imitation was a basic method in Roman and Renaissance schooling, the practical counterpart (*exercitatio*) to theory (*ars*; see [[rhetorical-ability]]). It ran at every level. Beginners copied a model's spelling and grammar; more advanced students parsed, then moved into [[rhetorical-analysis]] of figures, arguments and arrangement, recording passages in copybooks to quote or imitate later.
+Imitation was a basic method in Roman and Renaissance schooling, the practical counterpart (*exercitatio*) to theory (*ars*; see [rhetorical ability](rhetorical-ability.md)). It ran at every level. Beginners copied a model's spelling and grammar; more advanced students parsed, then moved into [rhetorical analysis](rhetorical-analysis.md) of figures, arguments and arrangement, recording passages in copybooks to quote or imitate later.
 
-Most imitative exercises took one of two shapes: keep the model's form and supply new content, or keep its content and supply a new form. The aim was a graded apprenticeship in the best expression of the best authors. Imitation was the bridge from reading to writing, and the place where [[arrangement]] and [[style]] were handled together rather than as separate chapters. It sits close to amplification and variation: students moved from tight imitations to loose ones, using models as starting points for longer work of their own.
+Most imitative exercises took one of two shapes: keep the model's form and supply new content, or keep its content and supply a new form. The aim was a graded apprenticeship in the best expression of the best authors. Imitation was the bridge from reading to writing, and the place where [arrangement](../canons-of-rhetoric/arrangement.md) and [style](../canons-of-rhetoric/style.md) were handled together rather than as separate chapters. It sits close to amplification and variation: students moved from tight imitations to loose ones, using models as starting points for longer work of their own.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -45,8 +45,8 @@ Most imitative exercises took one of two shapes: keep the model's form and suppl
 | Greek | mimesis |
 | Latin | imitatio |
 | English | imitation, imitation of models |
-| Not to be confused with | [[mimesis]], which in Silva names a figure (imitating someone's words or manner), not the teaching method |
-| Related | [[rhetorical-analysis]], [[rhetorical-exercises]], [[copia]], [[mimesis]], [[invention]], [[virtues-of-style]] |
+| Not to be confused with | [Mimesis](../figures-of-description/mimesis.md), which in Silva names a figure (imitating someone's words or manner), not the teaching method |
+| Related | [Rhetorical analysis](rhetorical-analysis.md), [rhetorical exercises](rhetorical-exercises.md), [copia](copia.md), [mimesis](../figures-of-description/mimesis.md), [invention](../canons-of-rhetoric/invention.md), [virtues of style](../canons-of-rhetoric/virtues-of-style.md) |
 
 ## How to use imitation
 <!-- type: task -->

@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What prothesis is
 <!-- type: concept -->
 
-Prothesis, from the Greek for "placing before," adds a letter or syllable to the beginning of a word. Silva's examples include "Adown we tumbled" and Shakespeare's "to enlard his fat-already pride" (*Troilus and Cressida* 2.3.194-195), where "enlard" adds a syllable to "lard." Its opposite is [[aphaeresis]], which removes from the beginning.
+Prothesis, from the Greek for "placing before," adds a letter or syllable to the beginning of a word. Silva's examples include "Adown we tumbled" and Shakespeare's "to enlard his fat-already pride" (*Troilus and Cressida* 2.3.194-195), where "enlard" adds a syllable to "lard." Its opposite is [aphaeresis](aphaeresis.md), which removes from the beginning.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Prothesis, from the Greek for "placing before," adds a letter or syllable to the
 | Greek | prothesis, prosthesis |
 | Latin | appositio |
 | English | apposition, addition at the first |
-| Related | [[aphaeresis]], [[epenthesis]], [[paragoge]] |
+| Related | [Aphaeresis](aphaeresis.md), [epenthesis](epenthesis.md), [paragoge](paragoge.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

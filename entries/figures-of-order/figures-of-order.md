@@ -33,27 +33,27 @@ Silva describes the figures of order as the ways sounds, letters, words or ideas
 
 | Figure | What is ordered |
 |---|---|
-| [[parecbasis]] | A digression placed out of logical order |
-| [[chiasmus]] | Ideas or structures repeated in reverse order |
-| [[antimetabole]] | The same words repeated in reverse order |
-| [[hysteron-proteron]] | Events told out of time order |
-| [[catacosmesis]] | Words ordered from greater to lesser |
-| [[synthesis]] | The apt arrangement of a whole composition |
-| [[hyperbaton]] | Normal word order inverted, in general |
-| [[anastrophe]] | A single departure from normal word order |
-| [[hypallage]] | Words attached to the wrong partners |
-| [[acrostic]] | First letters of lines that spell a word |
-| [[metathesis]] | Letters transposed within a word |
-| [[cacosyntheton]] | Vice: words badly placed |
-| [[synchysis]] | Vice: word order confused past understanding |
+| [Parecbasis](parecbasis.md) | A digression placed out of logical order |
+| [Chiasmus](chiasmus.md) | Ideas or structures repeated in reverse order |
+| [Antimetabole](antimetabole.md) | The same words repeated in reverse order |
+| [Hysteron proteron](hysteron-proteron.md) | Events told out of time order |
+| [Catacosmesis](catacosmesis.md) | Words ordered from greater to lesser |
+| [Synthesis](synthesis.md) | The apt arrangement of a whole composition |
+| [Hyperbaton](hyperbaton.md) | Normal word order inverted, in general |
+| [Anastrophe](anastrophe.md) | A single departure from normal word order |
+| [Hypallage](hypallage.md) | Words attached to the wrong partners |
+| [Acrostic](acrostic.md) | First letters of lines that spell a word |
+| [Metathesis](metathesis.md) | Letters transposed within a word |
+| [Cacosyntheton](cacosyntheton.md) | Vice: words badly placed |
+| [Synchysis](synchysis.md) | Vice: word order confused past understanding |
 
-Silva also lists these figures of order, filed in other sets here: [[eutrepismus]], [[enumeratio]] and [[climax]] ([[figures-of-amplification]]); [[taxis]] and [[merismus]] ([[figures-of-division]]); [[parallelism]] ([[figures-of-parallelism]]); [[hysterologia]], [[parenthesis]] and [[tmesis]] ([[figures-of-interruption]]).
+Silva also lists these figures of order, filed in other sets here: [eutrepismus](../figures-of-amplification/eutrepismus.md), [enumeratio](../figures-of-amplification/enumeratio.md) and [climax](../figures-of-amplification/climax.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [taxis](../figures-of-division/taxis.md) and [merismus](../figures-of-division/merismus.md) ([figures of division](../figures-of-division/figures-of-division.md)); [parallelism](../figures-of-parallelism/parallelism.md) ([figures of parallelism](../figures-of-parallelism/figures-of-parallelism.md)); [hysterologia](../figures-of-interruption/hysterologia.md), [parenthesis](../figures-of-interruption/parenthesis.md) and [tmesis](../figures-of-interruption/tmesis.md) ([figures of interruption](../figures-of-interruption/figures-of-interruption.md)).
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[abecedarian]] | Orders items alphabetically |
+| [Abecedarian](abecedarian.md) | Orders items alphabetically |
 
 ## Using the set today
 <!-- type: principle -->

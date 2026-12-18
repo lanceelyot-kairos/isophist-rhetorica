@@ -40,7 +40,7 @@ date_drafted: 2026-12-16
 
 Synonymia puts several synonyms together to amplify or explain a subject. Silva describes it as a kind of repetition that adds either emotional force or intellectual clarity, often in parallel phrases. Puttenham called it "the figure of store."
 
-The names point to its two uses. The Latin *interpretatio*, "interpretation," suggests explanation: each synonym narrows down what the term means. The related Greek term [[congeries]], "heap," suggests feeling: synonyms piled up for force.
+The names point to its two uses. The Latin *interpretatio*, "interpretation," suggests explanation: each synonym narrows down what the term means. The related Greek term [congeries](../figures-of-pathos/congeries.md), "heap," suggests feeling: synonyms piled up for force.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +52,7 @@ The names point to its two uses. The Latin *interpretatio*, "interpretation," su
 | Latin | interpretatio, nominis communio |
 | English | synonymy, the figure of store, the interpreter |
 | Group | Repetition of ideas |
-| Related figures | [[exergasia]], [[tautologia]], [[scesis-onomaton]], [[congeries]] |
+| Related figures | [Exergasia](exergasia.md), [tautologia](tautologia.md), [scesis onomaton](scesis-onomaton.md), [congeries](../figures-of-pathos/congeries.md) |
 
 ## How to use synonymia
 <!-- type: task -->
@@ -64,7 +64,7 @@ The names point to its two uses. The Latin *interpretatio*, "interpretation," su
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Synonymia helps when one word may be misread, or when one word is too weak for the moment. Without either reason, the synonyms are [[tautologia]]. The test is whether each new word adds a shade the others lacked.
+Synonymia helps when one word may be misread, or when one word is too weak for the moment. Without either reason, the synonyms are [tautologia](tautologia.md). The test is whether each new word adds a shade the others lacked.
 
 ## Example: defining a term for a mixed audience
 <!-- type: example -->

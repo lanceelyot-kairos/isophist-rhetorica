@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What the topic of topic of testimony is
 <!-- type: concept -->
 
-The topic of testimony draws on sources outside the speaker's own reasoning. Silva lists nine kinds. Authorities lend credibility, and appealing to them is a main way to build [[ethos]]. Witnesses have seen or experienced the matter. Maxims or proverbs, such as [[gnome]] and [[paroemia]], open or support an argument with a saying. Rumors suggest what cannot or will not be proved, often to discredit. Oaths, more forceful in cultures that prized keeping one's word, still matter in law (see [[orcos]] and [[euche]]). Documents provide written proof. Law draws on statutes, contracts and records. Precedent refers to a past decision or to past events in general. The supernatural appeals to omens, prophecy or divine signs (see [[paraenesis]]). Aristotle called these "inartistic" proofs, since the speaker finds rather than invents them.
+The topic of testimony draws on sources outside the speaker's own reasoning. Silva lists nine kinds. Authorities lend credibility, and appealing to them is a main way to build [ethos](../persuasive-appeals/ethos.md). Witnesses have seen or experienced the matter. Maxims or proverbs, such as [gnome](../figures-of-amplification/gnome.md) and [paroemia](../figures-of-place/paroemia.md), open or support an argument with a saying. Rumors suggest what cannot or will not be proved, often to discredit. Oaths, more forceful in cultures that prized keeping one's word, still matter in law (see [orcos](../figures-of-ethos/orcos.md) and [euche](../figures-of-ethos/euche.md)). Documents provide written proof. Law draws on statutes, contracts and records. Precedent refers to a past decision or to past events in general. The supernatural appeals to omens, prophecy or divine signs (see [paraenesis](../figures-of-pathos/paraenesis.md)). Aristotle called these "inartistic" proofs, since the speaker finds rather than invents them.
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ The topic of testimony draws on sources outside the speaker's own reasoning. Sil
 | Latin | testimonium |
 | English | testimony, external proof |
 | Subtopics | Authorities; witnesses; maxims or proverbs; rumors; oaths; documents; law; precedent; the supernatural |
-| Related figures | [[martyria]], [[orcos]], [[euche]], [[eustathia]], [[deesis]], [[anamnesis]], [[antirrhesis]], [[epiphonema]] |
-| Related | [[ethos]], [[martyria]], [[orcos]], [[euche]], [[gnome]], [[paroemia]], [[progymnasma-chreia]], [[progymnasma-proverb]], [[progymnasma-law]] |
+| Related figures | [Martyria](../figures-of-ethos/martyria.md), [orcos](../figures-of-ethos/orcos.md), [euche](../figures-of-ethos/euche.md), [eustathia](../figures-of-ethos/eustathia.md), [deesis](../figures-of-pathos/deesis.md), [anamnesis](../figures-of-ethos/anamnesis.md), [antirrhesis](../figures-of-refutation/antirrhesis.md), [epiphonema](../figures-of-summary/epiphonema.md) |
+| Related | [Ethos](../persuasive-appeals/ethos.md), [martyria](../figures-of-ethos/martyria.md), [orcos](../figures-of-ethos/orcos.md), [euche](../figures-of-ethos/euche.md), [gnome](../figures-of-amplification/gnome.md), [paroemia](../figures-of-place/paroemia.md), [chreia](../progymnasmata/progymnasma-chreia.md), [proverb](../progymnasmata/progymnasma-proverb.md), [law](../progymnasmata/progymnasma-law.md) |
 
 ## How to use the topic to find arguments
 <!-- type: task -->

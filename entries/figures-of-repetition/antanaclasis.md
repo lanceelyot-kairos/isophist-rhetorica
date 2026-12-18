@@ -49,7 +49,7 @@ Antistasis, the repetition of a word in a contrary sense, is often treated as th
 | Latin | refractio |
 | English | the rebound, word-clashing |
 | Group | Repetition of words |
-| Related figures | [[ploce]], [[diaphora]], [[polyptoton]], [[paronomasia]] |
+| Related figures | [Ploce](ploce.md), [diaphora](diaphora.md), [polyptoton](polyptoton.md), [paronomasia](../figures-of-wordplay/paronomasia.md) |
 
 ## How to use antanaclasis
 <!-- type: task -->

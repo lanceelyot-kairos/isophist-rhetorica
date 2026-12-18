@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What macrologia is
 <!-- type: concept -->
 
-Macrologia, from the Greek for "long speaking," is longwindedness: more words than necessary in an attempt to appear eloquent. Silva's example is Polonius in *Hamlet*, who announces "brevity is the soul of wit" in the middle of a speech that takes eight lines to say "your son is mad." Where [[perissologia]] names wordiness in general, macrologia adds the motive: the speaker wants to sound impressive.
+Macrologia, from the Greek for "long speaking," is longwindedness: more words than necessary in an attempt to appear eloquent. Silva's example is Polonius in *Hamlet*, who announces "brevity is the soul of wit" in the middle of a speech that takes eight lines to say "your son is mad." Where [perissologia](perissologia.md) names wordiness in general, macrologia adds the motive: the speaker wants to sound impressive.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Macrologia, from the Greek for "long speaking," is longwindedness: more words th
 | Greek | macrologia |
 | Latin | None recorded |
 | English | macrology, longwindedness |
-| Related | [[periergia]], [[tautologia]], [[perissologia]] |
+| Related | [Periergia](periergia.md), [tautologia](../figures-of-repetition/tautologia.md), [perissologia](perissologia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

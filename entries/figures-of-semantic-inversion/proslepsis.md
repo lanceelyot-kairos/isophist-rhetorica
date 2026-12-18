@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What proslepsis is
 <!-- type: concept -->
 
-Proslepsis, from the Greek *pros*, "toward," and *lepsis*, "a taking," is [[paralipsis]] taken to its extreme: the speaker claims to pass over a matter and then supplies the full details. The Latin names are assumptio and circumductio. Silva's example is a political attack that says it "would be unseemly" to dwell on an opponent's scandals and then dwells on each of them. Silva's assumptio page also describes introducing an extraneous argument.
+Proslepsis, from the Greek *pros*, "toward," and *lepsis*, "a taking," is [paralipsis](paralipsis.md) taken to its extreme: the speaker claims to pass over a matter and then supplies the full details. The Latin names are assumptio and circumductio. Silva's example is a political attack that says it "would be unseemly" to dwell on an opponent's scandals and then dwells on each of them. Silva's assumptio page also describes introducing an extraneous argument.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Proslepsis, from the Greek *pros*, "toward," and *lepsis*, "a taking," is [[para
 | Greek | proslepsis |
 | Latin | assumptio, circumductio |
 | English | assumption |
-| Related | [[paralipsis]], [[cataphasis]], [[apophasis]] |
+| Related | [Paralipsis](paralipsis.md), [cataphasis](cataphasis.md), [apophasis](../figures-of-refutation/apophasis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

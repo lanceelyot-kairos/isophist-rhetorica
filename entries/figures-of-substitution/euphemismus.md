@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What euphemismus is
 <!-- type: concept -->
 
-Euphemismus, from the Greek *euphemizein*, "to speak fair," substitutes a more favorable term for a pejorative or socially delicate one. Silva's example is from *Richard II*, where Northumberland reports John of Gaunt's death: "His tongue is now a stringless instrument." Silva files it among the figures of substitution and points to [[decorum]]. Following the Greek-first rule, the entry uses Silva's euphemismus rather than the English euphemism.
+Euphemismus, from the Greek *euphemizein*, "to speak fair," substitutes a more favorable term for a pejorative or socially delicate one. Silva's example is from *Richard II*, where Northumberland reports John of Gaunt's death: "His tongue is now a stringless instrument." Silva files it among the figures of substitution and points to [decorum](../encompassing-terms/decorum.md). Following the Greek-first rule, the entry uses Silva's euphemismus rather than the English euphemism.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Euphemismus, from the Greek *euphemizein*, "to speak fair," substitutes a more f
 | Greek | euphemismus, euphemismos |
 | Latin | None recorded |
 | English | euphemism |
-| Related | [[periphrasis]], [[paradiastole]], [[decorum]], [[meiosis]] |
+| Related | [Periphrasis](../figures-of-definition/periphrasis.md), [paradiastole](paradiastole.md), [decorum](../encompassing-terms/decorum.md), [meiosis](../figures-of-definition/meiosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

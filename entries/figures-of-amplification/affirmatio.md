@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What affirmatio is
 <!-- type: concept -->
 
-Affirmatio, Latin for "assertion," is a general figure of emphasis: stating something as though it had been disputed or as an answer to a question, when it has not been. Silva also lists the English "affirmation" for [[cataphasis]], a different figure. Our reading: affirmatio supplies an imagined challenge so that the statement lands as a rebuttal.
+Affirmatio, Latin for "assertion," is a general figure of emphasis: stating something as though it had been disputed or as an answer to a question, when it has not been. Silva also lists the English "affirmation" for [cataphasis](../figures-of-semantic-inversion/cataphasis.md), a different figure. Our reading: affirmatio supplies an imagined challenge so that the statement lands as a rebuttal.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Affirmatio, Latin for "assertion," is a general figure of emphasis: stating some
 | Greek | None recorded |
 | Latin | affirmatio |
 | English | affirmation, assertion |
-| Related | [[cataphasis]], [[anthypophora]], [[erotema]] |
+| Related | [Cataphasis](../figures-of-semantic-inversion/cataphasis.md), [anthypophora](../figures-of-refutation/anthypophora.md), [erotema](../figures-of-refutation/erotema.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

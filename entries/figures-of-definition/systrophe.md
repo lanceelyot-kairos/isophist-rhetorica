@@ -42,7 +42,7 @@ Systrophe, from the Greek for "turning together," lists many qualities or descri
 | Greek | systrophe |
 | Latin | None recorded |
 | English | heaping of qualities |
-| Related | [[periphrasis]], [[horismus]], [[congeries]] |
+| Related | [Periphrasis](periphrasis.md), [horismus](horismus.md), [congeries](../figures-of-pathos/congeries.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -42,7 +42,7 @@ Epexegesis, from the Greek for "explaining in addition," interprets what one has
 | Greek | epexegesis |
 | Latin | None recorded |
 | English | explanation, that is to say |
-| Related | [[correctio]], [[metabasis]], [[appositio]] |
+| Related | [Correctio](correctio.md), [metabasis](metabasis.md), [appositio](../figures-of-interruption/appositio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

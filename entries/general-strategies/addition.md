@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What addition is
 <!-- type: concept -->
 
-Addition is one of the four [[general-strategies]] for changing discourse. It puts something in, at any level from a syllable to a whole section. It is closely related to [[amplification]] and often used as a synonym for it.
+Addition is one of the four [general rhetorical strategies](general-strategies.md) for changing discourse. It puts something in, at any level from a syllable to a whole section. It is closely related to [amplification](amplification.md) and often used as a synonym for it.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -41,14 +41,14 @@ Addition is one of the four [[general-strategies]] for changing discourse. It pu
 | Greek | None recorded |
 | Latin | adiectio, addendo |
 | English | addition, adding |
-| Figures of addition in word forms | [[diastole]] (lengthening a vowel or syllable), [[epenthesis]], [[paragoge]], [[prothesis]]; see [[metaplasm]] |
-| Figures of addition in phrasing | [[synonymia]], [[polysyndeton]], [[epitheton]] |
-| Related | [[amplification]], [[subtraction]], [[transposition]], [[substitution]] |
+| Figures of addition in word forms | [Diastole](../metaplasm/diastole.md) (lengthening a vowel or syllable), [epenthesis](../metaplasm/epenthesis.md), [paragoge](../metaplasm/paragoge.md), [prothesis](../metaplasm/prothesis.md); see [metaplasm](../metaplasm/metaplasm.md) |
+| Figures of addition in phrasing | [Synonymia](../figures-of-repetition/synonymia.md), [polysyndeton](../figures-of-repetition/polysyndeton.md), [epitheton](../figures-of-amplification/epitheton.md) |
+| Related | [Amplification](amplification.md), [subtraction](subtraction.md), [transposition](transposition.md), [substitution](substitution.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Addition emphasizes, clarifies and slows a reader down. It misfires when it adds without purpose; the tradition's names for that are [[pleonasm]] and [[periergia]].
+Addition emphasizes, clarifies and slows a reader down. It misfires when it adds without purpose; the tradition's names for that are [pleonasm](../figures-of-repetition/pleonasm.md) and [periergia](../figures-of-vice/periergia.md).
 
 ## Example: adding for emphasis
 <!-- type: example -->

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What acrostic is
 <!-- type: concept -->
 
-An acrostic, from the Greek for "end of a row," arranges the first letters of successive lines so they spell a word or run through the alphabet (an abecedarian). Silva's three-line example spells "YES." It relates the figure to [[alliteration]] and [[anaphora]], which also work at the start of words or lines.
+An acrostic, from the Greek for "end of a row," arranges the first letters of successive lines so they spell a word or run through the alphabet (an abecedarian). Silva's three-line example spells "YES." It relates the figure to [alliteration](../figures-of-repetition/alliteration.md) and [anaphora](../figures-of-repetition/anaphora.md), which also work at the start of words or lines.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ An acrostic, from the Greek for "end of a row," arranges the first letters of su
 | Greek | acrostichis, parastichis |
 | Latin | None recorded |
 | English | acrostic |
-| Related | [[alliteration]], [[anaphora]] |
+| Related | [Alliteration](../figures-of-repetition/alliteration.md), [anaphora](../figures-of-repetition/anaphora.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -44,9 +44,9 @@ Ethopoeia, from the Greek *ethos*, "character," and *poeia*, "making," describes
 | Greek | ethopoeia, aetopeia |
 | Latin | moralis confictio |
 | English | description of manners |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Exercise | [[progymnasma-impersonation]], which practices ethopoeia |
-| Related | [[characterismus]], [[prosopopoeia]], [[sermocinatio]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Exercise | [Impersonation](../progymnasmata/progymnasma-impersonation.md), which practices ethopoeia |
+| Related | [Characterismus](characterismus.md), [prosopopoeia](../figures-of-comparison/prosopopoeia.md), [sermocinatio](../figures-of-amplification/sermocinatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

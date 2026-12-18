@@ -40,7 +40,7 @@ date_drafted: 2026-12-17
 ## What catachresis is
 <!-- type: concept -->
 
-Catachresis, Greek for "misuse," applies a word to a context different from its proper one. It is generally called a vice, but Quintilian defends it as the way a language adapts existing words where no proper term exists. Silva's examples: "the elbow of his nose"; "parricide," literally a father-killer, stretched to the killing of a mother or brother; ordering music "sight unseen"; a podcast's "soundseeing tour." Puttenham called it "the figure of abuse." It sits close to [[metaphor]], but a metaphor substitutes one term for another available term, while catachresis often fills a gap.
+Catachresis, Greek for "misuse," applies a word to a context different from its proper one. It is generally called a vice, but Quintilian defends it as the way a language adapts existing words where no proper term exists. Silva's examples: "the elbow of his nose"; "parricide," literally a father-killer, stretched to the killing of a mother or brother; ordering music "sight unseen"; a podcast's "soundseeing tour." Puttenham called it "the figure of abuse." It sits close to [metaphor](../figures-of-comparison/metaphor.md), but a metaphor substitutes one term for another available term, while catachresis often fills a gap.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,8 +51,8 @@ Catachresis, Greek for "misuse," applies a word to a context different from its 
 | Greek | catachresis |
 | Latin | abusio |
 | English | the figure of abuse, abusion |
-| Topic of invention | Comparison, in [[topics-of-invention]] |
-| Related | [[metaphor]], [[acyron]], [[metalepsis]], [[acyrologia]] |
+| Topic of invention | Comparison, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Metaphor](../figures-of-comparison/metaphor.md), [acyron](acyron.md), [metalepsis](../figures-of-comparison/metalepsis.md), [acyrologia](acyrologia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

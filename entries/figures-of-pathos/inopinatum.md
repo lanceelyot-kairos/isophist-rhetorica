@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What inopinatum is
 <!-- type: concept -->
 
-Inopinatum, Latin for "unexpected," expresses the speaker's inability to believe or conceive of something. Silva calls it a kind of faux wondering and a type of [[paradox]], one that works much like [[aporia]] or a rhetorical question ([[erotema]]). Its example: "It is unthinkable that this nation could compromise itself so quickly." Melanchthon gives it the names paradoxum and inopinatum. Silva's page sits at a misspelled address, inopinaturm.
+Inopinatum, Latin for "unexpected," expresses the speaker's inability to believe or conceive of something. Silva calls it a kind of faux wondering and a type of [paradox](../figures-of-semantic-inversion/paradox.md), one that works much like [aporia](../figures-of-dialogue/aporia.md) or a rhetorical question ([erotema](../figures-of-refutation/erotema.md)). Its example: "It is unthinkable that this nation could compromise itself so quickly." Melanchthon gives it the names paradoxum and inopinatum. Silva's page sits at a misspelled address, inopinaturm.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Inopinatum, Latin for "unexpected," expresses the speaker's inability to believe
 | Greek | None recorded |
 | Latin | inopinatum, paradoxum |
 | English | the wonderer |
-| Related | [[thaumasmus]], [[aporia]], [[erotema]], [[paradox]] |
+| Related | [Thaumasmus](thaumasmus.md), [aporia](../figures-of-dialogue/aporia.md), [erotema](../figures-of-refutation/erotema.md), [paradox](../figures-of-semantic-inversion/paradox.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -36,7 +36,7 @@ date_drafted: 2026-12-16
 ## What narratio is
 <!-- type: concept -->
 
-The narratio follows the introduction. The speaker gives an account of what happened and explains the nature of the case. Quintilian adds that it is followed by a *propositio*, a summary of the issues or statement of the charge. Students practiced it in the [[progymnasma-narrative]] exercise.
+The narratio follows the introduction. The speaker gives an account of what happened and explains the nature of the case. Quintilian adds that it is followed by a *propositio*, a summary of the issues or statement of the charge. Students practiced it in the [narrative](../progymnasmata/progymnasma-narrative.md) exercise.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ The narratio follows the introduction. The speaker gives an account of what happ
 | Greek | diegesis |
 | Latin | narratio |
 | English | statement of facts |
-| Related | [[progymnasma-narrative]], [[partitio]] |
+| Related | [Narrative](../progymnasmata/progymnasma-narrative.md), [partitio](partitio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

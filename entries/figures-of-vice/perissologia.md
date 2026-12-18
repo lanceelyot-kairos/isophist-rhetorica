@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What perissologia is
 <!-- type: concept -->
 
-Perissologia, from the Greek for "redundant speech," is the general fault of wordiness. More specifically, Silva says, it is [[periphrasis]], [[synonymia]], [[accumulatio]] or amplification in general carried to a fault by length or overelaboration. Each of those figures adds words for effect; perissologia is the point where the additions stop working. It sits beside [[pleonasm]], grammatical superfluity, and [[macrologia]], longwindedness.
+Perissologia, from the Greek for "redundant speech," is the general fault of wordiness. More specifically, Silva says, it is [periphrasis](../figures-of-definition/periphrasis.md), [synonymia](../figures-of-repetition/synonymia.md), [accumulatio](../figures-of-summary/accumulatio.md) or amplification in general carried to a fault by length or overelaboration. Each of those figures adds words for effect; perissologia is the point where the additions stop working. It sits beside [pleonasm](../figures-of-repetition/pleonasm.md), grammatical superfluity, and [macrologia](macrologia.md), longwindedness.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Perissologia, from the Greek for "redundant speech," is the general fault of wor
 | Latin | sermo superfluus |
 | English | perissology, wordiness |
 | General strategy | Amplification carried to a fault |
-| Related | [[pleonasm]], [[macrologia]], [[periphrasis]], [[synonymia]], [[accumulatio]] |
+| Related | [Pleonasm](../figures-of-repetition/pleonasm.md), [macrologia](macrologia.md), [periphrasis](../figures-of-definition/periphrasis.md), [synonymia](../figures-of-repetition/synonymia.md), [accumulatio](../figures-of-summary/accumulatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

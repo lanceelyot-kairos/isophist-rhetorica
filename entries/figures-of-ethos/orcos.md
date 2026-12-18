@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What orcos is
 <!-- type: concept -->
 
-Orcos, from the Greek *horkos*, "oath," is swearing that a statement is true. Silva points to oaths as a topic of testimony (see [[topics-of-invention]]). Our reading: the oath stakes the speaker's honor, or in religious settings their standing before God, on a present claim.
+Orcos, from the Greek *horkos*, "oath," is swearing that a statement is true. Silva points to oaths as a topic of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Our reading: the oath stakes the speaker's honor, or in religious settings their standing before God, on a present claim.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Orcos, from the Greek *horkos*, "oath," is swearing that a statement is true. Si
 | Greek | orcos, horkos |
 | Latin | None recorded |
 | English | the oath |
-| Related | [[euche]], [[martyria]], [[asphalia]] |
+| Related | [Euche](euche.md), [martyria](martyria.md), [asphalia](asphalia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

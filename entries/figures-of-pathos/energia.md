@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What energia is
 <!-- type: concept -->
 
-Energia, from the Greek *energeia*, "activity," is a general term for the energy or vigor of an expression. Silva warns that it is easily confused with [[enargia]], vivid description: energia need not be visual or descriptive. Aristotle used it for language that sets things in motion, especially metaphors that make inanimate things act.
+Energia, from the Greek *energeia*, "activity," is a general term for the energy or vigor of an expression. Silva warns that it is easily confused with [enargia](../figures-of-description/enargia.md), vivid description: energia need not be visual or descriptive. Aristotle used it for language that sets things in motion, especially metaphors that make inanimate things act.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Energia, from the Greek *energeia*, "activity," is a general term for the energy
 | Greek | energia, energeia |
 | Latin | None recorded |
 | English | vigor, energy of expression |
-| Related | [[enargia]], [[pathopoeia]] |
+| Related | [Enargia](../figures-of-description/enargia.md), [pathopoeia](pathopoeia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

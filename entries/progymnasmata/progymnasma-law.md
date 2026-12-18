@@ -33,7 +33,7 @@ date_drafted: 2026-12-16
 ## What the law exercise is
 <!-- type: concept -->
 
-The last exercise asks the student to defend or attack a specific law, which might be real, historical or invented. It keeps the two-sided argument of the [[progymnasma-thesis]] but applies it to a particular measure, so it stands between the general thesis and the specific cases of [[declamation]]. Silva describes it as closer to declamation than to the other exercises.
+The last exercise asks the student to defend or attack a specific law, which might be real, historical or invented. It keeps the two-sided argument of the [thesis](progymnasma-thesis.md) but applies it to a particular measure, so it stands between the general thesis and the specific cases of [declamation](../rhetorical-pedagogy/declamation.md). Silva describes it as closer to declamation than to the other exercises.
 
 Arguing a law is deliberative rhetoric, the rhetoric of assemblies deciding what to do. With it the sequence ends where public life begins.
 
@@ -44,10 +44,10 @@ Arguing a law is deliberative rhetoric, the rhetoric of assemblies deciding what
 |---|---|
 | Greek | nomou eisphora |
 | Latin | legis latio (Priscian) |
-| Set and position | [[progymnasmata]], 14 of 14 (last) |
-| Previous | [[progymnasma-thesis]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 14 of 14 (last) |
+| Previous | [Thesis](progymnasma-thesis.md) |
 | Headings | legality, justice, expediency, practicability, decency, consequences |
-| Leads to | [[deliberative]] oratory and [[declamation]] |
+| Leads to | [Deliberative oratory](../branches-of-oratory/deliberative.md) oratory and [declamation](../rhetorical-pedagogy/declamation.md) |
 | Classical example | Aphthonius argues against a law allowing an adulterer caught in the act to be killed |
 
 ## How to argue for or against a law

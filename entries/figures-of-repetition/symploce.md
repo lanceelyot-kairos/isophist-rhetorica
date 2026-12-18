@@ -40,7 +40,7 @@ date_drafted: 2026-12-16
 
 Symploce repeats both the opening and the ending of successive clauses, so only the middle changes: "We test it before launch. We test it after launch. We test it whenever the code changes." The name comes from a Greek word for weaving together.
 
-It combines [[anaphora]] and [[epistrophe]]. When whole phrases rather than words frame successive paragraphs, the figure is [[coenotes]].
+It combines [anaphora](anaphora.md) and [epistrophe](epistrophe.md). When whole phrases rather than words frame successive paragraphs, the figure is [coenotes](coenotes.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +52,7 @@ It combines [[anaphora]] and [[epistrophe]]. When whole phrases rather than word
 | Latin | complexio, conplexio |
 | English | the figure of reply, adjunct |
 | Group | Repetition of words |
-| Related figures | [[anaphora]], [[epistrophe]], [[coenotes]] |
+| Related figures | [Anaphora](anaphora.md), [epistrophe](epistrophe.md), [coenotes](coenotes.md) |
 
 ## How to use symploce
 <!-- type: task -->

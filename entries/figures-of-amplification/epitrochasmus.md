@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What epitrochasmus is
 <!-- type: concept -->
 
-Epitrochasmus, from the Greek *epitrochazein*, "to run swiftly over," touches rapidly on one point and then another. The Latin name is percursio. Silva notes that it often comes about through [[asyndeton]], the absence of conjunctions, and relates it to [[climax]] and [[congeries]]. Melanchthon groups it with congeries and synathroesmus.
+Epitrochasmus, from the Greek *epitrochazein*, "to run swiftly over," touches rapidly on one point and then another. The Latin name is percursio. Silva notes that it often comes about through [asyndeton](../figures-of-omission/asyndeton.md), the absence of conjunctions, and relates it to [climax](climax.md) and [congeries](../figures-of-pathos/congeries.md). Melanchthon groups it with congeries and synathroesmus.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Epitrochasmus, from the Greek *epitrochazein*, "to run swiftly over," touches ra
 | Greek | epitrochasmus |
 | Latin | percursio |
 | English | the running over |
-| Related | [[asyndeton]], [[climax]], [[congeries]], [[synathroesmus]] |
+| Related | [Asyndeton](../figures-of-omission/asyndeton.md), [climax](climax.md), [congeries](../figures-of-pathos/congeries.md), [synathroesmus](../figures-of-summary/synathroesmus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

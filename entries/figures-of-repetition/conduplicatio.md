@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 
 Conduplicatio means "doubling." In its broad sense it names any repetition of a word or words. In its narrower sense it is the repetition of a key word in adjacent phrases or clauses, so that the second use picks up the first and presses on it.
 
-Because the term is broad, writers have used it for figures with more precise names, especially [[ploce]] and [[epizeuxis]]. Silva treats it as one of the general terms for repetition. Its classic use is emotional: the repeated word carries the speaker's feeling into the next clause.
+Because the term is broad, writers have used it for figures with more precise names, especially [ploce](ploce.md) and [epizeuxis](epizeuxis.md). Silva treats it as one of the general terms for repetition. Its classic use is emotional: the repeated word carries the speaker's feeling into the next clause.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Because the term is broad, writers have used it for figures with more precise na
 | Latin | conduplicatio |
 | English | doubling |
 | Group | General terms; Repetition of words |
-| Related figures | [[ploce]], [[epizeuxis]], [[diacope]] |
+| Related figures | [Ploce](ploce.md), [epizeuxis](epizeuxis.md), [diacope](diacope.md) |
 
 ## How to use conduplicatio
 <!-- type: task -->

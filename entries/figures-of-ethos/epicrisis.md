@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What epicrisis is
 <!-- type: concept -->
 
-Epicrisis, from the Greek *epi*, "upon," and *krisis*, "decision, judgment," is quoting a passage and commenting on it. The Latin name is adjudicatio. Silva relates it to [[anamnesis]], recalling past matters, and to the [[progymnasma-chreia]], the exercise that expands on a saying. Our reading: the quotation borrows authority and the comment claims it, so the figure shows the speaker as a judge of the source.
+Epicrisis, from the Greek *epi*, "upon," and *krisis*, "decision, judgment," is quoting a passage and commenting on it. The Latin name is adjudicatio. Silva relates it to [anamnesis](anamnesis.md), recalling past matters, and to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise that expands on a saying. Our reading: the quotation borrows authority and the comment claims it, so the figure shows the speaker as a judge of the source.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Epicrisis, from the Greek *epi*, "upon," and *krisis*, "decision, judgment," is 
 | Greek | epicrisis |
 | Latin | adjudicatio |
 | English | quotation with comment |
-| Related | [[anamnesis]], [[progymnasma-chreia]], [[martyria]] |
+| Related | [Anamnesis](anamnesis.md), [chreia](../progymnasmata/progymnasma-chreia.md), [martyria](martyria.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

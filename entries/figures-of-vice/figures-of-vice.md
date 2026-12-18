@@ -36,27 +36,27 @@ The tradition built a large vocabulary for faults of style. Silva explains that 
 
 | Vice | The fault |
 |---|---|
-| [[battologia]] | Vain repetition |
-| [[perissologia]] | Wordiness in general |
-| [[macrologia]] | Longwindedness meant to sound eloquent |
-| [[parelcon]] | A superfluous word, often two words for one |
-| [[periergia]] | Overworked language, too many figures |
-| [[bomphiologia]] | Bragging exaggeration |
-| [[cacozelia]] | Affected diction, such as foreign words to seem learned |
-| [[soraismus]] | Mixing languages affectedly or clumsily |
-| [[graecismus]] | Greek words or constructions as affectation |
-| [[barbarism]] | Nonstandard words, forms or pronunciation |
-| [[acyrologia]] | A wrong word, often one that sounds like the right one |
-| [[acyron]] | A word contrary to what is meant |
-| [[catachresis]] | A word stretched beyond its proper use |
-| [[cacemphaton]] | A foul or ill-sounding expression |
-| [[amphibologia]] | Grammatical ambiguity |
-| [[skotison]] | Deliberate obscurity |
-| [[aschematiston]] | Plain, unadorned style, or clumsy figures |
-| [[heterogenium]] | Changing the subject to dodge an issue |
-| [[parrhesia]] | Frank speech, sometimes counted a vice |
+| [Battologia](battologia.md) | Vain repetition |
+| [Perissologia](perissologia.md) | Wordiness in general |
+| [Macrologia](macrologia.md) | Longwindedness meant to sound eloquent |
+| [Parelcon](parelcon.md) | A superfluous word, often two words for one |
+| [Periergia](periergia.md) | Overworked language, too many figures |
+| [Bomphiologia](bomphiologia.md) | Bragging exaggeration |
+| [Cacozelia](cacozelia.md) | Affected diction, such as foreign words to seem learned |
+| [Soraismus](soraismus.md) | Mixing languages affectedly or clumsily |
+| [Graecismus](graecismus.md) | Greek words or constructions as affectation |
+| [Barbarism](barbarism.md) | Nonstandard words, forms or pronunciation |
+| [Acyrologia](acyrologia.md) | A wrong word, often one that sounds like the right one |
+| [Acyron](acyron.md) | A word contrary to what is meant |
+| [Catachresis](catachresis.md) | A word stretched beyond its proper use |
+| [Cacemphaton](cacemphaton.md) | A foul or ill-sounding expression |
+| [Amphibologia](amphibologia.md) | Grammatical ambiguity |
+| [Skotison](skotison.md) | Deliberate obscurity |
+| [Aschematiston](aschematiston.md) | Plain, unadorned style, or clumsy figures |
+| [Heterogenium](heterogenium.md) | Changing the subject to dodge an issue |
+| [Parrhesia](parrhesia.md) | Frank speech, sometimes counted a vice |
 
-Silva also lists these, filed in other sets here: [[tautologia]], [[pleonasm]], [[paroemion]] and [[homiologia]] ([[figures-of-repetition]]), with [[homoeoprophoron]] as a stub; [[hypallage]] and [[cacosyntheton]] ([[figures-of-order]]); [[solecism]] ([[figures-of-grammar]]); and [[epenthesis]] ([[metaplasm]]).
+Silva also lists these, filed in other sets here: [tautologia](../figures-of-repetition/tautologia.md), [pleonasm](../figures-of-repetition/pleonasm.md), [paroemion](../figures-of-repetition/paroemion.md) and [homiologia](../figures-of-repetition/homiologia.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)), with [homoeoprophoron](../figures-of-repetition/homoeoprophoron.md) as a stub; [hypallage](../figures-of-order/hypallage.md) and [cacosyntheton](../figures-of-order/cacosyntheton.md) ([figures of order](../figures-of-order/figures-of-order.md)); [solecism](../figures-of-grammar/solecism.md) ([figures of grammar](../figures-of-grammar/figures-of-grammar.md)); and [epenthesis](../metaplasm/epenthesis.md) ([metaplasm](../metaplasm/metaplasm.md)).
 
 ## Using the set today
 <!-- type: principle -->
@@ -68,7 +68,7 @@ Naming a vice turns a vague sense that something reads badly into a diagnosis wi
 
 **Claim:** The stylistic vices are the oldest checklist for what is now called AI slop.
 
-**Grounds:** Wordiness ([[perissologia]], [[macrologia]]), overworked figures ([[periergia]]), inflated claims ([[bomphiologia]]) and padding with synonyms ([[parelcon]]) are among the patterns readers flag in generated text.
+**Grounds:** Wordiness ([perissologia](perissologia.md), [macrologia](macrologia.md)), overworked figures ([periergia](periergia.md)), inflated claims ([bomphiologia](bomphiologia.md)) and padding with synonyms ([parelcon](parelcon.md)) are among the patterns readers flag in generated text.
 
 **Warrant:** Our reading: a named vice gives a reviewer or a prompt something specific to check, which is why this set pairs with the ai-slop-check and figure-swap practice.
 

@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 
 Repotia repeats a phrase but changes its style, wording or tone: the same point said once formally and once plainly, or once coolly and once warmly. The Latin word means "a second round of drinks," which fits a phrase coming back for another pass.
 
-Silva also records a second, unrelated sense: a speech celebrating a wedding feast. This entry covers only the figure of repetition. Repotia is close to [[exergasia]], which repeats an idea in many forms, but repotia stays with one phrase.
+Silva also records a second, unrelated sense: a speech celebrating a wedding feast. This entry covers only the figure of repetition. Repotia is close to [exergasia](exergasia.md), which repeats an idea in many forms, but repotia stays with one phrase.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Silva also records a second, unrelated sense: a speech celebrating a wedding fea
 | Latin | repotia |
 | English | second round of drinks |
 | Group | Repetition of clauses and phrases |
-| Related figures | [[exergasia]], [[synonymia]] |
+| Related figures | [Exergasia](exergasia.md), [synonymia](synonymia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

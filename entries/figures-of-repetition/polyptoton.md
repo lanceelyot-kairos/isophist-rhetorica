@@ -37,7 +37,7 @@ date_drafted: 2026-12-16
 
 Polyptoton repeats a root in different forms: "the writer writes for readers who read in a hurry." The word changes its grammatical job, from noun to verb or from one tense to another, while its core stays the same.
 
-Several names overlap here. Adnominatio is used as a synonym when it means repeating a word in a different form, and this collection covers it in this entry. [[paregmenon]] is a broader term for repeating a word or its cognates, and [[traductio]] is sometimes used for the same figure.
+Several names overlap here. Adnominatio is used as a synonym when it means repeating a word in a different form, and this collection covers it in this entry. [Paregmenon](paregmenon.md) is a broader term for repeating a word or its cognates, and [traductio](traductio.md) is sometimes used for the same figure.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +49,7 @@ Several names overlap here. Adnominatio is used as a synonym when it means repea
 | Latin | traductio, adnominatio |
 | English | the translacer, many inflections |
 | Group | Repetition of words |
-| Related figures | [[paregmenon]], [[traductio]], [[ploce]], [[antanaclasis]], [[paronomasia]] |
+| Related figures | [Paregmenon](paregmenon.md), [traductio](traductio.md), [ploce](ploce.md), [antanaclasis](antanaclasis.md), [paronomasia](../figures-of-wordplay/paronomasia.md) |
 
 > [!note] For Lance
 > Silva lists adnominatio with three meanings: a synonym for paronomasia, a synonym for polyptoton, and play on the literal sense of a proper name. Only the second is merged here. The other two may belong with paronomasia when that entry is written.

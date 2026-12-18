@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What the virtues of style are
 <!-- type: concept -->
 
-The virtues of style go back to Theophrastus and Demetrius, students of Aristotle, and were taken up by Cicero and Quintilian. They are less consistently carried through the tradition than other categories, but they organize the concerns of [[style]], show how rhetoric relates to grammar and give positive terms against which to understand the [[figures-of-vice]]. Silva suggests reading them as norms that a writer can depart from productively (a figure) or unproductively (a vice). Models that showed these virtues were the objects of [[rhetorical-analysis]] and [[imitation]].
+The virtues of style go back to Theophrastus and Demetrius, students of Aristotle, and were taken up by Cicero and Quintilian. They are less consistently carried through the tradition than other categories, but they organize the concerns of [style](style.md), show how rhetoric relates to grammar and give positive terms against which to understand the [stylistic vices](../figures-of-vice/figures-of-vice.md). Silva suggests reading them as norms that a writer can depart from productively (a figure) or unproductively (a vice). Models that showed these virtues were the objects of [rhetorical analysis](../rhetorical-pedagogy/rhetorical-analysis.md) and [imitation](../rhetorical-pedagogy/imitation.md).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -47,15 +47,15 @@ The virtues of style go back to Theophrastus and Demetrius, students of Aristotl
 | English | virtues of style, norms of style |
 | 1. Correctness or purity | Latinitas, sermo purus (hellenismos): following a language's norms of vocabulary, grammar and usage |
 | 2. Clarity | Perspicuitas (saphaneia): intelligibility; proper terms, straightforward order, no ambiguity or obscurity |
-| 3. Vividness ("evidence") | Evidentia ([[enargia]]): setting things before the eyes, reaching the emotions as clarity reaches the understanding |
-| 4. Propriety | Aptum, decorum (to prepon): words fitted to the subject; see [[decorum]] |
+| 3. Vividness ("evidence") | Evidentia ([enargia](../figures-of-description/enargia.md)): setting things before the eyes, reaching the emotions as clarity reaches the understanding |
+| 4. Propriety | Aptum, decorum (to prepon): words fitted to the subject; see [decorum](../encompassing-terms/decorum.md) |
 | 5. Ornateness | Ornatus (kataskeue): the aesthetic qualities of language, including sound and rhythm |
-| Related | [[style]], [[figures-of-vice]], [[decorum]], [[enargia]], [[levels-of-style]], [[qualities-of-style]], [[imitation]] |
+| Related | [Style](style.md), [stylistic vices](../figures-of-vice/figures-of-vice.md), [decorum](../encompassing-terms/decorum.md), [enargia](../figures-of-description/enargia.md), [levels of style](levels-of-style.md), [qualities of style](qualities-of-style.md), [imitation](../rhetorical-pedagogy/imitation.md) |
 
 ## How the virtues trade off
 <!-- type: principle -->
 
-The virtues pull against each other. A departure from correctness in a single word is a grammatical vice (barbarism) or a rhetorical virtue ([[metaplasm]]); in a group of words it is a solecism or a figure. Clarity and ornateness are in natural tension: old, coined or metaphorical words can improve ornament while threatening clarity, and Quintilian lists figures that, pushed too far, produce obscurity ([[adianoeta]], [[amphibologia]], [[skotison]]). Clarity is often a golden mean, neither too brief (obscure) nor too long (tedious).
+The virtues pull against each other. A departure from correctness in a single word is a grammatical vice (barbarism) or a rhetorical virtue ([metaplasm](../metaplasm/metaplasm.md)); in a group of words it is a solecism or a figure. Clarity and ornateness are in natural tension: old, coined or metaphorical words can improve ornament while threatening clarity, and Quintilian lists figures that, pushed too far, produce obscurity ([adianoeta](../figures-of-obscuring/adianoeta.md), [amphibologia](../figures-of-vice/amphibologia.md), [skotison](../figures-of-vice/skotison.md)). Clarity is often a golden mean, neither too brief (obscure) nor too long (tedious).
 
 ## Example: clarity against ornament in a product page
 <!-- type: example -->

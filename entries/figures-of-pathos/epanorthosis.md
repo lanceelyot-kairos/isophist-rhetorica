@@ -43,7 +43,7 @@ Epanorthosis, from the Greek for "setting straight again," amends what was just 
 | Greek | epanorthosis, prodiorthosis, metanoia |
 | Latin | correctio, praecedens correctio |
 | English | correction |
-| Related | [[correctio]], [[parenthesis]] |
+| Related | [Correctio](../figures-of-amplification/correctio.md), [parenthesis](../figures-of-interruption/parenthesis.md) |
 
 > [!note] For Lance
 > Silva gives correctio and metanoia their own pages; for now they are listed as names here, and may get stubs or entries in a later batch.

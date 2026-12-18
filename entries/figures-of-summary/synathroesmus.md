@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 ## What synathroesmus is
 <!-- type: concept -->
 
-Synathroesmus, Greek for "a collection," has two senses in Silva Rhetoricae. It is a heaping up of many words or expressions, either alike in meaning (like [[synonymia]]) or not (like [[congeries]]). It is also a gathering of points scattered through a speech (like [[accumulatio]]). Puttenham called it "the heaping figure."
+Synathroesmus, Greek for "a collection," has two senses in Silva Rhetoricae. It is a heaping up of many words or expressions, either alike in meaning (like [synonymia](../figures-of-repetition/synonymia.md)) or not (like [congeries](../figures-of-pathos/congeries.md)). It is also a gathering of points scattered through a speech (like [accumulatio](accumulatio.md)). Puttenham called it "the heaping figure."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Synathroesmus, Greek for "a collection," has two senses in Silva Rhetoricae. It 
 | Greek | synathroesmus, synathroismos |
 | Latin | frequentatio |
 | English | the heaping figure |
-| Related | [[accumulatio]], [[synonymia]], [[congeries]], [[anacephalaeosis]] |
+| Related | [Accumulatio](accumulatio.md), [synonymia](../figures-of-repetition/synonymia.md), [congeries](../figures-of-pathos/congeries.md), [anacephalaeosis](anacephalaeosis.md) |
 
 > [!note] For Lance
 > Synathroesmus overlaps with accumulatio (second sense) and with synonymia and congeries (first sense). It is kept as its own entry because Silva gives it two senses; say if you would rather merge it.

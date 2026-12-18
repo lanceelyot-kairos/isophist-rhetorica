@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What heterogenium is
 <!-- type: concept -->
 
-Heterogenium, from the Greek for "of another kind," avoids an issue by changing the subject. Silva's example: asked whether a logging company endangered the spotted owl, a spokesperson answers, "I'll tell you what we've endangered: the unemployment rate in Oregon." Silva notes it is sometimes considered a vice. It is close to the modern red herring, and differs from a [[digressio]], which leaves the subject openly and returns.
+Heterogenium, from the Greek for "of another kind," avoids an issue by changing the subject. Silva's example: asked whether a logging company endangered the spotted owl, a spokesperson answers, "I'll tell you what we've endangered: the unemployment rate in Oregon." Silva notes it is sometimes considered a vice. It is close to the modern red herring, and differs from a [digressio](../figures-of-amplification/digressio.md), which leaves the subject openly and returns.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Heterogenium, from the Greek for "of another kind," avoids an issue by changing 
 | Greek | heterogenium |
 | Latin | None recorded |
 | English | changing the subject |
-| Related | [[metastasis]], [[parecbasis]], [[digressio]] |
+| Related | [Metastasis](../figures-of-refutation/metastasis.md), [parecbasis](../figures-of-order/parecbasis.md), [digressio](../figures-of-amplification/digressio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

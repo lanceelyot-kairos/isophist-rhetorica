@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What perclusio is
 <!-- type: concept -->
 
-Perclusio is a threat against someone or something: "You can walk on over here, but you won't be walking back." Silva lists it beside [[cataplexis]], which ties the threat to a past offense.
+Perclusio is a threat against someone or something: "You can walk on over here, but you won't be walking back." Silva lists it beside [cataplexis](cataplexis.md), which ties the threat to a past offense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Perclusio is a threat against someone or something: "You can walk on over here, 
 | Greek | None recorded |
 | Latin | perclusio |
 | English | threat |
-| Related | [[cataplexis]], [[ominatio]] |
+| Related | [Cataplexis](cataplexis.md), [ominatio](ominatio.md) |
 
 > [!note] For Lance
 > Perclusio keeps its Latin name; Silva gives no Greek equivalent.

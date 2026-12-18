@@ -26,7 +26,7 @@ date_drafted: 2026-12-17
 ## What the figures of division are
 <!-- type: concept -->
 
-Silva treats division as general terms applied at many levels of rhetoric, each close to the topic of invention called division and each usable for amplification. Some divide a whole into parts ([[merismus]]) or a genus into species ([[diaeresis]]). Some put order into a speech, as [[eutrepismus]] and [[enumeratio]] do. Some divide a choice into alternatives ([[dialysis]], [[dilemma]], [[expeditio]]). The figure pages for [[zeugma]] and its relatives also point to this group, because they divide one governing word across several parts of a sentence.
+Silva treats division as general terms applied at many levels of rhetoric, each close to the topic of invention called division and each usable for amplification. Some divide a whole into parts ([merismus](merismus.md)) or a genus into species ([diaeresis](diaeresis.md)). Some put order into a speech, as [eutrepismus](../figures-of-amplification/eutrepismus.md) and [enumeratio](../figures-of-amplification/enumeratio.md) do. Some divide a choice into alternatives ([dialysis](dialysis.md), [dilemma](dilemma.md), [expeditio](../figures-of-refutation/expeditio.md)). The figure pages for [zeugma](zeugma.md) and its relatives also point to this group, because they divide one governing word across several parts of a sentence.
 
 Our reading: the set has two halves that share a principle. The first half divides ideas; the zeugma half divides grammar.
 
@@ -35,27 +35,27 @@ Our reading: the set has two halves that share a principle. The first half divid
 
 | Figure | What is divided |
 |---|---|
-| [[merismus]] | A whole into its parts |
-| [[diaeresis]] | A genus into its species |
-| [[distributio]] | Roles or duties among people |
-| [[taxis]] | A subject into its components or attributes |
-| [[dialysis]] | A question into either-or alternatives |
-| [[dilemma]] | A choice into two bad options |
-| [[hendiadys]] | One idea into two nouns |
-| [[zeugma]] | One governing word across several parts |
-| [[prozeugma]] | The verb, stated first and implied after |
-| [[mesozeugma]] | The verb, placed in the middle |
-| [[hypozeugma]] | The governing word, placed last |
-| [[epizeugma]] | The verb, at the very start or end |
-| [[syllepsis]] | One word, in a different sense for each part |
+| [Merismus](merismus.md) | A whole into its parts |
+| [Diaeresis](diaeresis.md) | A genus into its species |
+| [Distributio](distributio.md) | Roles or duties among people |
+| [Taxis](taxis.md) | A subject into its components or attributes |
+| [Dialysis](dialysis.md) | A question into either-or alternatives |
+| [Dilemma](dilemma.md) | A choice into two bad options |
+| [Hendiadys](hendiadys.md) | One idea into two nouns |
+| [Zeugma](zeugma.md) | One governing word across several parts |
+| [Prozeugma](prozeugma.md) | The verb, stated first and implied after |
+| [Mesozeugma](mesozeugma.md) | The verb, placed in the middle |
+| [Hypozeugma](hypozeugma.md) | The governing word, placed last |
+| [Epizeugma](epizeugma.md) | The verb, at the very start or end |
+| [Syllepsis](syllepsis.md) | One word, in a different sense for each part |
 
-Silva also lists these figures of division, filed in other sets here: [[eutrepismus]] and [[enumeratio]] ([[figures-of-amplification]]); [[expeditio]] ([[figures-of-refutation]]); [[prosapodosis]] ([[figures-of-reasoning]]); [[diazeugma]] and [[hypozeuxis]] ([[figures-of-repetition]]).
+Silva also lists these figures of division, filed in other sets here: [eutrepismus](../figures-of-amplification/eutrepismus.md) and [enumeratio](../figures-of-amplification/enumeratio.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [expeditio](../figures-of-refutation/expeditio.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)); [prosapodosis](../figures-of-reasoning/prosapodosis.md) ([figures of reasoning](../figures-of-reasoning/figures-of-reasoning.md)); [diazeugma](../figures-of-repetition/diazeugma.md) and [hypozeuxis](../figures-of-repetition/hypozeuxis.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)).
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[syntheton]] | Joins a conventional pair of words |
+| [Syntheton](syntheton.md) | Joins a conventional pair of words |
 
 ## Using the set today
 <!-- type: principle -->

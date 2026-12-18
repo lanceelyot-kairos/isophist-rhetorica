@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What cacosyntheton is
 <!-- type: concept -->
 
-Cacosyntheton, Greek for "ill put together," is the vice of placing words badly: an adjective that awkwardly follows its noun, or any other unpleasant word order. It is the faulty side of [[anastrophe]], and Silva lists it among the vices.
+Cacosyntheton, Greek for "ill put together," is the vice of placing words badly: an adjective that awkwardly follows its noun, or any other unpleasant word order. It is the faulty side of [anastrophe](anastrophe.md), and Silva lists it among the vices.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Cacosyntheton, Greek for "ill put together," is the vice of placing words badly:
 | Greek | cacosyntheton |
 | Latin | male collocatum |
 | English | ill put together |
-| Related | [[synchysis]], [[anastrophe]], [[synthesis]] |
+| Related | [Synchysis](synchysis.md), [anastrophe](anastrophe.md), [synthesis](synthesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

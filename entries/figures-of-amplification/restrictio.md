@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What restrictio is
 <!-- type: concept -->
 
-Restrictio, from the Latin *restringere*, "to restrain," makes an exception to a statement already made, limiting what was said. Silva's example: "'She's the most beautiful woman in the world, present company excepted,' he said to his wife." Silva relates it to correctio ([[epanorthosis]]) and files it under the general strategy of subtraction. Silva gives no Greek name.
+Restrictio, from the Latin *restringere*, "to restrain," makes an exception to a statement already made, limiting what was said. Silva's example: "'She's the most beautiful woman in the world, present company excepted,' he said to his wife." Silva relates it to correctio ([epanorthosis](../figures-of-pathos/epanorthosis.md)) and files it under the general strategy of subtraction. Silva gives no Greek name.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Restrictio, from the Latin *restringere*, "to restrain," makes an exception to a
 | Greek | None recorded |
 | Latin | restrictio |
 | English | restriction, the exception |
-| Related | [[epanorthosis]], [[anesis]] |
+| Related | [Epanorthosis](../figures-of-pathos/epanorthosis.md), [anesis](anesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

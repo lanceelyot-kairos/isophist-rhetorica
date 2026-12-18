@@ -39,7 +39,7 @@ date_drafted: 2026-12-16
 
 Homoioteleuton means "like endings." It covers any run of adjacent or parallel words that end the same way, whether by suffix, sound or rhyme. Puttenham called it "the like loose."
 
-Silva notes that it is often combined with [[isocolon]] and [[alliteration]] to sharpen the rhythm of parallel phrases. It differs from [[homoioptoton]] in that the endings need not come from grammatical case.
+Silva notes that it is often combined with [isocolon](isocolon.md) and [alliteration](alliteration.md) to sharpen the rhythm of parallel phrases. It differs from [homoioptoton](homoioptoton.md) in that the endings need not come from grammatical case.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +51,7 @@ Silva notes that it is often combined with [[isocolon]] and [[alliteration]] to 
 | Latin | similiter desinens |
 | English | like loose, like endings |
 | Group | Repetition of letters, syllables and sounds |
-| Related figures | [[homoioptoton]], [[isocolon]], [[alliteration]] |
+| Related figures | [Homoioptoton](homoioptoton.md), [isocolon](isocolon.md), [alliteration](alliteration.md) |
 
 ## How to use homoioteleuton
 <!-- type: task -->

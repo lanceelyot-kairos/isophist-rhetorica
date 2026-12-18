@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What substitution is
 <!-- type: concept -->
 
-Substitution is one of the four [[general-strategies]]: putting one thing in place of another. Many tropes work this way, one word or idea standing in for another, and they are gathered in this collection's [[figures-of-substitution]]. In [[rhetorical-pedagogy]] substitution was also a standard method for amplifying and varying a subject (see [[rhetorical-exercises]]).
+Substitution is one of the four [general rhetorical strategies](general-strategies.md): putting one thing in place of another. Many tropes work this way, one word or idea standing in for another, and they are gathered in this collection's [tropes of substitution](../figures-of-substitution/figures-of-substitution.md). In [rhetorical pedagogy](../rhetorical-pedagogy/rhetorical-pedagogy.md) substitution was also a standard method for amplifying and varying a subject (see [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md)).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -41,13 +41,13 @@ Substitution is one of the four [[general-strategies]]: putting one thing in pla
 | Greek | None recorded |
 | Latin | immutatio |
 | English | substitution, replacement |
-| Figures | [[figures-of-substitution]], including [[metonymy]] and [[synecdoche]]; also [[metaphor]] among the [[figures-of-comparison]] |
-| Related | [[figures-of-substitution]], [[rhetorical-exercises]], [[addition]], [[subtraction]], [[transposition]] |
+| Figures | [Tropes of substitution](../figures-of-substitution/figures-of-substitution.md), including [metonymy](../figures-of-comparison/metonymy.md) and [synecdoche](../figures-of-comparison/synecdoche.md); also [metaphor](../figures-of-comparison/metaphor.md) among the [tropes of comparison](../figures-of-comparison/figures-of-comparison.md) |
+| Related | [Tropes of substitution](../figures-of-substitution/figures-of-substitution.md), [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md), [addition](addition.md), [subtraction](subtraction.md), [transposition](transposition.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Substitution can sharpen (a concrete word for an abstract one) or soften (a [[euphemismus]] for a harsh word). It misleads when the substitute carries connotations the writer did not intend.
+Substitution can sharpen (a concrete word for an abstract one) or soften (a [euphemismus](../figures-of-substitution/euphemismus.md) for a harsh word). It misleads when the substitute carries connotations the writer did not intend.
 
 ## Example: concrete for abstract
 <!-- type: example -->

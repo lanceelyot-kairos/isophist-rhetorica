@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What antilogy is
 <!-- type: concept -->
 
-Antilogy, from the Greek *anti*, "against," and *logia*, "speaking," is a contradiction in terms or ideas. Silva also gives the wider sense: the theory, attributed to Protagoras, that two contrary arguments can be made about everything. That theory underlies the practice of arguing [[in-utramque-partem]], on both sides of a question. Our reading: antilogy is less a figure than a stance, the sophistic premise that makes rhetoric necessary.
+Antilogy, from the Greek *anti*, "against," and *logia*, "speaking," is a contradiction in terms or ideas. Silva also gives the wider sense: the theory, attributed to Protagoras, that two contrary arguments can be made about everything. That theory underlies the practice of arguing [in utramque partem](../figures-of-balance/in-utramque-partem.md), on both sides of a question. Our reading: antilogy is less a figure than a stance, the sophistic premise that makes rhetoric necessary.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Antilogy, from the Greek *anti*, "against," and *logia*, "speaking," is a contra
 | Greek | antilogia |
 | Latin | None recorded |
 | English | antilogy, contradiction |
-| Related | [[in-utramque-partem]], [[antitheton]], [[enantiosis]] |
+| Related | [In utramque partem](../figures-of-balance/in-utramque-partem.md), [antitheton](antitheton.md), [enantiosis](enantiosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

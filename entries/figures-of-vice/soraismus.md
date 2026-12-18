@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What soraismus is
 <!-- type: concept -->
 
-Soraismus is the affected or unskilled mixing of different languages. Silva's example: "His raison d'etre allows little quid pro quo with the hoi polloi." Three borrowed phrases from three languages crowd one sentence. Silva relates it to [[cacozelia]], affected diction, and to [[graecismus]].
+Soraismus is the affected or unskilled mixing of different languages. Silva's example: "His raison d'etre allows little quid pro quo with the hoi polloi." Three borrowed phrases from three languages crowd one sentence. Silva relates it to [cacozelia](cacozelia.md), affected diction, and to [graecismus](graecismus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Soraismus is the affected or unskilled mixing of different languages. Silva's ex
 | Greek | soraismus, soraismos |
 | Latin | cumulatio |
 | English | mingle-mangle |
-| Related | [[cacozelia]], [[graecismus]], [[barbarism]] |
+| Related | [Cacozelia](cacozelia.md), [graecismus](graecismus.md), [barbarism](barbarism.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

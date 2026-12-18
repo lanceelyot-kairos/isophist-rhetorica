@@ -39,7 +39,7 @@ date_drafted: 2026-12-17
 ## What irony is
 <!-- type: concept -->
 
-Irony, from the Greek *eironeia*, "feigned ignorance," says something that implies its contrary, often to mock or jest. Silva's example is Dogberry in *Much Ado About Nothing* condemning a villain to "everlasting redemption," a malapropism whose meaning is exactly reversed. Puttenham called irony "the dry mock." Silva lists its kinds: [[antiphrasis]], [[paralipsis]], [[epitrope]], [[sarcasmus]] and [[mycterismus]].
+Irony, from the Greek *eironeia*, "feigned ignorance," says something that implies its contrary, often to mock or jest. Silva's example is Dogberry in *Much Ado About Nothing* condemning a villain to "everlasting redemption," a malapropism whose meaning is exactly reversed. Puttenham called irony "the dry mock." Silva lists its kinds: [antiphrasis](antiphrasis.md), [paralipsis](paralipsis.md), [epitrope](../figures-of-pathos/epitrope.md), [sarcasmus](sarcasmus.md) and [mycterismus](mycterismus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,11 +50,11 @@ Irony, from the Greek *eironeia*, "feigned ignorance," says something that impli
 | Greek | eironeia, ironia |
 | Latin | illusio, dissimulatio, simulatio |
 | English | the dry mock |
-| Topic of invention | Contraries and contradictions, in [[topics-of-invention]] |
-| Related | [[antiphrasis]], [[paralipsis]], [[sarcasmus]], [[mycterismus]], [[epitrope]], [[litotes]], [[asteismus]] |
+| Topic of invention | Contraries and contradictions, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Antiphrasis](antiphrasis.md), [paralipsis](paralipsis.md), [sarcasmus](sarcasmus.md), [mycterismus](mycterismus.md), [epitrope](../figures-of-pathos/epitrope.md), [litotes](../figures-of-refutation/litotes.md), [asteismus](../figures-of-wordplay/asteismus.md) |
 
 > [!note] For Lance
-> Irony is one of Kenneth Burke's four master tropes, with metaphor, metonymy and synecdoche ([[figures-of-comparison]]).
+> Irony is one of Kenneth Burke's four master tropes, with metaphor, metonymy and synecdoche ([tropes of comparison](../figures-of-comparison/figures-of-comparison.md)).
 
 ## When it works and when it misfires
 <!-- type: principle -->

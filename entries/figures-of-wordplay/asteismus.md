@@ -46,13 +46,13 @@ Asteismus, from the Greek for "of the city," is urbane, polite mockery. More spe
 | Greek | asteismus |
 | Latin | urbanitas, facetia |
 | English | the merry scoff, civil jest, urbanity, the civille jest |
-| Topic of invention | Notation and conjugates, in [[topics-of-invention]] |
-| Related | [[paronomasia]], [[sarcasmus]], [[irony]], [[antanaclasis]] |
+| Topic of invention | Notation and conjugates, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Paronomasia](paronomasia.md), [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md), [irony](../figures-of-semantic-inversion/irony.md), [antanaclasis](../figures-of-repetition/antanaclasis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Repartee wins an exchange by turning the other speaker's words against them, which shows quickness and control. In professional settings it reads as confident if gentle and as hostile if not; the line between asteismus and [[sarcasmus]] is the bite.
+Repartee wins an exchange by turning the other speaker's words against them, which shows quickness and control. In professional settings it reads as confident if gentle and as hostile if not; the line between asteismus and [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md) is the bite.
 
 ## Example: a panel exchange
 <!-- type: example -->

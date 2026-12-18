@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What paragoge is
 <!-- type: concept -->
 
-Paragoge, from the Greek for "carrying beyond," adds a letter or syllable to the end of a word. Silva's examples: "slack" becoming "slacken" with no change of meaning, and Holofernes in *Love's Labour's Lost* adding an L (Roman fifty) to "sore" to make "sorel." Its opposite is [[apocope]]. Silva notes that [[parelcon]] is sometimes used as a synonym.
+Paragoge, from the Greek for "carrying beyond," adds a letter or syllable to the end of a word. Silva's examples: "slack" becoming "slacken" with no change of meaning, and Holofernes in *Love's Labour's Lost* adding an L (Roman fifty) to "sore" to make "sorel." Its opposite is [apocope](apocope.md). Silva notes that [parelcon](../figures-of-vice/parelcon.md) is sometimes used as a synonym.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Paragoge, from the Greek for "carrying beyond," adds a letter or syllable to the
 | Greek | paragoge, proparalepsis |
 | Latin | diductio, preassumpcio |
 | English | adding at the end |
-| Related | [[apocope]], [[parelcon]], [[prothesis]] |
+| Related | [Apocope](apocope.md), [parelcon](../figures-of-vice/parelcon.md), [prothesis](prothesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -42,9 +42,9 @@ Inter se pugnantia, Latin for "fighting among themselves," addresses someone dir
 | Greek | None recorded |
 | Latin | inter se pugnantia |
 | English | fighting among themselves |
-| Topic of invention | Contradiction, in [[topics-of-invention]] |
-| Branches | [[judicial]], [[epideictic]] |
-| Related | [[apostrophe]], [[epiplexis]], [[anticategoria]] |
+| Topic of invention | Contradiction, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Branches | [Judicial oratory](../branches-of-oratory/judicial.md), [epideictic oratory](../branches-of-oratory/epideictic.md) |
+| Related | [Apostrophe](apostrophe.md), [epiplexis](epiplexis.md), [anticategoria](../figures-of-refutation/anticategoria.md) |
 
 > [!note] For Lance
 > Inter se pugnantia keeps its Latin name; Silva gives no Greek equivalent.

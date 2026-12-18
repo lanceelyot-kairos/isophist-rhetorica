@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What the topic of topic of circumstances is
 <!-- type: concept -->
 
-The topic of circumstances has two parts. The possible and impossible examines the feasibility of a proposed action, to encourage or discourage it: "However much we may desire to travel to other worlds beyond our solar system, we are not able to do so now or in the foreseeable future." Past fact and future fact refers back to past events, or to what can safely be supposed about the future on the record of the past. Silva notes that judicial oratory argues mostly about the past and deliberative oratory about the future, and that past fact overlaps with precedent in [[topic-testimony]]. The confirmation and refutation exercises in the progymnasmata use the possible and impossible.
+The topic of circumstances has two parts. The possible and impossible examines the feasibility of a proposed action, to encourage or discourage it: "However much we may desire to travel to other worlds beyond our solar system, we are not able to do so now or in the foreseeable future." Past fact and future fact refers back to past events, or to what can safely be supposed about the future on the record of the past. Silva notes that judicial oratory argues mostly about the past and deliberative oratory about the future, and that past fact overlaps with precedent in [topic of testimony](topic-testimony.md). The confirmation and refutation exercises in the progymnasmata use the possible and impossible.
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ The topic of circumstances has two parts. The possible and impossible examines t
 | Latin | circumstantiae |
 | English | circumstances, the possible and impossible, past fact and future fact |
 | Subtopics | Possible and impossible; past fact and future fact |
-| Related figures | [[adynaton]], [[anamnesis]], [[chronographia]] |
-| Related | [[adynaton]], [[anamnesis]], [[chronographia]], [[progymnasma-confirmation]], [[progymnasma-refutation]] |
+| Related figures | [Adynaton](../figures-of-pathos/adynaton.md), [anamnesis](../figures-of-ethos/anamnesis.md), [chronographia](../figures-of-description/chronographia.md) |
+| Related | [Adynaton](../figures-of-pathos/adynaton.md), [anamnesis](../figures-of-ethos/anamnesis.md), [chronographia](../figures-of-description/chronographia.md), [confirmation](../progymnasmata/progymnasma-confirmation.md), [refutation](../progymnasmata/progymnasma-refutation.md) |
 
 ## How to use the topic to find arguments
 <!-- type: task -->

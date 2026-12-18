@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What cacozelia is
 <!-- type: concept -->
 
-Cacozelia, from the Greek for "bad imitation" or "ill zeal," has two senses in Silva. The first is a stylistic affectation of diction, such as throwing in foreign words to appear learned. The second is bad taste in words or metaphor, used to make facts look worse or to disgust the audience; Silva's example from Seneca calls a crime "an adultery against the state." Silva lists it among the figures that damage ethos, and relates it to [[soraismus]] and [[graecismus]].
+Cacozelia, from the Greek for "bad imitation" or "ill zeal," has two senses in Silva. The first is a stylistic affectation of diction, such as throwing in foreign words to appear learned. The second is bad taste in words or metaphor, used to make facts look worse or to disgust the audience; Silva's example from Seneca calls a crime "an adultery against the state." Silva lists it among the figures that damage ethos, and relates it to [soraismus](soraismus.md) and [graecismus](graecismus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Cacozelia, from the Greek for "bad imitation" or "ill zeal," has two senses in S
 | Greek | cacozelia |
 | Latin | None recorded |
 | English | affected diction, bad taste in words |
-| Related | [[soraismus]], [[graecismus]], [[barbarism]], [[acyrologia]] |
+| Related | [Soraismus](soraismus.md), [graecismus](graecismus.md), [barbarism](barbarism.md), [acyrologia](acyrologia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

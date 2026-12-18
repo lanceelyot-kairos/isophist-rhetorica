@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What topographia is
 <!-- type: concept -->
 
-Topographia, "writing about a place," describes a place so the audience can picture it. Puttenham called it the "counterfait place." When the place is imaginary, the figure is [[topothesia]].
+Topographia, "writing about a place," describes a place so the audience can picture it. Puttenham called it the "counterfait place." When the place is imaginary, the figure is [topothesia](topothesia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,8 +44,8 @@ Topographia, "writing about a place," describes a place so the audience can pict
 | Greek | topographia |
 | Latin | None recorded |
 | English | counterfeit place, description of place, counterfait place |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Related | [[topothesia]], [[chorographia]], [[enargia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Related | [Topothesia](topothesia.md), [chorographia](chorographia.md), [enargia](enargia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

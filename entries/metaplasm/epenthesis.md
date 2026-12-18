@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What epenthesis is
 <!-- type: concept -->
 
-Epenthesis, from the Greek for "placing in addition," adds a letter, sound or syllable to the middle of a word. Silva's examples: "sherbert" for "sherbet," "realator" for "realtor," and Shakespeare's "cursorary" for "cursory" (*Henry V* 5.2.77). It can serve meter or ease pronunciation, and it can be an accident, which is why Silva also lists it among the [[figures-of-vice]]. Its opposite is [[syncope]].
+Epenthesis, from the Greek for "placing in addition," adds a letter, sound or syllable to the middle of a word. Silva's examples: "sherbert" for "sherbet," "realator" for "realtor," and Shakespeare's "cursorary" for "cursory" (*Henry V* 5.2.77). It can serve meter or ease pronunciation, and it can be an accident, which is why Silva also lists it among the [stylistic vices](../figures-of-vice/figures-of-vice.md). Its opposite is [syncope](syncope.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Epenthesis, from the Greek for "placing in addition," adds a letter, sound or sy
 | Greek | epenthesis |
 | Latin | interpositio |
 | English | interlacing in the midst |
-| Related | [[syncope]], [[prothesis]], [[paragoge]] |
+| Related | [Syncope](syncope.md), [prothesis](prothesis.md), [paragoge](paragoge.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

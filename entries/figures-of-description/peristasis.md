@@ -43,8 +43,8 @@ Peristasis, from the Greek for "a standing around," describes the circumstances 
 | Greek | peristasis |
 | Latin | circumstantiae descriptio |
 | English | description of circumstances |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Related | [[enargia]], [[chronographia]], [[topographia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Related | [Enargia](enargia.md), [chronographia](chronographia.md), [topographia](topographia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

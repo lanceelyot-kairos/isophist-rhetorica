@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What battologia is
 <!-- type: concept -->
 
-Battologia, Greek for "vain repetition," is the fault of repeating without purpose. Silva gives only the definition. The word is the one used in the Greek of Matthew 6:7, where the King James Version renders it "use not vain repetitions." It belongs with [[tautologia]] and [[homiologia]] among the repetition vices, and stands as the fault that the deliberate repetition figures avoid.
+Battologia, Greek for "vain repetition," is the fault of repeating without purpose. Silva gives only the definition. The word is the one used in the Greek of Matthew 6:7, where the King James Version renders it "use not vain repetitions." It belongs with [tautologia](../figures-of-repetition/tautologia.md) and [homiologia](../figures-of-repetition/homiologia.md) among the repetition vices, and stands as the fault that the deliberate repetition figures avoid.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Battologia, Greek for "vain repetition," is the fault of repeating without purpo
 | Greek | battologia |
 | Latin | None recorded |
 | English | vain repetition |
-| Related | [[tautologia]], [[homiologia]], [[perissologia]] |
+| Related | [Tautologia](../figures-of-repetition/tautologia.md), [homiologia](../figures-of-repetition/homiologia.md), [perissologia](perissologia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

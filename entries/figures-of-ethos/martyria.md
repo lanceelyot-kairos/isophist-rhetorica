@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What martyria is
 <!-- type: concept -->
 
-Martyria, from the Greek *marturion*, "testimony," confirms something by appealing to the speaker's own experience. Silva's example: "During my 30 years experience in the company we have consistently maintained this policy." Silva relates it to the topic of testimony in [[topics-of-invention]]. Our reading: the speaker becomes their own witness, so the figure borrows its strength entirely from the speaker's credibility.
+Martyria, from the Greek *marturion*, "testimony," confirms something by appealing to the speaker's own experience. Silva's example: "During my 30 years experience in the company we have consistently maintained this policy." Silva relates it to the topic of testimony in [topics of invention](../topics-of-invention/topics-of-invention.md). Our reading: the speaker becomes their own witness, so the figure borrows its strength entirely from the speaker's credibility.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Martyria, from the Greek *marturion*, "testimony," confirms something by appeali
 | Greek | martyria |
 | Latin | testatio |
 | English | testimony from experience |
-| Related | [[asphalia]], [[orcos]], [[ethos]] |
+| Related | [Asphalia](asphalia.md), [orcos](orcos.md), [ethos](../persuasive-appeals/ethos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

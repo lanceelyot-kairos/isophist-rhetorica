@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What enallage is
 <!-- type: concept -->
 
-Enallage, Greek for "change," substitutes one grammatical construction for another that means the same thing. Silva's example changes the active "I consumed the triple-decker pizza" to the passive "The triple-decker pizza was consumed by me." Puttenham called it the "figure of exchange." Silva notes that Erasmus described many specific methods of enallage as ways to vary expression and build [[copia]], abundance of style. [[antiptosis]] and [[anthimeria]] are particular kinds.
+Enallage, Greek for "change," substitutes one grammatical construction for another that means the same thing. Silva's example changes the active "I consumed the triple-decker pizza" to the passive "The triple-decker pizza was consumed by me." Puttenham called it the "figure of exchange." Silva notes that Erasmus described many specific methods of enallage as ways to vary expression and build [copia](../rhetorical-pedagogy/copia.md), abundance of style. [Antiptosis](antiptosis.md) and [anthimeria](../figures-of-substitution/anthimeria.md) are particular kinds.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Enallage, Greek for "change," substitutes one grammatical construction for anoth
 | Greek | enallage, allage, alleotheta, allotheta, alloeosis |
 | Latin | None recorded |
 | English | figure of exchange |
-| Related | [[antiptosis]], [[anthimeria]], [[copia]] |
+| Related | [Antiptosis](antiptosis.md), [anthimeria](../figures-of-substitution/anthimeria.md), [copia](../rhetorical-pedagogy/copia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

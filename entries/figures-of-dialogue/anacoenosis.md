@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What anacoenosis is
 <!-- type: concept -->
 
-Anacoenosis, from the Greek for "to communicate," asks the opinion or judgment of the judges or audience, usually implying their common interest with the speaker. Silva's examples: Isaiah's "judge, I pray you, betwixt me and my vineyard. What could I have done more?" and a lawyer's "Given the persecution my client has undergone, does he not deserve to have some justifiable anger?" Puttenham called it "the impartener." It is the specific form of [[communicatio]], and Silva lists it among the [[figures-of-ethos]] as well.
+Anacoenosis, from the Greek for "to communicate," asks the opinion or judgment of the judges or audience, usually implying their common interest with the speaker. Silva's examples: Isaiah's "judge, I pray you, betwixt me and my vineyard. What could I have done more?" and a lawyer's "Given the persecution my client has undergone, does he not deserve to have some justifiable anger?" Puttenham called it "the impartener." It is the specific form of [communicatio](communicatio.md), and Silva lists it among the [figures of ethos](../figures-of-ethos/figures-of-ethos.md) as well.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,8 +45,8 @@ Anacoenosis, from the Greek for "to communicate," asks the opinion or judgment o
 | Greek | anacoenosis, anachinosis |
 | Latin | communicatio |
 | English | the impartener, common cause |
-| See also | Rhetorical questions: [[erotema]] |
-| Related | [[communicatio]], [[epitrope]], [[synchoresis]], [[erotema]] |
+| See also | Rhetorical questions: [erotema](../figures-of-refutation/erotema.md) |
+| Related | [Communicatio](communicatio.md), [epitrope](../figures-of-pathos/epitrope.md), [synchoresis](../figures-of-reasoning/synchoresis.md), [erotema](../figures-of-refutation/erotema.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What amplification is
 <!-- type: concept -->
 
-As a general strategy, amplification names three things. It is a family of figures, gathered here as the [[figures-of-amplification]]. It is a basic method of [[rhetorical-pedagogy]], closely tied to [[copia]] and paired with its companion strategy, [[abbreviation]]. And it is a general figure by which any subject is expanded. Amplification sometimes carried the narrower sense of heightening emotional appeal, but in the schools it more often meant composing variously on a theme taken from a model.
+As a general strategy, amplification names three things. It is a family of figures, gathered here as the [figures of amplification](../figures-of-amplification/figures-of-amplification.md). It is a basic method of [rhetorical pedagogy](../rhetorical-pedagogy/rhetorical-pedagogy.md), closely tied to [copia](../rhetorical-pedagogy/copia.md) and paired with its companion strategy, [abbreviation](abbreviation.md). And it is a general figure by which any subject is expanded. Amplification sometimes carried the narrower sense of heightening emotional appeal, but in the schools it more often meant composing variously on a theme taken from a model.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -45,15 +45,15 @@ As a general strategy, amplification names three things. It is a family of figur
 | Latin | amplificatio, dilatatio sermonis |
 | English | amplification, expansion |
 | Three senses | A family of figures; a training method paired with abbreviation; any expansion of a subject |
-| Narrow sense | Heightening pathos; see [[auxesis]] |
-| Related | [[figures-of-amplification]], [[copia]], [[addition]], [[auxesis]], [[rhetorical-exercises]] |
+| Narrow sense | Heightening pathos; see [auxesis](../figures-of-amplification/auxesis.md) |
+| Related | [Figures of amplification](../figures-of-amplification/figures-of-amplification.md), [copia](../rhetorical-pedagogy/copia.md), [addition](addition.md), [auxesis](../figures-of-amplification/auxesis.md), [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md) |
 
 ## How to use amplification
 <!-- type: task -->
 
 1. Take a short model passage or claim.
 2. Expand it by addition: definitions, causes, examples, comparisons, consequences.
-3. Use the [[topics-of-invention]] as a checklist for what to add.
+3. Use the [topics of invention](../topics-of-invention/topics-of-invention.md) as a checklist for what to add.
 4. Cut back to the expansions that serve the audience.
 
 ## When it works and when it misfires

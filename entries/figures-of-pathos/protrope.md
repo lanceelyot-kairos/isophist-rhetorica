@@ -17,6 +17,6 @@ date_drafted: 2026-12-17
 
 Protrope, Greek for "exhortation," is a call to action, often using threats or promises. Silva gives adhortatio as its Latin name. This collection files the entry under adhortatio because that entry was written before Silva's protrope page turned up.
 
-See **[[adhortatio]]** for the full entry.
+See **[adhortatio](adhortatio.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/P/~protrope.htm), adapted under CC BY 3.0.

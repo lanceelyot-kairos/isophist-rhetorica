@@ -35,9 +35,9 @@ date_drafted: 2026-12-16
 
 The commonplace amplifies a fault that belongs to no one person: theft, gambling, tyranny, or the faults of a type such as the tyrant or the traitor. It was first described as amplifying either a virtue or a vice, but in practice students mostly attacked vices.
 
-The exercise sits just before [[progymnasma-encomium]] and [[progymnasma-vituperation]], which praise or blame one person. The commonplace practices the same moves at the level of the general type, so the student learns to build intensity before applying it to a named target.
+The exercise sits just before [encomium](progymnasma-encomium.md) and [vituperation](progymnasma-vituperation.md), which praise or blame one person. The commonplace practices the same moves at the level of the general type, so the student learns to build intensity before applying it to a named target.
 
-The word causes confusion. "Commonplace" also names the [[topics-of-invention]], and older writers used it for proverbs, maxims and sententiae. This entry covers only the exercise.
+The word causes confusion. "Commonplace" also names the [topics of invention](../topics-of-invention/topics-of-invention.md), and older writers used it for proverbs, maxims and sententiae. This entry covers only the exercise.
 
 ## Names and place in the sequence
 <!-- type: reference; part: names -->
@@ -46,11 +46,11 @@ The word causes confusion. "Commonplace" also names the [[topics-of-invention]],
 |---|---|
 | Greek | koinos topos |
 | Latin | communis locus (Priscian) |
-| Set and position | [[progymnasmata]], 7 of 14 |
-| Previous and next | [[progymnasma-confirmation]], [[progymnasma-encomium]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 7 of 14 |
+| Previous and next | [Confirmation](progymnasma-confirmation.md), [encomium](progymnasma-encomium.md) |
 | Typical subjects | theft, gambling, adultery, tyranny |
 | Headings | legality, justice, expediency, practicability, decency, consequences |
-| Not to be confused with | [[topics-of-invention]], also called commonplaces |
+| Not to be confused with | [Topics of invention](../topics-of-invention/topics-of-invention.md), also called commonplaces |
 
 ## How to write a commonplace
 <!-- type: task -->

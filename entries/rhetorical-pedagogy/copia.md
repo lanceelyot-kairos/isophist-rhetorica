@@ -42,14 +42,14 @@ Copia was both a goal and a method of Renaissance rhetorical instruction, and it
 | Latin | copia, copia verborum ac rerum |
 | English | abundance, copiousness, fullness of expression |
 | Two kinds | Copia of words (verba): varied expression. Copia of things (res): varied ideas and arguments |
-| Related figures | All figures served copia, especially the [[figures-of-amplification]] |
-| As a quality of style | Copia also names a full, abundant style; see [[qualities-of-style]] |
-| Related | [[figures-of-amplification]], [[amplification]], [[rhetorical-exercises]], [[imitation]], [[topics-of-invention]] |
+| Related figures | All figures served copia, especially the [figures of amplification](../figures-of-amplification/figures-of-amplification.md) |
+| As a quality of style | Copia also names a full, abundant style; see [qualities of style](../canons-of-rhetoric/qualities-of-style.md) |
+| Related | [Figures of amplification](../figures-of-amplification/figures-of-amplification.md), [amplification](../general-strategies/amplification.md), [rhetorical exercises](rhetorical-exercises.md), [imitation](imitation.md), [topics of invention](../topics-of-invention/topics-of-invention.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Copia is a means, not an end. Erasmus's famous chapter gives several hundred versions of "Your letter pleased me greatly," but the point of having many versions is choosing the one that fits. Abundance without [[decorum]] produces the swollen style the tradition criticized.
+Copia is a means, not an end. Erasmus's famous chapter gives several hundred versions of "Your letter pleased me greatly," but the point of having many versions is choosing the one that fits. Abundance without [decorum](../encompassing-terms/decorum.md) produces the swollen style the tradition criticized.
 
 ## Example: a subject line, many ways
 <!-- type: example -->

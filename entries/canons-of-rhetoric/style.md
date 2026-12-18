@@ -46,7 +46,7 @@ The tradition organizes style in four groupings: the virtues of style, the three
 | Greek | lexis |
 | Latin | elocutio |
 | English | style, expression |
-| Related | [[decorum]], [[content-and-form]], [[figures-of-repetition]] |
+| Related | [Decorum](../encompassing-terms/decorum.md), [content and form](../encompassing-terms/content-and-form.md), [figures of repetition](../figures-of-repetition/figures-of-repetition.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

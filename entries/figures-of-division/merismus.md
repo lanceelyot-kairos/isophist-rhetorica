@@ -43,8 +43,8 @@ Merismus, Greek for "division," divides a whole into its parts. Puttenham, who c
 | Greek | merismus |
 | Latin | distributio |
 | English | the distributor |
-| Topic of invention | Division, in [[topics-of-invention]] |
-| Related | [[diaeresis]], [[dialysis]], [[distributio]], [[enumeratio]] |
+| Topic of invention | Division, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Diaeresis](diaeresis.md), [dialysis](dialysis.md), [distributio](distributio.md), [enumeratio](../figures-of-amplification/enumeratio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

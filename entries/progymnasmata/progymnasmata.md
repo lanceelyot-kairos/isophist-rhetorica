@@ -59,20 +59,20 @@ Our reading: the progymnasmata work like a library of composition patterns. Each
 
 | # | Exercise | Greek | Latin (Priscian) | What the student does |
 |---|---|---|---|---|
-| 1 | [[progymnasma-fable\|Fable]] | mythos | fabula | Retells, expands or shortens a fable |
-| 2 | [[progymnasma-narrative\|Narrative]] | diegema | narratio | Retells an event so the facts are clear |
-| 3 | [[progymnasma-chreia\|Chreia]] | chreia | usus | Expands an anecdote about a named person |
-| 4 | [[progymnasma-proverb\|Proverb]] | gnome | sententia | Expands an unattributed saying |
-| 5 | [[progymnasma-refutation\|Refutation]] | anaskeue | refutatio | Argues that a story is not credible |
-| 6 | [[progymnasma-confirmation\|Confirmation]] | kataskeue | confirmatio | Argues that a story is credible |
-| 7 | [[progymnasma-commonplace\|Commonplace]] | koinos topos | communis locus | Amplifies a general vice or virtue |
-| 8 | [[progymnasma-encomium\|Encomium]] | enkomion | laus | Praises a person or thing |
-| 9 | [[progymnasma-vituperation\|Vituperation]] | psogos | vituperatio | Blames a person or thing |
-| 10 | [[progymnasma-comparison\|Comparison]] | synkrisis | comparatio | Sets two subjects side by side |
-| 11 | [[progymnasma-impersonation\|Impersonation]] | ethopoeia, prosopopoeia | adlocutio | Writes a speech in someone else's voice |
-| 12 | [[progymnasma-description\|Description]] | ekphrasis | descriptio | Brings a subject before the reader's eyes |
-| 13 | [[progymnasma-thesis\|Thesis]] | thesis | positio | Argues a general question on both sides |
-| 14 | [[progymnasma-law\|Defend or attack a law]] | nomou eisphora | legis latio | Argues for or against a specific law |
+| 1 | [Fable](progymnasma-fable.md) | mythos | fabula | Retells, expands or shortens a fable |
+| 2 | [Narrative](progymnasma-narrative.md) | diegema | narratio | Retells an event so the facts are clear |
+| 3 | [Chreia](progymnasma-chreia.md) | chreia | usus | Expands an anecdote about a named person |
+| 4 | [Proverb](progymnasma-proverb.md) | gnome | sententia | Expands an unattributed saying |
+| 5 | [Refutation](progymnasma-refutation.md) | anaskeue | refutatio | Argues that a story is not credible |
+| 6 | [Confirmation](progymnasma-confirmation.md) | kataskeue | confirmatio | Argues that a story is credible |
+| 7 | [Commonplace](progymnasma-commonplace.md) | koinos topos | communis locus | Amplifies a general vice or virtue |
+| 8 | [Encomium](progymnasma-encomium.md) | enkomion | laus | Praises a person or thing |
+| 9 | [Vituperation](progymnasma-vituperation.md) | psogos | vituperatio | Blames a person or thing |
+| 10 | [Comparison](progymnasma-comparison.md) | synkrisis | comparatio | Sets two subjects side by side |
+| 11 | [Impersonation](progymnasma-impersonation.md) | ethopoeia, prosopopoeia | adlocutio | Writes a speech in someone else's voice |
+| 12 | [Description](progymnasma-description.md) | ekphrasis | descriptio | Brings a subject before the reader's eyes |
+| 13 | [Thesis](progymnasma-thesis.md) | thesis | positio | Argues a general question on both sides |
+| 14 | [Defend or attack a law](progymnasma-law.md) | nomou eisphora | legis latio | Argues for or against a specific law |
 
 > [!note] For Lance
 > The Greek names follow Silva Rhetoricae. The Latin names are Priscian's, from his *Praeexercitamina*, and are not on the Silva pages. Please check them before this entry moves past draft.
@@ -91,7 +91,7 @@ The fourteen exercises fall into six groups, and each group leans on the one bef
 | Voice and vividness | Impersonation, description | Fitting speech to a character; making a scene visible |
 | Full argument | Thesis, law | Arguing both sides of a question, using the headings above |
 
-Several exercises line up with the parts of a classical speech: the narrative with the [[narratio]], refutation and confirmation with the [[refutatio]] and [[confirmatio]]. Declamation then joins the parts into one speech on a specific case.
+Several exercises line up with the parts of a classical speech: the narrative with the [narratio](../parts-of-an-oration/narratio.md), refutation and confirmation with the [refutatio](../parts-of-an-oration/refutatio.md) and [confirmatio](../parts-of-an-oration/confirmatio.md). Declamation then joins the parts into one speech on a specific case.
 
 ## Using the set today
 <!-- type: principle -->

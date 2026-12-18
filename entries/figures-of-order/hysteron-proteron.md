@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What hysteron proteron is
 <!-- type: concept -->
 
-Hysteron proteron, Greek for "the later first," puts first what should come later in time. Silva's homely example is "Put on your shoes and socks." It is a kind of [[hyperbaton]]. Puttenham called it "the preposterous," the English word's literal sense: "before-behind." Sherry used [[hysterologia]] for the same figure.
+Hysteron proteron, Greek for "the later first," puts first what should come later in time. Silva's homely example is "Put on your shoes and socks." It is a kind of [hyperbaton](hyperbaton.md). Puttenham called it "the preposterous," the English word's literal sense: "before-behind." Sherry used [hysterologia](../figures-of-interruption/hysterologia.md) for the same figure.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Hysteron proteron, Greek for "the later first," puts first what should come late
 | Greek | hysteron proteron |
 | Latin | praeposteratio, prepostera loquutio |
 | English | the preposterous, the latter put first |
-| Related | [[hyperbaton]], [[hysterologia]] |
+| Related | [Hyperbaton](hyperbaton.md), [hysterologia](../figures-of-interruption/hysterologia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

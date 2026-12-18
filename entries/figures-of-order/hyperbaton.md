@@ -37,7 +37,7 @@ date_drafted: 2026-12-17
 ## What hyperbaton is
 <!-- type: concept -->
 
-Hyperbaton, Greek for "stepping over," inverts normal word order. Silva treats it as the general term for the figures of transposition, sometimes synonymous with [[anastrophe]], and gives Adriana's line from *The Comedy of Errors*: "Why should their liberty than ours be more?" Puttenham called it "the trespasser." Silva notes a second sense: adding a word or thought to a sentence that is already complete, to stress the addition.
+Hyperbaton, Greek for "stepping over," inverts normal word order. Silva treats it as the general term for the figures of transposition, sometimes synonymous with [anastrophe](anastrophe.md), and gives Adriana's line from *The Comedy of Errors*: "Why should their liberty than ours be more?" Puttenham called it "the trespasser." Silva notes a second sense: adding a word or thought to a sentence that is already complete, to stress the addition.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,7 +48,7 @@ Hyperbaton, Greek for "stepping over," inverts normal word order. Silva treats i
 | Greek | hyperbaton |
 | Latin | transgressio |
 | English | the trespasser, transposition |
-| Related | [[anastrophe]], [[hysteron-proteron]], [[hypallage]], [[hysterologia]], [[parenthesis]], [[tmesis]], [[synchysis]], [[metathesis]] |
+| Related | [Anastrophe](anastrophe.md), [hysteron proteron](hysteron-proteron.md), [hypallage](hypallage.md), [hysterologia](../figures-of-interruption/hysterologia.md), [parenthesis](../figures-of-interruption/parenthesis.md), [tmesis](../figures-of-interruption/tmesis.md), [synchysis](synchysis.md), [metathesis](metathesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -42,8 +42,8 @@ Dendrographia, from the Greek *dendron*, "tree," describes a tree to create an i
 | Greek | dendrographia |
 | Latin | None recorded |
 | English | description of a tree |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Related | [[enargia]], [[geographia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Related | [Enargia](enargia.md), [geographia](geographia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

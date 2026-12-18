@@ -42,8 +42,8 @@ Chorographia, from the Greek *choros*, "country," and *grapho*, "to write," desc
 | Greek | chorographia |
 | Latin | None recorded |
 | English | description of a nation |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Related | [[topographia]], [[geographia]], [[enargia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Related | [Topographia](topographia.md), [geographia](geographia.md), [enargia](enargia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

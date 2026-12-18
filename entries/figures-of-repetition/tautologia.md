@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 
 Tautologia repeats an idea in different words without adding anything, so the repetition becomes tiresome. The name joins Greek words for "the same" and "saying," and early English rhetoric called it the "figure of self saying." Silva lists it among the vices.
 
-It is the vice that shadows [[synonymia]] and [[exergasia]], which also repeat ideas in new words but add force, clarity or a new angle each time. Silva notes that the rhetorical term should not be confused with tautology in logic.
+It is the vice that shadows [synonymia](synonymia.md) and [exergasia](exergasia.md), which also repeat ideas in new words but add force, clarity or a new angle each time. Silva notes that the rhetorical term should not be confused with tautology in logic.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ It is the vice that shadows [[synonymia]] and [[exergasia]], which also repeat i
 | Latin | inutilis repelicio eiusdem |
 | English | figure of self saying |
 | Group | Repetition of ideas |
-| Related figures | [[synonymia]], [[pleonasm]], [[homiologia]], [[exergasia]] |
+| Related figures | [Synonymia](synonymia.md), [pleonasm](pleonasm.md), [homiologia](homiologia.md), [exergasia](exergasia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

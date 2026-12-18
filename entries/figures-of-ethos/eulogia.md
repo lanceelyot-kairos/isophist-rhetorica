@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What eulogia is
 <!-- type: concept -->
 
-Eulogia, Greek for "a blessing," pronounces a blessing on a person for the goodness in them. Silva relates it to [[benedictio]]. The English word eulogy comes from it, though eulogia need not be about the dead. Our reading: benedictio wishes good on someone; eulogia blesses them because of a goodness they already have.
+Eulogia, Greek for "a blessing," pronounces a blessing on a person for the goodness in them. Silva relates it to [benedictio](benedictio.md). The English word eulogy comes from it, though eulogia need not be about the dead. Our reading: benedictio wishes good on someone; eulogia blesses them because of a goodness they already have.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Eulogia, Greek for "a blessing," pronounces a blessing on a person for the goodn
 | Greek | eulogia |
 | Latin | None recorded |
 | English | blessing for goodness |
-| Related | [[benedictio]], [[comprobatio]], [[eucharistia]] |
+| Related | [Benedictio](benedictio.md), [comprobatio](comprobatio.md), [eucharistia](eucharistia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

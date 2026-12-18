@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What cataplexis is
 <!-- type: concept -->
 
-Cataplexis, Greek for "a striking down" or "terrifying menace," threatens or prophesies payback for wrongdoing. Silva's example is Prospero answering Caliban's curse with a promise of cramps and pinches through the night. It differs from [[perclusio]], a plain threat, by tying the menace to an offense already committed.
+Cataplexis, Greek for "a striking down" or "terrifying menace," threatens or prophesies payback for wrongdoing. Silva's example is Prospero answering Caliban's curse with a promise of cramps and pinches through the night. It differs from [perclusio](perclusio.md), a plain threat, by tying the menace to an offense already committed.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Cataplexis, Greek for "a striking down" or "terrifying menace," threatens or pro
 | Greek | cataplexis |
 | Latin | None recorded |
 | English | menace, threat of retribution |
-| Topic of invention | Antecedent and consequence, and cause and effect, in [[topics-of-invention]] |
-| Related | [[ominatio]], [[perclusio]], [[apagoresis]] |
+| Topic of invention | Antecedent and consequence, and cause and effect, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Ominatio](ominatio.md), [perclusio](perclusio.md), [apagoresis](apagoresis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What parisosis is
 <!-- type: concept -->
 
-Parisosis, from the Greek *parisos*, "almost equal," is the use of clauses of nearly equal length. Silva pairs it with [[isocolon]] among the Gorgianic figures but gives it no page. Aristotle names parisosis alongside [[paromoiosis]], the matching of sounds at the starts or ends of such clauses. Our reading: isocolon asks for clauses equal in length and structure, while parisosis is the looser, approximate version, which is how it most often appears in real prose.
+Parisosis, from the Greek *parisos*, "almost equal," is the use of clauses of nearly equal length. Silva pairs it with [isocolon](../figures-of-repetition/isocolon.md) among the Gorgianic figures but gives it no page. Aristotle names parisosis alongside [paromoiosis](../figures-of-repetition/paromoiosis.md), the matching of sounds at the starts or ends of such clauses. Our reading: isocolon asks for clauses equal in length and structure, while parisosis is the looser, approximate version, which is how it most often appears in real prose.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Parisosis, from the Greek *parisos*, "almost equal," is the use of clauses of ne
 | Greek | parisosis, parison |
 | Latin | None recorded |
 | English | equal clauses |
-| Related | [[isocolon]], [[antithesis]], [[homoioteleuton]], [[paromoiosis]] |
+| Related | [Isocolon](../figures-of-repetition/isocolon.md), [antithesis](../figures-of-balance/antithesis.md), [homoioteleuton](../figures-of-repetition/homoioteleuton.md), [paromoiosis](../figures-of-repetition/paromoiosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

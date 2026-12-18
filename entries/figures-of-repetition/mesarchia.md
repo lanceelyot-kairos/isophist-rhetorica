@@ -32,9 +32,9 @@ date_drafted: 2026-12-16
 ## What mesarchia is
 <!-- type: concept -->
 
-Mesarchia repeats a word or phrase at the beginning of successive sentences and again in their middles. It is a variation on [[anaphora]], with the repeated word showing up a second time partway through. The name joins Greek words for "middle" and "beginning."
+Mesarchia repeats a word or phrase at the beginning of successive sentences and again in their middles. It is a variation on [anaphora](anaphora.md), with the repeated word showing up a second time partway through. The name joins Greek words for "middle" and "beginning."
 
-It is one of several figures named for exactly where a repetition falls. Compare [[mesodiplosis]], which repeats only in the middle.
+It is one of several figures named for exactly where a repetition falls. Compare [mesodiplosis](mesodiplosis.md), which repeats only in the middle.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ It is one of several figures named for exactly where a repetition falls. Compare
 | Latin | None recorded |
 | English | None recorded |
 | Group | Repetition of words; Repetition of clauses and phrases |
-| Related figures | [[anaphora]], [[mesodiplosis]], [[traductio]], [[epizeuxis]] |
+| Related figures | [Anaphora](anaphora.md), [mesodiplosis](mesodiplosis.md), [traductio](traductio.md), [epizeuxis](epizeuxis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

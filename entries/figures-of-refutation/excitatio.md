@@ -14,8 +14,8 @@ date_drafted: 2026-12-16
 
 # Excitatio
 
-Excitatio, from the Latin for "to excite," rouses an audience out of boredom or inattention. Silva Rhetoricae gives egersis as its Greek name, and this collection files the full entry under [[egersis]].
+Excitatio, from the Latin for "to excite," rouses an audience out of boredom or inattention. Silva Rhetoricae gives egersis as its Greek name, and this collection files the full entry under [egersis](egersis.md).
 
-See **[[egersis]]** for the full entry.
+See **[egersis](egersis.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/E/excitatio.htm), adapted under CC BY 3.0.

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What synoeciosis is
 <!-- type: concept -->
 
-Synoeciosis, from the Greek for "making to dwell together," couples contraries without setting them against each other, as [[antithesis]] does. Puttenham's lines ("Thus for your sake I daily die / And do but seem to live indeed") pair dying and living, bliss and misery, gain and loss as simultaneous states. Puttenham called it "cross-coupling," and Silva lists [[oxymoron]] as a related name.
+Synoeciosis, from the Greek for "making to dwell together," couples contraries without setting them against each other, as [antithesis](../figures-of-balance/antithesis.md) does. Puttenham's lines ("Thus for your sake I daily die / And do but seem to live indeed") pair dying and living, bliss and misery, gain and loss as simultaneous states. Puttenham called it "cross-coupling," and Silva lists [oxymoron](oxymoron.md) as a related name.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Synoeciosis, from the Greek for "making to dwell together," couples contraries w
 | Greek | synoeciosis |
 | Latin | contrapositum |
 | English | cross-coupling |
-| Topic of invention | Contraries; similarity and difference, in [[topics-of-invention]] |
-| Related | [[oxymoron]], [[antithesis]], [[paradox]] |
+| Topic of invention | Contraries; similarity and difference, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Oxymoron](oxymoron.md), [antithesis](../figures-of-balance/antithesis.md), [paradox](paradox.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

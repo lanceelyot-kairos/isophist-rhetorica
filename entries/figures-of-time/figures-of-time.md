@@ -26,17 +26,17 @@ date_drafted: 2026-12-17
 ## What the figures of time are
 <!-- type: concept -->
 
-Time and timeliness are a general concern of rhetoric, Silva notes. [[kairos]] names the opportune moment, Aristotle tied each of the [[branches-of-oratory]] to a time (past, present, future), and several progymnasmata take a time or season as subject. Many figures address time directly. This set files the two that Silva lists only here: speaking of the future as present, and naming something by a name it no longer or does not yet have.
+Time and timeliness are a general concern of rhetoric, Silva notes. [Kairos](../encompassing-terms/kairos.md) names the opportune moment, Aristotle tied each of the [branches of oratory](../branches-of-oratory/branches-of-oratory.md) to a time (past, present, future), and several progymnasmata take a time or season as subject. Many figures address time directly. This set files the two that Silva lists only here: speaking of the future as present, and naming something by a name it no longer or does not yet have.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | What it does with time |
 |---|---|
-| [[prolepsis]] | Speaks of a future thing as already done |
-| [[ampliatio]] | Uses a name before it applies or after it has stopped applying |
+| [Prolepsis](prolepsis.md) | Speaks of a future thing as already done |
+| [Ampliatio](ampliatio.md) | Uses a name before it applies or after it has stopped applying |
 
-Silva also lists these, filed in other sets here: [[chronographia]] and [[peristasis]] ([[figures-of-description]]); [[hysteron-proteron]] ([[figures-of-order]]); and [[enallage]] ([[figures-of-grammar]]), which can shift a verb's tense.
+Silva also lists these, filed in other sets here: [chronographia](../figures-of-description/chronographia.md) and [peristasis](../figures-of-description/peristasis.md) ([figures of description](../figures-of-description/figures-of-description.md)); [hysteron proteron](../figures-of-order/hysteron-proteron.md) ([figures of order](../figures-of-order/figures-of-order.md)); and [enallage](../figures-of-grammar/enallage.md) ([figures of grammar](../figures-of-grammar/figures-of-grammar.md)), which can shift a verb's tense.
 
 ## Using the set today
 <!-- type: principle -->

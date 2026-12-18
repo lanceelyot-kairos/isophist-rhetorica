@@ -27,20 +27,20 @@ date_drafted: 2026-12-17
 ## What the figures of audience and dialogue are
 <!-- type: concept -->
 
-Silva's pages on these figures point to a group it calls "Figures of Speech and Audience," but that group page does not exist on the site, so this collection builds the set from [[communicatio]], Silva's general term for overtly including the audience in a discourse. The figures here ask the audience's judgment, deliberate aloud, pose questions in series or stage a back-and-forth. The title is ours.
+Silva's pages on these figures point to a group it calls "Figures of Speech and Audience," but that group page does not exist on the site, so this collection builds the set from [communicatio](communicatio.md), Silva's general term for overtly including the audience in a discourse. The figures here ask the audience's judgment, deliberate aloud, pose questions in series or stage a back-and-forth. The title is ours.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | How it draws in the audience |
 |---|---|
-| [[communicatio]] | The general term: including the audience overtly |
-| [[anacoenosis]] | Asking the audience's judgment as if they share the speaker's interest |
-| [[aporia]] | Deliberating aloud, as if in doubt about how to proceed |
-| [[pysma]] | Asking several questions in a row |
-| [[dianoea]] | Developing an argument through animated questions and answers |
+| [Communicatio](communicatio.md) | The general term: including the audience overtly |
+| [Anacoenosis](anacoenosis.md) | Asking the audience's judgment as if they share the speaker's interest |
+| [Aporia](aporia.md) | Deliberating aloud, as if in doubt about how to proceed |
+| [Pysma](pysma.md) | Asking several questions in a row |
+| [Dianoea](dianoea.md) | Developing an argument through animated questions and answers |
 
-Silva relates these, filed in other sets here: [[anthypophora]] and [[erotema]] ([[figures-of-refutation]]); [[apostrophe]], [[epitrope]] and [[inter-se-pugnantia]] ([[figures-of-pathos]]); and [[sermocinatio]] ([[figures-of-amplification]]).
+Silva relates these, filed in other sets here: [anthypophora](../figures-of-refutation/anthypophora.md) and [erotema](../figures-of-refutation/erotema.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)); [apostrophe](../figures-of-pathos/apostrophe.md), [epitrope](../figures-of-pathos/epitrope.md) and [inter se pugnantia](../figures-of-pathos/inter-se-pugnantia.md) ([figures of pathos](../figures-of-pathos/figures-of-pathos.md)); and [sermocinatio](../figures-of-amplification/sermocinatio.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)).
 
 ## Using the set today
 <!-- type: principle -->

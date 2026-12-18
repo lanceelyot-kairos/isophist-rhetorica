@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What categoria is
 <!-- type: concept -->
 
-Categoria, Greek for "accusation, charge," opens an adversary's secret wickedness before their face. The Latin name is accusatio. Silva's example piles up charges: "Will you deny your late night trysts with that man's wife? Shall we discuss your incessant drinking? Your shady business deals?" Silva points to the vituperation exercise in the progymnasmata ([[progymnasma-vituperation]]).
+Categoria, Greek for "accusation, charge," opens an adversary's secret wickedness before their face. The Latin name is accusatio. Silva's example piles up charges: "Will you deny your late night trysts with that man's wife? Shall we discuss your incessant drinking? Your shady business deals?" Silva points to the vituperation exercise in the progymnasmata ([vituperation](../progymnasmata/progymnasma-vituperation.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Categoria, Greek for "accusation, charge," opens an adversary's secret wickednes
 | Greek | categoria |
 | Latin | accusatio |
 | English | accusation |
-| Related | [[progymnasma-vituperation]], [[proclees]], [[epiplexis]] |
+| Related | [Vituperation](../progymnasmata/progymnasma-vituperation.md), [proclees](../figures-of-pathos/proclees.md), [epiplexis](../figures-of-pathos/epiplexis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What pysma is
 <!-- type: concept -->
 
-Pysma, Greek for "question," asks several questions in succession, which together would require a complex reply. Silva calls it a rhetorical use of the question and relates it to [[erotema]]. Where erotema asks one question that implies its answer, pysma piles up questions so that the weight of them, more than any answer, makes the point.
+Pysma, Greek for "question," asks several questions in succession, which together would require a complex reply. Silva calls it a rhetorical use of the question and relates it to [erotema](../figures-of-refutation/erotema.md). Where erotema asks one question that implies its answer, pysma piles up questions so that the weight of them, more than any answer, makes the point.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,8 +44,8 @@ Pysma, Greek for "question," asks several questions in succession, which togethe
 | Greek | pysma |
 | Latin | quaesitio, quaesitum |
 | English | the questioner in series |
-| See also | Rhetorical questions: [[erotema]] |
-| Related | [[erotema]], [[aporia]], [[anthypophora]] |
+| See also | Rhetorical questions: [erotema](../figures-of-refutation/erotema.md) |
+| Related | [Erotema](../figures-of-refutation/erotema.md), [aporia](aporia.md), [anthypophora](../figures-of-refutation/anthypophora.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

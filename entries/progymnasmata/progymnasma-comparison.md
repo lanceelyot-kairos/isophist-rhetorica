@@ -45,11 +45,11 @@ The handbooks insisted on one rule above the others. The two subjects are treate
 |---|---|
 | Greek | synkrisis |
 | Latin | comparatio (Priscian) |
-| Set and position | [[progymnasmata]], 10 of 14 |
-| Previous and next | [[progymnasma-vituperation]], [[progymnasma-impersonation]] |
-| Built from | [[progymnasma-encomium]] and [[progymnasma-vituperation]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 10 of 14 |
+| Previous and next | [Vituperation](progymnasma-vituperation.md), [impersonation](progymnasma-impersonation.md) |
+| Built from | [Encomium](progymnasma-encomium.md) and [vituperation](progymnasma-vituperation.md) |
 | Classical models | Achilles and Hector (Aphthonius); Plutarch's paired *Lives*, such as Demosthenes and Cicero |
-| Related figures | [[parallelism]], [[antithesis]] |
+| Related figures | [Parallelism](../figures-of-parallelism/parallelism.md), [antithesis](../figures-of-balance/antithesis.md) |
 
 ## How to write a comparison
 <!-- type: task -->

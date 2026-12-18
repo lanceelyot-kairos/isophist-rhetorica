@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What homoeosis is
 <!-- type: concept -->
 
-Homoeosis, Greek for "a becoming like," beautifies, strengthens and enlarges language through comparison. Bede names three figures that do this: [[icon]], the comparison of persons by image; [[parabola]], the parallel between unlike things; and [[paradigma]], the argument from example. Puttenham calls it "resemblance." Our reading: homoeosis is a family name, and its three kinds differ by what is compared and for what purpose.
+Homoeosis, Greek for "a becoming like," beautifies, strengthens and enlarges language through comparison. Bede names three figures that do this: [icon](../figures-of-description/icon.md), the comparison of persons by image; [parabola](parabola.md), the parallel between unlike things; and [paradigma](paradigma.md), the argument from example. Puttenham calls it "resemblance." Our reading: homoeosis is a family name, and its three kinds differ by what is compared and for what purpose.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Homoeosis, Greek for "a becoming like," beautifies, strengthens and enlarges lan
 | Greek | homoeosis, omiosis |
 | Latin | None recorded |
 | English | resemblance |
-| Related | [[icon]], [[parabola]], [[paradigma]], [[simile]] |
+| Related | [Icon](../figures-of-description/icon.md), [parabola](parabola.md), [paradigma](paradigma.md), [simile](simile.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

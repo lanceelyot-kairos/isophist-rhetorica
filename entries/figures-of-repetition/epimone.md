@@ -36,7 +36,7 @@ date_drafted: 2026-12-16
 
 Epimone repeats a plea or request in nearly the same words, again and again. The name means "a staying on" or "tarrying." Puttenham called it "the love burden," as in the burden, or refrain, of a song.
 
-Where [[commoratio]] dwells on an argument, epimone dwells on an ask. Its force comes from persistence: the audience hears the request until it cannot be ignored.
+Where [commoratio](commoratio.md) dwells on an argument, epimone dwells on an ask. Its force comes from persistence: the audience hears the request until it cannot be ignored.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,7 +48,7 @@ Where [[commoratio]] dwells on an argument, epimone dwells on an ask. Its force 
 | Latin | None recorded |
 | English | the love burden |
 | Group | Repetition of ideas |
-| Related figures | [[commoratio]], [[epizeuxis]] |
+| Related figures | [Commoratio](commoratio.md), [epizeuxis](epizeuxis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -37,7 +37,7 @@ date_drafted: 2026-12-16
 
 Commoratio means "delay" or "dwelling." The speaker stays with the strongest argument, or comes back to it, instead of moving on as soon as it has been stated. Puttenham called it "the figure of abode."
 
-Silva describes commoratio as the Latin equivalent of [[epimone]]. The two are close, but Silva's definitions differ: commoratio dwells on an argument, epimone repeats a plea.
+Silva describes commoratio as the Latin equivalent of [epimone](epimone.md). The two are close, but Silva's definitions differ: commoratio dwells on an argument, epimone repeats a plea.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +49,7 @@ Silva describes commoratio as the Latin equivalent of [[epimone]]. The two are c
 | Latin | commoratio |
 | English | figure of abode, dwelling on a point |
 | Group | Repetition of ideas |
-| Related figures | [[epimone]], [[exergasia]], [[epanodos]] |
+| Related figures | [Epimone](epimone.md), [exergasia](exergasia.md), [epanodos](epanodos.md) |
 
 > [!note] For Lance
 > Silva calls commoratio the Latin equivalent of epimone but defines the two differently. They are kept as separate entries here; they could be merged like the other synonyms if you prefer.

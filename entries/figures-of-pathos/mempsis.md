@@ -42,7 +42,7 @@ Mempsis, Greek for "blame" or "censure," expresses a complaint and asks for help
 | Greek | mempsis |
 | Latin | None recorded |
 | English | complaint |
-| Related | [[deesis]], [[epideictic]] |
+| Related | [Deesis](deesis.md), [epideictic oratory](../branches-of-oratory/epideictic.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

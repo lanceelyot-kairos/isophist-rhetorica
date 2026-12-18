@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What climax is
 <!-- type: concept -->
 
-Climax, Greek for "ladder," arranges words, phrases or clauses in order of increasing importance, often in parallel structure. In its narrower sense it repeats the last word of one clause at the start of the next, through several clauses, which makes it a chain of [[anadiplosis]]: "tribulation worketh patience; and patience trial; and trial hope." Puttenham called it "the marching figure." Silva files it with the figures of amplification, balance and parallelism.
+Climax, Greek for "ladder," arranges words, phrases or clauses in order of increasing importance, often in parallel structure. In its narrower sense it repeats the last word of one clause at the start of the next, through several clauses, which makes it a chain of [anadiplosis](../figures-of-repetition/anadiplosis.md): "tribulation worketh patience; and patience trial; and trial hope." Puttenham called it "the marching figure." Silva files it with the figures of amplification, balance and parallelism.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Climax, Greek for "ladder," arranges words, phrases or clauses in order of incre
 | Greek | climax, klimax, clymax |
 | Latin | gradatio, incrementum |
 | English | the marching figure, gradation |
-| Related | [[anadiplosis]], [[auxesis]], [[isocolon]], [[congeries]] |
+| Related | [Anadiplosis](../figures-of-repetition/anadiplosis.md), [auxesis](auxesis.md), [isocolon](../figures-of-repetition/isocolon.md), [congeries](../figures-of-pathos/congeries.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What anapodoton is
 <!-- type: concept -->
 
-Anapodoton, Greek for "without the apodosis" (the main clause), opens with a subordinate clause that implies a main clause, and the main clause never comes: "If you think I'm going to sit here and take your insults..." Silva calls it a kind of [[anacoluthon]]. When the sentence simply trails off, the narrower name is anantapodoton. Silva also notes a second use: the speaker breaks off to revise, leaving the first clause unresolved but recasting its content in a new, complete sentence.
+Anapodoton, Greek for "without the apodosis" (the main clause), opens with a subordinate clause that implies a main clause, and the main clause never comes: "If you think I'm going to sit here and take your insults..." Silva calls it a kind of [anacoluthon](../figures-of-interruption/anacoluthon.md). When the sentence simply trails off, the narrower name is anantapodoton. Silva also notes a second use: the speaker breaks off to revise, leaving the first clause unresolved but recasting its content in a new, complete sentence.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,12 +42,12 @@ Anapodoton, Greek for "without the apodosis" (the main clause), opens with a sub
 | Greek | anapodoton |
 | Latin | None recorded |
 | English | without the main clause |
-| Related | [[anacoluthon]], [[aposiopesis]], [[ellipsis]], [[epanorthosis]] |
+| Related | [Anacoluthon](../figures-of-interruption/anacoluthon.md), [aposiopesis](../figures-of-pathos/aposiopesis.md), [ellipsis](../figures-of-omission/ellipsis.md), [epanorthosis](../figures-of-pathos/epanorthosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The reader supplies the missing consequence, and the one they supply is often stronger than any the speaker could state. That makes anapodoton a figure of threat and of restraint, close to [[aposiopesis]].
+The reader supplies the missing consequence, and the one they supply is often stronger than any the speaker could state. That makes anapodoton a figure of threat and of restraint, close to [aposiopesis](../figures-of-pathos/aposiopesis.md).
 
 ## Example: a pointed status note
 <!-- type: example -->

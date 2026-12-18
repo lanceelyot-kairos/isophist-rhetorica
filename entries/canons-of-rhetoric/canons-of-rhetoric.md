@@ -31,20 +31,20 @@ date_drafted: 2026-12-16
 
 Rhetoric has long been divided into five canons, roughly the stages of preparing and giving a speech: finding what to say, ordering it, putting it into words, holding it in mind and performing it. The canons serve two purposes. They give a template for criticizing discourse, and a pattern for rhetorical education.
 
-Treatises across the centuries were organized by these five, though memory and delivery usually received less attention. Rhetoric shared invention and arrangement with dialectic, and when the two disciplines competed, rhetoric was sometimes reduced to style alone. This set also holds [[stasis]], the procedure within invention for finding the point at issue.
+Treatises across the centuries were organized by these five, though memory and delivery usually received less attention. Rhetoric shared invention and arrangement with dialectic, and when the two disciplines competed, rhetoric was sometimes reduced to style alone. This set also holds [stasis](stasis.md), the procedure within invention for finding the point at issue.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Canon | Latin | Concerns |
 |---|---|---|
-| 1. [[invention]] | inventio | Finding what to say |
-| 2. [[arrangement]] | dispositio | Ordering it |
-| 3. [[style]] | elocutio | Putting it into words |
-| 4. [[memory]] | memoria | Holding material in mind |
-| 5. [[delivery]] | actio, pronuntiatio | Presenting it |
+| 1. [Invention](invention.md) | inventio | Finding what to say |
+| 2. [Arrangement](arrangement.md) | dispositio | Ordering it |
+| 3. [Style](style.md) | elocutio | Putting it into words |
+| 4. [Memory](memory.md) | memoria | Holding material in mind |
+| 5. [Delivery](delivery.md) | actio, pronuntiatio | Presenting it |
 
-Within invention: [[stasis]], the questions that locate the point at issue. Within style: [[virtues-of-style]], [[levels-of-style]] and [[qualities-of-style]].
+Within invention: [stasis](stasis.md), the questions that locate the point at issue. Within style: [virtues of style](virtues-of-style.md), [levels of style](levels-of-style.md) and [qualities of style](qualities-of-style.md).
 
 ## Using the set today
 <!-- type: principle -->

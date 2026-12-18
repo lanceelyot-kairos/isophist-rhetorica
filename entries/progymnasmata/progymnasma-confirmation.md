@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 
 Confirmation defends a story or claim. It uses the same structure as refutation with every criterion reversed: where refutation calls an account obscure, confirmation shows it is clear; where refutation calls it impossible, confirmation shows it could happen.
 
-Our reading: because the two exercises share one structure, a student can confirm the same story they have just refuted. Doing so shows that a claim's strength depends on the case made for it, and it prepares the student to anticipate the other side. Silva reserves full two-sided argument for the [[progymnasma-thesis]].
+Our reading: because the two exercises share one structure, a student can confirm the same story they have just refuted. Doing so shows that a claim's strength depends on the case made for it, and it prepares the student to anticipate the other side. Silva reserves full two-sided argument for the [thesis](progymnasma-thesis.md).
 
 ## Names and place in the sequence
 <!-- type: reference; part: names -->
@@ -44,9 +44,9 @@ Our reading: because the two exercises share one structure, a student can confir
 |---|---|
 | Greek | kataskeue |
 | Latin | confirmatio (Priscian) |
-| Set and position | [[progymnasmata]], 6 of 14 |
-| Previous and next | [[progymnasma-refutation]], [[progymnasma-commonplace]] |
-| Paired with | [[progymnasma-refutation]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 6 of 14 |
+| Previous and next | [Refutation](progymnasma-refutation.md), [commonplace](progymnasma-commonplace.md) |
+| Paired with | [Refutation](progymnasma-refutation.md) |
 | Criteria (Aphthonius) | manifest, probable, possible, logical, fitting, profitable |
 
 ## How to confirm a story
@@ -71,7 +71,7 @@ The paired criteria also make the limits of each exercise visible. A writer who 
 ## Example: the same case study, confirmed
 <!-- type: example -->
 
-Claim to confirm: the vendor case study from [[progymnasma-refutation]].
+Claim to confirm: the vendor case study from [refutation](progymnasma-refutation.md).
 
 The study names the team and the measurement period (manifest). Teams that stop drafting from scratch do report large time savings on first drafts (probable). The figure applies to drafting alone, where an 80 percent cut is possible (possible). The study's method matches its claim once the scope is read as drafting (logical). A vendor is well placed to measure use of its own tool (fitting). And a documented saving gives other teams a baseline to test against (profitable).
 

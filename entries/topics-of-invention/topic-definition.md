@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What the topic of topic of definition is
 <!-- type: concept -->
 
-The topic of definition invites a speaker to consider the larger group a thing belongs to, often to bring out its likeness to or difference from other members. Silva treats genus and species as part of this topic, or sometimes as a synonym for it: identifying a thing as one of a class (the genus) that shares the class's properties. Definition is closely related to [[topic-division]] and is used in [[stasis]] to settle what kind of act is in dispute. Silva's examples: a woman accused of not being Christian answers that she believes in and follows the teachings of Jesus, and asks what Christian means if not that; and "Like other crimes against society, littering should be strongly punished."
+The topic of definition invites a speaker to consider the larger group a thing belongs to, often to bring out its likeness to or difference from other members. Silva treats genus and species as part of this topic, or sometimes as a synonym for it: identifying a thing as one of a class (the genus) that shares the class's properties. Definition is closely related to [topic of division](topic-division.md) and is used in [stasis](../canons-of-rhetoric/stasis.md) to settle what kind of act is in dispute. Silva's examples: a woman accused of not being Christian answers that she believes in and follows the teachings of Jesus, and asks what Christian means if not that; and "Like other crimes against society, littering should be strongly punished."
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -43,8 +43,8 @@ The topic of definition invites a speaker to consider the larger group a thing b
 | Latin | definitio, genus et species |
 | English | definition, genus and species |
 | Subtopics | Genus and species |
-| Related figures | [[figures-of-definition]], [[horismus]], [[systrophe]], [[periphrasis]], [[epanorthosis]], [[synecdoche]] |
-| Related | [[topic-division]], [[stasis]], [[horismus]], [[systrophe]], [[periphrasis]], [[synecdoche]] |
+| Related figures | [Figures of definition](../figures-of-definition/figures-of-definition.md), [horismus](../figures-of-definition/horismus.md), [systrophe](../figures-of-definition/systrophe.md), [periphrasis](../figures-of-definition/periphrasis.md), [epanorthosis](../figures-of-pathos/epanorthosis.md), [synecdoche](../figures-of-comparison/synecdoche.md) |
+| Related | [Topic of division](topic-division.md), [stasis](../canons-of-rhetoric/stasis.md), [horismus](../figures-of-definition/horismus.md), [systrophe](../figures-of-definition/systrophe.md), [periphrasis](../figures-of-definition/periphrasis.md), [synecdoche](../figures-of-comparison/synecdoche.md) |
 
 ## How to use the topic to find arguments
 <!-- type: task -->

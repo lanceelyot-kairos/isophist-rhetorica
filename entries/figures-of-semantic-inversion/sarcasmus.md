@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What sarcasmus is
 <!-- type: concept -->
 
-Sarcasmus, from the Greek for "tearing flesh," is mockery, taunting or bitter irony. Silva's examples are the taunt at the cross ("If you be the son of God, descend from the cross") and Cleopatra mocking Antony's messages from Rome. Puttenham called it "the bitter taunt." The difference from plain [[irony]] is the intent to wound.
+Sarcasmus, from the Greek for "tearing flesh," is mockery, taunting or bitter irony. Silva's examples are the taunt at the cross ("If you be the son of God, descend from the cross") and Cleopatra mocking Antony's messages from Rome. Puttenham called it "the bitter taunt." The difference from plain [irony](irony.md) is the intent to wound.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,8 +47,8 @@ Sarcasmus, from the Greek for "tearing flesh," is mockery, taunting or bitter ir
 | Greek | sarcasmus, sarkasmos |
 | Latin | amara irrisio |
 | English | sarcasm, the bitter taunt |
-| Topic of invention | Contraries and contradictions, in [[topics-of-invention]] |
-| Related | [[irony]], [[mycterismus]], [[asteismus]], [[epiplexis]] |
+| Topic of invention | Contraries and contradictions, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Irony](irony.md), [mycterismus](mycterismus.md), [asteismus](../figures-of-wordplay/asteismus.md), [epiplexis](../figures-of-pathos/epiplexis.md) |
 
 > [!note] For Lance
 > Silva's page is titled sarcasm; the entry uses the classical name, with sarcasm as its English name.

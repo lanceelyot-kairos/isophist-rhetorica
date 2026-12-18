@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What oxymoron is
 <!-- type: concept -->
 
-Oxymoron, Greek for "sharp-dull" and itself an example, puts two ordinarily opposing words side by side: Milton's "darkness visible," "the sound of silence," *festina lente* ("make haste slowly"). Silva calls it a compressed [[paradox]].
+Oxymoron, Greek for "sharp-dull" and itself an example, puts two ordinarily opposing words side by side: Milton's "darkness visible," "the sound of silence," *festina lente* ("make haste slowly"). Silva calls it a compressed [paradox](paradox.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Oxymoron, Greek for "sharp-dull" and itself an example, puts two ordinarily oppo
 | Greek | oxymoron |
 | Latin | acutifatuum |
 | English | wise folly, sharp-dull |
-| Topic of invention | Contraries and contradictions, in [[topics-of-invention]] |
-| Related | [[paradox]], [[irony]], [[synoeciosis]], [[antithesis]] |
+| Topic of invention | Contraries and contradictions, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Paradox](paradox.md), [irony](irony.md), [synoeciosis](synoeciosis.md), [antithesis](../figures-of-balance/antithesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

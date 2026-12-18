@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What enumeratio is
 <!-- type: concept -->
 
-Enumeratio, Latin for "a counting out," has three senses in Silva. It can be a synonym for [[anacephalaeosis]], a summary. It can divide a subject into its adjuncts, a cause into its effects, or an antecedent into its consequences. And it can be a synonym for expeditio (here filed under [[apophasis]]). This entry follows the second sense, which is the one that makes it a figure of division and amplification.
+Enumeratio, Latin for "a counting out," has three senses in Silva. It can be a synonym for [anacephalaeosis](../figures-of-summary/anacephalaeosis.md), a summary. It can divide a subject into its adjuncts, a cause into its effects, or an antecedent into its consequences. And it can be a synonym for expeditio (here filed under [apophasis](../figures-of-refutation/apophasis.md)). This entry follows the second sense, which is the one that makes it a figure of division and amplification.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,8 +44,8 @@ Enumeratio, Latin for "a counting out," has three senses in Silva. It can be a s
 | Greek | None recorded |
 | Latin | enumeratio |
 | English | a counting out, enumeration |
-| Topics of invention | Subject and adjuncts; antecedent and consequence; cause and effect, in [[topics-of-invention]] |
-| Related | [[eutrepismus]], [[anacephalaeosis]], [[apophasis]], [[distributio]] |
+| Topics of invention | Subject and adjuncts; antecedent and consequence; cause and effect, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Eutrepismus](eutrepismus.md), [anacephalaeosis](../figures-of-summary/anacephalaeosis.md), [apophasis](../figures-of-refutation/apophasis.md), [distributio](../figures-of-division/distributio.md) |
 
 > [!note] For Lance
 > Enumeratio keeps its Latin name; its first and third senses already have Greek-named entries (anacephalaeosis, apophasis), so this entry covers the second.

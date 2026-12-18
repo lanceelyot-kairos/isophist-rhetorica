@@ -43,7 +43,7 @@ Silva Rhetoricae stresses that the split is artificial: content and form never f
 | Greek | logos/lexis |
 | Latin | res/verba |
 | English | content and form, matter and words |
-| Related | [[rhetoric]], [[imitation]], [[style]], [[invention]] |
+| Related | [Rhetoric](rhetoric.md), [imitation](../rhetorical-pedagogy/imitation.md), [style](../canons-of-rhetoric/style.md), [invention](../canons-of-rhetoric/invention.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

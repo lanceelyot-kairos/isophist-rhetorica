@@ -31,7 +31,7 @@ date_drafted: 2026-12-16
 ## What audience is
 <!-- type: concept -->
 
-All rhetorical discourse is composed for those who will hear or read it. Rhetorical analysis always asks how an audience shapes a text and how it responds. In classical rhetoric, audience was tied to the settings of the [[branches-of-oratory]]: courts, assemblies, ceremonies.
+All rhetorical discourse is composed for those who will hear or read it. Rhetorical analysis always asks how an audience shapes a text and how it responds. In classical rhetoric, audience was tied to the settings of the [branches of oratory](../branches-of-oratory/branches-of-oratory.md): courts, assemblies, ceremonies.
 
 Later theorists added multiple audiences: the secondary readers of a printed speech, or the onstage and offstage listeners in a play. Silva contrasts rhetoric's attention to audience with philosophy's preference for truth over public opinion (*doxa*).
 
@@ -43,7 +43,7 @@ Later theorists added multiple audiences: the secondary readers of a printed spe
 | Greek | None recorded |
 | Latin | None recorded |
 | English | audience |
-| Related | [[kairos]], [[decorum]], [[pathos]], [[ethos]] |
+| Related | [Kairos](kairos.md), [decorum](decorum.md), [pathos](../persuasive-appeals/pathos.md), [ethos](../persuasive-appeals/ethos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

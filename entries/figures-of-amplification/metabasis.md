@@ -46,7 +46,7 @@ Metabasis, from the Greek for "to pass over," is a transition that states what h
 | Greek | metabasis |
 | Latin | transitio |
 | English | transition |
-| Related | [[epexegesis]], [[partitio]], [[eutrepismus]] |
+| Related | [Epexegesis](epexegesis.md), [partitio](../parts-of-an-oration/partitio.md), [eutrepismus](eutrepismus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

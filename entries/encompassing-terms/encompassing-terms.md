@@ -35,11 +35,11 @@ Silva Rhetoricae places these at the top of its trees, before the appeals, the b
 
 | Term | What it frames |
 |---|---|
-| [[rhetoric]] | The art as a whole |
-| [[content-and-form]] | What is said and how it is said |
-| [[kairos]] | The opportune moment and its constraints |
-| [[audience]] | The people a text is shaped for |
-| [[decorum]] | Fit between words, subject, audience and occasion |
+| [Rhetoric](rhetoric.md) | The art as a whole |
+| [Content and form](content-and-form.md) | What is said and how it is said |
+| [Kairos](kairos.md) | The opportune moment and its constraints |
+| [Audience](audience.md) | The people a text is shaped for |
+| [Decorum](decorum.md) | Fit between words, subject, audience and occasion |
 
 ## Using the set today
 <!-- type: principle -->

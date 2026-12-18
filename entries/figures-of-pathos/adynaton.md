@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What adynaton is
 <!-- type: concept -->
 
-Adynaton, from the Greek for "powerless," declares something impossible, usually through an exaggerated comparison: Shakespeare's "I will sooner have a beard grow in the palm of my hand." It can also declare that something cannot be expressed: Othello's "I cannot speak enough of this content." In that second sense it is close to [[aposiopesis]].
+Adynaton, from the Greek for "powerless," declares something impossible, usually through an exaggerated comparison: Shakespeare's "I will sooner have a beard grow in the palm of my hand." It can also declare that something cannot be expressed: Othello's "I cannot speak enough of this content." In that second sense it is close to [aposiopesis](aposiopesis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,13 +42,13 @@ Adynaton, from the Greek for "powerless," declares something impossible, usually
 | Greek | adynaton, adynata |
 | Latin | impossibilia |
 | English | impossibility |
-| Topic of invention | Possible and impossible, in [[topics-of-invention]] |
-| Related | [[hyperbole]], [[aposiopesis]] |
+| Topic of invention | Possible and impossible, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Hyperbole](../figures-of-amplification/hyperbole.md), [aposiopesis](aposiopesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Adynaton is [[hyperbole]] aimed at possibility. It works as emphasis among people who share the joke. In a document someone might act on, it can be read literally, or read as a refusal to engage.
+Adynaton is [hyperbole](../figures-of-amplification/hyperbole.md) aimed at possibility. It works as emphasis among people who share the joke. In a document someone might act on, it can be read literally, or read as a refusal to engage.
 
 ## Example: a team chat
 <!-- type: example -->

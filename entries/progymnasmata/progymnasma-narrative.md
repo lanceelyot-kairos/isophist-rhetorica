@@ -36,7 +36,7 @@ date_drafted: 2026-12-16
 
 In the narrative exercise a student took a story from the poets or historians and retold it in their own words, aiming above all at clear facts. Quintilian counts retelling among the first things a young student should do, and he describes variations: telling a story from the end back to the start, or from the middle in either direction.
 
-The exercise matters for what follows it. Several later progymnasmata need a short account inside them, and a full speech needs a [[narratio]], the part that sets out the facts of the case before the argument begins.
+The exercise matters for what follows it. Several later progymnasmata need a short account inside them, and a full speech needs a [narratio](../parts-of-an-oration/narratio.md), the part that sets out the facts of the case before the argument begins.
 
 ## Names and place in the sequence
 <!-- type: reference; part: names -->
@@ -46,9 +46,9 @@ The exercise matters for what follows it. Several later progymnasmata need a sho
 | Greek | diegema |
 | Latin | narratio (Priscian) |
 | English | narrative, narration |
-| Set and position | [[progymnasmata]], 2 of 14 |
-| Previous and next | [[progymnasma-fable]], [[progymnasma-chreia]] |
-| Prepares for | [[narratio]], the statement of facts in a speech |
+| Set and position | [Progymnasmata](progymnasmata.md), 2 of 14 |
+| Previous and next | [Fable](progymnasma-fable.md), [chreia](progymnasma-chreia.md) |
+| Prepares for | [Narratio](../parts-of-an-oration/narratio.md), the statement of facts in a speech |
 | The six elements | who acted, what was done, when, where, how, why |
 
 ## How to write a narrative

@@ -43,7 +43,7 @@ Paramythia, Greek for "encouragement, exhortation," is an expression of consolat
 | Greek | paramythia |
 | Latin | consolatio |
 | English | consolation |
-| Related | [[adhortatio]], [[paraenesis]], [[epideictic]] |
+| Related | [Adhortatio](adhortatio.md), [paraenesis](paraenesis.md), [epideictic oratory](../branches-of-oratory/epideictic.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

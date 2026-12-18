@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What benedictio is
 <!-- type: concept -->
 
-Benedictio, from the Latin *bene*, "well," and *dico*, "to speak," is a blessing or the act of blessing. Silva's example is Genesis 1:28: "And God blessed them, and God said unto them, Be fruitful, and multiply." Silva relates it to [[eulogia]] and to antisagoge. Silva gives no Greek name for benedictio itself; eulogia, its closest Greek relative, is narrower, so both are kept here.
+Benedictio, from the Latin *bene*, "well," and *dico*, "to speak," is a blessing or the act of blessing. Silva's example is Genesis 1:28: "And God blessed them, and God said unto them, Be fruitful, and multiply." Silva relates it to [eulogia](eulogia.md) and to antisagoge. Silva gives no Greek name for benedictio itself; eulogia, its closest Greek relative, is narrower, so both are kept here.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Benedictio, from the Latin *bene*, "well," and *dico*, "to speak," is a blessing
 | Greek | None recorded |
 | Latin | benedictio |
 | English | benediction, blessing |
-| Related | [[eulogia]], [[euche]] |
+| Related | [Eulogia](eulogia.md), [euche](euche.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

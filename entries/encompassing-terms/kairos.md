@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 
 Kairos is the opportune moment for speech. Silva Rhetoricae describes it as the way a given context both calls for and constrains what one says. A writer alert to kairos weighs the place, the time and what this particular moment makes possible. Latin writers used *tempus speciale* and *occasio*.
 
-It is closely tied to [[audience]], the largest variable in any situation, and to [[decorum]], the principle of fitting speech.
+It is closely tied to [audience](audience.md), the largest variable in any situation, and to [decorum](decorum.md), the principle of fitting speech.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ It is closely tied to [[audience]], the largest variable in any situation, and t
 | Greek | kairos |
 | Latin | tempus speciale, occasio |
 | English | the opportune moment |
-| Related | [[audience]], [[decorum]], [[memory]] |
+| Related | [Audience](audience.md), [decorum](decorum.md), [memory](../canons-of-rhetoric/memory.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

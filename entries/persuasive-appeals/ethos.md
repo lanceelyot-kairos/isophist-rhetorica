@@ -31,7 +31,7 @@ date_drafted: 2026-12-16
 ## What ethos is
 <!-- type: concept -->
 
-Ethos is the persuasive appeal of the speaker's character, especially as the speech or text itself establishes it. Aristotle held that a speaker needs to appear knowledgeable and well disposed toward the audience. Cicero placed the work of building credibility in the introduction ([[exordium]]).
+Ethos is the persuasive appeal of the speaker's character, especially as the speech or text itself establishes it. Aristotle held that a speaker needs to appear knowledgeable and well disposed toward the audience. Cicero placed the work of building credibility in the introduction ([exordium](../parts-of-an-oration/exordium.md)).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -41,7 +41,7 @@ Ethos is the persuasive appeal of the speaker's character, especially as the spe
 | Greek | ethos |
 | Latin | None recorded |
 | English | appeal of character, credibility |
-| Related | [[logos]], [[pathos]], [[exordium]], [[audience]] |
+| Related | [Logos](logos.md), [pathos](pathos.md), [exordium](../parts-of-an-oration/exordium.md), [audience](../encompassing-terms/audience.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

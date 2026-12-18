@@ -37,7 +37,7 @@ date_drafted: 2026-12-17
 ## What asyndeton is
 <!-- type: concept -->
 
-Asyndeton, Greek for "unconnected," omits the conjunctions between clauses, which gives a hurried or vehement rhythm. Caesar's *Veni, vidi, vici* is Silva's example. Puttenham called it "the loose language." Its opposite is [[polysyndeton]], which adds conjunctions; its word-level counterpart is [[brachylogia]].
+Asyndeton, Greek for "unconnected," omits the conjunctions between clauses, which gives a hurried or vehement rhythm. Caesar's *Veni, vidi, vici* is Silva's example. Puttenham called it "the loose language." Its opposite is [polysyndeton](../figures-of-repetition/polysyndeton.md), which adds conjunctions; its word-level counterpart is [brachylogia](brachylogia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,7 +48,7 @@ Asyndeton, Greek for "unconnected," omits the conjunctions between clauses, whic
 | Greek | asyndeton, dialyton, brachiepia |
 | Latin | dissolutio, dissolutum, articulus |
 | English | loose language |
-| Related | [[polysyndeton]], [[brachylogia]], [[isocolon]], [[homoioteleuton]], [[tricolon]] |
+| Related | [Polysyndeton](../figures-of-repetition/polysyndeton.md), [brachylogia](brachylogia.md), [isocolon](../figures-of-repetition/isocolon.md), [homoioteleuton](../figures-of-repetition/homoioteleuton.md), [tricolon](../figures-of-parallelism/tricolon.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

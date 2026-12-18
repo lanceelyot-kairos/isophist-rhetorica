@@ -42,7 +42,7 @@ Asphalia, Greek for "assurance, security," offers the speaker as a guarantee, us
 | Greek | asphalia |
 | Latin | None recorded |
 | English | assurance, the guarantee |
-| Related | [[martyria]], [[euche]], [[orcos]] |
+| Related | [Martyria](martyria.md), [euche](euche.md), [orcos](orcos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

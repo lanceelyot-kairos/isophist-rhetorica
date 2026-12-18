@@ -42,8 +42,8 @@ Taxis, Greek for "arrangement" or "order," divides a subject into its components
 | Greek | taxis |
 | Latin | None recorded |
 | English | arrangement, order |
-| Topic of invention | Subject and adjuncts, under division in [[topics-of-invention]] |
-| Related | [[distributio]], [[enumeratio]], [[merismus]] |
+| Topic of invention | Subject and adjuncts, under division in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Distributio](distributio.md), [enumeratio](../figures-of-amplification/enumeratio.md), [merismus](merismus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

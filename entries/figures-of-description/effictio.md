@@ -42,7 +42,7 @@ Effictio, from the Latin *effingere*, "to fashion," depicts a person's body, oft
 | Greek | None recorded |
 | Latin | effictio |
 | English | blazon, portrayal, word portrait |
-| Related | [[icon]], [[ethopoeia]], [[characterismus]], [[prosopographia]] |
+| Related | [Icon](icon.md), [ethopoeia](ethopoeia.md), [characterismus](characterismus.md), [prosopographia](prosopographia.md) |
 
 > [!note] For Lance
 > Effictio keeps its Latin name: Silva gives no Greek equivalent, so the Greek-first rule has nothing to apply to.

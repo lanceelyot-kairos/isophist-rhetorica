@@ -49,7 +49,7 @@ The term apophasis is also widely used today for mentioning something by saying 
 | Greek | apophasis |
 | Latin | expeditio |
 | English | expedition, quick dispatch, the speedie dispatcher |
-| Related | [[anthypophora]], [[procatalepsis]], [[enumeratio]] |
+| Related | [Anthypophora](anthypophora.md), [procatalepsis](procatalepsis.md), [enumeratio](../figures-of-amplification/enumeratio.md) |
 
 > [!note] For Lance
 > Expeditio is merged here as the Latin name, following Silva's own cross-reference. The modern sense of apophasis (raising a point by claiming not to) is not covered; it belongs with paralipsis in a later batch.

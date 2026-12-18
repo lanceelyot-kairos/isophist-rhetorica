@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What cacemphaton is
 <!-- type: concept -->
 
-Cacemphaton, Greek for "ill-sounding," names an expression that is either deliberately foul, such as crude language, or ugly in sound, such as from excessive alliteration ([[paroemion]]). Quintilian's example is a Latin word whose last syllables could be heard as a crude word for breaking wind, so that an innocent phrase invites a laugh. Silva lists several alternate names, including aischrologia and cacophonia.
+Cacemphaton, Greek for "ill-sounding," names an expression that is either deliberately foul, such as crude language, or ugly in sound, such as from excessive alliteration ([paroemion](../figures-of-repetition/paroemion.md)). Quintilian's example is a Latin word whose last syllables could be heard as a crude word for breaking wind, so that an innocent phrase invites a laugh. Silva lists several alternate names, including aischrologia and cacophonia.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Cacemphaton, Greek for "ill-sounding," names an expression that is either delibe
 | Greek | cacemphaton, aischrologia, cacophonia, aeschrologia |
 | Latin | turpiloquium, turpis loquutio, scurra |
 | English | foul speech, ill-sounding expression |
-| Related | [[paroemion]], [[cacozelia]], [[cacosyntheton]] |
+| Related | [Paroemion](../figures-of-repetition/paroemion.md), [cacozelia](cacozelia.md), [cacosyntheton](../figures-of-order/cacosyntheton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

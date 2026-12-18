@@ -52,7 +52,7 @@ The third sense is the most useful in practice: name your points briefly, then t
 | Latin | reditus ad propositum, regressio |
 | English | the figure of retire, regression |
 | Group | Repetition of ideas |
-| Related figures | [[epanalepsis]], [[commoratio]], [[digressio]] |
+| Related figures | [Epanalepsis](epanalepsis.md), [commoratio](commoratio.md), [digressio](../figures-of-amplification/digressio.md) |
 
 ## How to use epanodos
 <!-- type: task -->

@@ -26,22 +26,22 @@ date_drafted: 2026-12-17
 ## What the figures of sound are
 <!-- type: concept -->
 
-Many figures rely on the aural qualities of language. Most of Silva's figures of sound repeat sounds, and they are filed here with the [[figures-of-repetition]]. The one that does not, [[onomatopoeia]], imitates a sound instead.
+Many figures rely on the aural qualities of language. Most of Silva's figures of sound repeat sounds, and they are filed here with the [figures of repetition](../figures-of-repetition/figures-of-repetition.md). The one that does not, [onomatopoeia](onomatopoeia.md), imitates a sound instead.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | How it uses sound |
 |---|---|
-| [[onomatopoeia]] | A word whose sound imitates what it names |
+| [Onomatopoeia](onomatopoeia.md) | A word whose sound imitates what it names |
 
-Silva also lists these figures of sound, filed in [[figures-of-repetition]]: [[alliteration]], [[assonance]], [[consonance]], [[paroemion]] and [[paromoiosis]].
+Silva also lists these figures of sound, filed in [figures of repetition](../figures-of-repetition/figures-of-repetition.md): [alliteration](../figures-of-repetition/alliteration.md), [assonance](../figures-of-repetition/assonance.md), [consonance](../figures-of-repetition/consonance.md), [paroemion](../figures-of-repetition/paroemion.md) and [paromoiosis](../figures-of-repetition/paromoiosis.md).
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[tasis]] | Lingers on a word for its sound |
+| [Tasis](tasis.md) | Lingers on a word for its sound |
 
 ## Using the set today
 <!-- type: principle -->

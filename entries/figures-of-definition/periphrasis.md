@@ -44,7 +44,7 @@ Periphrasis, from the Greek for "speaking around," replaces a name with a descri
 | Greek | periphrasis, perifrasis |
 | Latin | circumlocutio, circumitio |
 | English | circumlocution, the figure of ambage, talking around |
-| Related | [[horismus]], [[systrophe]], [[euphemismus]] |
+| Related | [Horismus](horismus.md), [systrophe](systrophe.md), [euphemismus](../figures-of-substitution/euphemismus.md) |
 
 > [!note] For Lance
 > Silva's page is titled circumlocution and lists periphrasis as the Greek name, so under the Greek-first rule the entry is periphrasis and circumlocution is a stub.

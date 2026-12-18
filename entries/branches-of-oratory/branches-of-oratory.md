@@ -37,9 +37,9 @@ Silva notes that the three do not cover every kind of discourse; Quintilian list
 
 | Branch | Time | Purpose | Special topics |
 |---|---|---|---|
-| [[judicial]] | Past | Accuse or defend | Justice and injustice |
-| [[deliberative]] | Future | Urge or dissuade | The good and the unworthy; the advantageous and the disadvantageous |
-| [[epideictic]] | Present | Praise or blame | Virtue and vice |
+| [Judicial oratory](judicial.md) | Past | Accuse or defend | Justice and injustice |
+| [Deliberative oratory](deliberative.md) | Future | Urge or dissuade | The good and the unworthy; the advantageous and the disadvantageous |
+| [Epideictic oratory](epideictic.md) | Present | Praise or blame | Virtue and vice |
 
 ## Using the set today
 <!-- type: principle -->

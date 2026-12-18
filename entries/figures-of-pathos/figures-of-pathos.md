@@ -26,7 +26,7 @@ date_drafted: 2026-12-17
 ## What the figures of pathos are
 <!-- type: concept -->
 
-The figures of pathos are the stylistic means of the appeal to emotion ([[pathos]]). [[pathopoeia]] is the general name: speech that moves hearers, often by showing the speaker's own feeling. The rest are particular moves. Some exclaim (joy, indignation, grief). Some turn to address someone else, or break off in silence. Some threaten, warn or plead. Some pile up words until the feeling builds.
+The figures of pathos are the stylistic means of the appeal to emotion ([pathos](../persuasive-appeals/pathos.md)). [Pathopoeia](pathopoeia.md) is the general name: speech that moves hearers, often by showing the speaker's own feeling. The rest are particular moves. Some exclaim (joy, indignation, grief). Some turn to address someone else, or break off in silence. Some threaten, warn or plead. Some pile up words until the feeling builds.
 
 Silva's grouping also includes figures filed elsewhere in this collection, which are listed below the table.
 
@@ -35,48 +35,48 @@ Silva's grouping also includes figures filed elsewhere in this collection, which
 
 | Figure | The move |
 |---|---|
-| [[pathopoeia]] | The general name: speech that moves the hearers |
-| [[exuscitatio]] | Stirring others through one's own strong feeling |
-| [[ecphonesis]] | An emotional exclamation |
-| [[aganactesis]] | An exclamation of indignation |
-| [[paenismus]] | Expressing joy for a blessing or an escape |
-| [[epiplexis]] | Asking questions to chide or lament |
-| [[apostrophe]] | Turning to address someone absent or something abstract |
-| [[inter-se-pugnantia]] | Reproving someone to their face for contradicting themselves |
-| [[aposiopesis]] | Breaking off, as if overcome |
-| [[adynaton]] | Declaring something impossible, or beyond words |
-| [[epanorthosis]] | Correcting oneself to say it more strongly |
-| [[congeries]] | Piling up words for one emotional effect |
-| [[energia]] | Vigor of expression in general |
-| [[adhortatio]] | A command, promise or exhortation |
-| [[apagoresis]] | A warning meant to stop someone acting |
-| [[deesis]] | An earnest plea, "for God's sake" |
-| [[mempsis]] | A complaint that asks for help |
-| [[epitrope]] | Handing the matter over to the hearers |
-| [[cataplexis]] | Threatening payback for wrongdoing |
-| [[ominatio]] | A prophecy of evil |
-| [[perclusio]] | A threat |
-| [[descriptio]] | Stub: description of consequences, filed under enargia |
+| [Pathopoeia](pathopoeia.md) | The general name: speech that moves the hearers |
+| [Exuscitatio](exuscitatio.md) | Stirring others through one's own strong feeling |
+| [Ecphonesis](ecphonesis.md) | An emotional exclamation |
+| [Aganactesis](aganactesis.md) | An exclamation of indignation |
+| [Paenismus](paenismus.md) | Expressing joy for a blessing or an escape |
+| [Epiplexis](epiplexis.md) | Asking questions to chide or lament |
+| [Apostrophe](apostrophe.md) | Turning to address someone absent or something abstract |
+| [Inter se pugnantia](inter-se-pugnantia.md) | Reproving someone to their face for contradicting themselves |
+| [Aposiopesis](aposiopesis.md) | Breaking off, as if overcome |
+| [Adynaton](adynaton.md) | Declaring something impossible, or beyond words |
+| [Epanorthosis](epanorthosis.md) | Correcting oneself to say it more strongly |
+| [Congeries](congeries.md) | Piling up words for one emotional effect |
+| [Energia](energia.md) | Vigor of expression in general |
+| [Adhortatio](adhortatio.md) | A command, promise or exhortation |
+| [Apagoresis](apagoresis.md) | A warning meant to stop someone acting |
+| [Deesis](deesis.md) | An earnest plea, "for God's sake" |
+| [Mempsis](mempsis.md) | A complaint that asks for help |
+| [Epitrope](epitrope.md) | Handing the matter over to the hearers |
+| [Cataplexis](cataplexis.md) | Threatening payback for wrongdoing |
+| [Ominatio](ominatio.md) | A prophecy of evil |
+| [Perclusio](perclusio.md) | A threat |
+| [Descriptio](descriptio.md) | Stub: description of consequences, filed under enargia |
 
-Silva also lists these figures of pathos, filed in other sets here: [[conduplicatio]], [[diacope]], [[epimone]] and [[synonymia]] ([[figures-of-repetition]]); [[egersis]] ([[figures-of-refutation]]); and [[enargia]] ([[figures-of-description]]).
+Silva also lists these figures of pathos, filed in other sets here: [conduplicatio](../figures-of-repetition/conduplicatio.md), [diacope](../figures-of-repetition/diacope.md), [epimone](../figures-of-repetition/epimone.md) and [synonymia](../figures-of-repetition/synonymia.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); [egersis](../figures-of-refutation/egersis.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)); and [enargia](../figures-of-description/enargia.md) ([figures of description](../figures-of-description/figures-of-description.md)).
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[ara]] | Curses a person or thing for the evils they bring |
-| [[bdelygmia]] | Expresses hatred and abhorrence |
-| [[exouthenismos]] | Expresses contempt |
-| [[onedismus]] | Reproaches someone for impiety or ingratitude |
-| [[deprecatio]] | Prays for an evil to be removed |
-| [[oeonismus]] | Expresses a wish, often ardently |
-| [[thaumasmus]] | Marvels at something instead of stating it |
-| [[inopinatum]] | Declares something unbelievable |
-| [[paramythia]] | Consoles and encourages |
-| [[paraenesis]] | Warns of impending evil |
-| [[dehortatio]] | Dissuades |
-| [[proclees]] | Challenges the adversary |
-| [[apocarteresis]] | Turns all hope from one source to another |
+| [Ara](ara.md) | Curses a person or thing for the evils they bring |
+| [Bdelygmia](bdelygmia.md) | Expresses hatred and abhorrence |
+| [Exouthenismos](exouthenismos.md) | Expresses contempt |
+| [Onedismus](onedismus.md) | Reproaches someone for impiety or ingratitude |
+| [Deprecatio](deprecatio.md) | Prays for an evil to be removed |
+| [Oeonismus](oeonismus.md) | Expresses a wish, often ardently |
+| [Thaumasmus](thaumasmus.md) | Marvels at something instead of stating it |
+| [Inopinatum](inopinatum.md) | Declares something unbelievable |
+| [Paramythia](paramythia.md) | Consoles and encourages |
+| [Paraenesis](paraenesis.md) | Warns of impending evil |
+| [Dehortatio](dehortatio.md) | Dissuades |
+| [Proclees](proclees.md) | Challenges the adversary |
+| [Apocarteresis](apocarteresis.md) | Turns all hope from one source to another |
 
 ## Using the set today
 <!-- type: principle -->

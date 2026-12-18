@@ -33,12 +33,12 @@ Gorgias of Leontini (fifth century BCE) was among the earliest Greek orators and
 
 | Figure | Where it is filed |
 |---|---|
-| [[antithesis]] | [[figures-of-balance]] |
-| [[paronomasia]] | [[figures-of-wordplay]] |
-| [[anadiplosis]] | [[figures-of-repetition]] |
-| [[parechesis]], with [[alliteration]] | this set; alliteration in [[figures-of-repetition]] |
-| [[homoioteleuton]] | [[figures-of-repetition]] |
-| [[parisosis]] and [[isocolon]] | this set; isocolon in [[figures-of-repetition]] |
+| [Antithesis](../figures-of-balance/antithesis.md) | [Figures of balance](../figures-of-balance/figures-of-balance.md) |
+| [Paronomasia](../figures-of-wordplay/paronomasia.md) | [Figures of wordplay](../figures-of-wordplay/figures-of-wordplay.md) |
+| [Anadiplosis](../figures-of-repetition/anadiplosis.md) | [Figures of repetition](../figures-of-repetition/figures-of-repetition.md) |
+| [Parechesis](parechesis.md), with [alliteration](../figures-of-repetition/alliteration.md) | this set; alliteration in [figures of repetition](../figures-of-repetition/figures-of-repetition.md) |
+| [Homoioteleuton](../figures-of-repetition/homoioteleuton.md) | [Figures of repetition](../figures-of-repetition/figures-of-repetition.md) |
+| [Parisosis](parisosis.md) and [isocolon](../figures-of-repetition/isocolon.md) | this set; isocolon in [figures of repetition](../figures-of-repetition/figures-of-repetition.md) |
 
 ## Using the set today
 <!-- type: principle -->

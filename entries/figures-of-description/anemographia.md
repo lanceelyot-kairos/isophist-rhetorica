@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What anemographia is
 <!-- type: concept -->
 
-Anemographia, "writing about the wind," describes wind to create an illusion of reality. Silva's example is a single line whose sound and rhythm imitate wind, so the figure can work through [[onomatopoeia]] and meter as well as through images.
+Anemographia, "writing about the wind," describes wind to create an illusion of reality. Silva's example is a single line whose sound and rhythm imitate wind, so the figure can work through [onomatopoeia](../figures-of-sound/onomatopoeia.md) and meter as well as through images.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Anemographia, "writing about the wind," describes wind to create an illusion of 
 | Greek | anemographia |
 | Latin | None recorded |
 | English | description of wind |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Related | [[hydrographia]], [[onomatopoeia]], [[enargia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Related | [Hydrographia](hydrographia.md), [onomatopoeia](../figures-of-sound/onomatopoeia.md), [enargia](enargia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

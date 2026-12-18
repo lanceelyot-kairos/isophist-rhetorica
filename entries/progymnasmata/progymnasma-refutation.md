@@ -36,7 +36,7 @@ date_drafted: 2026-12-16
 
 Refutation asks the student to overturn a story or claim that others accept. The classic targets were myths and legends, such as the story of Daphne turning into a laurel to escape Apollo. The student did not simply deny the story. They tested it, point by point, against criteria for what a believable account must be.
 
-Refutation and confirmation are paired. Together they rehearse the two halves of the argument that a speaker later combines in the [[progymnasma-thesis]] and in a full speech.
+Refutation and confirmation are paired. Together they rehearse the two halves of the argument that a speaker later combines in the [thesis](progymnasma-thesis.md) and in a full speech.
 
 ## Names and place in the sequence
 <!-- type: reference; part: names -->
@@ -45,9 +45,9 @@ Refutation and confirmation are paired. Together they rehearse the two halves of
 |---|---|
 | Greek | anaskeue |
 | Latin | refutatio (Priscian) |
-| Set and position | [[progymnasmata]], 5 of 14 |
-| Previous and next | [[progymnasma-proverb]], [[progymnasma-confirmation]] |
-| Paired with | [[progymnasma-confirmation]], which uses the opposite criteria |
+| Set and position | [Progymnasmata](progymnasmata.md), 5 of 14 |
+| Previous and next | [Proverb](progymnasma-proverb.md), [confirmation](progymnasma-confirmation.md) |
+| Paired with | [Confirmation](progymnasma-confirmation.md), which uses the opposite criteria |
 | Criteria (Aphthonius) | obscure, incredible, impossible, illogical, unfitting, unprofitable |
 
 Silva notes that from Hermogenes onward, refutation comes before confirmation in the sequence.
@@ -89,7 +89,7 @@ The case study is unclear about what counted as documentation time (obscure). An
 > Review pattern: for each factual claim in a draft, ask whether it is clear, credible, possible, consistent with the rest of the draft, fitting for the source and the audience, and useful. Mark any claim that fails one test for checking.
 
 > [!note] For Lance
-> This entry and [[progymnasma-confirmation]] could share one machine-rhetorics rubric. I kept them separate for now so each entry stands alone.
+> This entry and [confirmation](progymnasma-confirmation.md) could share one machine-rhetorics rubric. I kept them separate for now so each entry stands alone.
 
 ## Sources
 <!-- type: reference; part: sources -->

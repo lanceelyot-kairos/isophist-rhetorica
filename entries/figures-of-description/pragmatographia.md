@@ -43,7 +43,7 @@ Pragmatographia, from the Greek *pragma*, "a thing done," describes an action or
 | Greek | pragmatographia |
 | Latin | None recorded |
 | English | counterfeit action, description of actions |
-| Related | [[chronographia]], [[progymnasma-narrative]], [[enargia]] |
+| Related | [Chronographia](chronographia.md), [narrative](../progymnasmata/progymnasma-narrative.md), [enargia](enargia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

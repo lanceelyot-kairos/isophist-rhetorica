@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What insinuatio is
 <!-- type: concept -->
 
-Insinuatio, Latin for "winning sympathy," is a method for securing goodwill in the [[exordium]]. Silva gives a brief definition citing Quintilian. Classical rhetoric distinguished two openings: the direct opening (principium) for an audience that is already receptive, and insinuatio for an audience that is hostile, tired or offended by the cause. Insinuatio approaches indirectly, by a story, a concession or a shared concern, and arrives at the speaker's position only once the audience is listening.
+Insinuatio, Latin for "winning sympathy," is a method for securing goodwill in the [exordium](../parts-of-an-oration/exordium.md). Silva gives a brief definition citing Quintilian. Classical rhetoric distinguished two openings: the direct opening (principium) for an audience that is already receptive, and insinuatio for an audience that is hostile, tired or offended by the cause. Insinuatio approaches indirectly, by a story, a concession or a shared concern, and arrives at the speaker's position only once the audience is listening.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Insinuatio, Latin for "winning sympathy," is a method for securing goodwill in t
 | Greek | None recorded |
 | Latin | insinuatio |
 | English | the subtle approach |
-| Related | [[protherapeia]], [[comprobatio]], [[exordium]], [[ethos]] |
+| Related | [Protherapeia](protherapeia.md), [comprobatio](comprobatio.md), [exordium](../parts-of-an-oration/exordium.md), [ethos](../persuasive-appeals/ethos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

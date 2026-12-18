@@ -38,7 +38,7 @@ date_drafted: 2026-12-17
 ## What aporia is
 <!-- type: concept -->
 
-Aporia, from the Greek *aporos*, "without a passage," deliberates as though in doubt, asking oneself or the audience how best to approach something. Silva's example: "Where shall I begin to describe her wisdom? In her knowledge of facts? In her ability to synthesize diverse matters? In her capacity to articulate complex ideas simply?" The doubt is a vehicle: each option the speaker weighs gets said. Latin names include *dubitatio* and *addubitatio*; Puttenham called it "the doubtful." Silva relates it to correction ([[epanorthosis]]) and [[erotema]]. In philosophy, aporia also names a genuine impasse, as at the end of many Platonic dialogues.
+Aporia, from the Greek *aporos*, "without a passage," deliberates as though in doubt, asking oneself or the audience how best to approach something. Silva's example: "Where shall I begin to describe her wisdom? In her knowledge of facts? In her ability to synthesize diverse matters? In her capacity to articulate complex ideas simply?" The doubt is a vehicle: each option the speaker weighs gets said. Latin names include *dubitatio* and *addubitatio*; Puttenham called it "the doubtful." Silva relates it to correction ([epanorthosis](../figures-of-pathos/epanorthosis.md)) and [erotema](../figures-of-refutation/erotema.md). In philosophy, aporia also names a genuine impasse, as at the end of many Platonic dialogues.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,8 +49,8 @@ Aporia, from the Greek *aporos*, "without a passage," deliberates as though in d
 | Greek | aporia, diaporesis |
 | Latin | dubitatio, addubitatio |
 | English | doubt, the doubtful, the doubtfull |
-| See also | Rhetorical questions: [[erotema]] |
-| Related | [[epanorthosis]], [[erotema]], [[anacoenosis]] |
+| See also | Rhetorical questions: [erotema](../figures-of-refutation/erotema.md) |
+| Related | [Epanorthosis](../figures-of-pathos/epanorthosis.md), [erotema](../figures-of-refutation/erotema.md), [anacoenosis](anacoenosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

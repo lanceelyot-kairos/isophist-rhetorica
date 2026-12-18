@@ -32,9 +32,9 @@ date_drafted: 2026-12-16
 ## What consonance is
 <!-- type: concept -->
 
-Consonance repeats consonant sounds while the vowels change. It can work like an inverted [[alliteration]], with the repeated consonants at the ends of words instead of the beginnings: "first and last, the best test."
+Consonance repeats consonant sounds while the vowels change. It can work like an inverted [alliteration](alliteration.md), with the repeated consonants at the ends of words instead of the beginnings: "first and last, the best test."
 
-Silva notes that consonance belongs more to modern poetics than to historical rhetoric. It sits beside [[assonance]], which repeats vowels instead of consonants.
+Silva notes that consonance belongs more to modern poetics than to historical rhetoric. It sits beside [assonance](assonance.md), which repeats vowels instead of consonants.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Silva notes that consonance belongs more to modern poetics than to historical rh
 | Latin | None recorded |
 | English | None recorded |
 | Group | Repetition of letters, syllables and sounds |
-| Related figures | [[alliteration]], [[assonance]] |
+| Related figures | [Alliteration](alliteration.md), [assonance](assonance.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -45,7 +45,7 @@ Epitrope, from the Greek for "to yield," turns things over to the hearers. It ca
 | Greek | epitrope, epitropis |
 | Latin | permissio, concessio |
 | English | admission, figure of reference, figure of submission |
-| Related | [[paromologia]], [[anacoenosis]], [[irony]] |
+| Related | [Paromologia](../figures-of-reasoning/paromologia.md), [anacoenosis](../figures-of-dialogue/anacoenosis.md), [irony](../figures-of-semantic-inversion/irony.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

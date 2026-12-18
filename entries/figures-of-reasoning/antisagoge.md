@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What antisagoge is
 <!-- type: concept -->
 
-Antisagoge, from the Greek *anti*, "instead," *eis*, "in," and *agein*, "to bring," has two senses in Silva. The first, making a concession before making one's point, is the same as [[paromologia]], filed there: "Yes, it is most difficult to learn languages, but most necessary." The second uses a hypothetical situation or a precept to set out opposed consequences, usually reward and punishment. Silva's example is Deuteronomy 30, where Moses sets "life and good, and death and evil" before the people and spells out what follows from each path. This entry covers the second sense.
+Antisagoge, from the Greek *anti*, "instead," *eis*, "in," and *agein*, "to bring," has two senses in Silva. The first, making a concession before making one's point, is the same as [paromologia](paromologia.md), filed there: "Yes, it is most difficult to learn languages, but most necessary." The second uses a hypothetical situation or a precept to set out opposed consequences, usually reward and punishment. Silva's example is Deuteronomy 30, where Moses sets "life and good, and death and evil" before the people and spells out what follows from each path. This entry covers the second sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Antisagoge, from the Greek *anti*, "instead," *eis*, "in," and *agein*, "to brin
 | Greek | antisagoge |
 | Latin | None recorded |
 | English | the bringing in instead |
-| Related | [[paromologia]], [[benedictio]], [[adhortatio]], [[dehortatio]] |
+| Related | [Paromologia](paromologia.md), [benedictio](../figures-of-ethos/benedictio.md), [adhortatio](../figures-of-pathos/adhortatio.md), [dehortatio](../figures-of-pathos/dehortatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

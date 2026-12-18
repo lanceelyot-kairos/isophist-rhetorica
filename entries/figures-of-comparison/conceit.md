@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What conceit is
 <!-- type: concept -->
 
-A conceit is an extended metaphor, popular in the Renaissance and typical of John Donne and John Milton. Silva contrasts it with [[allegory]]: an allegory tends to set up one-to-one correspondences, while a conceit takes one subject and explores the metaphorical possibilities in its qualities. Silva points to Robert Herrick's "The Vine" and to the topic of subject and adjuncts (see [[topics-of-invention]]). Silva gives no Greek or Latin name; the English word comes from "concept."
+A conceit is an extended metaphor, popular in the Renaissance and typical of John Donne and John Milton. Silva contrasts it with [allegory](../figures-of-obscuring/allegory.md): an allegory tends to set up one-to-one correspondences, while a conceit takes one subject and explores the metaphorical possibilities in its qualities. Silva points to Robert Herrick's "The Vine" and to the topic of subject and adjuncts (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Silva gives no Greek or Latin name; the English word comes from "concept."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -41,7 +41,7 @@ A conceit is an extended metaphor, popular in the Renaissance and typical of Joh
 | Greek | None recorded |
 | Latin | None recorded |
 | English | conceit, extended metaphor |
-| Related | [[metaphor]], [[simile]], [[allegory]] |
+| Related | [Metaphor](metaphor.md), [simile](simile.md), [allegory](../figures-of-obscuring/allegory.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

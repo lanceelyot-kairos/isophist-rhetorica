@@ -26,7 +26,7 @@ date_drafted: 2026-12-16
 ## What the persuasive appeals are
 <!-- type: concept -->
 
-Following Aristotle, rhetoric names three kinds of proof (*pistis*, plural *pisteis*) or persuasive appeal: [[logos]], the appeal to reason; [[pathos]], the appeal to emotion; and [[ethos]], the appeal of the speaker's character. They can be analyzed apart, but they work together.
+Following Aristotle, rhetoric names three kinds of proof (*pistis*, plural *pisteis*) or persuasive appeal: [logos](logos.md), the appeal to reason; [pathos](pathos.md), the appeal to emotion; and [ethos](ethos.md), the appeal of the speaker's character. They can be analyzed apart, but they work together.
 
 Aristotle called these "artistic" proofs, found through the art of rhetoric, in contrast to "nonartistic" proofs such as witnesses or contracts, which a speaker uses but does not invent.
 
@@ -35,9 +35,9 @@ Aristotle called these "artistic" proofs, found through the art of rhetoric, in 
 
 | Appeal | Works through |
 |---|---|
-| [[logos]] | Reasoning and evidence |
-| [[pathos]] | The audience's emotions |
-| [[ethos]] | The speaker's credibility as built in the text |
+| [Logos](logos.md) | Reasoning and evidence |
+| [Pathos](pathos.md) | The audience's emotions |
+| [Ethos](ethos.md) | The speaker's credibility as built in the text |
 
 ## Using the set today
 <!-- type: principle -->

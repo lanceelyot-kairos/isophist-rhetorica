@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What topothesia is
 <!-- type: concept -->
 
-Topothesia describes a place that does not exist. Silva's example is Thomas More's island of Utopia, given with measurements and a harbor as if surveyed. The figure borrows the precision of [[topographia]] to make an invented place credible.
+Topothesia describes a place that does not exist. Silva's example is Thomas More's island of Utopia, given with measurements and a harbor as if surveyed. The figure borrows the precision of [topographia](topographia.md) to make an invented place credible.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Topothesia describes a place that does not exist. Silva's example is Thomas More
 | Greek | topothesia |
 | Latin | None recorded |
 | English | description of an imaginary place |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Related | [[topographia]], [[enargia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Related | [Topographia](topographia.md), [enargia](enargia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

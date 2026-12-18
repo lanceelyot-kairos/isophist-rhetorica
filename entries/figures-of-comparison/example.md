@@ -17,6 +17,6 @@ date_drafted: 2026-12-17
 
 Example, from the Latin *exemplum*, "specimen, sample," amplifies a point by providing a true or feigned example. Silva gives paradigma as its Greek name.
 
-See **[[paradigma]]** for the full entry.
+See **[paradigma](paradigma.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/E/example.htm), adapted under CC BY 3.0.

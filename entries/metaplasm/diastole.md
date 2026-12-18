@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What diastole is
 <!-- type: concept -->
 
-Diastole, from the Greek for "placing apart," lengthens a vowel or syllable beyond its usual length. It is often done for meter and in English can shift the stress. Silva's example is "serviceable" in *King Lear* (4.6.251), where the normally short third syllable takes the beat of the line. Its opposite is [[systole]].
+Diastole, from the Greek for "placing apart," lengthens a vowel or syllable beyond its usual length. It is often done for meter and in English can shift the stress. Silva's example is "serviceable" in *King Lear* (4.6.251), where the normally short third syllable takes the beat of the line. Its opposite is [systole](systole.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Diastole, from the Greek for "placing apart," lengthens a vowel or syllable beyo
 | Greek | diastole, ectasis |
 | Latin | extensio |
 | English | lengthening |
-| Related | [[systole]] |
+| Related | [Systole](systole.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

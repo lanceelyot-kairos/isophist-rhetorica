@@ -35,9 +35,9 @@ date_drafted: 2026-12-16
 ## What hypozeuxis is
 <!-- type: concept -->
 
-Hypozeuxis gives every clause its own verb, where [[zeugma]] would let one verb serve them all. The name joins Greek words for "slightly" and "yoke," and Puttenham called it "the substitute." A sentence such as "the designers sketched, the engineers estimated and the managers worried" is hypozeuxis: three subjects, three verbs.
+Hypozeuxis gives every clause its own verb, where [zeugma](../figures-of-division/zeugma.md) would let one verb serve them all. The name joins Greek words for "slightly" and "yoke," and Puttenham called it "the substitute." A sentence such as "the designers sketched, the engineers estimated and the managers worried" is hypozeuxis: three subjects, three verbs.
 
-It sits close to [[diazeugma]], which gives one subject several verbs. Silva also lists hypozeuxis among the figures of division and the grammatical schemes.
+It sits close to [diazeugma](diazeugma.md), which gives one subject several verbs. Silva also lists hypozeuxis among the figures of division and the grammatical schemes.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +49,7 @@ It sits close to [[diazeugma]], which gives one subject several verbs. Silva als
 | Latin | None recorded |
 | English | the substitute |
 | Group | Repetition of ideas |
-| Related figures | [[zeugma]], [[diazeugma]], [[isocolon]] |
+| Related figures | [Zeugma](../figures-of-division/zeugma.md), [diazeugma](diazeugma.md), [isocolon](isocolon.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

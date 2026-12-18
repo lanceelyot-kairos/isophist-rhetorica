@@ -33,7 +33,7 @@ date_drafted: 2026-12-16
 ## What peroratio is
 <!-- type: concept -->
 
-The peroratio concludes the oration. It conventionally appeals through [[pathos]] and often includes a summing up, using the figures of summary.
+The peroratio concludes the oration. It conventionally appeals through [pathos](../persuasive-appeals/pathos.md) and often includes a summing up, using the figures of summary.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ The peroratio concludes the oration. It conventionally appeals through [[pathos]
 | Greek | epilogos |
 | Latin | peroratio |
 | English | conclusion |
-| Related | [[pathos]], [[epanodos]] |
+| Related | [Pathos](../persuasive-appeals/pathos.md), [epanodos](../figures-of-repetition/epanodos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

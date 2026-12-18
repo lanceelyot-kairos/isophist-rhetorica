@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What congeries is
 <!-- type: concept -->
 
-Congeries, Latin for "heap," piles up words of differing meaning toward one emotional effect. Silva notes that it is often simply the Latin name for [[synathroesmus]], but that the Latin term stresses emotional amplification, which puts it near [[climax]] and among the figures of both pathos and amplification. Melanchthon treats climax as a kind of congeries, and some authorities equate congeries with [[synonymia]].
+Congeries, Latin for "heap," piles up words of differing meaning toward one emotional effect. Silva notes that it is often simply the Latin name for [synathroesmus](../figures-of-summary/synathroesmus.md), but that the Latin term stresses emotional amplification, which puts it near [climax](../figures-of-amplification/climax.md) and among the figures of both pathos and amplification. Melanchthon treats climax as a kind of congeries, and some authorities equate congeries with [synonymia](../figures-of-repetition/synonymia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Congeries, Latin for "heap," piles up words of differing meaning toward one emot
 | Greek | None recorded |
 | Latin | congeries, interpretatio |
 | English | heap, pile |
-| Related | [[synathroesmus]], [[synonymia]], [[climax]], [[exergasia]], [[epitrochasmus]] |
+| Related | [Synathroesmus](../figures-of-summary/synathroesmus.md), [synonymia](../figures-of-repetition/synonymia.md), [climax](../figures-of-amplification/climax.md), [exergasia](../figures-of-repetition/exergasia.md), [epitrochasmus](../figures-of-amplification/epitrochasmus.md) |
 
 > [!note] For Lance
 > Congeries keeps its Latin name and stays separate from synathroesmus, matching the batch-2 default for accumulatio and synathroesmus. Silva itself says the two are often the same figure, so a merge is a reasonable later choice.

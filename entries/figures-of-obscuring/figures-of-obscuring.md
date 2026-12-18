@@ -26,22 +26,22 @@ date_drafted: 2026-12-17
 ## What the figures of obscuring are
 <!-- type: concept -->
 
-Any figure obscures meaning a little, Silva notes, since every figure departs from plain statement. Some figures are meant to make understanding difficult or impossible. Silva's group names the riddle, concealment through figures, subtle speech, allegory and purposeful obscurity. This collection adds two figures Silva relates to them, the double-meaning [[adianoeta]] and the hinting [[ennoia]], and [[permutatio]], the *Rhetorica ad Herennium*'s term for allegory and related comparisons.
+Any figure obscures meaning a little, Silva notes, since every figure departs from plain statement. Some figures are meant to make understanding difficult or impossible. Silva's group names the riddle, concealment through figures, subtle speech, allegory and purposeful obscurity. This collection adds two figures Silva relates to them, the double-meaning [adianoeta](adianoeta.md) and the hinting [ennoia](ennoia.md), and [permutatio](permutatio.md), the *Rhetorica ad Herennium*'s term for allegory and related comparisons.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | How it obscures |
 |---|---|
-| [[enigma]] | A riddle, or metaphors that challenge the audience to decode them |
-| [[schematismus]] | Figurative language used to conceal a meaning |
-| [[noema]] | Obscure, subtle speech |
-| [[adianoeta]] | A plain meaning with a second, hidden one |
-| [[ennoia]] | Holding back information while hinting at it |
-| [[allegory]] | A metaphor sustained through a passage or whole work |
-| [[permutatio]] | The Latin term for allegory, with two kinds of pointed comparison |
+| [Enigma](enigma.md) | A riddle, or metaphors that challenge the audience to decode them |
+| [Schematismus](schematismus.md) | Figurative language used to conceal a meaning |
+| [Noema](noema.md) | Obscure, subtle speech |
+| [Adianoeta](adianoeta.md) | A plain meaning with a second, hidden one |
+| [Ennoia](ennoia.md) | Holding back information while hinting at it |
+| [Allegory](allegory.md) | A metaphor sustained through a passage or whole work |
+| [Permutatio](permutatio.md) | The Latin term for allegory, with two kinds of pointed comparison |
 
-Silva also lists [[skotison]], purposeful obscurity, filed with the [[figures-of-vice]].
+Silva also lists [skotison](../figures-of-vice/skotison.md), purposeful obscurity, filed with the [stylistic vices](../figures-of-vice/figures-of-vice.md).
 
 ## Using the set today
 <!-- type: principle -->

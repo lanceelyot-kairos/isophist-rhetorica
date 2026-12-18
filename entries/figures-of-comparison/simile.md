@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What simile is
 <!-- type: concept -->
 
-A simile, from the Latin *similis*, "like," makes a comparison explicit, often with "like" or "as": "My love is like a red, red rose." Silva's examples run from Burns to a rhinoceros that lands "like a garbage bag filled with split pea soup." It differs from [[metaphor]] only in stating the comparison.
+A simile, from the Latin *similis*, "like," makes a comparison explicit, often with "like" or "as": "My love is like a red, red rose." Silva's examples run from Burns to a rhinoceros that lands "like a garbage bag filled with split pea soup." It differs from [metaphor](metaphor.md) only in stating the comparison.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,8 +44,8 @@ A simile, from the Latin *similis*, "like," makes a comparison explicit, often w
 | Greek | None recorded |
 | Latin | similitudo |
 | English | likeness |
-| Topic of invention | Comparison, in [[topics-of-invention]] |
-| Related | [[metaphor]], [[parabola]], [[paradigma]] |
+| Topic of invention | Comparison, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Metaphor](metaphor.md), [parabola](parabola.md), [paradigma](paradigma.md) |
 
 > [!note] For Lance
 > Simile is a Latin word; Silva gives no Greek headword, so the Latin is kept.

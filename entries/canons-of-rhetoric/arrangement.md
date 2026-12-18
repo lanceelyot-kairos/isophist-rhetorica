@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 ## What arrangement is
 <!-- type: concept -->
 
-Arrangement (*dispositio* or *taxis*) concerns how speech or writing is ordered. In ancient rhetoric it meant the order of the parts of an oration; it has broadened to cover the ordering of any discourse, especially at large scale. The classical oration had six parts, set out in [[parts-of-an-oration]].
+Arrangement (*dispositio* or *taxis*) concerns how speech or writing is ordered. In ancient rhetoric it meant the order of the parts of an oration; it has broadened to cover the ordering of any discourse, especially at large scale. The classical oration had six parts, set out in [parts of an oration](../parts-of-an-oration/parts-of-an-oration.md).
 
 Cicero matched appeals to parts: ethos in the introduction, logos through the middle four parts, pathos in the conclusion.
 
@@ -46,7 +46,7 @@ Cicero matched appeals to parts: ethos in the introduction, logos through the mi
 | Greek | taxis |
 | Latin | dispositio |
 | English | arrangement, organization |
-| Related | [[parts-of-an-oration]], [[invention]], [[style]] |
+| Related | [Parts of an oration](../parts-of-an-oration/parts-of-an-oration.md), [invention](invention.md), [style](style.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

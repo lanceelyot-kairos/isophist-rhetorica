@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What antitheton is
 <!-- type: concept -->
 
-Antitheton, from the Greek *anti*, "against," and *tithenai*, "to set," is a proof or composition built from contraries. Silva notes that it is often confused with [[antithesis]], the figure of speech that sets opposing terms side by side, but that antitheton is better treated as a figure of thought, tied to the topic of contraries in [[topics-of-invention]]. Sherry's example: "Flattery hath pleasant beginnings, but the same hath very bitter endings." Our reading: antithesis is a pattern in the words; antitheton is an argument that something is good or bad because its opposite is the reverse.
+Antitheton, from the Greek *anti*, "against," and *tithenai*, "to set," is a proof or composition built from contraries. Silva notes that it is often confused with [antithesis](../figures-of-balance/antithesis.md), the figure of speech that sets opposing terms side by side, but that antitheton is better treated as a figure of thought, tied to the topic of contraries in [topics of invention](../topics-of-invention/topics-of-invention.md). Sherry's example: "Flattery hath pleasant beginnings, but the same hath very bitter endings." Our reading: antithesis is a pattern in the words; antitheton is an argument that something is good or bad because its opposite is the reverse.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Antitheton, from the Greek *anti*, "against," and *tithenai*, "to set," is a pro
 | Greek | antitheton |
 | Latin | compositum ex contrariis, contentio |
 | English | the quarreller, the renconter, contention, contencion |
-| Related | [[antithesis]], [[enantiosis]], [[antilogy]], [[in-utramque-partem]] |
+| Related | [Antithesis](../figures-of-balance/antithesis.md), [enantiosis](enantiosis.md), [antilogy](antilogy.md), [in utramque partem](../figures-of-balance/in-utramque-partem.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

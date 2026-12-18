@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What synaeresis is
 <!-- type: concept -->
 
-Synaeresis, Greek for "a drawing together," contracts two syllables into one. Silva's example is "New Orleans" pronounced "Nawlins." It sits beside [[synaloepha]], which contracts across two words, and runs the other way from [[diaeresis]] in its second sense, which splits one syllable into two.
+Synaeresis, Greek for "a drawing together," contracts two syllables into one. Silva's example is "New Orleans" pronounced "Nawlins." It sits beside [synaloepha](synaloepha.md), which contracts across two words, and runs the other way from [diaeresis](../figures-of-division/diaeresis.md) in its second sense, which splits one syllable into two.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Synaeresis, Greek for "a drawing together," contracts two syllables into one. Si
 | Greek | synaeresis |
 | Latin | None recorded |
 | English | contraction, drawing together |
-| Related | [[synaloepha]], [[syncope]], [[diaeresis]] |
+| Related | [Synaloepha](synaloepha.md), [syncope](syncope.md), [diaeresis](../figures-of-division/diaeresis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

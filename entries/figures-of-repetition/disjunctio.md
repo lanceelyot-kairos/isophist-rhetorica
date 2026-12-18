@@ -14,8 +14,8 @@ date_drafted: 2026-12-16
 
 # Disjunctio
 
-Disjunctio (also disiunctio) is the Latin name for [[diazeugma]]: one subject governing several verbs or verb phrases. Silva Rhetoricae lists it among the figures of repetition, and this collection uses the Greek name for the main entry.
+Disjunctio (also disiunctio) is the Latin name for [diazeugma](diazeugma.md): one subject governing several verbs or verb phrases. Silva Rhetoricae lists it among the figures of repetition, and this collection uses the Greek name for the main entry.
 
-See **[[diazeugma]]** for the full entry.
+See **[diazeugma](diazeugma.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/D/diazeugma.htm), adapted under CC BY 3.0.

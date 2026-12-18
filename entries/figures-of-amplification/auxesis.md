@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What auxesis is
 <!-- type: concept -->
 
-Auxesis, Greek for "increase," has three senses in Silva. It arranges words or clauses in order of increasing force, close to [[climax]] (Latin *incrementum*). It refers to something in terms disproportionately large, a kind of [[hyperbole]], as when someone says of a scratch, "Look at this wound!" And it can name amplification in general. In the second sense it is the opposite of [[meiosis]], and Silva files it with the figures of definition as well, since naming something larger is a way of redefining it.
+Auxesis, Greek for "increase," has three senses in Silva. It arranges words or clauses in order of increasing force, close to [climax](climax.md) (Latin *incrementum*). It refers to something in terms disproportionately large, a kind of [hyperbole](hyperbole.md), as when someone says of a scratch, "Look at this wound!" And it can name amplification in general. In the second sense it is the opposite of [meiosis](../figures-of-definition/meiosis.md), and Silva files it with the figures of definition as well, since naming something larger is a way of redefining it.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Auxesis, Greek for "increase," has three senses in Silva. It arranges words or c
 | Greek | auxesis |
 | Latin | incrementum |
 | English | the avancer, amplification |
-| Related | [[climax]], [[hyperbole]], [[meiosis]] |
+| Related | [Climax](climax.md), [hyperbole](hyperbole.md), [meiosis](../figures-of-definition/meiosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What diaskeue is
 <!-- type: concept -->
 
-Diaskeue, from the Greek *diaskeuazesthai*, "to arm, equip, prepare," is graphic [[peristasis]], a description of circumstances, aimed at the emotions. Silva's example: "Look at my children, their malnourished cheeks, their bare feet, their hunger to know something more than hunger." Our reading: peristasis describes circumstances to inform; diaskeue selects the circumstances that move.
+Diaskeue, from the Greek *diaskeuazesthai*, "to arm, equip, prepare," is graphic [peristasis](../figures-of-description/peristasis.md), a description of circumstances, aimed at the emotions. Silva's example: "Look at my children, their malnourished cheeks, their bare feet, their hunger to know something more than hunger." Our reading: peristasis describes circumstances to inform; diaskeue selects the circumstances that move.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Diaskeue, from the Greek *diaskeuazesthai*, "to arm, equip, prepare," is graphic
 | Greek | diaskeue |
 | Latin | None recorded |
 | English | graphic circumstance |
-| Related | [[peristasis]], [[enargia]], [[pathopoeia]] |
+| Related | [Peristasis](../figures-of-description/peristasis.md), [enargia](../figures-of-description/enargia.md), [pathopoeia](../figures-of-pathos/pathopoeia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

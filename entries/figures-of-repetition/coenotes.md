@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 
 Coenotes frames successive paragraphs or passages with two repeated phrases: one at the start of each and another at the end. The name means "sharing in common."
 
-Silva calls it a more specific kind of [[symploce]]: symploce repeats words around clauses, while coenotes repeats whole phrases around larger units. Its best-known instances are liturgical, such as psalms with a repeated refrain.
+Silva calls it a more specific kind of [symploce](symploce.md): symploce repeats words around clauses, while coenotes repeats whole phrases around larger units. Its best-known instances are liturgical, such as psalms with a repeated refrain.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Silva calls it a more specific kind of [[symploce]]: symploce repeats words arou
 | Latin | None recorded |
 | English | combined repetition |
 | Group | Repetition of clauses and phrases |
-| Related figures | [[symploce]], [[anaphora]], [[epistrophe]] |
+| Related figures | [Symploce](symploce.md), [anaphora](anaphora.md), [epistrophe](epistrophe.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

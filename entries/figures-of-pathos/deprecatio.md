@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What deprecatio is
 <!-- type: concept -->
 
-Deprecatio, Latin for "a praying against," is a prayer against evil, whether against others or oneself, or a plea for an evil to be removed. Silva's example is Christ in Gethsemane: "O my Father, if it be possible, let this cup pass from me." In Cicero and Quintilian, deprecatio is also a legal plea for pardon, where the accused admits the act and asks for mercy rather than defending it. Silva lists no Greek name; it relates the figure to [[euche]] and [[ara]].
+Deprecatio, Latin for "a praying against," is a prayer against evil, whether against others or oneself, or a plea for an evil to be removed. Silva's example is Christ in Gethsemane: "O my Father, if it be possible, let this cup pass from me." In Cicero and Quintilian, deprecatio is also a legal plea for pardon, where the accused admits the act and asks for mercy rather than defending it. Silva lists no Greek name; it relates the figure to [euche](../figures-of-ethos/euche.md) and [ara](ara.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Deprecatio, Latin for "a praying against," is a prayer against evil, whether aga
 | Greek | None recorded |
 | Latin | deprecatio |
 | English | deprecation, imprecation |
-| Related | [[euche]], [[ara]], [[deesis]] |
+| Related | [Euche](../figures-of-ethos/euche.md), [ara](ara.md), [deesis](deesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

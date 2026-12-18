@@ -42,7 +42,7 @@ Thaumasmus, Greek for "a marvelling," presents a fact as something to wonder at 
 | Greek | thaumasmus |
 | Latin | None recorded |
 | English | wondering, marvelling |
-| Related | [[inopinatum]], [[ecphonesis]], [[aporia]] |
+| Related | [Inopinatum](inopinatum.md), [ecphonesis](ecphonesis.md), [aporia](../figures-of-dialogue/aporia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

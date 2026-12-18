@@ -42,8 +42,8 @@ Deesis, Greek for "an entreating" or "a calling to witness," is an earnest plea,
 | Greek | deesis, deasis |
 | Latin | obsecratio, obtestatio |
 | English | adjuration, entreaty |
-| Topic of invention | Oaths, under testimony, in [[topics-of-invention]] |
-| Related | [[mempsis]], [[adhortatio]] |
+| Topic of invention | Oaths, under testimony, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Mempsis](mempsis.md), [adhortatio](adhortatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

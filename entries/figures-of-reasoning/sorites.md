@@ -42,7 +42,7 @@ Sorites, from the Greek *soros*, "heap," links enthymemes into a chain: each con
 | Greek | sorites |
 | Latin | None recorded |
 | English | chain argument, heap |
-| Related | [[enthymeme]], [[climax]] |
+| Related | [Enthymeme](enthymeme.md), [climax](../figures-of-amplification/climax.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

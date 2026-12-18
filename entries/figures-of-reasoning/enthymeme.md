@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What enthymeme is
 <!-- type: concept -->
 
-The enthymeme, from the Greek for "a thought" or "a consideration," is the reasoning typical of rhetoric. It is often called a truncated syllogism: one premise of the full logical form is left unstated, and what remains is usually a conclusion coupled with a reason. "We cannot trust this man, for he has perjured himself" omits the major premise that perjurers cannot be trusted. Linked enthymemes make a [[sorites]].
+The enthymeme, from the Greek for "a thought" or "a consideration," is the reasoning typical of rhetoric. It is often called a truncated syllogism: one premise of the full logical form is left unstated, and what remains is usually a conclusion coupled with a reason. "We cannot trust this man, for he has perjured himself" omits the major premise that perjurers cannot be trusted. Linked enthymemes make a [sorites](sorites.md).
 
 Silva records a second, narrower sense: a figure that draws a conclusion from the truth of its contrary ("If to be foolish is evil, then it is virtuous to be wise").
 
@@ -45,9 +45,9 @@ Silva records a second, narrower sense: a figure that draws a conclusion from th
 | Greek | enthymeme |
 | Latin | conclusio |
 | English | rhetorical syllogism, truncated syllogism |
-| Topic of invention | Cause and effect, in [[topics-of-invention]] |
-| See also | [[logos]] |
-| Related | [[sorites]], [[syllogismus]], [[aetiologia]], [[logos]], [[chiasmus]] |
+| Topic of invention | Cause and effect, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| See also | [Logos](../persuasive-appeals/logos.md) |
+| Related | [Sorites](sorites.md), [syllogismus](syllogismus.md), [aetiologia](aetiologia.md), [logos](../persuasive-appeals/logos.md), [chiasmus](../figures-of-order/chiasmus.md) |
 
 ## How to test an enthymeme
 <!-- type: task -->

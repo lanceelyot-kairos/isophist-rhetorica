@@ -33,7 +33,7 @@ date_drafted: 2026-12-16
 ## What refutatio is
 <!-- type: concept -->
 
-The refutatio follows the proof and answers the opponent's counterarguments. The [[progymnasma-refutation]] exercise was designed to prepare students for it.
+The refutatio follows the proof and answers the opponent's counterarguments. The [refutation](../progymnasmata/progymnasma-refutation.md) exercise was designed to prepare students for it.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ The refutatio follows the proof and answers the opponent's counterarguments. The
 | Greek | None recorded |
 | Latin | refutatio |
 | English | refutation |
-| Related | [[confirmatio]], [[progymnasma-refutation]] |
+| Related | [Confirmatio](confirmatio.md), [refutation](../progymnasmata/progymnasma-refutation.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

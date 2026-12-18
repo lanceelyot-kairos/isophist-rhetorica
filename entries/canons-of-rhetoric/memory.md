@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 ## What memory is
 <!-- type: concept -->
 
-Memory seems at first to be about mnemonics for memorizing a speech. The *Rhetorica ad Herennium* calls it the "treasury of things invented," which links it to [[invention]]: orators stored up commonplaces and material to draw on when an occasion called for it. Memory therefore served improvisation as much as recitation, and connects to [[kairos]] and copia.
+Memory seems at first to be about mnemonics for memorizing a speech. The *Rhetorica ad Herennium* calls it the "treasury of things invented," which links it to [invention](invention.md): orators stored up commonplaces and material to draw on when an occasion called for it. Memory therefore served improvisation as much as recitation, and connects to [kairos](../encompassing-terms/kairos.md) and copia.
 
 Silva adds that memory invites attention to the audience's memory too, served by figures such as vivid description and enumeration. Along with delivery, memory has often been left out of rhetoric.
 
@@ -46,7 +46,7 @@ Silva adds that memory invites attention to the audience's memory too, served by
 | Greek | mneme |
 | Latin | memoria |
 | English | memory |
-| Related | [[invention]], [[kairos]], [[copia]] |
+| Related | [Invention](invention.md), [kairos](../encompassing-terms/kairos.md), [copia](../rhetorical-pedagogy/copia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

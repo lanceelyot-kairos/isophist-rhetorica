@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What the topic of topic of relationship is
 <!-- type: concept -->
 
-The topic of relationship gathers four kinds of argument. Cause and effect considers the effects of a cause or the causes of an effect; it serves [[deliberative]] oratory, which weighs the effects of proposals, and [[judicial]] oratory, which investigates the causes of a present effect such as a crime. Antecedent and consequence considers what follows from a condition, whether or not the condition causes it; it often takes an "if...then" form and is close to the [[enthymeme]]. Contraries considers opposites of the same kind, so that one can prove a claim by discrediting its contrary ("Self-control is beneficial because licentiousness is harmful"); as a figure of thought this is [[antitheton]]. Contradictions deals with denial rather than opposition, often as an either/or, and helps set up the issue in [[stasis]].
+The topic of relationship gathers four kinds of argument. Cause and effect considers the effects of a cause or the causes of an effect; it serves [deliberative oratory](../branches-of-oratory/deliberative.md) oratory, which weighs the effects of proposals, and [judicial oratory](../branches-of-oratory/judicial.md) oratory, which investigates the causes of a present effect such as a crime. Antecedent and consequence considers what follows from a condition, whether or not the condition causes it; it often takes an "if...then" form and is close to the [enthymeme](../figures-of-reasoning/enthymeme.md). Contraries considers opposites of the same kind, so that one can prove a claim by discrediting its contrary ("Self-control is beneficial because licentiousness is harmful"); as a figure of thought this is [antitheton](../figures-of-reasoning/antitheton.md). Contradictions deals with denial rather than opposition, often as an either/or, and helps set up the issue in [stasis](../canons-of-rhetoric/stasis.md).
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ The topic of relationship gathers four kinds of argument. Cause and effect consi
 | Latin | relatio |
 | English | relationship, cause and effect, antecedent and consequence, contraries, contradictions |
 | Subtopics | Cause and effect; antecedent and consequence; contraries; contradictions |
-| Related figures | [[figures-of-reasoning]], [[antitheton]], [[enantiosis]], [[contrarium]], [[synoeciosis]], [[apagoresis]], [[cataplexis]], [[enumeratio]] |
-| Related | [[enthymeme]], [[antitheton]], [[enantiosis]], [[contrarium]], [[in-utramque-partem]], [[deliberative]], [[judicial]], [[stasis]] |
+| Related figures | [Figures of reasoning](../figures-of-reasoning/figures-of-reasoning.md), [antitheton](../figures-of-reasoning/antitheton.md), [enantiosis](../figures-of-reasoning/enantiosis.md), [contrarium](../figures-of-reasoning/contrarium.md), [synoeciosis](../figures-of-semantic-inversion/synoeciosis.md), [apagoresis](../figures-of-pathos/apagoresis.md), [cataplexis](../figures-of-pathos/cataplexis.md), [enumeratio](../figures-of-amplification/enumeratio.md) |
+| Related | [Enthymeme](../figures-of-reasoning/enthymeme.md), [antitheton](../figures-of-reasoning/antitheton.md), [enantiosis](../figures-of-reasoning/enantiosis.md), [contrarium](../figures-of-reasoning/contrarium.md), [in utramque partem](../figures-of-balance/in-utramque-partem.md), [deliberative oratory](../branches-of-oratory/deliberative.md), [judicial oratory](../branches-of-oratory/judicial.md), [stasis](../canons-of-rhetoric/stasis.md) |
 
 ## How to use the topic to find arguments
 <!-- type: task -->

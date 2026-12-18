@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What hypozeugma is
 <!-- type: concept -->
 
-Hypozeugma, "yoking beneath," puts last the word or words on which a series of equal elements depends. Silva's first example is "Friends, Romans, countrymen, lend me your ears," and a longer one from Cicero's attack on Catiline holds the verb until the end of a long series of "nothing" clauses. Silva notes the second is also a periodic sentence, and the figure's English name was "rearwarder." It is the [[zeugma]] with the governing word at the end.
+Hypozeugma, "yoking beneath," puts last the word or words on which a series of equal elements depends. Silva's first example is "Friends, Romans, countrymen, lend me your ears," and a longer one from Cicero's attack on Catiline holds the verb until the end of a long series of "nothing" clauses. Silva notes the second is also a periodic sentence, and the figure's English name was "rearwarder." It is the [zeugma](zeugma.md) with the governing word at the end.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Hypozeugma, "yoking beneath," puts last the word or words on which a series of e
 | Greek | hypozeugma |
 | Latin | None recorded |
 | English | rearwarder |
-| Related | [[zeugma]], [[prozeugma]], [[mesozeugma]], [[diazeugma]], [[hypozeuxis]] |
+| Related | [Zeugma](zeugma.md), [prozeugma](prozeugma.md), [mesozeugma](mesozeugma.md), [diazeugma](../figures-of-repetition/diazeugma.md), [hypozeuxis](../figures-of-repetition/hypozeuxis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What parabola is
 <!-- type: concept -->
 
-Parabola, from the Greek *para*, "beside," and *ballein*, "to throw," explicitly draws a parallel between two essentially unlike things, especially for a moral or teaching purpose. It is the parable. Silva notes that it can be treated as a kind of [[metaphor]], [[simile]] or, in a narrow sense, [[allegory]]. Bede counts it with [[paradigma]] and [[icon]] as a kind of [[homoeosis]]. Aristotle distinguishes the parable, an invented comparison, from the historical example.
+Parabola, from the Greek *para*, "beside," and *ballein*, "to throw," explicitly draws a parallel between two essentially unlike things, especially for a moral or teaching purpose. It is the parable. Silva notes that it can be treated as a kind of [metaphor](metaphor.md), [simile](simile.md) or, in a narrow sense, [allegory](../figures-of-obscuring/allegory.md). Bede counts it with [paradigma](paradigma.md) and [icon](../figures-of-description/icon.md) as a kind of [homoeosis](homoeosis.md). Aristotle distinguishes the parable, an invented comparison, from the historical example.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Parabola, from the Greek *para*, "beside," and *ballein*, "to throw," explicitly
 | Greek | parabola, parabole |
 | Latin | similitudo |
 | English | parable, similitude, resemblance mystical |
-| Related | [[homoeosis]], [[metaphor]], [[simile]], [[allegory]], [[paradigma]], [[icon]] |
+| Related | [Homoeosis](homoeosis.md), [metaphor](metaphor.md), [simile](simile.md), [allegory](../figures-of-obscuring/allegory.md), [paradigma](paradigma.md), [icon](../figures-of-description/icon.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -43,7 +43,7 @@ Syllogismus, from the Greek *syn*, "together," and *logos*, "reasoning," offers 
 | Greek | syllogismus, syllogismos |
 | Latin | None recorded |
 | English | omission of the conclusion |
-| Related | [[enthymeme]], [[aposiopesis]] |
+| Related | [Enthymeme](enthymeme.md), [aposiopesis](../figures-of-pathos/aposiopesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What apodixis is
 <!-- type: concept -->
 
-Apodixis, Greek for "a showing forth, exposition," proves a statement by appealing to common knowledge or general experience. Silva gives only the definition. Aristotle uses *apodeixis* for demonstration in the strict, logical sense; the rhetorical figure is looser. Our reading: apodixis points to what everyone knows, where [[martyria]] points to what the speaker alone has seen.
+Apodixis, Greek for "a showing forth, exposition," proves a statement by appealing to common knowledge or general experience. Silva gives only the definition. Aristotle uses *apodeixis* for demonstration in the strict, logical sense; the rhetorical figure is looser. Our reading: apodixis points to what everyone knows, where [martyria](../figures-of-ethos/martyria.md) points to what the speaker alone has seen.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Apodixis, Greek for "a showing forth, exposition," proves a statement by appeali
 | Greek | apodixis, apodeixis |
 | Latin | None recorded |
 | English | proof from common experience |
-| Related | [[martyria]], [[gnome]], [[paradigma]] |
+| Related | [Martyria](../figures-of-ethos/martyria.md), [gnome](../figures-of-amplification/gnome.md), [paradigma](../figures-of-comparison/paradigma.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

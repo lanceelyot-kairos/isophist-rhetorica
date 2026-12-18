@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What mimesis is
 <!-- type: concept -->
 
-Mimesis, Greek for "imitation," has two senses in Silva. It is the Greek name for the pedagogy of [[imitation]], and it is the figure of imitating another person's gestures, pronunciation or words. Silva's example is from Exodus 15:9, where the song mimics the enemy: "I will pursue, I will overtake, I will divide the spoil." Silva points to [[delivery]] and to the impersonation exercise ([[progymnasma-impersonation]]). Our reading: [[sermocinatio]] invents speech for a character, while mimesis imitates the manner of an actual speaker.
+Mimesis, Greek for "imitation," has two senses in Silva. It is the Greek name for the pedagogy of [imitation](../rhetorical-pedagogy/imitation.md), and it is the figure of imitating another person's gestures, pronunciation or words. Silva's example is from Exodus 15:9, where the song mimics the enemy: "I will pursue, I will overtake, I will divide the spoil." Silva points to [delivery](../canons-of-rhetoric/delivery.md) and to the impersonation exercise ([impersonation](../progymnasmata/progymnasma-impersonation.md)). Our reading: [sermocinatio](../figures-of-amplification/sermocinatio.md) invents speech for a character, while mimesis imitates the manner of an actual speaker.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Mimesis, Greek for "imitation," has two senses in Silva. It is the Greek name fo
 | Greek | mimesis, mimisis |
 | Latin | imitatio |
 | English | imitation, description of sayings |
-| Related | [[sermocinatio]], [[prosopopoeia]], [[progymnasma-impersonation]], [[delivery]], [[imitation]] |
+| Related | [Sermocinatio](../figures-of-amplification/sermocinatio.md), [prosopopoeia](../figures-of-comparison/prosopopoeia.md), [impersonation](../progymnasmata/progymnasma-impersonation.md), [delivery](../canons-of-rhetoric/delivery.md), [imitation](../rhetorical-pedagogy/imitation.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

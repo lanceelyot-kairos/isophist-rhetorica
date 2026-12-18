@@ -26,40 +26,40 @@ date_drafted: 2026-12-17
 ## What the figures of reasoning are
 <!-- type: concept -->
 
-The figures of reasoning are where style and argument meet. Each one is a recognizable shape for a piece of [[logos]]: a claim with its reason attached ([[aetiologia]]), a conclusion the audience is left to draw ([[syllogismus]]), a chain of claims each resting on the last ([[sorites]]), a concession that clears room for a stronger point ([[paromologia]]). At the center is the [[enthymeme]], the informal argument of rhetoric, which most of the others vary.
+The figures of reasoning are where style and argument meet. Each one is a recognizable shape for a piece of [logos](../persuasive-appeals/logos.md): a claim with its reason attached ([aetiologia](aetiologia.md)), a conclusion the audience is left to draw ([syllogismus](syllogismus.md)), a chain of claims each resting on the last ([sorites](sorites.md)), a concession that clears room for a stronger point ([paromologia](paromologia.md)). At the center is the [enthymeme](enthymeme.md), the informal argument of rhetoric, which most of the others vary.
 
-Silva groups these figures under the persuasive appeal of logos, beside the figures of [[pathos]] and [[ethos]].
+Silva groups these figures under the persuasive appeal of logos, beside the figures of [pathos](../persuasive-appeals/pathos.md) and [ethos](../persuasive-appeals/ethos.md).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | Shape of the reasoning |
 |---|---|
-| [[enthymeme]] | A conclusion with a reason, one premise left unstated |
-| [[sorites]] | A chain of enthymemes, each building on the last |
-| [[syllogismus]] | A remark or image that leaves the audience to draw the conclusion |
-| [[aetiologia]] | A claim followed by its cause |
-| [[ratiocinatio]] | Reasoning with oneself by asking and answering why |
-| [[contrarium]] | Proving one statement from its opposite |
-| [[proecthesis]] | Ending with a reason that justifies what was said |
-| [[prosapodosis]] | A reason for each part of a divided statement |
-| [[paromologia]] | Conceding a weak point to make a stronger one |
-| [[dirimens-copulatio]] | Balancing a statement with a qualifying contrary |
+| [Enthymeme](enthymeme.md) | A conclusion with a reason, one premise left unstated |
+| [Sorites](sorites.md) | A chain of enthymemes, each building on the last |
+| [Syllogismus](syllogismus.md) | A remark or image that leaves the audience to draw the conclusion |
+| [Aetiologia](aetiologia.md) | A claim followed by its cause |
+| [Ratiocinatio](ratiocinatio.md) | Reasoning with oneself by asking and answering why |
+| [Contrarium](contrarium.md) | Proving one statement from its opposite |
+| [Proecthesis](proecthesis.md) | Ending with a reason that justifies what was said |
+| [Prosapodosis](prosapodosis.md) | A reason for each part of a divided statement |
+| [Paromologia](paromologia.md) | Conceding a weak point to make a stronger one |
+| [Dirimens copulatio](dirimens-copulatio.md) | Balancing a statement with a qualifying contrary |
 
-Silva also lists [[anthypophora]] and [[apophasis]] (filed with the [[figures-of-refutation]]) and [[commoratio]] (filed with the [[figures-of-repetition]]) as figures of reasoning.
+Silva also lists [anthypophora](../figures-of-refutation/anthypophora.md) and [apophasis](../figures-of-refutation/apophasis.md) (filed with the [figures of refutation](../figures-of-refutation/figures-of-refutation.md)) and [commoratio](../figures-of-repetition/commoratio.md) (filed with the [figures of repetition](../figures-of-repetition/figures-of-repetition.md)) as figures of reasoning.
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[anangeon]] | Argues from necessity |
-| [[apodixis]] | Proves from common experience |
-| [[antitheton]] | Proves from contraries |
-| [[enantiosis]] | Joins contrary descriptions |
-| [[antilogy]] | Holds that both sides can be argued |
-| [[epilogus]] | Infers what will follow |
-| [[pareuresis]] | Offers a convincing excuse |
-| [[antisagoge]] | Sets out reward and punishment |
+| [Anangeon](anangeon.md) | Argues from necessity |
+| [Apodixis](apodixis.md) | Proves from common experience |
+| [Antitheton](antitheton.md) | Proves from contraries |
+| [Enantiosis](enantiosis.md) | Joins contrary descriptions |
+| [Antilogy](antilogy.md) | Holds that both sides can be argued |
+| [Epilogus](epilogus.md) | Infers what will follow |
+| [Pareuresis](pareuresis.md) | Offers a convincing excuse |
+| [Antisagoge](antisagoge.md) | Sets out reward and punishment |
 
 ## Using the set today
 <!-- type: principle -->

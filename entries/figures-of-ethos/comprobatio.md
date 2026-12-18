@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What comprobatio is
 <!-- type: concept -->
 
-Comprobatio, Latin for "full approval," approves and commends a virtue, especially one the hearers have. Silva also gives the name conciliatio and points to [[ethos]]. Our reading: praising the audience's virtue does two things at once. It wins goodwill, and it sets a standard the audience will want to keep meeting for the rest of the speech.
+Comprobatio, Latin for "full approval," approves and commends a virtue, especially one the hearers have. Silva also gives the name conciliatio and points to [ethos](../persuasive-appeals/ethos.md). Our reading: praising the audience's virtue does two things at once. It wins goodwill, and it sets a standard the audience will want to keep meeting for the rest of the speech.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Comprobatio, Latin for "full approval," approves and commends a virtue, especial
 | Greek | None recorded |
 | Latin | comprobatio, conciliatio |
 | English | approval, commendation |
-| Related | [[protherapeia]], [[insinuatio]], [[ethos]], [[eulogia]] |
+| Related | [Protherapeia](protherapeia.md), [insinuatio](insinuatio.md), [ethos](../persuasive-appeals/ethos.md), [eulogia](eulogia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

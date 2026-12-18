@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What paralipsis is
 <!-- type: concept -->
 
-Paralipsis, Greek for "leaving to one side," mentions something in the act of claiming not to mention it, a kind of irony. Silva's literary example is Ishmael in *Moby-Dick*: "We will not speak of all Queequeg's peculiarities here; how he eschewed coffee and hot rolls, and applied his undivided attention to beefsteaks, done rare." Its Latin names are *occultatio* and *praeteritio*. Today the modern sense of "apophasis" often means the same thing; this collection's [[apophasis]] entry follows Silva's older sense.
+Paralipsis, Greek for "leaving to one side," mentions something in the act of claiming not to mention it, a kind of irony. Silva's literary example is Ishmael in *Moby-Dick*: "We will not speak of all Queequeg's peculiarities here; how he eschewed coffee and hot rolls, and applied his undivided attention to beefsteaks, done rare." Its Latin names are *occultatio* and *praeteritio*. Today the modern sense of "apophasis" often means the same thing; this collection's [apophasis](../figures-of-refutation/apophasis.md) entry follows Silva's older sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,8 +47,8 @@ Paralipsis, Greek for "leaving to one side," mentions something in the act of cl
 | Greek | paralipsis, paraleipsis |
 | Latin | occultatio, praeteritio, occupatio |
 | English | preterition, the passager |
-| Topic of invention | Contraries and contradictions, in [[topics-of-invention]] |
-| Related | [[irony]], [[antiphrasis]], [[apophasis]], [[aposiopesis]] |
+| Topic of invention | Contraries and contradictions, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Irony](irony.md), [antiphrasis](antiphrasis.md), [apophasis](../figures-of-refutation/apophasis.md), [aposiopesis](../figures-of-pathos/aposiopesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

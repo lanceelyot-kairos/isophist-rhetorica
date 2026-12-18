@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What syncope is
 <!-- type: concept -->
 
-Syncope, from the Greek for "striking off together," cuts letters or syllables from the middle of a word. Silva's examples: "libary" for "library," and Shakespeare's "o'er" for "over" (*The Winter's Tale* 2.3.128) and "O'ermaster't" (*Hamlet* 1.5.140). Its opposite is [[epenthesis]].
+Syncope, from the Greek for "striking off together," cuts letters or syllables from the middle of a word. Silva's examples: "libary" for "library," and Shakespeare's "o'er" for "over" (*The Winter's Tale* 2.3.128) and "O'ermaster't" (*Hamlet* 1.5.140). Its opposite is [epenthesis](epenthesis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Syncope, from the Greek for "striking off together," cuts letters or syllables f
 | Greek | syncope |
 | Latin | concisio |
 | English | cutting from the midst |
-| Related | [[epenthesis]], [[apocope]], [[synaloepha]] |
+| Related | [Epenthesis](epenthesis.md), [apocope](apocope.md), [synaloepha](synaloepha.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

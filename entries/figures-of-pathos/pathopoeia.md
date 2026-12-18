@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What pathopoeia is
 <!-- type: concept -->
 
-Pathopoeia, from the Greek *pathos*, "feeling," and *poiia*, "making," is the general term for speech that moves hearers. Often the speaker shows their own feeling first, which is [[exuscitatio]]. Melanchthon adds that the effect comes from naming moving circumstances: the time, the person's age or sex, the place. Silva's example is Jeremiah's wish that his eyes were a fountain of tears for the slain.
+Pathopoeia, from the Greek *pathos*, "feeling," and *poiia*, "making," is the general term for speech that moves hearers. Often the speaker shows their own feeling first, which is [exuscitatio](exuscitatio.md). Melanchthon adds that the effect comes from naming moving circumstances: the time, the person's age or sex, the place. Silva's example is Jeremiah's wish that his eyes were a fountain of tears for the slain.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Pathopoeia, from the Greek *pathos*, "feeling," and *poiia*, "making," is the ge
 | Greek | pathopoeia, pathopeia |
 | Latin | adfectus, affectus expressio |
 | English | description of feelings |
-| Related | [[exuscitatio]], [[pathos]], [[peristasis]] |
+| Related | [Exuscitatio](exuscitatio.md), [pathos](../persuasive-appeals/pathos.md), [peristasis](../figures-of-description/peristasis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

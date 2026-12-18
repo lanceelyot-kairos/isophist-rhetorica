@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What protherapeia is
 <!-- type: concept -->
 
-Protherapeia, from the Greek *pro*, "before," and *therapeia*, "service," prepares an audience for what is coming with conciliating words. If what is coming will shock, Silva calls the figure prodiorthosis. Silva's example is Paul on Mars Hill, who opens his speech to the Athenians with "Ye men of Athens, I perceive that in all things ye are very religious" (Acts 17:22) before telling them their altar to an unknown god points to the God he preaches. Securing goodwill was a standard part of the [[exordium]].
+Protherapeia, from the Greek *pro*, "before," and *therapeia*, "service," prepares an audience for what is coming with conciliating words. If what is coming will shock, Silva calls the figure prodiorthosis. Silva's example is Paul on Mars Hill, who opens his speech to the Athenians with "Ye men of Athens, I perceive that in all things ye are very religious" (Acts 17:22) before telling them their altar to an unknown god points to the God he preaches. Securing goodwill was a standard part of the [exordium](../parts-of-an-oration/exordium.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Protherapeia, from the Greek *pro*, "before," and *therapeia*, "service," prepar
 | Greek | protherapeia, proepiplexis |
 | Latin | None recorded |
 | English | conciliation |
-| Related | [[insinuatio]], [[comprobatio]], [[exordium]], [[philophronesis]] |
+| Related | [Insinuatio](insinuatio.md), [comprobatio](comprobatio.md), [exordium](../parts-of-an-oration/exordium.md), [philophronesis](philophronesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

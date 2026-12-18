@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 
 Mesodiplosis repeats a word or phrase in the middle of successive clauses while their beginnings and endings change. Often the repeated middle is a hinge such as "but not" or "yet," so each clause turns on the same pivot: "delayed, but not cancelled; reduced, but not removed."
 
-It completes the family of figures named by position: [[anaphora]] at the start, [[epistrophe]] at the end, [[mesarchia]] at the start and middle.
+It completes the family of figures named by position: [anaphora](anaphora.md) at the start, [epistrophe](epistrophe.md) at the end, [mesarchia](mesarchia.md) at the start and middle.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ It completes the family of figures named by position: [[anaphora]] at the start,
 | Latin | None recorded |
 | English | None recorded |
 | Group | Repetition of words; Repetition of clauses and phrases |
-| Related figures | [[mesarchia]], [[anaphora]], [[epistrophe]], [[antithesis]] |
+| Related figures | [Mesarchia](mesarchia.md), [anaphora](anaphora.md), [epistrophe](epistrophe.md), [antithesis](../figures-of-balance/antithesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

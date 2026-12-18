@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What declamation is
 <!-- type: concept -->
 
-Declamations (Greek *melete*, "practice") were the complete practice speeches that crowned a rhetorical education, after the preliminary [[progymnasmata]]. Where those exercises handled general themes (as in [[progymnasma-thesis]]), a declamation applied a theme to a specific person or practical problem, a *hypothesis*. A specific case gave students a [[kairos]] and an [[audience]], and so the need for [[decorum]] across a whole speech.
+Declamations (Greek *melete*, "practice") were the complete practice speeches that crowned a rhetorical education, after the preliminary [progymnasmata](../progymnasmata/progymnasmata.md). Where those exercises handled general themes (as in [thesis](../progymnasmata/progymnasma-thesis.md)), a declamation applied a theme to a specific person or practical problem, a *hypothesis*. A specific case gave students a [kairos](../encompassing-terms/kairos.md) and an [audience](../encompassing-terms/audience.md), and so the need for [decorum](../encompassing-terms/decorum.md) across a whole speech.
 
 There were two kinds. The *suasoria* was deliberative: the student advised a historical or mythical figure facing a decision, usually an ethical dilemma, with special attention to dividing the argument. The *controversia* was forensic: given a law and a situation that broke it, the student argued as plaintiff or defendant, in character, sometimes inventing a backstory for the client, and delivered a complete speech with introduction, statement of facts, proofs and conclusion.
 
@@ -47,8 +47,8 @@ There were two kinds. The *suasoria* was deliberative: the student advised a his
 | English | declamation, practice oration |
 | Suasoria | Deliberative practice; advising a figure on a decision ("Should Agamemnon sacrifice Iphigenia?") |
 | Controversia | Forensic practice; arguing an imaginary legal case in character |
-| Related exercises | [[progymnasma-impersonation]] (character), [[progymnasma-law]] (defending or attacking a law), [[in-utramque-partem]] (arguing both sides) |
-| Related | [[progymnasmata]], [[rhetorical-exercises]], [[deliberative]], [[judicial]], [[progymnasma-impersonation]], [[progymnasma-law]], [[in-utramque-partem]], [[kairos]] |
+| Related exercises | [Impersonation](../progymnasmata/progymnasma-impersonation.md) (character), [law](../progymnasmata/progymnasma-law.md) (defending or attacking a law), [in utramque partem](../figures-of-balance/in-utramque-partem.md) (arguing both sides) |
+| Related | [Progymnasmata](../progymnasmata/progymnasmata.md), [rhetorical exercises](rhetorical-exercises.md), [deliberative oratory](../branches-of-oratory/deliberative.md), [judicial oratory](../branches-of-oratory/judicial.md), [impersonation](../progymnasmata/progymnasma-impersonation.md), [law](../progymnasmata/progymnasma-law.md), [in utramque partem](../figures-of-balance/in-utramque-partem.md), [kairos](../encompassing-terms/kairos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

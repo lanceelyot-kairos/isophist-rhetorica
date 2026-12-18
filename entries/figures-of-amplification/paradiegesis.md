@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What paradiegesis is
 <!-- type: concept -->
 
-Paradiegesis, from the Greek *paradiegeomai*, "to relate by the way," is an introductory narrative, often a digression, used to open a speech. Silva calls it "a bye-leading" and points to the [[exordium]], the [[narratio]] and [[parecbasis]]. Our reading: it is the story told on the way to the point, which earns attention before the argument begins, close to the indirect opening of [[insinuatio]].
+Paradiegesis, from the Greek *paradiegeomai*, "to relate by the way," is an introductory narrative, often a digression, used to open a speech. Silva calls it "a bye-leading" and points to the [exordium](../parts-of-an-oration/exordium.md), the [narratio](../parts-of-an-oration/narratio.md) and [parecbasis](../figures-of-order/parecbasis.md). Our reading: it is the story told on the way to the point, which earns attention before the argument begins, close to the indirect opening of [insinuatio](../figures-of-ethos/insinuatio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Paradiegesis, from the Greek *paradiegeomai*, "to relate by the way," is an intr
 | Greek | paradiegesis |
 | Latin | None recorded |
 | English | a by-leading |
-| Related | [[exordium]], [[narratio]], [[parecbasis]], [[insinuatio]], [[digressio]] |
+| Related | [Exordium](../parts-of-an-oration/exordium.md), [narratio](../parts-of-an-oration/narratio.md), [parecbasis](../figures-of-order/parecbasis.md), [insinuatio](../figures-of-ethos/insinuatio.md), [digressio](digressio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

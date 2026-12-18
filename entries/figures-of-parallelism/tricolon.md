@@ -42,7 +42,7 @@ A tricolon, from the Greek for "three clauses," is three parallel members of the
 | Greek | tricolon |
 | Latin | None recorded |
 | English | three-part series |
-| Related | [[isocolon]], [[parallelism]], [[climax]] |
+| Related | [Isocolon](../figures-of-repetition/isocolon.md), [parallelism](parallelism.md), [climax](../figures-of-amplification/climax.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

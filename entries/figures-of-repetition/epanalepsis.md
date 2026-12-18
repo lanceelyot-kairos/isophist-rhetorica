@@ -40,7 +40,7 @@ date_drafted: 2026-12-16
 
 Epanalepsis ends a clause with the words it began with, so the sentence closes in a loop: "Plans change; you should expect your plans to change." In a looser sense, it names any return to a word after intervening matter. Puttenham called it "the echo sound."
 
-The loop gives a sentence a finished, proverbial feel. Compare [[anadiplosis]], which repeats the end of one clause at the start of the next.
+The loop gives a sentence a finished, proverbial feel. Compare [anadiplosis](anadiplosis.md), which repeats the end of one clause at the start of the next.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +52,7 @@ The loop gives a sentence a finished, proverbial feel. Compare [[anadiplosis]], 
 | Latin | resumptio |
 | English | the echo sound, the slow return, resumption |
 | Group | Repetition of words |
-| Related figures | [[anadiplosis]], [[symploce]], [[epanodos]] |
+| Related figures | [Anadiplosis](anadiplosis.md), [symploce](symploce.md), [epanodos](epanodos.md) |
 
 ## How to use epanalepsis
 <!-- type: task -->

@@ -33,7 +33,7 @@ date_drafted: 2026-12-16
 
 Logos is the appeal to reason: persuading through argument, evidence and clear reasoning. Aristotle wished communication could rely on it alone, but judged that human weakness makes the other appeals necessary. The Greek word carries many more senses than "reason" and was also the word for a speech.
 
-Silva links logos to the [[topics-of-invention]], all of which supply logical support for arguments.
+Silva links logos to the [topics of invention](../topics-of-invention/topics-of-invention.md), all of which supply logical support for arguments.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Silva links logos to the [[topics-of-invention]], all of which supply logical su
 | Greek | logos |
 | Latin | None recorded |
 | English | appeal to reason |
-| Related | [[pathos]], [[ethos]], [[invention]], [[topics-of-invention]] |
+| Related | [Pathos](pathos.md), [ethos](ethos.md), [invention](../canons-of-rhetoric/invention.md), [topics of invention](../topics-of-invention/topics-of-invention.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

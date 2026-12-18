@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What bomphiologia is
 <!-- type: concept -->
 
-Bomphiologia, from the Greek for "booming speech," is exaggeration in a self-aggrandizing manner, the speech of a braggart. Sherry's Latin, *verborum bombus*, means "a booming of words." It is [[hyperbole]] turned on the speaker's own deeds, and Silva files it among the figures of excess.
+Bomphiologia, from the Greek for "booming speech," is exaggeration in a self-aggrandizing manner, the speech of a braggart. Sherry's Latin, *verborum bombus*, means "a booming of words." It is [hyperbole](../figures-of-amplification/hyperbole.md) turned on the speaker's own deeds, and Silva files it among the figures of excess.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Bomphiologia, from the Greek for "booming speech," is exaggeration in a self-agg
 | Latin | verborum bombus |
 | English | bragging, bombast |
 | General strategy | Amplification carried to a fault |
-| Related | [[hyperbole]], [[periergia]], [[cacozelia]] |
+| Related | [Hyperbole](../figures-of-amplification/hyperbole.md), [periergia](periergia.md), [cacozelia](cacozelia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

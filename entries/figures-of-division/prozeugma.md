@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What prozeugma is
 <!-- type: concept -->
 
-Prozeugma, "yoking before," states the verb in the first of a series of clauses and leaves it implied in the rest. Puttenham, who called it "the ringleader," gives: "Her beauty pierced mine eye, her speech mine woeful heart, her presence all the powers of my discourse." It is the [[zeugma]] with the governing verb at the beginning.
+Prozeugma, "yoking before," states the verb in the first of a series of clauses and leaves it implied in the rest. Puttenham, who called it "the ringleader," gives: "Her beauty pierced mine eye, her speech mine woeful heart, her presence all the powers of my discourse." It is the [zeugma](zeugma.md) with the governing verb at the beginning.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Prozeugma, "yoking before," states the verb in the first of a series of clauses 
 | Greek | prozeugma, protozeugma |
 | Latin | praeiunctio, iniunctum |
 | English | the ringleader, ante-yoke |
-| Related | [[zeugma]], [[mesozeugma]], [[hypozeugma]], [[diazeugma]], [[ellipsis]] |
+| Related | [Zeugma](zeugma.md), [mesozeugma](mesozeugma.md), [hypozeugma](hypozeugma.md), [diazeugma](../figures-of-repetition/diazeugma.md), [ellipsis](../figures-of-omission/ellipsis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

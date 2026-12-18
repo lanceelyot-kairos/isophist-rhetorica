@@ -27,25 +27,25 @@ date_drafted: 2026-12-17
 ## What the topics of invention are
 <!-- type: concept -->
 
-The topics of invention, Greek *topoi* and Latin *loci*, are basic categories of relationship among ideas. Each works as a template for discovering what to say about a subject; "topic" means "place," so the topics are places to look for arguments. Aristotle divided them into common topics, usable on any subject, and special topics, tied to each of the three [[branches-of-oratory]]. Silva adds a caution worth keeping: from antiquity to the seventeenth century, [[imitation]] was at least as important a source of material and models as the topics, and may better explain how rhetorical composition actually happened.
+The topics of invention, Greek *topoi* and Latin *loci*, are basic categories of relationship among ideas. Each works as a template for discovering what to say about a subject; "topic" means "place," so the topics are places to look for arguments. Aristotle divided them into common topics, usable on any subject, and special topics, tied to each of the three [branches of oratory](../branches-of-oratory/branches-of-oratory.md). Silva adds a caution worth keeping: from antiquity to the seventeenth century, [imitation](../rhetorical-pedagogy/imitation.md) was at least as important a source of material and models as the topics, and may better explain how rhetorical composition actually happened.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Topic | The question it asks |
 |---|---|
-| [[topic-definition]] | What is it, and what larger class does it belong to? |
-| [[topic-division]] | What are its parts, and what is essential or incidental to it? |
-| [[topic-comparison]] | What is it like or unlike, and is it more or less? |
-| [[topic-relationship]] | What causes it, what follows from it, what opposes or contradicts it? |
-| [[topic-circumstances]] | Is it possible, and what does the past suggest about the future? |
-| [[topic-testimony]] | What do authorities, witnesses, documents and law say? |
-| [[topic-notation]] | What do the words for it suggest? |
-| [[special-topics-judicial]] | Was it just or unjust? |
-| [[special-topics-deliberative]] | Is it good and advantageous, or unworthy and harmful? |
-| [[special-topics-epideictic]] | Is it virtuous or base? |
+| [Topic of definition](topic-definition.md) | What is it, and what larger class does it belong to? |
+| [Topic of division](topic-division.md) | What are its parts, and what is essential or incidental to it? |
+| [Topic of comparison](topic-comparison.md) | What is it like or unlike, and is it more or less? |
+| [Topic of relationship](topic-relationship.md) | What causes it, what follows from it, what opposes or contradicts it? |
+| [Topic of circumstances](topic-circumstances.md) | Is it possible, and what does the past suggest about the future? |
+| [Topic of testimony](topic-testimony.md) | What do authorities, witnesses, documents and law say? |
+| [Topic of notation and conjugates](topic-notation.md) | What do the words for it suggest? |
+| [Special topics of judicial oratory](special-topics-judicial.md) | Was it just or unjust? |
+| [Special topics of deliberative oratory](special-topics-deliberative.md) | Is it good and advantageous, or unworthy and harmful? |
+| [Special topics of epideictic oratory](special-topics-epideictic.md) | Is it virtuous or base? |
 
-Silva notes that some figures of thought match particular topics; [[antitheton]], for example, is the topic of contraries working as a figure.
+Silva notes that some figures of thought match particular topics; [antitheton](../figures-of-reasoning/antitheton.md), for example, is the topic of contraries working as a figure.
 
 ## Using the set today
 <!-- type: principle -->

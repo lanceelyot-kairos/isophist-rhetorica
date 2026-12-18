@@ -31,7 +31,7 @@ date_drafted: 2026-12-16
 ## What accumulatio is
 <!-- type: concept -->
 
-Accumulatio, from the Latin for "heaping up," gathers points made throughout a speech and presents them again in a forceful, climactic run. Silva calls it a blend of summary and [[climax]]. Its classic use is in praise or blame, where qualities or charges pile up until the conclusion feels unavoidable.
+Accumulatio, from the Latin for "heaping up," gathers points made throughout a speech and presents them again in a forceful, climactic run. Silva calls it a blend of summary and [climax](../figures-of-amplification/climax.md). Its classic use is in praise or blame, where qualities or charges pile up until the conclusion feels unavoidable.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Accumulatio, from the Latin for "heaping up," gathers points made throughout a s
 | Greek | None recorded |
 | Latin | accumulatio, frequentatio |
 | English | None recorded |
-| Related | [[anacephalaeosis]], [[synathroesmus]], [[climax]] |
+| Related | [Anacephalaeosis](anacephalaeosis.md), [synathroesmus](synathroesmus.md), [climax](../figures-of-amplification/climax.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

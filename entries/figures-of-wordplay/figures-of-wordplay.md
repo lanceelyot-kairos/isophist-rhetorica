@@ -27,17 +27,17 @@ date_drafted: 2026-12-17
 ## What the figures of wordplay are
 <!-- type: concept -->
 
-Silva describes the figures that play on language as working at two levels. As argument, they connect to the topic of invention called notation and conjugates, which asks how words relate to the things they name. As ornament, they amuse or show wit, and that can help or hurt the speaker's ethos. Silva's wordplay tropes are [[antanaclasis]], [[paronomasia]], [[syllepsis]] and [[onomatopoeia]]; its "figures of play" add [[polyptoton]] and adnominatio.
+Silva describes the figures that play on language as working at two levels. As argument, they connect to the topic of invention called notation and conjugates, which asks how words relate to the things they name. As ornament, they amuse or show wit, and that can help or hurt the speaker's ethos. Silva's wordplay tropes are [antanaclasis](../figures-of-repetition/antanaclasis.md), [paronomasia](paronomasia.md), [syllepsis](../figures-of-division/syllepsis.md) and [onomatopoeia](../figures-of-sound/onomatopoeia.md); its "figures of play" add [polyptoton](../figures-of-repetition/polyptoton.md) and adnominatio.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | The play |
 |---|---|
-| [[paronomasia]] | Words that sound alike with different meanings: the pun |
-| [[asteismus]] | Catching a word in reply and throwing it back with a twist |
+| [Paronomasia](paronomasia.md) | Words that sound alike with different meanings: the pun |
+| [Asteismus](asteismus.md) | Catching a word in reply and throwing it back with a twist |
 
-Silva also lists these, filed in other sets here: [[antanaclasis]] and [[polyptoton]] ([[figures-of-repetition]]), with [[adnominatio]] as a stub there; [[syllepsis]] ([[figures-of-division]]); and [[onomatopoeia]] ([[figures-of-sound]]).
+Silva also lists these, filed in other sets here: [antanaclasis](../figures-of-repetition/antanaclasis.md) and [polyptoton](../figures-of-repetition/polyptoton.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)), with [adnominatio](../figures-of-repetition/adnominatio.md) as a stub there; [syllepsis](../figures-of-division/syllepsis.md) ([figures of division](../figures-of-division/figures-of-division.md)); and [onomatopoeia](../figures-of-sound/onomatopoeia.md) ([figures of sound](../figures-of-sound/figures-of-sound.md)).
 
 ## Using the set today
 <!-- type: principle -->

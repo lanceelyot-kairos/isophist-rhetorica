@@ -26,26 +26,26 @@ date_drafted: 2026-12-17
 ## What the figures of place are
 <!-- type: concept -->
 
-Silva treats place as a concern of rhetoric both literally and figuratively. Literally, several figures describe places vividly, all of them kinds of [[enargia]]. Figuratively, the *topoi* or "places" of invention are the commonplaces a speaker draws arguments from, and short pithy sayings are commonplaces in compact form. Aristotle also tied each of the [[branches-of-oratory]] to a place: the law court, the assembly, the ceremony. This set files the sayings; the description figures live in [[figures-of-description]].
+Silva treats place as a concern of rhetoric both literally and figuratively. Literally, several figures describe places vividly, all of them kinds of [enargia](../figures-of-description/enargia.md). Figuratively, the *topoi* or "places" of invention are the commonplaces a speaker draws arguments from, and short pithy sayings are commonplaces in compact form. Aristotle also tied each of the [branches of oratory](../branches-of-oratory/branches-of-oratory.md) to a place: the law court, the assembly, the ceremony. This set files the sayings; the description figures live in [figures of description](../figures-of-description/figures-of-description.md).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Term | What it is |
 |---|---|
-| [[paroemia]] | The proverb: a traditional saying in common use |
-| [[apothegm]] | A pointed saying, usually attributed to a known person |
-| [[adage]] | Stub: the Latin-derived name for paroemia |
-| [[proverb]] | Stub: the English name for paroemia |
-| [[maxim]] | Stub: points to [[gnome]] |
-| [[sententia]] | Stub: points to [[gnome]] |
+| [Paroemia](paroemia.md) | The proverb: a traditional saying in common use |
+| [Apothegm](apothegm.md) | A pointed saying, usually attributed to a known person |
+| [Adage](adage.md) | Stub: the Latin-derived name for paroemia |
+| [Proverb](proverb.md) | Stub: the English name for paroemia |
+| [Maxim](maxim.md) | Stub: points to [gnome](../figures-of-amplification/gnome.md) |
+| [Sententia](sententia.md) | Stub: points to [gnome](../figures-of-amplification/gnome.md) |
 
-Silva also lists these, filed in other sets here: [[topographia]], [[topothesia]], [[chorographia]] and [[geographia]] ([[figures-of-description]]); [[gnome]] ([[figures-of-amplification]]); [[kairos]]; and the progymnasmata [[progymnasma-commonplace]], [[progymnasma-proverb]], [[progymnasma-description]], [[progymnasma-encomium]] and [[progymnasma-vituperation]].
+Silva also lists these, filed in other sets here: [topographia](../figures-of-description/topographia.md), [topothesia](../figures-of-description/topothesia.md), [chorographia](../figures-of-description/chorographia.md) and [geographia](../figures-of-description/geographia.md) ([figures of description](../figures-of-description/figures-of-description.md)); [gnome](../figures-of-amplification/gnome.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [kairos](../encompassing-terms/kairos.md); and the progymnasmata [commonplace](../progymnasmata/progymnasma-commonplace.md), [proverb](../progymnasmata/progymnasma-proverb.md), [description](../progymnasmata/progymnasma-description.md), [encomium](../progymnasmata/progymnasma-encomium.md) and [vituperation](../progymnasmata/progymnasma-vituperation.md).
 
 ## Using the set today
 <!-- type: principle -->
 
-Silva gives seven names for the short saying and says they are close to synonyms. This collection keeps two full entries: [[paroemia]] for the anonymous traditional saying and [[apothegm]] for the attributed one, with [[gnome]] as the general term. The distinction that matters in practice is whether the saying's force comes from tradition or from a named speaker.
+Silva gives seven names for the short saying and says they are close to synonyms. This collection keeps two full entries: [paroemia](paroemia.md) for the anonymous traditional saying and [apothegm](apothegm.md) for the attributed one, with [gnome](../figures-of-amplification/gnome.md) as the general term. The distinction that matters in practice is whether the saying's force comes from tradition or from a named speaker.
 
 ## Machine rhetorics: sayings as compressed arguments
 <!-- type: machine-rhetorics -->

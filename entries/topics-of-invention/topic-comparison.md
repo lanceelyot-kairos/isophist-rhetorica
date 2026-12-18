@@ -44,8 +44,8 @@ The topic of comparison has two parts. Similarity and difference asks how someth
 | Latin | comparatio, similitudo |
 | English | comparison, similarity and difference, degree |
 | Subtopics | Similarity and difference; degree |
-| Related figures | [[syncrisis]], [[metaphor]], [[simile]], [[figures-of-comparison]] |
-| Related | [[progymnasma-comparison]], [[syncrisis]], [[metaphor]], [[simile]], [[paradigma]], [[parabola]] |
+| Related figures | [Syncrisis](../figures-of-parallelism/syncrisis.md), [metaphor](../figures-of-comparison/metaphor.md), [simile](../figures-of-comparison/simile.md), [tropes of comparison](../figures-of-comparison/figures-of-comparison.md) |
+| Related | [Comparison](../progymnasmata/progymnasma-comparison.md), [syncrisis](../figures-of-parallelism/syncrisis.md), [metaphor](../figures-of-comparison/metaphor.md), [simile](../figures-of-comparison/simile.md), [paradigma](../figures-of-comparison/paradigma.md), [parabola](../figures-of-comparison/parabola.md) |
 
 ## How to use the topic to find arguments
 <!-- type: task -->

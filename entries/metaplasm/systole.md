@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What systole is
 <!-- type: concept -->
 
-Systole, from the Greek for "placing together," shortens a naturally long vowel. Silva's example is a couplet that rhymes "bill" with "feel" only if "feel" is shortened to sound like "fill." Its opposite is [[diastole]].
+Systole, from the Greek for "placing together," shortens a naturally long vowel. Silva's example is a couplet that rhymes "bill" with "feel" only if "feel" is shortened to sound like "fill." Its opposite is [diastole](diastole.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Systole, from the Greek for "placing together," shortens a naturally long vowel.
 | Greek | systole |
 | Latin | contractio |
 | English | shortening |
-| Related | [[diastole]] |
+| Related | [Diastole](diastole.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

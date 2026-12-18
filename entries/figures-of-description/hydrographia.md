@@ -42,8 +42,8 @@ Hydrographia, "writing about water," describes water (a river, the sea, rain) to
 | Greek | hydrographia |
 | Latin | None recorded |
 | English | description of water |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Related | [[geographia]], [[anemographia]], [[enargia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Related | [Geographia](geographia.md), [anemographia](anemographia.md), [enargia](enargia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

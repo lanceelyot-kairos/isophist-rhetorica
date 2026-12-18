@@ -42,7 +42,7 @@ Epizeugma, "yoking upon," places the verb that holds the whole sentence together
 | Greek | epizeugma, epizeugmenon |
 | Latin | adiunctio, adjunctio |
 | English | joined at the top |
-| Related | [[zeugma]], [[prozeugma]], [[hypozeugma]] |
+| Related | [Zeugma](zeugma.md), [prozeugma](prozeugma.md), [hypozeugma](hypozeugma.md) |
 
 > [!note] For Lance
 > Silva's page lists Figures of Division as a related group but the group page itself does not; the entry follows the figure page.

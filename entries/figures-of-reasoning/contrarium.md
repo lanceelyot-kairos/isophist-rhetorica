@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What contrarium is
 <!-- type: concept -->
 
-Contrarium, Latin for "contrary," juxtaposes two opposing statements so that one proves the other: "Are we afraid to fight on the plains those we hurled down from the hills?" More loosely it can mean any composition of opposites, like [[antithesis]].
+Contrarium, Latin for "contrary," juxtaposes two opposing statements so that one proves the other: "Are we afraid to fight on the plains those we hurled down from the hills?" More loosely it can mean any composition of opposites, like [antithesis](../figures-of-balance/antithesis.md).
 
 Silva notes a disagreement. The *Rhetorica ad Herennium* treats contrarium as a figure of diction, perhaps because such statements are often concise and parallel. Quintilian treats it as a method of argument, the topic of contraries.
 
@@ -44,8 +44,8 @@ Silva notes a disagreement. The *Rhetorica ad Herennium* treats contrarium as a 
 | Greek | None recorded |
 | Latin | contrarium |
 | English | contrary, reasoning from contraries |
-| Topic of invention | Contraries and contradictions, in [[topics-of-invention]] |
-| Related | [[antithesis]], [[enthymeme]], [[aetiologia]] |
+| Topic of invention | Contraries and contradictions, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Antithesis](../figures-of-balance/antithesis.md), [enthymeme](enthymeme.md), [aetiologia](aetiologia.md) |
 
 > [!note] For Lance
 > Contrarium keeps its Latin name. Its Greek counterparts (antithesis, antitheton) name the stylistic opposition more than the argument, which is the sense this entry covers.

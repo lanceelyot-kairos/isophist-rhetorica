@@ -26,30 +26,30 @@ date_drafted: 2026-12-17
 ## What the tropes of comparison are
 <!-- type: concept -->
 
-A trope, in Silva's definition, is an artful deviation from the ordinary meaning of a word, where a scheme deviates from ordinary arrangement. Silva's first category of tropes is "reference to one thing as another." It holds the figures later rhetoricians, following Kenneth Burke, called master tropes: [[metaphor]] (by likeness), [[metonymy]] (by attribute) and [[synecdoche]] (by part and whole); Burke's fourth, [[irony]], is filed with the semantic inversions. The category also holds [[simile]], the explicit comparison, and personification ([[prosopopoeia]]).
+A trope, in Silva's definition, is an artful deviation from the ordinary meaning of a word, where a scheme deviates from ordinary arrangement. Silva's first category of tropes is "reference to one thing as another." It holds the figures later rhetoricians, following Kenneth Burke, called master tropes: [metaphor](metaphor.md) (by likeness), [metonymy](metonymy.md) (by attribute) and [synecdoche](synecdoche.md) (by part and whole); Burke's fourth, [irony](../figures-of-semantic-inversion/irony.md), is filed with the semantic inversions. The category also holds [simile](simile.md), the explicit comparison, and personification ([prosopopoeia](prosopopoeia.md)).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | How one thing stands for another |
 |---|---|
-| [[metaphor]] | By implied likeness |
-| [[simile]] | By stated likeness |
-| [[synecdoche]] | By part for whole, or whole for part |
-| [[metonymy]] | By an associated attribute |
-| [[prosopopoeia]] | By giving a thing or idea human qualities |
-| [[personification]] | Stub: the English name for prosopopoeia |
+| [Metaphor](metaphor.md) | By implied likeness |
+| [Simile](simile.md) | By stated likeness |
+| [Synecdoche](synecdoche.md) | By part for whole, or whole for part |
+| [Metonymy](metonymy.md) | By an associated attribute |
+| [Prosopopoeia](prosopopoeia.md) | By giving a thing or idea human qualities |
+| [Personification](personification.md) | Stub: the English name for prosopopoeia |
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[conceit]] | Extends one metaphor across many qualities |
-| [[homoeosis]] | The general term for comparison |
-| [[parabola]] | Draws a parallel between unlike things |
-| [[paradigma]] | Argues from example |
-| [[apologue]] | Compares through a fable |
-| [[metalepsis]] | Refers through a chain of associations |
+| [Conceit](conceit.md) | Extends one metaphor across many qualities |
+| [Homoeosis](homoeosis.md) | The general term for comparison |
+| [Parabola](parabola.md) | Draws a parallel between unlike things |
+| [Paradigma](paradigma.md) | Argues from example |
+| [Apologue](apologue.md) | Compares through a fable |
+| [Metalepsis](metalepsis.md) | Refers through a chain of associations |
 
 ## Using the set today
 <!-- type: principle -->

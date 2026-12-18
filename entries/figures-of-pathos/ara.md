@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What ara is
 <!-- type: concept -->
 
-Ara, Greek for "a prayer for evil, a curse," is cursing a person or thing, or expressing detestation of them, because of the harm they cause or the evil they embody. Melanchthon treats it as a kind of exclamation. Silva relates it to [[deprecatio]], which prays against an evil, and to the threatening figures [[cataplexis]] and [[ominatio]]. Silva also points to the commonplace and comparison exercises in the [[progymnasmata]], where amplifying a vice against a wrongdoer is the core move.
+Ara, Greek for "a prayer for evil, a curse," is cursing a person or thing, or expressing detestation of them, because of the harm they cause or the evil they embody. Melanchthon treats it as a kind of exclamation. Silva relates it to [deprecatio](deprecatio.md), which prays against an evil, and to the threatening figures [cataplexis](cataplexis.md) and [ominatio](ominatio.md). Silva also points to the commonplace and comparison exercises in the [progymnasmata](../progymnasmata/progymnasmata.md), where amplifying a vice against a wrongdoer is the core move.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Ara, Greek for "a prayer for evil, a curse," is cursing a person or thing, or ex
 | Greek | ara, areia |
 | Latin | execratio |
 | English | execration, the curse |
-| Related | [[deprecatio]], [[cataplexis]], [[ominatio]], [[paraenesis]], [[bdelygmia]] |
+| Related | [Deprecatio](deprecatio.md), [cataplexis](cataplexis.md), [ominatio](ominatio.md), [paraenesis](paraenesis.md), [bdelygmia](bdelygmia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What hendiadys is
 <!-- type: concept -->
 
-Hendiadys, Greek for "one through two," expresses one idea with two nouns joined by "and" instead of a noun and its modifier: "the rain and weather" for "the rainy weather." Puttenham called it the "figure of twins." Silva explains the force of the move: turning the modifier into a noun puts it on equal footing with the thing it modified, so the meaning seems doubled. Silva relates it to [[anthimeria]], the change of one part of speech into another, and to [[polysyndeton]].
+Hendiadys, Greek for "one through two," expresses one idea with two nouns joined by "and" instead of a noun and its modifier: "the rain and weather" for "the rainy weather." Puttenham called it the "figure of twins." Silva explains the force of the move: turning the modifier into a noun puts it on equal footing with the thing it modified, so the meaning seems doubled. Silva relates it to [anthimeria](../figures-of-substitution/anthimeria.md), the change of one part of speech into another, and to [polysyndeton](../figures-of-repetition/polysyndeton.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,8 +44,8 @@ Hendiadys, Greek for "one through two," expresses one idea with two nouns joined
 | Greek | hendiadys |
 | Latin | None recorded |
 | English | figure of twins, two for one |
-| Topic of invention | Division, in [[topics-of-invention]] |
-| Related | [[polysyndeton]], [[anthimeria]], [[paradiastole]] |
+| Topic of invention | Division, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Polysyndeton](../figures-of-repetition/polysyndeton.md), [anthimeria](../figures-of-substitution/anthimeria.md), [paradiastole](../figures-of-substitution/paradiastole.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

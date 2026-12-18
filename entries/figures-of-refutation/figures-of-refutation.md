@@ -26,29 +26,29 @@ date_drafted: 2026-12-16
 ## What the figures of refutation are
 <!-- type: concept -->
 
-The figures of refutation answer an opponent. They belong especially to the [[refutatio]], the part of an oration that deals with counterarguments, and to the progymnasma of refutation. Some reject an argument outright, some turn it back on its maker, some anticipate it before it is raised, and some admit a charge but excuse it.
+The figures of refutation answer an opponent. They belong especially to the [refutatio](../parts-of-an-oration/refutatio.md), the part of an oration that deals with counterarguments, and to the progymnasma of refutation. Some reject an argument outright, some turn it back on its maker, some anticipate it before it is raised, and some admit a charge but excuse it.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | How it answers | Figures |
 |---|---|
-| Anticipating objections | [[procatalepsis]], [[anthypophora]] |
-| Rejecting an argument or authority | [[apodioxis]], [[antirrhesis]], [[diasyrmus]], [[elenchus]] |
-| Eliminating alternatives | [[apophasis]] (Latin expeditio, see [[expeditio]]) |
-| Turning a charge back | [[anticategoria]], [[metastasis]] |
-| Admitting and excusing | [[dicaeologia]], [[medela]] |
-| Questioning and understating | [[erotema]], [[litotes]] |
-| Managing the audience or oneself | [[egersis]] (Latin excitatio, see [[excitatio]]), [[accismus]] |
+| Anticipating objections | [Procatalepsis](procatalepsis.md), [anthypophora](anthypophora.md) |
+| Rejecting an argument or authority | [Apodioxis](apodioxis.md), [antirrhesis](antirrhesis.md), [diasyrmus](diasyrmus.md), [elenchus](elenchus.md) |
+| Eliminating alternatives | [Apophasis](apophasis.md) (Latin expeditio, see [expeditio](expeditio.md)) |
+| Turning a charge back | [Anticategoria](anticategoria.md), [metastasis](metastasis.md) |
+| Admitting and excusing | [Dicaeologia](dicaeologia.md), [medela](medela.md) |
+| Questioning and understating | [Erotema](erotema.md), [litotes](litotes.md) |
+| Managing the audience or oneself | [Egersis](egersis.md) (Latin excitatio, see [excitatio](excitatio.md)), [accismus](accismus.md) |
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[categoria]] | Exposes an adversary's hidden wrongs |
-| [[apoplanesis]] | Dodges an issue by digression |
-| [[aphorismus]] | Questions whether a word fits |
-| [[antanagoge]] | Balances a fault with a compensating good |
+| [Categoria](categoria.md) | Exposes an adversary's hidden wrongs |
+| [Apoplanesis](apoplanesis.md) | Dodges an issue by digression |
+| [Aphorismus](aphorismus.md) | Questions whether a word fits |
+| [Antanagoge](antanagoge.md) | Balances a fault with a compensating good |
 
 ## Using the set today
 <!-- type: principle -->

@@ -14,6 +14,7 @@ SCHEMA = yaml.safe_load((ROOT / "_tools/schema.yaml").read_text())
 SETS = yaml.safe_load((ROOT / "ontology/sets.yaml").read_text())
 RELS = yaml.safe_load((ROOT / "ontology/relations.yaml").read_text())
 LINK = re.compile(r"\[\[([^\]|#]+)(?:[#|][^\]]*)?\]\]")
+MDLINK = re.compile(r"\]\(([^)\s]+?\.md)(?:#[^)]*)?\)")
 MARKER = re.compile(r"^<!-- type: ([a-z-]+)(?:; part: ([a-z-]+))? -->$")
 
 
@@ -93,7 +94,15 @@ def main():
         all_links = []
         for field in SCHEMA["link_fields"] + ["see"]:
             all_links += links(fm.get(field, []))
-        all_links += [m.strip().rstrip("\\") for m in LINK.findall(body)]
+        # Body links are relative Markdown links ([text](../set/id.md)); [[id]] stays in frontmatter only.
+        if LINK.search(body):
+            errors.append(f"{rel}: wiki link in body; run _tools/wikilinks_to_md.py")
+        for href in MDLINK.findall(body):
+            if "://" in href:
+                continue
+            if not (path.parent / href).resolve().is_file():
+                errors.append(f"{rel}: link path '{href}' does not resolve to a file")
+            all_links.append(Path(href).stem)
         for target in sorted(set(all_links)):
             if target in entries:
                 continue

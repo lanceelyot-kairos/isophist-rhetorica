@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What parembole is
 <!-- type: concept -->
 
-Parembole, from the Greek for "throwing in beside," is an interruption closely related to [[parenthesis]]. Silva draws the line this way: the inserted material in parembole connects to the sentence's subject, while a parenthesis need have no such connection.
+Parembole, from the Greek for "throwing in beside," is an interruption closely related to [parenthesis](parenthesis.md). Silva draws the line this way: the inserted material in parembole connects to the sentence's subject, while a parenthesis need have no such connection.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Parembole, from the Greek for "throwing in beside," is an interruption closely r
 | Greek | parembole |
 | Latin | None recorded |
 | English | throwing in beside |
-| Related | [[parenthesis]], [[anacoluthon]], [[epanorthosis]] |
+| Related | [Parenthesis](parenthesis.md), [anacoluthon](anacoluthon.md), [epanorthosis](../figures-of-pathos/epanorthosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

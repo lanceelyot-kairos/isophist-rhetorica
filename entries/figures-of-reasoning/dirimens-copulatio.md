@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What dirimens copulatio is
 <!-- type: concept -->
 
-Dirimens copulatio, Latin for "separating combination," balances a statement with a contrary, qualifying one. It often takes the form "not only... but also." Silva files it with the figures of reasoning, balance and amplification, and points to arguing on both sides ([[in-utramque-partem]]).
+Dirimens copulatio, Latin for "separating combination," balances a statement with a contrary, qualifying one. It often takes the form "not only... but also." Silva files it with the figures of reasoning, balance and amplification, and points to arguing on both sides ([in utramque partem](../figures-of-balance/in-utramque-partem.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Dirimens copulatio, Latin for "separating combination," balances a statement wit
 | Greek | None recorded |
 | Latin | dirimens copulatio |
 | English | separating combination |
-| Related | [[in-utramque-partem]], [[paromologia]], [[contrarium]] |
+| Related | [In utramque partem](../figures-of-balance/in-utramque-partem.md), [paromologia](paromologia.md), [contrarium](contrarium.md) |
 
 > [!note] For Lance
 > Dirimens copulatio keeps its Latin name; Silva gives no Greek equivalent.

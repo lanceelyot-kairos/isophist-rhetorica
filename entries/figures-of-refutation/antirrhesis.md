@@ -42,7 +42,7 @@ Antirrhesis, from Greek words for "against" and "speech," rejects someone's opin
 | Greek | antirrhesis |
 | Latin | None recorded |
 | English | None recorded |
-| Related | [[apodioxis]], [[diasyrmus]] |
+| Related | [Apodioxis](apodioxis.md), [diasyrmus](diasyrmus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

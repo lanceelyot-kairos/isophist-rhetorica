@@ -16,8 +16,8 @@ date_drafted: 2026-12-17
 
 # Hypotyposis
 
-Hypotyposis, from the Greek for "to sketch," is lively description of an action, event, person or condition that creates the illusion of reality. Silva Rhetoricae lists it as a synonym for enargia, and this collection files the full entry under [[enargia]]. Quintilian, Peacham and Puttenham (the "counterfait representation") use this name.
+Hypotyposis, from the Greek for "to sketch," is lively description of an action, event, person or condition that creates the illusion of reality. Silva Rhetoricae lists it as a synonym for enargia, and this collection files the full entry under [enargia](enargia.md). Quintilian, Peacham and Puttenham (the "counterfait representation") use this name.
 
-See **[[enargia]]** for the full entry.
+See **[enargia](enargia.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/H/hypotyposis.htm), adapted under CC BY 3.0.

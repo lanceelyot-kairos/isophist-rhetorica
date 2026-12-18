@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What aganactesis is
 <!-- type: concept -->
 
-Aganactesis, from the Greek for "irritation," is an exclamation that comes from deep indignation. It is [[ecphonesis]] colored by anger. Silva gives the definition without an example.
+Aganactesis, from the Greek for "irritation," is an exclamation that comes from deep indignation. It is [ecphonesis](ecphonesis.md) colored by anger. Silva gives the definition without an example.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Aganactesis, from the Greek for "irritation," is an exclamation that comes from 
 | Greek | aganactesis |
 | Latin | indignatio, iracundia |
 | English | indignation |
-| Related | [[ecphonesis]], [[exuscitatio]] |
+| Related | [Ecphonesis](ecphonesis.md), [exuscitatio](exuscitatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

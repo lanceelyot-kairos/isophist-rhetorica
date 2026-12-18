@@ -26,23 +26,23 @@ date_drafted: 2026-12-17
 ## What the figures of balance are
 <!-- type: concept -->
 
-Figures of balance weigh one thing against another. Silva notes that some are schemes, arrangements of words, and some are figures of thought, arrangements of ideas, and that [[antithesis]] crosses between the two. At the largest scale, balance becomes a way of arguing: taking up both sides of a question ([[in-utramque-partem]]).
+Figures of balance weigh one thing against another. Silva notes that some are schemes, arrangements of words, and some are figures of thought, arrangements of ideas, and that [antithesis](antithesis.md) crosses between the two. At the largest scale, balance becomes a way of arguing: taking up both sides of a question ([in utramque partem](in-utramque-partem.md)).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | What is balanced |
 |---|---|
-| [[antithesis]] | Contrasting words or ideas, often in parallel form |
-| [[in-utramque-partem]] | Both sides of a question, argued in turn |
+| [Antithesis](antithesis.md) | Contrasting words or ideas, often in parallel form |
+| [In utramque partem](in-utramque-partem.md) | Both sides of a question, argued in turn |
 
-Silva also lists these figures of balance, filed in other sets here: [[climax]] ([[figures-of-amplification]]); [[parallelism]] and [[tricolon]] ([[figures-of-parallelism]]); [[isocolon]] ([[figures-of-repetition]]); and [[dirimens-copulatio]] ([[figures-of-reasoning]]).
+Silva also lists these figures of balance, filed in other sets here: [climax](../figures-of-amplification/climax.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [parallelism](../figures-of-parallelism/parallelism.md) and [tricolon](../figures-of-parallelism/tricolon.md) ([figures of parallelism](../figures-of-parallelism/figures-of-parallelism.md)); [isocolon](../figures-of-repetition/isocolon.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); and [dirimens copulatio](../figures-of-reasoning/dirimens-copulatio.md) ([figures of reasoning](../figures-of-reasoning/figures-of-reasoning.md)).
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[antimetathesis]] | Inverts the members of an antithesis |
+| [Antimetathesis](antimetathesis.md) | Inverts the members of an antithesis |
 
 ## Using the set today
 <!-- type: principle -->

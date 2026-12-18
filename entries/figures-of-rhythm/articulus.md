@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What articulus is
 <!-- type: concept -->
 
-Articulus, Latin for "joint" or "small part," is roughly the English phrase, with the emphasis on joining several phrases or words in succession without conjunctions. In that use it is simply the Latin for [[asyndeton]]; see also [[brachylogia]]. The *Rhetorica ad Herennium* example: "Through your ill-will, your injuries, your might, your treachery you have destroyed the enemy." The short consecutive units make the sentence accelerate, against the slower pace of [[membrum]]. The Greek name is comma; this collection keeps the Latin headword so the entry is not confused with the punctuation mark.
+Articulus, Latin for "joint" or "small part," is roughly the English phrase, with the emphasis on joining several phrases or words in succession without conjunctions. In that use it is simply the Latin for [asyndeton](../figures-of-omission/asyndeton.md); see also [brachylogia](../figures-of-omission/brachylogia.md). The *Rhetorica ad Herennium* example: "Through your ill-will, your injuries, your might, your treachery you have destroyed the enemy." The short consecutive units make the sentence accelerate, against the slower pace of [membrum](membrum.md). The Greek name is comma; this collection keeps the Latin headword so the entry is not confused with the punctuation mark.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Articulus, Latin for "joint" or "small part," is roughly the English phrase, wit
 | Greek | comma |
 | Latin | articulus |
 | English | phrase |
-| Related | [[membrum]], [[asyndeton]], [[brachylogia]] |
+| Related | [Membrum](membrum.md), [asyndeton](../figures-of-omission/asyndeton.md), [brachylogia](../figures-of-omission/brachylogia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

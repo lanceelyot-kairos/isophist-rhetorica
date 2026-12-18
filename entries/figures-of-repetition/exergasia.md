@@ -37,7 +37,7 @@ date_drafted: 2026-12-16
 
 Exergasia means "a working out." The writer stays with one idea and restates it several times, changing the words, the delivery or the whole treatment: a plain statement, then a reason, then an example, then a comparison. Silva describes it as a method for amplification, variation and explanation. The Latin name is *expolitio*, "refining."
 
-Silva compares exergasia to the [[progymnasmata]], which also train students to treat one subject several ways. The *Rhetorica ad Herennium* even suggests adding dialogue as one way to change the treatment, much as Hermogenes suggested for the fable.
+Silva compares exergasia to the [progymnasmata](../progymnasmata/progymnasmata.md), which also train students to treat one subject several ways. The *Rhetorica ad Herennium* even suggests adding dialogue as one way to change the treatment, much as Hermogenes suggested for the fable.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +49,7 @@ Silva compares exergasia to the [[progymnasmata]], which also train students to 
 | Latin | expolitio, expolicio |
 | English | refining, working out |
 | Group | Repetition of ideas |
-| Related figures | [[synonymia]], [[repotia]], [[commoratio]], [[progymnasmata]] |
+| Related figures | [Synonymia](synonymia.md), [repotia](repotia.md), [commoratio](commoratio.md), [progymnasmata](../progymnasmata/progymnasmata.md) |
 
 > [!note] For Lance
 > Expolitio is merged into this entry as the Latin name for the same figure. Silva lists both names in the repetition grouping. Say if you would rather keep them apart.
@@ -65,7 +65,7 @@ Silva compares exergasia to the [[progymnasmata]], which also train students to 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Exergasia helps when an idea is hard, unfamiliar or easy to dismiss: each new treatment gives a different reader a way in. It fails when the treatments only swap words, which is [[tautologia]]. The test is whether each restatement shows the idea from a new side.
+Exergasia helps when an idea is hard, unfamiliar or easy to dismiss: each new treatment gives a different reader a way in. It fails when the treatments only swap words, which is [tautologia](tautologia.md). The test is whether each restatement shows the idea from a new side.
 
 ## Example: explaining a security rule
 <!-- type: example -->

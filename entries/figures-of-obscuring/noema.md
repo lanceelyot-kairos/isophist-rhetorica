@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What noema is
 <!-- type: concept -->
 
-Noema, Greek for "thought," is obscure and subtle speech. Puttenham called it "the figure of close conceit," meaning a thought kept close, not spelled out. Silva gives only the definition and files it with the [[figures-of-obscuring]]. Where [[enigma]] sets a puzzle to be solved, noema simply says something in a way that rewards a careful listener and passes a careless one by.
+Noema, Greek for "thought," is obscure and subtle speech. Puttenham called it "the figure of close conceit," meaning a thought kept close, not spelled out. Silva gives only the definition and files it with the [figures of obscuring](figures-of-obscuring.md). Where [enigma](enigma.md) sets a puzzle to be solved, noema simply says something in a way that rewards a careful listener and passes a careless one by.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Noema, Greek for "thought," is obscure and subtle speech. Puttenham called it "t
 | Greek | noema |
 | Latin | None recorded |
 | English | the figure of close conceit |
-| Related | [[schematismus]], [[enigma]], [[adianoeta]] |
+| Related | [Schematismus](schematismus.md), [enigma](enigma.md), [adianoeta](adianoeta.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

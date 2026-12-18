@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What antisthecon is
 <!-- type: concept -->
 
-Antisthecon, from the Greek for "against the letter order," substitutes one sound, syllable or letter for another within a word. Silva's example is the pun "A pun is its own reword," which depends on swapping "a" for "o" in "reward." It is the metaplasm by substitution, and it is often the mechanism behind [[paronomasia]]. Silva also files it among the figures of substitution.
+Antisthecon, from the Greek for "against the letter order," substitutes one sound, syllable or letter for another within a word. Silva's example is the pun "A pun is its own reword," which depends on swapping "a" for "o" in "reward." It is the metaplasm by substitution, and it is often the mechanism behind [paronomasia](../figures-of-wordplay/paronomasia.md). Silva also files it among the figures of substitution.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Antisthecon, from the Greek for "against the letter order," substitutes one soun
 | Greek | antisthecon, antistoechon |
 | Latin | littera pro littera |
 | English | letter for letter |
-| Related | [[paronomasia]], [[metathesis]], [[acyrologia]] |
+| Related | [Paronomasia](../figures-of-wordplay/paronomasia.md), [metathesis](../figures-of-order/metathesis.md), [acyrologia](../figures-of-vice/acyrologia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

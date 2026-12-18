@@ -37,7 +37,7 @@ date_drafted: 2026-12-17
 ## What antiphrasis is
 <!-- type: concept -->
 
-Antiphrasis, Greek for "expressing by the opposite," is irony packed into one word, usually an obvious contradiction: calling a tall person "a midget." Puttenham called it "the broad flout." Silva notes Quintilian also used the term for [[paralipsis]].
+Antiphrasis, Greek for "expressing by the opposite," is irony packed into one word, usually an obvious contradiction: calling a tall person "a midget." Puttenham called it "the broad flout." Silva notes Quintilian also used the term for [paralipsis](paralipsis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,8 +48,8 @@ Antiphrasis, Greek for "expressing by the opposite," is irony packed into one wo
 | Greek | antiphrasis |
 | Latin | dictio contrarium significans |
 | English | the broad flout, the broad floute |
-| Topic of invention | Contraries and contradictions, in [[topics-of-invention]] |
-| Related | [[irony]], [[meiosis]], [[auxesis]], [[hyperbole]], [[paralipsis]] |
+| Topic of invention | Contraries and contradictions, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Irony](irony.md), [meiosis](../figures-of-definition/meiosis.md), [auxesis](../figures-of-amplification/auxesis.md), [hyperbole](../figures-of-amplification/hyperbole.md), [paralipsis](paralipsis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

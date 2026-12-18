@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What ratiocinatio is
 <!-- type: concept -->
 
-Ratiocinatio, from the Latin *ratio*, "reason," is reasoning with oneself through questions. In its narrower sense the speaker makes a statement, asks the reason for it, and answers: "Old age is superior to youth. Why? The body has been tamed and the mind ripened." In that sense it is close to [[aetiologia]]; in the broader sense it can equal [[anthypophora]].
+Ratiocinatio, from the Latin *ratio*, "reason," is reasoning with oneself through questions. In its narrower sense the speaker makes a statement, asks the reason for it, and answers: "Old age is superior to youth. Why? The body has been tamed and the mind ripened." In that sense it is close to [aetiologia](aetiologia.md); in the broader sense it can equal [anthypophora](../figures-of-refutation/anthypophora.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Ratiocinatio, from the Latin *ratio*, "reason," is reasoning with oneself throug
 | Greek | None recorded |
 | Latin | ratiocinatio |
 | English | reasoning |
-| Related | [[anthypophora]], [[aetiologia]], [[erotema]] |
+| Related | [Anthypophora](../figures-of-refutation/anthypophora.md), [aetiologia](aetiologia.md), [erotema](../figures-of-refutation/erotema.md) |
 
 > [!note] For Lance
 > Ratiocinatio keeps its Latin name. Its nearest Greek neighbors, anthypophora and aetiologia, already have entries, and Silva treats ratiocinatio as overlapping both rather than as a synonym of either.

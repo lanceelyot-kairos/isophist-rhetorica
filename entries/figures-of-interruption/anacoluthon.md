@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What anacoluthon is
 <!-- type: concept -->
 
-Anacoluthon, Greek for "lacking sequence," begins a sentence in a way that implies one grammatical resolution and ends it with another. Silva's example: "Athletes convicted of drug-related crimes: are they to be forgiven with just a slap on the wrist?" Silva notes it can be a fault or a stylistic virtue, and that it suggests speech or inner thought when it appears in writing. It is related to [[anapodoton]], which leaves the opening clause with no resolution at all.
+Anacoluthon, Greek for "lacking sequence," begins a sentence in a way that implies one grammatical resolution and ends it with another. Silva's example: "Athletes convicted of drug-related crimes: are they to be forgiven with just a slap on the wrist?" Silva notes it can be a fault or a stylistic virtue, and that it suggests speech or inner thought when it appears in writing. It is related to [anapodoton](../figures-of-grammar/anapodoton.md), which leaves the opening clause with no resolution at all.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Anacoluthon, Greek for "lacking sequence," begins a sentence in a way that impli
 | Greek | anacoluthon |
 | Latin | None recorded |
 | English | lacking sequence |
-| Related | [[anapodoton]], [[parembole]], [[aposiopesis]] |
+| Related | [Anapodoton](../figures-of-grammar/anapodoton.md), [parembole](parembole.md), [aposiopesis](../figures-of-pathos/aposiopesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

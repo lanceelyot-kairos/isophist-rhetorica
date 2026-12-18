@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What syllepsis is
 <!-- type: concept -->
 
-Syllepsis, Greek for "taking together," uses one word to govern or modify two or more others in a different sense for each: "Fix the problem, not the blame," where "fix" means "solve" with the first object and "assign" with the second. Silva describes it as grammatical parallelism combined with semantic incongruity, often for wit. It is a narrower kind of [[zeugma]]. Silva notes that the term first named a grammatical mismatch, a single verb serving a singular and a plural subject, before it came to mean the shift in sense.
+Syllepsis, Greek for "taking together," uses one word to govern or modify two or more others in a different sense for each: "Fix the problem, not the blame," where "fix" means "solve" with the first object and "assign" with the second. Silva describes it as grammatical parallelism combined with semantic incongruity, often for wit. It is a narrower kind of [zeugma](zeugma.md). Silva notes that the term first named a grammatical mismatch, a single verb serving a singular and a plural subject, before it came to mean the shift in sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Syllepsis, Greek for "taking together," uses one word to govern or modify two or
 | Greek | syllepsis |
 | Latin | conceptio, conglutinata conceptio |
 | English | double supply, change in concord |
-| Related | [[zeugma]], [[ellipsis]], [[antanaclasis]] |
+| Related | [Zeugma](zeugma.md), [ellipsis](../figures-of-omission/ellipsis.md), [antanaclasis](../figures-of-repetition/antanaclasis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

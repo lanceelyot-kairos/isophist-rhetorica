@@ -43,12 +43,12 @@ Judicial oratory, also called forensic, began in the law courts. It argues about
 | Greek | None recorded |
 | Latin | genus iudiciale |
 | English | judicial oratory, forensic oratory |
-| Related | [[deliberative]], [[epideictic]], [[stasis]] |
+| Related | [Deliberative oratory](deliberative.md), [epideictic oratory](epideictic.md), [stasis](../canons-of-rhetoric/stasis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Judicial writing must settle what happened before it can judge it, which is where [[stasis]] helps. It goes wrong when blame is assigned before the facts are agreed.
+Judicial writing must settle what happened before it can judge it, which is where [stasis](../canons-of-rhetoric/stasis.md) helps. It goes wrong when blame is assigned before the facts are agreed.
 
 ## Example: a post-incident review
 <!-- type: example -->

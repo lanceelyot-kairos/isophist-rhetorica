@@ -33,9 +33,9 @@ date_drafted: 2026-12-17
 ## What rhetorical analysis is
 <!-- type: concept -->
 
-Within [[rhetorical-pedagogy]], analysis of strong models made intelligent [[imitation]] possible; it is the counterpart of genesis, composing one's own work. It starts with choosing the model, with an eye to content and especially to style (see [[content-and-form]]). Much ancient and Renaissance criticism was really an argument over which authors deserved imitating; Demosthenes in Greek and Cicero in Latin stayed at the center.
+Within [rhetorical pedagogy](rhetorical-pedagogy.md), analysis of strong models made intelligent [imitation](imitation.md) possible; it is the counterpart of genesis, composing one's own work. It starts with choosing the model, with an eye to content and especially to style (see [content and form](../encompassing-terms/content-and-form.md)). Much ancient and Renaissance criticism was really an argument over which authors deserved imitating; Demosthenes in Greek and Cicero in Latin stayed at the center.
 
-A passage could be read three ways. Grammatically, students parsed it into parts of speech and checked agreement. Logically, they traced its arguments and [[topics-of-invention]]. Rhetorically, they named its tropes and figures, its arrangement, its rhythm and its style.
+A passage could be read three ways. Grammatically, students parsed it into parts of speech and checked agreement. Logically, they traced its arguments and [topics of invention](../topics-of-invention/topics-of-invention.md). Rhetorically, they named its tropes and figures, its arrangement, its rhythm and its style.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ A passage could be read three ways. Grammatically, students parsed it into parts
 | English | rhetorical analysis, analysis of models |
 | Three modes | Grammatical (parsing), logical (arguments and topics), rhetorical (figures, arrangement, rhythm, style) |
 | Tools | Marked texts; copybooks divided into form and content or into commonplace headings |
-| Related | [[imitation]], [[rhetorical-exercises]], [[content-and-form]], [[topics-of-invention]] |
+| Related | [Imitation](imitation.md), [rhetorical exercises](rhetorical-exercises.md), [content and form](../encompassing-terms/content-and-form.md), [topics of invention](../topics-of-invention/topics-of-invention.md) |
 
 ## How to use rhetorical analysis
 <!-- type: task -->

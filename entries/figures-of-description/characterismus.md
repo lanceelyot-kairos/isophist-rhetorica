@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What characterismus is
 <!-- type: concept -->
 
-Characterismus, from the Greek for "designation by a characteristic mark," describes a person's character. Silva marks out its neighbors: limited to the body, the description is [[effictio]]; limited to habits and manners, it is [[ethopoeia]]. Characterismus covers both, and Silva counts it as a kind of enargia mainly when it describes physical traits.
+Characterismus, from the Greek for "designation by a characteristic mark," describes a person's character. Silva marks out its neighbors: limited to the body, the description is [effictio](effictio.md); limited to habits and manners, it is [ethopoeia](ethopoeia.md). Characterismus covers both, and Silva counts it as a kind of enargia mainly when it describes physical traits.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,8 +44,8 @@ Characterismus, from the Greek for "designation by a characteristic mark," descr
 | Greek | characterismus |
 | Latin | None recorded |
 | English | description of character |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Related | [[effictio]], [[ethopoeia]], [[prosopographia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Related | [Effictio](effictio.md), [ethopoeia](ethopoeia.md), [prosopographia](prosopographia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

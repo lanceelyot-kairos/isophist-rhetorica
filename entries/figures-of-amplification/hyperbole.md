@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What hyperbole is
 <!-- type: concept -->
 
-Hyperbole, from the Greek for "throwing over," is rhetorical exaggeration, often carried by comparison, simile or metaphor: "I've told you a million times not to exaggerate." Puttenham called it "the over reacher" and "the loud lyer." Its understated opposite is [[litotes]].
+Hyperbole, from the Greek for "throwing over," is rhetorical exaggeration, often carried by comparison, simile or metaphor: "I've told you a million times not to exaggerate." Puttenham called it "the over reacher" and "the loud lyer." Its understated opposite is [litotes](../figures-of-refutation/litotes.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Hyperbole, from the Greek for "throwing over," is rhetorical exaggeration, often
 | Greek | hyperbole |
 | Latin | superlatio, excessus |
 | English | the over reacher, the loud liar, exaggeration |
-| Related | [[auxesis]], [[litotes]], [[adynaton]], [[apagoresis]] |
+| Related | [Auxesis](auxesis.md), [litotes](../figures-of-refutation/litotes.md), [adynaton](../figures-of-pathos/adynaton.md), [apagoresis](../figures-of-pathos/apagoresis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -38,7 +38,7 @@ date_drafted: 2026-12-16
 
 Homoioptoton means "like cases." In an inflected language such as Latin or Greek, words in the same grammatical case often share an ending, and a writer can line them up so the endings chime. The figure depends on grammar as much as on sound.
 
-English has few case endings, so the figure barely exists in it. Silva notes that it has often been folded into [[homoioteleuton]], and in English it tends to mean simple rhyme.
+English has few case endings, so the figure barely exists in it. Silva notes that it has often been folded into [homoioteleuton](homoioteleuton.md), and in English it tends to mean simple rhyme.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +50,7 @@ English has few case endings, so the figure barely exists in it. Silva notes tha
 | Latin | similiter cadens |
 | English | like inflections |
 | Group | Repetition of letters, syllables and sounds |
-| Related figures | [[homoioteleuton]], [[isocolon]] |
+| Related figures | [Homoioteleuton](homoioteleuton.md), [isocolon](isocolon.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

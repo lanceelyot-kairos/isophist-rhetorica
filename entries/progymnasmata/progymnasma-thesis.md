@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 
 A thesis is a general question argued from both sides. The questions were either practical, such as "Should one marry?" or "Should the city be walled?", or speculative, such as "Is the heaven spherical?" Silva calls it the first exercise to argue both sides of a question in full.
 
-"General" is the key word. A thesis asks whether one should marry, not whether this person should marry this other person. A question tied to particular people and circumstances is a hypothesis, the material of [[declamation]]. The thesis borrows its headings from the [[progymnasma-commonplace]], which also worked at the level of the general.
+"General" is the key word. A thesis asks whether one should marry, not whether this person should marry this other person. A question tied to particular people and circumstances is a hypothesis, the material of [declamation](../rhetorical-pedagogy/declamation.md). The thesis borrows its headings from the [commonplace](progymnasma-commonplace.md), which also worked at the level of the general.
 
 It is also the first exercise built on the full structure of a speech: introduction, statement of facts, proof, refutation and conclusion. Earlier exercises practiced these parts separately.
 
@@ -47,12 +47,12 @@ It is also the first exercise built on the full structure of a speech: introduct
 | Greek | thesis |
 | Latin | positio (Priscian) |
 | English | thesis, theme |
-| Set and position | [[progymnasmata]], 13 of 14 |
-| Previous and next | [[progymnasma-description]], [[progymnasma-law]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 13 of 14 |
+| Previous and next | [Description](progymnasma-description.md), [law](progymnasma-law.md) |
 | Kinds | practical (political) and speculative (theoretical) |
 | Contrast | hypothesis, a question about specific people and circumstances |
 | Headings | legality, justice, expediency, practicability, decency, consequences |
-| Speech parts | [[exordium]], [[narratio]], [[confirmatio]], [[refutatio]], [[peroratio]] |
+| Speech parts | [Exordium](../parts-of-an-oration/exordium.md), [narratio](../parts-of-an-oration/narratio.md), [confirmatio](../parts-of-an-oration/confirmatio.md), [refutatio](../parts-of-an-oration/refutatio.md), [peroratio](../parts-of-an-oration/peroratio.md) |
 
 ## How to argue a thesis
 <!-- type: task -->

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What apagoresis is
 <!-- type: concept -->
 
-Apagoresis, from the Greek *apagoreuo*, "to dissuade," tries to stop someone from acting, usually by naming unattractive consequences. Silva notes that it often combines a cause-and-effect structure with [[hyperbole]], since exaggerated consequences are more persuasive: "If you return to Florence, you will be entering the lion's den." Silva files it with the figures of reasoning as well as pathos.
+Apagoresis, from the Greek *apagoreuo*, "to dissuade," tries to stop someone from acting, usually by naming unattractive consequences. Silva notes that it often combines a cause-and-effect structure with [hyperbole](../figures-of-amplification/hyperbole.md), since exaggerated consequences are more persuasive: "If you return to Florence, you will be entering the lion's den." Silva files it with the figures of reasoning as well as pathos.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Apagoresis, from the Greek *apagoreuo*, "to dissuade," tries to stop someone fro
 | Greek | apagoresis |
 | Latin | None recorded |
 | English | dissuasion, warning |
-| Topic of invention | Cause and effect, and antecedent and consequence, in [[topics-of-invention]] |
-| Related | [[hyperbole]], [[adhortatio]], [[cataplexis]] |
+| Topic of invention | Cause and effect, and antecedent and consequence, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Hyperbole](../figures-of-amplification/hyperbole.md), [adhortatio](adhortatio.md), [cataplexis](cataplexis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

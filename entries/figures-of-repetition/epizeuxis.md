@@ -40,7 +40,7 @@ date_drafted: 2026-12-16
 
 Epizeuxis repeats a word immediately, with nothing between: "Never, never, never." It is the most direct form of repetition and usually signals strong feeling or insistence. Puttenham called it "the underlay" and, more memorably, "the cuckoo-spell."
 
-Palilogia, repetition with none between for vehemence, is a synonym, and this collection covers both here. When words come between the repetitions, the figure is [[diacope]].
+Palilogia, repetition with none between for vehemence, is a synonym, and this collection covers both here. When words come between the repetitions, the figure is [diacope](diacope.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +52,7 @@ Palilogia, repetition with none between for vehemence, is a synonym, and this co
 | Latin | geminatio, iteratio, subjunctio |
 | English | the underlay, the cuckoo-spell, iteration |
 | Group | Repetition of words; Repetition of ideas |
-| Related figures | [[diacope]], [[conduplicatio]], [[ploce]] |
+| Related figures | [Diacope](diacope.md), [conduplicatio](conduplicatio.md), [ploce](ploce.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

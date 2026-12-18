@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What ekphrasis is
 <!-- type: concept -->
 
-Ekphrasis, from the Greek for "to speak out," has three senses in Silva. It is vivid description that places an object, person or event before the listener's eyes, much like [[enargia]]. It is the Greek name of the progymnasmata exercise in description ([[progymnasma-description]]). And in a narrower sense, fixed by Philostratus in the second century, it is the literary description of a work of art.
+Ekphrasis, from the Greek for "to speak out," has three senses in Silva. It is vivid description that places an object, person or event before the listener's eyes, much like [enargia](enargia.md). It is the Greek name of the progymnasmata exercise in description ([description](../progymnasmata/progymnasma-description.md)). And in a narrower sense, fixed by Philostratus in the second century, it is the literary description of a work of art.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Ekphrasis, from the Greek for "to speak out," has three senses in Silva. It is v
 | Greek | ekphrasis, ecphrasis |
 | Latin | None recorded |
 | English | description, description of a work of art |
-| Related | [[enargia]], [[progymnasma-description]], [[topographia]], [[pragmatographia]] |
+| Related | [Enargia](enargia.md), [description](../progymnasmata/progymnasma-description.md), [topographia](topographia.md), [pragmatographia](pragmatographia.md) |
 
 > [!note] For Lance
 > The id uses the spelling ekphrasis, which the progymnasmata entries already linked to; Silva spells it ecphrasis. Both spellings are listed under Greek names.

@@ -26,21 +26,21 @@ date_drafted: 2026-12-16
 ## What the figures of summary are
 <!-- type: concept -->
 
-The figures of summary gather together what has been said. Most belong to the conclusion of a speech, the [[peroratio]], where a speaker reminds the audience of the case before making a final appeal. They differ in how they gather: a plain recap of facts, a forceful heap of charges, a single pointed sentence.
+The figures of summary gather together what has been said. Most belong to the conclusion of a speech, the [peroratio](../parts-of-an-oration/peroratio.md), where a speaker reminds the audience of the case before making a final appeal. They differ in how they gather: a plain recap of facts, a forceful heap of charges, a single pointed sentence.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | How it sums up |
 |---|---|
-| [[anacephalaeosis]] | A plain recapitulation of the facts |
-| [[symperasma]] | A conclusion with a brief summary |
-| [[accumulatio]] | Points gathered again with force, building to a climax |
-| [[synathroesmus]] | A heaping up of words, or of points scattered through a speech |
-| [[epiphonema]] | One pithy sentence that captures what came before |
-| [[epanodos]] | Returning to the main terms (filed with the figures of repetition) |
+| [Anacephalaeosis](anacephalaeosis.md) | A plain recapitulation of the facts |
+| [Symperasma](symperasma.md) | A conclusion with a brief summary |
+| [Accumulatio](accumulatio.md) | Points gathered again with force, building to a climax |
+| [Synathroesmus](synathroesmus.md) | A heaping up of words, or of points scattered through a speech |
+| [Epiphonema](epiphonema.md) | One pithy sentence that captures what came before |
+| [Epanodos](../figures-of-repetition/epanodos.md) | Returning to the main terms (filed with the figures of repetition) |
 
-The Latin name complexio, which Silva lists here, has a stub page: [[complexio]].
+The Latin name complexio, which Silva lists here, has a stub page: [complexio](complexio.md).
 
 ## Using the set today
 <!-- type: principle -->

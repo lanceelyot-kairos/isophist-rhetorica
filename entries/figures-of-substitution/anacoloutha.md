@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What anacoloutha is
 <!-- type: concept -->
 
-Anacoloutha replaces one word with another of close meaning, in a way that does not reverse. Silva's example is from the Benedictbeuern manuscript: "When Diana lighteth late her crystal lamp, her pale glory kindleth from her brother's fire." "Glory" stands for "light," but "light" would not stand for "glory." It is the opposite of [[acoloutha]]. Our reading: anacoloutha is closer to [[metaphor]], since the substitute adds meaning the original did not have. It should not be confused with anacoluthon, the broken sentence.
+Anacoloutha replaces one word with another of close meaning, in a way that does not reverse. Silva's example is from the Benedictbeuern manuscript: "When Diana lighteth late her crystal lamp, her pale glory kindleth from her brother's fire." "Glory" stands for "light," but "light" would not stand for "glory." It is the opposite of [acoloutha](acoloutha.md). Our reading: anacoloutha is closer to [metaphor](../figures-of-comparison/metaphor.md), since the substitute adds meaning the original did not have. It should not be confused with anacoluthon, the broken sentence.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Anacoloutha replaces one word with another of close meaning, in a way that does 
 | Greek | anacoloutha |
 | Latin | None recorded |
 | English | non-reciprocal substitution |
-| Related | [[metaphor]], [[catachresis]] |
+| Related | [Metaphor](../figures-of-comparison/metaphor.md), [catachresis](../figures-of-vice/catachresis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

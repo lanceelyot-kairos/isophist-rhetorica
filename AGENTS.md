@@ -26,7 +26,7 @@ The repository is public on GitHub only if Lance makes it so. Write every entry 
 | `ontology/` | `sets.yaml` (term sets and trees), `relations.yaml` (relation vocabulary and mappings) | Edit by hand; the linter checks entries against it |
 | `_models/` | Content models: required fields and parts for each kind of entry | `_models/README.md` lists them |
 | `_templates/` | Blank entries that follow the models | Copy, never edit in place |
-| `_tools/` | `schema.yaml`, `lint.py`, `build_index.py` | Python 3 with PyYAML |
+| `_tools/` | `schema.yaml`, `lint.py`, `build_index.py`, `wikilinks_to_md.py` | Python 3 with PyYAML |
 | `index.md` | Home page: table of contents plus context | Edit by hand, except the contents block, which `build_index.py` writes |
 | `information-types.md` | Public page explaining how the collection uses information types | Edit by hand; keep in step with `_models/` |
 | `_config.yml` | GitHub Pages settings and exclude list | Add any new agent or tooling file at the root to `exclude` |
@@ -87,13 +87,16 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 **Give every merged alternate name a stub page.**
 (Added 2026-12-16, Lance.) A stub (`kind: stub`, from `_templates/stub.md`) says in two or three sentences what the name is and links to the main entry with `see`. Stubs are not set members and are not counted as entries; the linter checks them separately.
 
+**Link with relative Markdown links in the body; keep `[[id]]` in frontmatter.**
+(Added 2026-12-18, Lance.) In an entry's body, link to another entry with a relative Markdown link whose text is the target's title, such as `[epistrophe](epistrophe.md)` in the same folder or `[stasis](../canons-of-rhetoric/stasis.md)` in another. These resolve on GitHub and on GitHub Pages. Frontmatter fields (`in_set`, `part_of`, `members`, `see`, `related` and the other relations) keep the `"[[id]]"` form, because the linter, the index and the graph export read them as ids. If you draft a body with `[[id]]` links, run `python3 _tools/wikilinks_to_md.py path/to/entry.md` before linting; the linter rejects wiki links left in a body and any link path that does not resolve.
+
 **Write in Lance's style.**
 (Added 2026-12-16.) Sentence-case headings. Bullets only for short items; use tables for longer comparable items. Vary sentence structure. Avoid AI-tell words (delve, crucial, robust, seamless, tapestry, landscape) and stock phrases ("it's important to note"). AI does not "think"; content "shapes" models rather than "training" them. Let facts carry the weight.
 
 <!-- PROCESS -->
 ## How it fits the system
 
-Lance keeps three Obsidian vaults that model the conventions used here: kb2 (his main knowledge base and its information-type rules), the Research KB (a formal, chunked collection, the closest model) and Teaching Hub (published course material). This repository is separate from all three and lives on GitHub. It can be opened as an Obsidian vault: entries use `[[id]]` wiki links.
+Lance keeps three Obsidian vaults that model the conventions used here: kb2 (his main knowledge base and its information-type rules), the Research KB (a formal, chunked collection, the closest model) and Teaching Hub (published course material). This repository is separate from all three and lives on GitHub. It can be opened as an Obsidian vault: entry bodies use relative Markdown links, which Obsidian follows, and frontmatter uses `[[id]]`.
 
 The planned path for the data is schema.org now, SKOS and RDF later. Field names stay readable in frontmatter; `_models/term-entry.md` holds the mapping table from each field to schema.org, so an exporter can read the files without changing them.
 
@@ -109,7 +112,7 @@ At the start:
 
 When writing or changing entries:
 4. Copy `_templates/term-entry.md`, fill every required field, and type each part with the Decision Guide.
-5. Run `python3 _tools/lint.py`. Fix errors; report warnings you leave.
+5. Convert any `[[id]]` body links with `python3 _tools/wikilinks_to_md.py`, then run `python3 _tools/lint.py`. Fix errors; report warnings you leave.
 6. Run `python3 _tools/build_index.py`.
 7. Run `ai-slop-check` on new prose if you have it.
 

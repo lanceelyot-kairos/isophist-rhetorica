@@ -37,7 +37,7 @@ date_drafted: 2026-12-16
 ## What exordium is
 <!-- type: concept -->
 
-The exordium is the introduction. It announces the subject and purpose and usually builds [[ethos]], the speaker's credibility with the audience.
+The exordium is the introduction. It announces the subject and purpose and usually builds [ethos](../persuasive-appeals/ethos.md), the speaker's credibility with the audience.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ The exordium is the introduction. It announces the subject and purpose and usual
 | Greek | prooimion |
 | Latin | exordium |
 | English | introduction |
-| Related | [[ethos]], [[narratio]] |
+| Related | [Ethos](../persuasive-appeals/ethos.md), [narratio](narratio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

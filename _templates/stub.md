@@ -14,8 +14,8 @@ date_drafted: YYYY-MM-DD
 
 # Alternate name
 
-Two or three sentences: what the name is (language and meaning), and that this collection treats it under [[main-entry]].
+Two or three sentences: what the name is (language and meaning), and that this collection treats it under [main entry title](../set-folder/main-entry.md).
 
-See **[[main-entry]]** for the full entry.
+See **[main entry title](../set-folder/main-entry.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/), adapted under CC BY 3.0.

@@ -45,7 +45,7 @@ Horismus, Greek for "boundary," gives a clear, brief definition, especially by e
 | Greek | horismus, orismus |
 | Latin | definitio, finitio |
 | English | definer of difference, definition |
-| Related | [[stasis]], [[periphrasis]], [[systrophe]] |
+| Related | [Stasis](../canons-of-rhetoric/stasis.md), [periphrasis](periphrasis.md), [systrophe](systrophe.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -43,7 +43,7 @@ Apodioxis, Greek for "a chasing away," rejects an argument or proposal as impert
 | Greek | apodioxis |
 | Latin | abominatio, detestatio, rejectio |
 | English | None recorded |
-| Related | [[antirrhesis]], [[diasyrmus]], [[bdelygmia]] |
+| Related | [Antirrhesis](antirrhesis.md), [diasyrmus](diasyrmus.md), [bdelygmia](../figures-of-pathos/bdelygmia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

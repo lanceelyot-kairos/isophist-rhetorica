@@ -40,7 +40,7 @@ date_drafted: 2026-12-17
 ## What antonomasia is
 <!-- type: concept -->
 
-Antonomasia, from the Greek for "naming instead," substitutes a descriptive phrase for a proper name ("heaven's guardian") or a proper name for a quality associated with it ("He proved a Judas to the cause"). Puttenham called it "the surnamer." Silva marks it as equivalent to [[periphrasis]]; its examples lean toward names, which is how the term is usually used today.
+Antonomasia, from the Greek for "naming instead," substitutes a descriptive phrase for a proper name ("heaven's guardian") or a proper name for a quality associated with it ("He proved a Judas to the cause"). Puttenham called it "the surnamer." Silva marks it as equivalent to [periphrasis](../figures-of-definition/periphrasis.md); its examples lean toward names, which is how the term is usually used today.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,8 +51,8 @@ Antonomasia, from the Greek for "naming instead," substitutes a descriptive phra
 | Greek | antonomasia |
 | Latin | pronominatio |
 | English | the surnamer, change of name |
-| Topic of invention | Definition; subject and adjuncts, in [[topics-of-invention]] |
-| Related | [[periphrasis]], [[metonymy]], [[paronomasia]] |
+| Topic of invention | Definition; subject and adjuncts, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Periphrasis](../figures-of-definition/periphrasis.md), [metonymy](../figures-of-comparison/metonymy.md), [paronomasia](../figures-of-wordplay/paronomasia.md) |
 
 > [!note] For Lance
 > Silva gives antonomasia as equal to periphrasis. It is kept as its own entry because common usage limits it to proper names; it could become a stub under periphrasis if you prefer.

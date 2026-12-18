@@ -41,7 +41,7 @@ Egersis, given by Silva as the Greek name for *excitatio* (from the Latin "to ex
 | Greek | egersis |
 | Latin | excitatio |
 | English | None recorded |
-| Related | [[pathos]] |
+| Related | [Pathos](../persuasive-appeals/pathos.md) |
 
 > [!note] For Lance
 > Silva's headword is the Latin excitatio, with egersis as the Greek name. Following the Greek-first rule, the entry uses egersis and excitatio has a stub. Say if you prefer the Latin here.

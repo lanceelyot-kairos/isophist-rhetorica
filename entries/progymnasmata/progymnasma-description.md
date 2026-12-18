@@ -44,12 +44,12 @@ Later the word ekphrasis narrowed to mean the description of a work of art. In t
 |---|---|
 | Greek | ekphrasis |
 | Latin | descriptio (Priscian) |
-| Set and position | [[progymnasmata]], 12 of 14 |
-| Previous and next | [[progymnasma-impersonation]], [[progymnasma-thesis]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 12 of 14 |
+| Previous and next | [Impersonation](progymnasma-impersonation.md), [thesis](progymnasma-thesis.md) |
 | Subjects | persons, actions, times, places, animals, plants |
 | Order | person: head to foot; action: start to results |
 | Classical example | the acropolis of Alexandria (Aphthonius) |
-| Related figures | [[enargia]], [[hypotyposis]], [[effictio]] |
+| Related figures | [Enargia](../figures-of-description/enargia.md), [hypotyposis](../figures-of-description/hypotyposis.md), [effictio](../figures-of-description/effictio.md) |
 
 ## How to write a description
 <!-- type: task -->

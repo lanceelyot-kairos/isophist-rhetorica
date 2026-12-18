@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What rhetorical ability is
 <!-- type: concept -->
 
-How rhetorical skill comes about has been argued since the beginning of the discipline. In Cicero's *De Oratore* the speakers weigh three sources: natural ability or talent (*natura*, *ingenium*), theory or art (*doctrina*, *ars*) and practice (*exercitatio*, *imitatio*). The question matters for [[rhetorical-pedagogy]] because every curriculum has to decide how much theory and how much practice to give, and both have to meet whatever talent students arrive with.
+How rhetorical skill comes about has been argued since the beginning of the discipline. In Cicero's *De Oratore* the speakers weigh three sources: natural ability or talent (*natura*, *ingenium*), theory or art (*doctrina*, *ars*) and practice (*exercitatio*, *imitatio*). The question matters for [rhetorical pedagogy](rhetorical-pedagogy.md) because every curriculum has to decide how much theory and how much practice to give, and both have to meet whatever talent students arrive with.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ How rhetorical skill comes about has been argued since the beginning of the disc
 | Latin | natura, ingenium, doctrina, ars, exercitatio, imitatio |
 | English | rhetorical ability |
 | The three sources | Talent (natura, ingenium); theory (doctrina, ars); practice (exercitatio, imitatio) |
-| Related | [[rhetorical-pedagogy]], [[rhetorical-exercises]], [[imitation]] |
+| Related | [Rhetorical pedagogy](rhetorical-pedagogy.md), [rhetorical exercises](rhetorical-exercises.md), [imitation](imitation.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

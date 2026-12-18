@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What in utramque partem is
 <!-- type: concept -->
 
-In utramque partem, Latin for "on either side," means arguing both sides of an issue. Aristotle explains that doing so is how a speaker finds the true state of the case ([[stasis]]) and anticipates the other side's arguments ([[procatalepsis]]). Silva notes that it is less a figure of speech than a general approach to rhetoric, though it can appear locally in a speech as a show of fairness, which builds [[ethos]].
+In utramque partem, Latin for "on either side," means arguing both sides of an issue. Aristotle explains that doing so is how a speaker finds the true state of the case ([stasis](../canons-of-rhetoric/stasis.md)) and anticipates the other side's arguments ([procatalepsis](../figures-of-refutation/procatalepsis.md)). Silva notes that it is less a figure of speech than a general approach to rhetoric, though it can appear locally in a speech as a show of fairness, which builds [ethos](../persuasive-appeals/ethos.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ In utramque partem, Latin for "on either side," means arguing both sides of an i
 | Greek | None recorded |
 | Latin | in utramque partem, in utrumque partes |
 | English | on either side, arguing both sides |
-| Related | [[stasis]], [[procatalepsis]], [[ethos]], [[dirimens-copulatio]], [[progymnasma-refutation]], [[progymnasma-confirmation]] |
+| Related | [Stasis](../canons-of-rhetoric/stasis.md), [procatalepsis](../figures-of-refutation/procatalepsis.md), [ethos](../persuasive-appeals/ethos.md), [dirimens copulatio](../figures-of-reasoning/dirimens-copulatio.md), [refutation](../progymnasmata/progymnasma-refutation.md), [confirmation](../progymnasmata/progymnasma-confirmation.md) |
 
 > [!note] For Lance
 > The id uses the standard Latin form in utramque partem, which the progymnasmata entries already linked; Silva's page title spells it in utrumque partes.

@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What communicatio is
 <!-- type: concept -->
 
-Communicatio, Latin for "sharing" or "deliberating with the audience," is the general term for including one's audience overtly in a discourse. It may mean addressing an opponent, the judges of a case or the general audience. Silva lists the more specific figures it covers: [[anacoenosis]] (asking their judgment), [[anthypophora]] (asking and answering one's own questions), [[apostrophe]] (turning to address someone else), [[epitrope]] (turning the decision over to the hearers), [[inter-se-pugnantia]] (reproving someone directly before others) and [[sermocinatio]]. Silva gives no Greek equivalent beyond anacoenosis, so this collection keeps the Latin headword for the general term.
+Communicatio, Latin for "sharing" or "deliberating with the audience," is the general term for including one's audience overtly in a discourse. It may mean addressing an opponent, the judges of a case or the general audience. Silva lists the more specific figures it covers: [anacoenosis](anacoenosis.md) (asking their judgment), [anthypophora](../figures-of-refutation/anthypophora.md) (asking and answering one's own questions), [apostrophe](../figures-of-pathos/apostrophe.md) (turning to address someone else), [epitrope](../figures-of-pathos/epitrope.md) (turning the decision over to the hearers), [inter se pugnantia](../figures-of-pathos/inter-se-pugnantia.md) (reproving someone directly before others) and [sermocinatio](../figures-of-amplification/sermocinatio.md). Silva gives no Greek equivalent beyond anacoenosis, so this collection keeps the Latin headword for the general term.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,8 +43,8 @@ Communicatio, Latin for "sharing" or "deliberating with the audience," is the ge
 | Greek | None recorded |
 | Latin | communicatio |
 | English | sharing, deliberating with the audience |
-| See also | Rhetorical questions: [[erotema]] |
-| Related | [[anacoenosis]], [[anthypophora]], [[apostrophe]], [[epitrope]], [[inter-se-pugnantia]], [[sermocinatio]] |
+| See also | Rhetorical questions: [erotema](../figures-of-refutation/erotema.md) |
+| Related | [Anacoenosis](anacoenosis.md), [anthypophora](../figures-of-refutation/anthypophora.md), [apostrophe](../figures-of-pathos/apostrophe.md), [epitrope](../figures-of-pathos/epitrope.md), [inter se pugnantia](../figures-of-pathos/inter-se-pugnantia.md), [sermocinatio](../figures-of-amplification/sermocinatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

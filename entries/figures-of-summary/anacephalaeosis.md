@@ -33,7 +33,7 @@ date_drafted: 2026-12-16
 ## What anacephalaeosis is
 <!-- type: concept -->
 
-Anacephalaeosis, from Greek words meaning "back" and "head," is a recapitulation of the facts: going back over the heads of the argument. It is the plain summary of the [[peroratio]]. Latin writers called it *enumeratio*, and Silva also gives *complexio* as a Latin term for it.
+Anacephalaeosis, from Greek words meaning "back" and "head," is a recapitulation of the facts: going back over the heads of the argument. It is the plain summary of the [peroratio](../parts-of-an-oration/peroratio.md). Latin writers called it *enumeratio*, and Silva also gives *complexio* as a Latin term for it.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Anacephalaeosis, from Greek words meaning "back" and "head," is a recapitulation
 | Greek | anacephalaeosis |
 | Latin | enumeratio, complexio |
 | English | None recorded |
-| Related | [[accumulatio]], [[symperasma]], [[epanodos]], [[peroratio]] |
+| Related | [Accumulatio](accumulatio.md), [symperasma](symperasma.md), [epanodos](../figures-of-repetition/epanodos.md), [peroratio](../parts-of-an-oration/peroratio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

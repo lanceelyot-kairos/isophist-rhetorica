@@ -43,7 +43,7 @@ Digressio, Latin for "a stepping aside," departs from the logical progression of
 | Greek | None recorded |
 | Latin | digressio, excursus |
 | English | digression |
-| Related | [[epanodos]], [[metabasis]], [[narratio]] |
+| Related | [Epanodos](../figures-of-repetition/epanodos.md), [metabasis](metabasis.md), [narratio](../parts-of-an-oration/narratio.md) |
 
 > [!note] For Lance
 > Digressio keeps its Latin name for now. Silva lists parecbasis as a related Greek figure on its own page; if parecbasis turns out to be a synonym, the Greek-first rule would make digressio a stub in a later batch.
@@ -51,7 +51,7 @@ Digressio, Latin for "a stepping aside," departs from the logical progression of
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A good digression earns its detour by returning with something the argument needed, as Cicero's did. A bad one simply loses the reader. The return should be marked, often with [[epanodos]] or a [[metabasis]].
+A good digression earns its detour by returning with something the argument needed, as Cicero's did. A bad one simply loses the reader. The return should be marked, often with [epanodos](../figures-of-repetition/epanodos.md) or a [metabasis](metabasis.md).
 
 ## Example: a conference talk
 <!-- type: example -->

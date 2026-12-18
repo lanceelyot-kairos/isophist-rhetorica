@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What anangeon is
 <!-- type: concept -->
 
-Anangeon, Greek for "necessary," argues that something had to happen, or has to be done, because there was no real alternative. Silva's example is a defendant's plea: "Yes, I killed him, but it was in self-defense." Silva points to [[stasis]] theory and [[judicial]] oratory. Our reading: in stasis terms, anangeon concedes the fact and disputes its quality, claiming that necessity changes what the act was.
+Anangeon, Greek for "necessary," argues that something had to happen, or has to be done, because there was no real alternative. Silva's example is a defendant's plea: "Yes, I killed him, but it was in self-defense." Silva points to [stasis](../canons-of-rhetoric/stasis.md) theory and [judicial oratory](../branches-of-oratory/judicial.md) oratory. Our reading: in stasis terms, anangeon concedes the fact and disputes its quality, claiming that necessity changes what the act was.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Anangeon, Greek for "necessary," argues that something had to happen, or has to 
 | Greek | anangeon |
 | Latin | None recorded |
 | English | the argument from necessity |
-| Related | [[pareuresis]], [[dicaeologia]], [[stasis]], [[judicial]] |
+| Related | [Pareuresis](pareuresis.md), [dicaeologia](../figures-of-refutation/dicaeologia.md), [stasis](../canons-of-rhetoric/stasis.md), [judicial oratory](../branches-of-oratory/judicial.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

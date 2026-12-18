@@ -32,9 +32,9 @@ date_drafted: 2026-12-16
 ## What invention is
 <!-- type: concept -->
 
-Invention is finding something to say; the name comes from the Latin *invenire*, "to find." Rhetoricians used common categories of thought, the [[topics-of-invention]] (Greek *topoi*, "places"), to generate material: cause and effect, comparison and other relationships. [[stasis]] was another finding procedure.
+Invention is finding something to say; the name comes from the Latin *invenire*, "to find." Rhetoricians used common categories of thought, the [topics of invention](../topics-of-invention/topics-of-invention.md) (Greek *topoi*, "places"), to generate material: cause and effect, comparison and other relationships. [Stasis](stasis.md) was another finding procedure.
 
-Invention is tied to [[logos]] and concerns what is said rather than how. Aristotle defined rhetoric largely as invention: discovering the available means of persuasion.
+Invention is tied to [logos](../persuasive-appeals/logos.md) and concerns what is said rather than how. Aristotle defined rhetoric largely as invention: discovering the available means of persuasion.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Invention is tied to [[logos]] and concerns what is said rather than how. Aristo
 | Greek | heuresis |
 | Latin | inventio |
 | English | invention, discovery |
-| Related | [[logos]], [[arrangement]] |
+| Related | [Logos](../persuasive-appeals/logos.md), [arrangement](arrangement.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

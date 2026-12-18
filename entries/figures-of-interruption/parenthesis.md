@@ -46,7 +46,7 @@ Parenthesis, Greek for "placing in beside," inserts a verbal unit that interrupt
 | Greek | parenthesis, parathesis |
 | Latin | interpositio |
 | English | interposition, insertor |
-| Related | [[parembole]], [[correctio]], [[tmesis]], [[hysterologia]], [[appositio]] |
+| Related | [Parembole](parembole.md), [correctio](../figures-of-amplification/correctio.md), [tmesis](tmesis.md), [hysterologia](hysterologia.md), [appositio](appositio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

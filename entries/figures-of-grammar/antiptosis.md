@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What antiptosis is
 <!-- type: concept -->
 
-Antiptosis, Greek for "case in exchange," is a kind of [[enallage]] that puts one grammatical case in place of another. Silva notes that in English this shows only in pronouns. Its example, "Me Jane, Tarzan," uses "me" for "I" (and also drops "am," an [[ellipsis]]).
+Antiptosis, Greek for "case in exchange," is a kind of [enallage](enallage.md) that puts one grammatical case in place of another. Silva notes that in English this shows only in pronouns. Its example, "Me Jane, Tarzan," uses "me" for "I" (and also drops "am," an [ellipsis](../figures-of-omission/ellipsis.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Antiptosis, Greek for "case in exchange," is a kind of [[enallage]] that puts on
 | Greek | antiptosis |
 | Latin | casus pro casu |
 | English | case for case |
-| Related | [[enallage]], [[ellipsis]] |
+| Related | [Enallage](enallage.md), [ellipsis](../figures-of-omission/ellipsis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

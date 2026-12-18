@@ -42,7 +42,7 @@ Skotison, Greek for "darkened," is purposeful obscurity. Quintilian (8.2.17) men
 | Greek | skotison |
 | Latin | None recorded |
 | English | darkened speech, purposeful obscurity |
-| Related | [[amphibologia]], [[periergia]] |
+| Related | [Amphibologia](amphibologia.md), [periergia](periergia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

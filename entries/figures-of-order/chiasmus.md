@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What chiasmus is
 <!-- type: concept -->
 
-Chiasmus, from the Greek letter chi (X), repeats ideas or grammatical structures in inverted order, an ABBA pattern. Silva's example from *Othello*, "Who dotes, yet doubts; suspects, yet strong loves," moves from love to doubt and back again. Silva separates it from [[antimetabole]], which repeats the same words in reverse; chiasmus reverses ideas or structures, usually with different words.
+Chiasmus, from the Greek letter chi (X), repeats ideas or grammatical structures in inverted order, an ABBA pattern. Silva's example from *Othello*, "Who dotes, yet doubts; suspects, yet strong loves," moves from love to doubt and back again. Silva separates it from [antimetabole](antimetabole.md), which repeats the same words in reverse; chiasmus reverses ideas or structures, usually with different words.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Chiasmus, from the Greek letter chi (X), repeats ideas or grammatical structures
 | Greek | chiasmus |
 | Latin | None recorded |
 | English | diagonal arrangement, ABBA pattern |
-| Related | [[antimetabole]], [[antithesis]], [[parallelism]], [[epanodos]] |
+| Related | [Antimetabole](antimetabole.md), [antithesis](../figures-of-balance/antithesis.md), [parallelism](../figures-of-parallelism/parallelism.md), [epanodos](../figures-of-repetition/epanodos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

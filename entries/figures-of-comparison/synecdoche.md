@@ -41,7 +41,7 @@ date_drafted: 2026-12-17
 ## What synecdoche is
 <!-- type: concept -->
 
-Synecdoche, Greek for "taking together," names a part for the whole ("five hundred head" of cattle, "a new set of wheels") or the whole for a part, and also genus for species or the reverse ("the point of my steel" for a sword). Puttenham called it the "figure of quick conceit." Its nearest relative is [[metonymy]]; the usual line is that synecdoche stays inside the thing (its parts or kinds) while metonymy reaches to things associated with it.
+Synecdoche, Greek for "taking together," names a part for the whole ("five hundred head" of cattle, "a new set of wheels") or the whole for a part, and also genus for species or the reverse ("the point of my steel" for a sword). Puttenham called it the "figure of quick conceit." Its nearest relative is [metonymy](metonymy.md); the usual line is that synecdoche stays inside the thing (its parts or kinds) while metonymy reaches to things associated with it.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,8 +52,8 @@ Synecdoche, Greek for "taking together," names a part for the whole ("five hundr
 | Greek | synecdoche |
 | Latin | intellectio, pars pro toto |
 | English | figure of quick conceit |
-| Topic of invention | Whole and parts; genus and species, in [[topics-of-invention]] |
-| Related | [[metonymy]], [[merismus]], [[diaeresis]] |
+| Topic of invention | Whole and parts; genus and species, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Metonymy](metonymy.md), [merismus](../figures-of-division/merismus.md), [diaeresis](../figures-of-division/diaeresis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

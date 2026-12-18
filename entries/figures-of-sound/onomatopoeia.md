@@ -47,8 +47,8 @@ Onomatopoeia, from the Greek for "name making," uses or invents a word whose sou
 | Greek | onomatopoeia |
 | Latin | nominatio, nominis confictio |
 | English | the new namer |
-| Topic of invention | Notation and conjugates, in [[topics-of-invention]] |
-| Related | [[anemographia]], [[alliteration]] |
+| Topic of invention | Notation and conjugates, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Anemographia](../figures-of-description/anemographia.md), [alliteration](../figures-of-repetition/alliteration.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

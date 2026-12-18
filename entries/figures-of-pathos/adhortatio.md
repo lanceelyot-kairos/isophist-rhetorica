@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What adhortatio is
 <!-- type: concept -->
 
-Adhortatio, Latin for "exhortation," is a command, promise or exhortation designed to move someone's consent or desire. Silva gives the definition without an example and links it to prayer and steadfastness figures. Its opposite number is [[apagoresis]], which tries to stop an action rather than start one.
+Adhortatio, Latin for "exhortation," is a command, promise or exhortation designed to move someone's consent or desire. Silva gives the definition without an example and links it to prayer and steadfastness figures. Its opposite number is [apagoresis](apagoresis.md), which tries to stop an action rather than start one.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Adhortatio, Latin for "exhortation," is a command, promise or exhortation design
 | Greek | protrope |
 | Latin | adhortatio |
 | English | exhortation |
-| Related | [[apagoresis]], [[deliberative]] |
+| Related | [Apagoresis](apagoresis.md), [deliberative oratory](../branches-of-oratory/deliberative.md) |
 
 > [!note] For Lance
 > Adhortatio keeps its Latin name; Silva gives no Greek equivalent.

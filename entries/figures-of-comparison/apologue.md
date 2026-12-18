@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What apologue is
 <!-- type: concept -->
 
-Apologue, Greek for "story, tale, fable," persuades through a comparison made in the form of a fable. Silva's definition, from the older sources, speaks of "appeasing and persuading the rude and ignorant," and points to the fable exercise in the progymnasmata ([[progymnasma-fable]]). Our reading: the condescension in that definition is dated; fables persuade educated audiences too, because they let a hard point arrive in a form no one feels attacked by.
+Apologue, Greek for "story, tale, fable," persuades through a comparison made in the form of a fable. Silva's definition, from the older sources, speaks of "appeasing and persuading the rude and ignorant," and points to the fable exercise in the progymnasmata ([fable](../progymnasmata/progymnasma-fable.md)). Our reading: the condescension in that definition is dated; fables persuade educated audiences too, because they let a hard point arrive in a form no one feels attacked by.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Apologue, Greek for "story, tale, fable," persuades through a comparison made in
 | Greek | apologue, apologos |
 | Latin | None recorded |
 | English | fable |
-| Related | [[progymnasma-fable]], [[parabola]], [[paradigma]] |
+| Related | [Fable](../progymnasmata/progymnasma-fable.md), [parabola](parabola.md), [paradigma](paradigma.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

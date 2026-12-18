@@ -36,13 +36,13 @@ Silva Rhetoricae groups these figures by what they repeat: sounds, words, clause
 
 | What is repeated | Figures |
 |---|---|
-| General terms | [[conduplicatio]], [[ploce]] |
-| Letters, syllables and sounds | [[alliteration]], [[assonance]], [[consonance]], [[homoioptoton]], [[homoioteleuton]], [[paroemion]], [[paromoiosis]] |
-| Words | [[adnominatio]] (see [[polyptoton]]), [[anadiplosis]], [[anaphora]], [[antanaclasis]], [[antistasis]] (see [[antanaclasis]]), [[conduplicatio]], [[diacope]], [[diaphora]], [[epanalepsis]], [[epistrophe]], [[epizeuxis]], [[mesarchia]], [[mesodiplosis]], [[palilogia]] (see [[epizeuxis]]), [[paregmenon]], [[ploce]], [[polyptoton]], [[polysyndeton]], [[symploce]] |
-| Clauses and phrases | [[anaphora]], [[coenotes]], [[epistrophe]], [[isocolon]], [[mesarchia]], [[mesodiplosis]], [[repotia]] |
-| Ideas | [[commoratio]], [[disjunctio]] (see [[diazeugma]]), [[epanodos]], [[epimone]], [[exergasia]], [[expolitio]] (see [[exergasia]]), [[homiologia]], [[hypozeuxis]], [[palilogia]] (see [[epizeuxis]]), [[pleonasm]], [[scesis-onomaton\|scesis onomaton]], [[synonymia]], [[tautologia]], [[traductio]] |
+| General terms | [Conduplicatio](conduplicatio.md), [ploce](ploce.md) |
+| Letters, syllables and sounds | [Alliteration](alliteration.md), [assonance](assonance.md), [consonance](consonance.md), [homoioptoton](homoioptoton.md), [homoioteleuton](homoioteleuton.md), [paroemion](paroemion.md), [paromoiosis](paromoiosis.md) |
+| Words | [Adnominatio](adnominatio.md) (see [polyptoton](polyptoton.md)), [anadiplosis](anadiplosis.md), [anaphora](anaphora.md), [antanaclasis](antanaclasis.md), [antistasis](antistasis.md) (see [antanaclasis](antanaclasis.md)), [conduplicatio](conduplicatio.md), [diacope](diacope.md), [diaphora](diaphora.md), [epanalepsis](epanalepsis.md), [epistrophe](epistrophe.md), [epizeuxis](epizeuxis.md), [mesarchia](mesarchia.md), [mesodiplosis](mesodiplosis.md), [palilogia](palilogia.md) (see [epizeuxis](epizeuxis.md)), [paregmenon](paregmenon.md), [ploce](ploce.md), [polyptoton](polyptoton.md), [polysyndeton](polysyndeton.md), [symploce](symploce.md) |
+| Clauses and phrases | [Anaphora](anaphora.md), [coenotes](coenotes.md), [epistrophe](epistrophe.md), [isocolon](isocolon.md), [mesarchia](mesarchia.md), [mesodiplosis](mesodiplosis.md), [repotia](repotia.md) |
+| Ideas | [Commoratio](commoratio.md), [disjunctio](disjunctio.md) (see [diazeugma](diazeugma.md)), [epanodos](epanodos.md), [epimone](epimone.md), [exergasia](exergasia.md), [expolitio](expolitio.md) (see [exergasia](exergasia.md)), [homiologia](homiologia.md), [hypozeuxis](hypozeuxis.md), [palilogia](palilogia.md) (see [epizeuxis](epizeuxis.md)), [pleonasm](pleonasm.md), [scesis onomaton](scesis-onomaton.md), [synonymia](synonymia.md), [tautologia](tautologia.md), [traductio](traductio.md) |
 
-Four names on Silva's list share an entry with a closer synonym: adnominatio with [[polyptoton]], antistasis with [[antanaclasis]], palilogia with [[epizeuxis]] and expolitio with [[exergasia]]. Disjunctio, which Silva lists under ideas, is covered by its Greek name, [[diazeugma]]. Each alternate name has a short stub page that points to the main entry, so a search for it still lands somewhere.
+Four names on Silva's list share an entry with a closer synonym: adnominatio with [polyptoton](polyptoton.md), antistasis with [antanaclasis](antanaclasis.md), palilogia with [epizeuxis](epizeuxis.md) and expolitio with [exergasia](exergasia.md). Disjunctio, which Silva lists under ideas, is covered by its Greek name, [diazeugma](diazeugma.md). Each alternate name has a short stub page that points to the main entry, so a search for it still lands somewhere.
 
 > [!note] For Lance
 > Merging synonyms into one entry follows the ontology approach: one concept, several names, which maps to SKOS preferred and alternative labels. If you would rather have a separate short entry for each of Silva's names, the merged names are listed in each entry's frontmatter and can be split out.
@@ -52,9 +52,9 @@ Four names on Silva's list share an entry with a closer synonym: adnominatio wit
 
 Repeat on purpose. Every figure here turns repetition, which editors usually cut, into a choice. The test is whether the reader gains something from meeting the word or idea again: emphasis, a clearer structure, a link between two parts of the argument.
 
-Know where the repetition falls. Many of these figures differ only by position: at the start of clauses ([[anaphora]]), at the end ([[epistrophe]]), at both ([[symploce]]), or from the end of one clause to the start of the next ([[anadiplosis]]). Position decides what the reader hears as stressed.
+Know where the repetition falls. Many of these figures differ only by position: at the start of clauses ([anaphora](anaphora.md)), at the end ([epistrophe](epistrophe.md)), at both ([symploce](symploce.md)), or from the end of one clause to the start of the next ([anadiplosis](anadiplosis.md)). Position decides what the reader hears as stressed.
 
-Keep one word for one thing. In technical and professional writing, repeating a key term exactly is a form of precision, and varying it for style is a source of confusion. See [[ploce]].
+Keep one word for one thing. In technical and professional writing, repeating a key term exactly is a form of precision, and varying it for style is a source of confusion. See [ploce](ploce.md).
 
 ## Machine rhetorics: repetition, penalized and overused
 <!-- type: machine-rhetorics -->

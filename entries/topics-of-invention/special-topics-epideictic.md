@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What the epideictic topics are
 <!-- type: concept -->
 
-Virtue (the noble) and vice (the base) are the topics special to [[epideictic]] oratory, the oratory of praise and blame. Virtue refers to generally accepted ideas of what is noble; vice to what is evil or base. Silva points to the encomium exercise ([[progymnasma-encomium]]) for virtue and to the commonplace and vituperation exercises for vice. Aristotle's *Rhetoric* 1.9 lists the virtues a speaker of praise can draw on, including justice, courage, temperance, magnanimity and wisdom.
+Virtue (the noble) and vice (the base) are the topics special to [epideictic oratory](../branches-of-oratory/epideictic.md) oratory, the oratory of praise and blame. Virtue refers to generally accepted ideas of what is noble; vice to what is evil or base. Silva points to the encomium exercise ([encomium](../progymnasmata/progymnasma-encomium.md)) for virtue and to the commonplace and vituperation exercises for vice. Aristotle's *Rhetoric* 1.9 lists the virtues a speaker of praise can draw on, including justice, courage, temperance, magnanimity and wisdom.
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -41,7 +41,7 @@ Virtue (the noble) and vice (the base) are the topics special to [[epideictic]] 
 | Greek | None recorded |
 | Latin | None recorded |
 | English | virtue and vice, the noble and the base |
-| Related | [[epideictic]], [[progymnasma-encomium]], [[progymnasma-vituperation]], [[progymnasma-commonplace]] |
+| Related | [Epideictic oratory](../branches-of-oratory/epideictic.md), [encomium](../progymnasmata/progymnasma-encomium.md), [vituperation](../progymnasmata/progymnasma-vituperation.md), [commonplace](../progymnasmata/progymnasma-commonplace.md) |
 
 ## How to use the topic to find arguments
 <!-- type: task -->

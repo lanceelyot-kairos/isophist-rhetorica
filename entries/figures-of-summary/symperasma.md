@@ -31,7 +31,7 @@ date_drafted: 2026-12-16
 ## What symperasma is
 <!-- type: concept -->
 
-Symperasma, Greek for "a finishing or end," is a conclusion that includes a brief summary of what came before. Where [[anacephalaeosis]] names the recap itself, symperasma names the conclusion that carries one. Silva draws its example from the genealogy in Matthew, which ends by counting the generations it has listed.
+Symperasma, Greek for "a finishing or end," is a conclusion that includes a brief summary of what came before. Where [anacephalaeosis](anacephalaeosis.md) names the recap itself, symperasma names the conclusion that carries one. Silva draws its example from the genealogy in Matthew, which ends by counting the generations it has listed.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Symperasma, Greek for "a finishing or end," is a conclusion that includes a brie
 | Greek | symperasma, athroesmus |
 | Latin | None recorded |
 | English | concluding summary |
-| Related | [[anacephalaeosis]], [[epiphonema]] |
+| Related | [Anacephalaeosis](anacephalaeosis.md), [epiphonema](epiphonema.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

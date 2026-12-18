@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What paradiastole is
 <!-- type: concept -->
 
-Paradiastole, from the Greek *para*, "beside," and *stole*, "a sending," extenuates something to flatter or soothe, or refers to a vice as a virtue. Silva's example, said of a proud man: "He is confident." Puttenham calls it "curry favell," currying favor. Silva relates it to [[meiosis]]. Quintilian discusses the reverse as well: calling a virtue a vice, as when frugality is renamed meanness.
+Paradiastole, from the Greek *para*, "beside," and *stole*, "a sending," extenuates something to flatter or soothe, or refers to a vice as a virtue. Silva's example, said of a proud man: "He is confident." Puttenham calls it "curry favell," currying favor. Silva relates it to [meiosis](../figures-of-definition/meiosis.md). Quintilian discusses the reverse as well: calling a virtue a vice, as when frugality is renamed meanness.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Paradiastole, from the Greek *para*, "beside," and *stole*, "a sending," extenua
 | Greek | paradiastole |
 | Latin | None recorded |
 | English | curry favell |
-| Related | [[euphemismus]], [[meiosis]], [[antanagoge]], [[aphorismus]] |
+| Related | [Euphemismus](euphemismus.md), [meiosis](../figures-of-definition/meiosis.md), [antanagoge](../figures-of-refutation/antanagoge.md), [aphorismus](../figures-of-refutation/aphorismus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

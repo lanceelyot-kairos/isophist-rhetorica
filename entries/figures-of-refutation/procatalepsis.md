@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 ## What procatalepsis is
 <!-- type: concept -->
 
-Procatalepsis, Greek for "anticipation," refutes objections before they are raised. It takes the objection out of the opponent's hands and frames it on the speaker's terms. Puttenham called it "the presumptious" and "the figure of presupposall." It is also known as [[prolepsis]].
+Procatalepsis, Greek for "anticipation," refutes objections before they are raised. It takes the objection out of the opponent's hands and frames it on the speaker's terms. Puttenham called it "the presumptious" and "the figure of presupposall." It is also known as [prolepsis](../figures-of-time/prolepsis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Procatalepsis, Greek for "anticipation," refutes objections before they are rais
 | Greek | procatalepsis, prolepsis |
 | Latin | praesumptio, praeoccupatio |
 | English | anticipation, the presumptious, the figure of presupposall |
-| Related | [[anthypophora]], [[prolepsis]], [[refutatio]] |
+| Related | [Anthypophora](anthypophora.md), [prolepsis](../figures-of-time/prolepsis.md), [refutatio](../parts-of-an-oration/refutatio.md) |
 
 ## How to anticipate an objection
 <!-- type: task -->

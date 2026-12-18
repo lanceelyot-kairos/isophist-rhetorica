@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What ennoia is
 <!-- type: concept -->
 
-Ennoia, Greek for "a thought in the mind" or "intention," purposefully holds back information while hinting at what is meant. Silva calls it a kind of circuitous speaking and relates it to [[circumlocution]] and [[paralipsis]]. Where paralipsis names the thing while claiming to pass over it, ennoia does not name it at all; it points.
+Ennoia, Greek for "a thought in the mind" or "intention," purposefully holds back information while hinting at what is meant. Silva calls it a kind of circuitous speaking and relates it to [circumlocution](../figures-of-definition/circumlocution.md) and [paralipsis](../figures-of-semantic-inversion/paralipsis.md). Where paralipsis names the thing while claiming to pass over it, ennoia does not name it at all; it points.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Ennoia, Greek for "a thought in the mind" or "intention," purposefully holds bac
 | Greek | ennoia |
 | Latin | invitio |
 | English | intimation |
-| Related | [[circumlocution]], [[paralipsis]], [[aposiopesis]] |
+| Related | [Circumlocution](../figures-of-definition/circumlocution.md), [paralipsis](../figures-of-semantic-inversion/paralipsis.md), [aposiopesis](../figures-of-pathos/aposiopesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

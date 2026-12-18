@@ -33,7 +33,7 @@ date_drafted: 2026-12-16
 ## What the encomium exercise is
 <!-- type: concept -->
 
-An encomium praises a particular person, and sometimes a thing, place or animal. Where the [[progymnasma-commonplace]] amplified a general quality, the encomium applies amplification to one subject. It is the classroom form of epideictic rhetoric, the speech of praise and blame given at funerals, festivals and ceremonies.
+An encomium praises a particular person, and sometimes a thing, place or animal. Where the [commonplace](progymnasma-commonplace.md) amplified a general quality, the encomium applies amplification to one subject. It is the classroom form of epideictic rhetoric, the speech of praise and blame given at funerals, festivals and ceremonies.
 
 The handbooks gave a fixed order of headings, from where the subject came from to what they did. Following the order taught students where praise can come from and which sources carry the most weight.
 
@@ -44,10 +44,10 @@ The handbooks gave a fixed order of headings, from where the subject came from t
 |---|---|
 | Greek | enkomion |
 | Latin | laus (Priscian) |
-| Set and position | [[progymnasmata]], 8 of 14 |
-| Previous and next | [[progymnasma-commonplace]], [[progymnasma-vituperation]] |
-| Opposite | [[progymnasma-vituperation]], which uses the same headings to blame |
-| Leads to | [[epideictic]] oratory; [[progymnasma-comparison]] doubles it |
+| Set and position | [Progymnasmata](progymnasmata.md), 8 of 14 |
+| Previous and next | [Commonplace](progymnasma-commonplace.md), [vituperation](progymnasma-vituperation.md) |
+| Opposite | [Vituperation](progymnasma-vituperation.md), which uses the same headings to blame |
+| Leads to | [Epideictic oratory](../branches-of-oratory/epideictic.md) oratory; [comparison](progymnasma-comparison.md) doubles it |
 
 ## How to write an encomium
 <!-- type: task -->

@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 ## What dicaeologia is
 <!-- type: concept -->
 
-Dicaeologia, Greek for "a plea in defense," admits what is charged but excuses it by necessity. It corresponds to the qualitative [[stasis]]: the act is conceded, and the argument turns to whether it was justified. Puttenham called it the "figure of excuse."
+Dicaeologia, Greek for "a plea in defense," admits what is charged but excuses it by necessity. It corresponds to the qualitative [stasis](../canons-of-rhetoric/stasis.md): the act is conceded, and the argument turns to whether it was justified. Puttenham called it the "figure of excuse."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Dicaeologia, Greek for "a plea in defense," admits what is charged but excuses i
 | Greek | dicaeologia, dichologia |
 | Latin | None recorded |
 | English | figure of excuse |
-| Related | [[paromologia]], [[stasis]], [[medela]] |
+| Related | [Paromologia](../figures-of-reasoning/paromologia.md), [stasis](../canons-of-rhetoric/stasis.md), [medela](medela.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

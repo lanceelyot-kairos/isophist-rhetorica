@@ -47,8 +47,8 @@ The chreia is the first exercise in which the student argues rather than retells
 | Latin | usus (Priscian) |
 | English | anecdote, chreia |
 | Kinds | a saying, an action, or both |
-| Set and position | [[progymnasmata]], 3 of 14 |
-| Previous and next | [[progymnasma-narrative]], [[progymnasma-proverb]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 3 of 14 |
+| Previous and next | [Narrative](progymnasma-narrative.md), [proverb](progymnasma-proverb.md) |
 | Headings (Aphthonius) | praise, paraphrase, cause, contrast, comparison, example, testimony, epilogue |
 
 ## How to expand a chreia

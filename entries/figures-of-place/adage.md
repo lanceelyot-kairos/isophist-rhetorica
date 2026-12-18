@@ -15,8 +15,8 @@ date_drafted: 2026-12-17
 
 # Adage
 
-An adage is one of several terms for a short, pithy saying of conventional wisdom: "Nothing ventured, nothing gained." Silva Rhetoricae lists it with apothegm, gnome, maxim, paroemia, proverb and sententia. Under this collection's Greek-first rule, the full entry is [[paroemia]].
+An adage is one of several terms for a short, pithy saying of conventional wisdom: "Nothing ventured, nothing gained." Silva Rhetoricae lists it with apothegm, gnome, maxim, paroemia, proverb and sententia. Under this collection's Greek-first rule, the full entry is [paroemia](paroemia.md).
 
-See **[[paroemia]]** for the full entry.
+See **[paroemia](paroemia.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/A/adage.htm), adapted under CC BY 3.0.

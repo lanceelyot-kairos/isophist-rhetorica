@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What syntheton is
 <!-- type: concept -->
 
-Syntheton, from the Greek *syn*, "together," and *tithenai*, "to place," joins two words with a conjunction, by convention, for emphasis. Silva's examples: "Bread and wine," "God and man." Silva distinguishes it from [[hendiadys]], where the two joined nouns express a single idea; in syntheton the two remain two. Our reading: syntheton names fixed pairs that a culture says together.
+Syntheton, from the Greek *syn*, "together," and *tithenai*, "to place," joins two words with a conjunction, by convention, for emphasis. Silva's examples: "Bread and wine," "God and man." Silva distinguishes it from [hendiadys](hendiadys.md), where the two joined nouns express a single idea; in syntheton the two remain two. Our reading: syntheton names fixed pairs that a culture says together.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Syntheton, from the Greek *syn*, "together," and *tithenai*, "to place," joins t
 | Greek | syntheton |
 | Latin | None recorded |
 | English | combination |
-| Related | [[hendiadys]], [[polysyndeton]] |
+| Related | [Hendiadys](hendiadys.md), [polysyndeton](../figures-of-repetition/polysyndeton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

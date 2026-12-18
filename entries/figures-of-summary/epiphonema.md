@@ -46,7 +46,7 @@ Epiphonema, from Greek for "to speak out upon," gathers what came before into on
 | Greek | epiphonema |
 | Latin | acclamatio |
 | English | acclamation |
-| Related | [[anacephalaeosis]], [[accumulatio]], [[progymnasma-proverb]] |
+| Related | [Anacephalaeosis](anacephalaeosis.md), [accumulatio](accumulatio.md), [proverb](../progymnasmata/progymnasma-proverb.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

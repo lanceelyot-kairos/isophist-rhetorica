@@ -26,7 +26,7 @@ date_drafted: 2026-12-17
 ## What the figures of amplification are
 <!-- type: concept -->
 
-Amplification is the art of enlarging a subject. The classical handbooks treated it as central to both praise and blame and to the closing of a speech, and Renaissance teachers built whole courses of *copia* (abundance) around it. The figures of amplification are its working methods: building in order of force ([[climax]], [[auxesis]]), exaggerating ([[hyperbole]]), listing and ordering parts ([[enumeratio]], [[eutrepismus]]), explaining what was just said ([[epexegesis]]), stepping aside ([[digressio]]), bringing in a saying ([[gnome]]) or a voice ([[sermocinatio]]).
+Amplification is the art of enlarging a subject. The classical handbooks treated it as central to both praise and blame and to the closing of a speech, and Renaissance teachers built whole courses of *copia* (abundance) around it. The figures of amplification are its working methods: building in order of force ([climax](climax.md), [auxesis](auxesis.md)), exaggerating ([hyperbole](hyperbole.md)), listing and ordering parts ([enumeratio](enumeratio.md), [eutrepismus](eutrepismus.md)), explaining what was just said ([epexegesis](epexegesis.md)), stepping aside ([digressio](digressio.md)), bringing in a saying ([gnome](gnome.md)) or a voice ([sermocinatio](sermocinatio.md)).
 
 Silva's grouping is wide, and many of its members are filed with other sets here, as listed below the table.
 
@@ -35,33 +35,33 @@ Silva's grouping is wide, and many of its members are filed with other sets here
 
 | Figure | How it enlarges |
 |---|---|
-| [[auxesis]] | Words in rising force; or naming something as larger than it is |
-| [[climax]] | Words or clauses climbing in importance, often linked end to start |
-| [[hyperbole]] | Exaggeration |
-| [[epitasis]] | A closing sentence that only adds emphasis |
-| [[enumeratio]] | Dividing a subject into parts, causes or consequences |
-| [[eutrepismus]] | Numbering and ordering the parts |
-| [[metabasis]] | A transition: what has been said, what comes next |
-| [[epexegesis]] | Explaining what one has just said |
-| [[digressio]] | Stepping away from the line of argument, and back |
-| [[gnome]] | A short, pithy saying |
-| [[sermocinatio]] | Speaking in someone else's voice |
+| [Auxesis](auxesis.md) | Words in rising force; or naming something as larger than it is |
+| [Climax](climax.md) | Words or clauses climbing in importance, often linked end to start |
+| [Hyperbole](hyperbole.md) | Exaggeration |
+| [Epitasis](epitasis.md) | A closing sentence that only adds emphasis |
+| [Enumeratio](enumeratio.md) | Dividing a subject into parts, causes or consequences |
+| [Eutrepismus](eutrepismus.md) | Numbering and ordering the parts |
+| [Metabasis](metabasis.md) | A transition: what has been said, what comes next |
+| [Epexegesis](epexegesis.md) | Explaining what one has just said |
+| [Digressio](digressio.md) | Stepping away from the line of argument, and back |
+| [Gnome](gnome.md) | A short, pithy saying |
+| [Sermocinatio](sermocinatio.md) | Speaking in someone else's voice |
 
-Silva also lists these figures of amplification, filed in other sets here: [[congeries]], [[exuscitatio]] ([[figures-of-pathos]]); [[synonymia]], [[exergasia]], [[commoratio]] ([[figures-of-repetition]]); [[synathroesmus]], [[epiphonema]] ([[figures-of-summary]]); [[procatalepsis]], [[apophasis]] ([[figures-of-refutation]]); [[aetiologia]], [[enthymeme]], [[paromologia]], [[dirimens-copulatio]] ([[figures-of-reasoning]]); [[peristasis]] ([[figures-of-description]]); and [[correctio]], a stub for [[epanorthosis]].
+Silva also lists these figures of amplification, filed in other sets here: [congeries](../figures-of-pathos/congeries.md), [exuscitatio](../figures-of-pathos/exuscitatio.md) ([figures of pathos](../figures-of-pathos/figures-of-pathos.md)); [synonymia](../figures-of-repetition/synonymia.md), [exergasia](../figures-of-repetition/exergasia.md), [commoratio](../figures-of-repetition/commoratio.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); [synathroesmus](../figures-of-summary/synathroesmus.md), [epiphonema](../figures-of-summary/epiphonema.md) ([figures of summary](../figures-of-summary/figures-of-summary.md)); [procatalepsis](../figures-of-refutation/procatalepsis.md), [apophasis](../figures-of-refutation/apophasis.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)); [aetiologia](../figures-of-reasoning/aetiologia.md), [enthymeme](../figures-of-reasoning/enthymeme.md), [paromologia](../figures-of-reasoning/paromologia.md), [dirimens copulatio](../figures-of-reasoning/dirimens-copulatio.md) ([figures of reasoning](../figures-of-reasoning/figures-of-reasoning.md)); [peristasis](../figures-of-description/peristasis.md) ([figures of description](../figures-of-description/figures-of-description.md)); and [correctio](correctio.md), a stub for [epanorthosis](../figures-of-pathos/epanorthosis.md).
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[diaskeue]] | Describes circumstances vividly to move emotion |
-| [[emphasis]] | Makes one quality stand for the whole |
-| [[epitheton]] | Adds a descriptive quality |
-| [[restrictio]] | Adds an exception to a statement |
-| [[epitrochasmus]] | Runs quickly over many points |
-| [[epergesis]] | Adds a clarifying apposition |
-| [[affirmatio]] | States a point as if answering a doubt |
-| [[paradiegesis]] | Opens with a story on the way to the point |
-| [[anesis]] | Ends by diminishing what came before |
+| [Diaskeue](diaskeue.md) | Describes circumstances vividly to move emotion |
+| [Emphasis](emphasis.md) | Makes one quality stand for the whole |
+| [Epitheton](epitheton.md) | Adds a descriptive quality |
+| [Restrictio](restrictio.md) | Adds an exception to a statement |
+| [Epitrochasmus](epitrochasmus.md) | Runs quickly over many points |
+| [Epergesis](epergesis.md) | Adds a clarifying apposition |
+| [Affirmatio](affirmatio.md) | States a point as if answering a doubt |
+| [Paradiegesis](paradiegesis.md) | Opens with a story on the way to the point |
+| [Anesis](anesis.md) | Ends by diminishing what came before |
 
 ## Using the set today
 <!-- type: principle -->

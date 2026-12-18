@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What hypallage is
 <!-- type: concept -->
 
-Hypallage, Greek for "interchange," shifts the application of words so that they attach to the wrong partners. Angel Day's "darksome wandering by the solitary night" swaps the adjectives of "solitary wandering by the darksome night." Bottom's garbled scripture in *A Midsummer Night's Dream* ("The eye of man hath not heard, the ear of man hath not seen") does the same with senses. Puttenham called it "the changeling." Silva notes Quintilian used the term as a synonym for [[metonymy]], and that it can be a vice.
+Hypallage, Greek for "interchange," shifts the application of words so that they attach to the wrong partners. Angel Day's "darksome wandering by the solitary night" swaps the adjectives of "solitary wandering by the darksome night." Bottom's garbled scripture in *A Midsummer Night's Dream* ("The eye of man hath not heard, the ear of man hath not seen") does the same with senses. Puttenham called it "the changeling." Silva notes Quintilian used the term as a synonym for [metonymy](../figures-of-comparison/metonymy.md), and that it can be a vice.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Hypallage, Greek for "interchange," shifts the application of words so that they
 | Greek | hypallage |
 | Latin | submutatio |
 | English | the changeling, transferred epithet |
-| Related | [[metonymy]], [[catachresis]], [[hyperbaton]] |
+| Related | [Metonymy](../figures-of-comparison/metonymy.md), [catachresis](../figures-of-vice/catachresis.md), [hyperbaton](hyperbaton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

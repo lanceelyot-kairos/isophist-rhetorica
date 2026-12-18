@@ -50,8 +50,8 @@ Metaphor, from the Greek for "carrying over," compares two things by referring t
 | Greek | metaphora |
 | Latin | translatio |
 | English | translation, figure of transport |
-| Topic of invention | Comparison and similarity, in [[topics-of-invention]] |
-| Related | [[simile]], [[catachresis]], [[allegory]], [[metonymy]], [[synecdoche]] |
+| Topic of invention | Comparison and similarity, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Simile](simile.md), [catachresis](../figures-of-vice/catachresis.md), [allegory](../figures-of-obscuring/allegory.md), [metonymy](metonymy.md), [synecdoche](synecdoche.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

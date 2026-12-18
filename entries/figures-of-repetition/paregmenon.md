@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 
 Paregmenon names the repetition of a word or words from the same root within a short sentence: "the wisdom of the wise." The name comes from a Greek verb meaning "to lead aside" or "to change."
 
-It is a general term. Silva notes that it often, though not always, describes the same thing as [[polyptoton]]. Where the repeated words are different grammatical forms of one word, polyptoton is the more exact name.
+It is a general term. Silva notes that it often, though not always, describes the same thing as [polyptoton](polyptoton.md). Where the repeated words are different grammatical forms of one word, polyptoton is the more exact name.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ It is a general term. Silva notes that it often, though not always, describes th
 | Latin | None recorded |
 | English | None recorded |
 | Group | Repetition of words |
-| Related figures | [[polyptoton]], [[traductio]] |
+| Related figures | [Polyptoton](polyptoton.md), [traductio](traductio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

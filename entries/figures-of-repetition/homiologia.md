@@ -46,7 +46,7 @@ Our reading: the gloss points to monotony as much as to repeated words. A text c
 | Latin | sermo ubique sui similis |
 | English | None recorded |
 | Group | Repetition of ideas |
-| Related figures | [[tautologia]], [[pleonasm]], [[battologia]] |
+| Related figures | [Tautologia](tautologia.md), [pleonasm](pleonasm.md), [battologia](../figures-of-vice/battologia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

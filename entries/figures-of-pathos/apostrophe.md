@@ -49,7 +49,7 @@ Apostrophe, from the Greek for "turning away," turns the speech from the present
 | Greek | apostrophe, prosphonesis |
 | Latin | aversio |
 | English | the turne tale, turning aside |
-| Related | [[ecphonesis]], [[personification]], [[anacoenosis]], [[inter-se-pugnantia]] |
+| Related | [Ecphonesis](ecphonesis.md), [personification](../figures-of-comparison/personification.md), [anacoenosis](../figures-of-dialogue/anacoenosis.md), [inter se pugnantia](inter-se-pugnantia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

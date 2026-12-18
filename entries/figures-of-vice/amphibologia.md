@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What amphibologia is
 <!-- type: concept -->
 
-Amphibologia, from the Greek for "thrown on both sides," is ambiguity of grammatical structure, often caused by mispunctuation. Silva gives no example; the classic one is a sentence that parses two ways, such as "Let's eat, Grandma" against "Let's eat Grandma." Where [[acyrologia]] is the wrong word, amphibologia is the right words in a structure that allows two readings.
+Amphibologia, from the Greek for "thrown on both sides," is ambiguity of grammatical structure, often caused by mispunctuation. Silva gives no example; the classic one is a sentence that parses two ways, such as "Let's eat, Grandma" against "Let's eat Grandma." Where [acyrologia](acyrologia.md) is the wrong word, amphibologia is the right words in a structure that allows two readings.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Amphibologia, from the Greek for "thrown on both sides," is ambiguity of grammat
 | Greek | amphibologia, amphibology |
 | Latin | ambiguitas |
 | English | the ambiguous, ambiguous |
-| Related | [[cacosyntheton]], [[hyperbaton]], [[skotison]] |
+| Related | [Cacosyntheton](../figures-of-order/cacosyntheton.md), [hyperbaton](../figures-of-order/hyperbaton.md), [skotison](skotison.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

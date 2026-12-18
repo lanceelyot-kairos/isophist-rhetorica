@@ -42,7 +42,7 @@ Astrothesia describes the stars. Silva's example is a sonnet that tries several 
 | Greek | astrothesia |
 | Latin | None recorded |
 | English | description of stars |
-| Related | [[enargia]], [[chronographia]] |
+| Related | [Enargia](enargia.md), [chronographia](chronographia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

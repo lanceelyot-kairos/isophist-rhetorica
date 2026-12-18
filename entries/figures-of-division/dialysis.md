@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What dialysis is
 <!-- type: concept -->
 
-Dialysis, from the Greek for "loosening apart," spells out alternatives, often as either-or arguments that both lead to the speaker's conclusion: "If you remember it, I have said enough; if not, my words will not move you." Puttenham called it "the dismemberer." Silva notes a second sense, a synonym for [[asyndeton]], from Rutilius Lupus.
+Dialysis, from the Greek for "loosening apart," spells out alternatives, often as either-or arguments that both lead to the speaker's conclusion: "If you remember it, I have said enough; if not, my words will not move you." Puttenham called it "the dismemberer." Silva notes a second sense, a synonym for [asyndeton](../figures-of-omission/asyndeton.md), from Rutilius Lupus.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,8 +44,8 @@ Dialysis, from the Greek for "loosening apart," spells out alternatives, often a
 | Greek | dialysis |
 | Latin | divisio |
 | English | the dismemberer, division |
-| Topic of invention | Division, in [[topics-of-invention]] |
-| Related | [[dilemma]], [[expeditio]], [[asyndeton]], [[merismus]] |
+| Topic of invention | Division, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Dilemma](dilemma.md), [expeditio](../figures-of-refutation/expeditio.md), [asyndeton](../figures-of-omission/asyndeton.md), [merismus](merismus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What anesis is
 <!-- type: concept -->
 
-Anesis, Greek for "a loosening, relaxing, abating," adds a concluding sentence that diminishes the effect of what has been said. It is the opposite of [[epitasis]], which adds an intensifying conclusion. Silva's example builds up a runner's records, stamina and skill, then ends: "but she had broken her leg and would not be competing this year." Silva relates it to [[meiosis]] and [[charientismus]] and files it under subtraction.
+Anesis, Greek for "a loosening, relaxing, abating," adds a concluding sentence that diminishes the effect of what has been said. It is the opposite of [epitasis](epitasis.md), which adds an intensifying conclusion. Silva's example builds up a runner's records, stamina and skill, then ends: "but she had broken her leg and would not be competing this year." Silva relates it to [meiosis](../figures-of-definition/meiosis.md) and [charientismus](../figures-of-ethos/charientismus.md) and files it under subtraction.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Anesis, Greek for "a loosening, relaxing, abating," adds a concluding sentence t
 | Greek | anesis |
 | Latin | None recorded |
 | English | abating |
-| Related | [[meiosis]], [[charientismus]], [[restrictio]] |
+| Related | [Meiosis](../figures-of-definition/meiosis.md), [charientismus](../figures-of-ethos/charientismus.md), [restrictio](restrictio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

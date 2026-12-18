@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What zeugma is
 <!-- type: concept -->
 
-Zeugma, Greek for "a yoking," is the general term for one part of speech, most often the main verb, governing two or more parts of a sentence. Silva's example: "As Virgil guided Dante through Inferno, the Sibyl Aeneas Avernus," where "guided" and "through" are supplied for the second pair. Zeugma figures all use ellipsis and [[parallelism]]. Silva sorts them by the governing verb's position ([[prozeugma]], [[mesozeugma]], [[hypozeugma]], [[epizeugma]]) or by a governing noun ([[diazeugma]], [[hypozeuxis]]). Those two run the other way, with one subject driving several verbs, which is why this collection also records them as zeugma's opposites. Zeugma is sometimes used as a synonym for [[syllepsis]], which Silva treats as a narrower kind.
+Zeugma, Greek for "a yoking," is the general term for one part of speech, most often the main verb, governing two or more parts of a sentence. Silva's example: "As Virgil guided Dante through Inferno, the Sibyl Aeneas Avernus," where "guided" and "through" are supplied for the second pair. Zeugma figures all use ellipsis and [parallelism](../figures-of-parallelism/parallelism.md). Silva sorts them by the governing verb's position ([prozeugma](prozeugma.md), [mesozeugma](mesozeugma.md), [hypozeugma](hypozeugma.md), [epizeugma](epizeugma.md)) or by a governing noun ([diazeugma](../figures-of-repetition/diazeugma.md), [hypozeuxis](../figures-of-repetition/hypozeuxis.md)). Those two run the other way, with one subject driving several verbs, which is why this collection also records them as zeugma's opposites. Zeugma is sometimes used as a synonym for [syllepsis](syllepsis.md), which Silva treats as a narrower kind.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Zeugma, Greek for "a yoking," is the general term for one part of speech, most o
 | Greek | zeugma |
 | Latin | adnexio, iunctio |
 | English | single supply, yoking |
-| Related | [[syllepsis]], [[prozeugma]], [[mesozeugma]], [[hypozeugma]], [[epizeugma]], [[diazeugma]], [[hypozeuxis]], [[parallelism]] |
+| Related | [Syllepsis](syllepsis.md), [prozeugma](prozeugma.md), [mesozeugma](mesozeugma.md), [hypozeugma](hypozeugma.md), [epizeugma](epizeugma.md), [diazeugma](../figures-of-repetition/diazeugma.md), [hypozeuxis](../figures-of-repetition/hypozeuxis.md), [parallelism](../figures-of-parallelism/parallelism.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

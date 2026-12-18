@@ -43,14 +43,14 @@ Paromologia, from the Greek for "partial agreement," admits a weaker point to ma
 | Greek | paromologia, paramologia, synchoresis, epichoresis |
 | Latin | concessio, confessio |
 | English | the figure of admittance, confession |
-| Related | [[dicaeologia]], [[procatalepsis]] |
+| Related | [Dicaeologia](../figures-of-refutation/dicaeologia.md), [procatalepsis](../figures-of-refutation/procatalepsis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
 **Claim:** Conceding a point makes the rest of an argument more credible.
 
-**Grounds:** An audience that sees the writer admit something unfavorable takes them as fair, which is a gain in [[ethos]].
+**Grounds:** An audience that sees the writer admit something unfavorable takes them as fair, which is a gain in [ethos](../persuasive-appeals/ethos.md).
 
 **Qualifier:** The concession has to be real and the stronger point has to follow. A concession made only to be brushed aside reads as a tactic.
 

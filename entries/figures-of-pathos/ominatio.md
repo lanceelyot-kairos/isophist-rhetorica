@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What ominatio is
 <!-- type: concept -->
 
-Ominatio, Latin for "foreboding," prophesies evil. Silva's example is the Fool's prophecy in *King Lear*: when priests are more word than matter, and brewers water their malt, then Albion will come to confusion. Where [[cataplexis]] threatens payback for a deed, ominatio forecasts ruin more generally.
+Ominatio, Latin for "foreboding," prophesies evil. Silva's example is the Fool's prophecy in *King Lear*: when priests are more word than matter, and brewers water their malt, then Albion will come to confusion. Where [cataplexis](cataplexis.md) threatens payback for a deed, ominatio forecasts ruin more generally.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Ominatio, Latin for "foreboding," prophesies evil. Silva's example is the Fool's
 | Greek | None recorded |
 | Latin | ominatio |
 | English | foreboding, prophecy of evil |
-| Related | [[cataplexis]], [[apagoresis]] |
+| Related | [Cataplexis](cataplexis.md), [apagoresis](apagoresis.md) |
 
 > [!note] For Lance
 > Ominatio keeps its Latin name; Silva gives no Greek equivalent.

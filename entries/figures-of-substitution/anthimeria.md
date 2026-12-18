@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What anthimeria is
 <!-- type: concept -->
 
-Anthimeria, from the Greek for "one part instead of another," uses one part of speech as another. Silva's examples turn nouns into verbs ("I've been Republicaned all I care to be"; blockers who "defenced") and a verb into a noun ("have a good sing"). It is a kind of [[enallage]], and Silva notes [[hendiadys]] can be seen as a special case.
+Anthimeria, from the Greek for "one part instead of another," uses one part of speech as another. Silva's examples turn nouns into verbs ("I've been Republicaned all I care to be"; blockers who "defenced") and a verb into a noun ("have a good sing"). It is a kind of [enallage](../figures-of-grammar/enallage.md), and Silva notes [hendiadys](../figures-of-division/hendiadys.md) can be seen as a special case.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Anthimeria, from the Greek for "one part instead of another," uses one part of s
 | Greek | anthimeria, antimereia |
 | Latin | None recorded |
 | English | part for part |
-| Related | [[enallage]], [[paronomasia]], [[hendiadys]] |
+| Related | [Enallage](../figures-of-grammar/enallage.md), [paronomasia](../figures-of-wordplay/paronomasia.md), [hendiadys](../figures-of-division/hendiadys.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -42,8 +42,8 @@ Eutrepismus, from the Greek for "well-turning," numbers and orders the parts und
 | Greek | eutrepismus |
 | Latin | ordinatio |
 | English | ordering |
-| Topic of invention | Division, in [[topics-of-invention]] |
-| Related | [[enumeratio]], [[distributio]], [[partitio]] |
+| Topic of invention | Division, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Enumeratio](enumeratio.md), [distributio](../figures-of-division/distributio.md), [partitio](../parts-of-an-oration/partitio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

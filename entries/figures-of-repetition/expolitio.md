@@ -14,8 +14,8 @@ date_drafted: 2026-12-16
 
 # Expolitio
 
-Expolitio, Latin for "refining," is the Latin term for [[exergasia]]: repeating one idea while changing its words, delivery or treatment. This collection uses the Greek name for the main entry.
+Expolitio, Latin for "refining," is the Latin term for [exergasia](exergasia.md): repeating one idea while changing its words, delivery or treatment. This collection uses the Greek name for the main entry.
 
-See **[[exergasia]]** for the full entry.
+See **[exergasia](exergasia.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/E/expolitio.htm), adapted under CC BY 3.0.

@@ -45,8 +45,8 @@ That difference changes the first heading. With no speaker to praise, the writer
 | Greek | gnome |
 | Latin | sententia (Priscian) |
 | English | proverb, maxim; "sentence" in older English |
-| Set and position | [[progymnasmata]], 4 of 14 |
-| Previous and next | [[progymnasma-chreia]], [[progymnasma-refutation]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 4 of 14 |
+| Previous and next | [Chreia](progymnasma-chreia.md), [refutation](progymnasma-refutation.md) |
 | Differs from chreia | No named author; the saying is general |
 
 ## How to expand a proverb

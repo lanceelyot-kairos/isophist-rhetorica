@@ -36,7 +36,7 @@ date_drafted: 2026-12-16
 ## What erotema is
 <!-- type: concept -->
 
-Erotema is the rhetorical question: a point affirmed or denied strongly by being asked. Melanchthon noted that it usually carries emotion, such as wonder, indignation or sarcasm. Puttenham called it "the questioner." Unlike [[anthypophora]], it expects no answer.
+Erotema is the rhetorical question: a point affirmed or denied strongly by being asked. Melanchthon noted that it usually carries emotion, such as wonder, indignation or sarcasm. Puttenham called it "the questioner." Unlike [anthypophora](anthypophora.md), it expects no answer.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Erotema is the rhetorical question: a point affirmed or denied strongly by being
 | Greek | erotema |
 | Latin | interrogatio, interrogatum, rogatio |
 | English | the rhetorical question, the questioner |
-| Related | [[anthypophora]], [[irony]] |
+| Related | [Anthypophora](anthypophora.md), [irony](../figures-of-semantic-inversion/irony.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

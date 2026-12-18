@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What metallage is
 <!-- type: concept -->
 
-Metallage, from the Greek *meta*, "across," and *allage*, "change," treats a word or phrase as an object inside another expression. Silva's examples include *The Winter's Tale*'s "A lady's 'verily' is as potent as a lord's" and "I don't want to hear another 'I'll do it later.' Do it now." The Latin *suppositio materialis* comes from medieval logic, where it names a word used to refer to itself. Silva relates it to [[anthimeria]] and to the topic of notation and conjugates.
+Metallage, from the Greek *meta*, "across," and *allage*, "change," treats a word or phrase as an object inside another expression. Silva's examples include *The Winter's Tale*'s "A lady's 'verily' is as potent as a lord's" and "I don't want to hear another 'I'll do it later.' Do it now." The Latin *suppositio materialis* comes from medieval logic, where it names a word used to refer to itself. Silva relates it to [anthimeria](anthimeria.md) and to the topic of notation and conjugates.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Metallage, from the Greek *meta*, "across," and *allage*, "change," treats a wor
 | Greek | metallage |
 | Latin | suppositio materialis |
 | English | the word as object |
-| Related | [[anthimeria]], [[aphorismus]] |
+| Related | [Anthimeria](anthimeria.md), [aphorismus](../figures-of-refutation/aphorismus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

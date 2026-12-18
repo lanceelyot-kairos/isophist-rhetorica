@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What acyrologia is
 <!-- type: concept -->
 
-Acyrologia, from the Greek for "speech without authority," is an incorrect use of words, especially a word that sounds like the intended one but means something far different. Malapropisms are a kind of acyrologia. Silva's example is a Gary Larson cartoon in which a dog brags that it is "going to get tutored," mistaking "tutored" for "neutered." Silva sets it beside [[paronomasia]]: both put sound-alike words in the wrong place, but the pun is deliberate and acyrologia is not. [[cacozelia]] is a kind of acyrologia driven by the wish to sound learned.
+Acyrologia, from the Greek for "speech without authority," is an incorrect use of words, especially a word that sounds like the intended one but means something far different. Malapropisms are a kind of acyrologia. Silva's example is a Gary Larson cartoon in which a dog brags that it is "going to get tutored," mistaking "tutored" for "neutered." Silva sets it beside [paronomasia](../figures-of-wordplay/paronomasia.md): both put sound-alike words in the wrong place, but the pun is deliberate and acyrologia is not. [Cacozelia](cacozelia.md) is a kind of acyrologia driven by the wish to sound learned.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,8 +46,8 @@ Acyrologia, from the Greek for "speech without authority," is an incorrect use o
 | Greek | acyrologia, acirilogia |
 | Latin | improprietas |
 | English | malapropism, uncouth |
-| Topic of invention | Notation and conjugates, in [[topics-of-invention]] |
-| Related | [[acyron]], [[catachresis]], [[paronomasia]], [[cacozelia]] |
+| Topic of invention | Notation and conjugates, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Acyron](acyron.md), [catachresis](catachresis.md), [paronomasia](../figures-of-wordplay/paronomasia.md), [cacozelia](cacozelia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

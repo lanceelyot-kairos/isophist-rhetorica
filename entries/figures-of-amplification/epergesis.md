@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What epergesis is
 <!-- type: concept -->
 
-Epergesis interposes an apposition, often to clarify what has just been stated. The Latin name is appositio. Silva's example is Romans 7:18: "I know that in me, that is, in my flesh, dwelleth no good thing." Our reading: where [[epitheton]] adds a quality, epergesis adds a restatement that narrows or explains.
+Epergesis interposes an apposition, often to clarify what has just been stated. The Latin name is appositio. Silva's example is Romans 7:18: "I know that in me, that is, in my flesh, dwelleth no good thing." Our reading: where [epitheton](epitheton.md) adds a quality, epergesis adds a restatement that narrows or explains.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Epergesis interposes an apposition, often to clarify what has just been stated. 
 | Greek | epergesis |
 | Latin | appositio |
 | English | apposition |
-| Related | [[epitheton]], [[epanorthosis]] |
+| Related | [Epitheton](epitheton.md), [epanorthosis](../figures-of-pathos/epanorthosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

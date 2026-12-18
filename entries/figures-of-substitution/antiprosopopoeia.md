@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What antiprosopopoeia is
 <!-- type: concept -->
 
-Antiprosopopoeia, from the Greek *anti*, "opposite," *prosopon*, "face, person," and *poiein*, "to make," represents persons as inanimate objects. It inverts [[prosopopoeia]], and it can be as simple as a [[metaphor]] that describes a person as a thing. Silva's example: "She was a doormat upon which the tread of too many boots had scraped."
+Antiprosopopoeia, from the Greek *anti*, "opposite," *prosopon*, "face, person," and *poiein*, "to make," represents persons as inanimate objects. It inverts [prosopopoeia](../figures-of-comparison/prosopopoeia.md), and it can be as simple as a [metaphor](../figures-of-comparison/metaphor.md) that describes a person as a thing. Silva's example: "She was a doormat upon which the tread of too many boots had scraped."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Antiprosopopoeia, from the Greek *anti*, "opposite," *prosopon*, "face, person,"
 | Greek | antiprosopopoeia |
 | Latin | None recorded |
 | English | antipersonification |
-| Related | [[metaphor]], [[anthropopatheia]] |
+| Related | [Metaphor](../figures-of-comparison/metaphor.md), [anthropopatheia](anthropopatheia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

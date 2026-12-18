@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What antithesis is
 <!-- type: concept -->
 
-Antithesis, from the Greek for "setting against," juxtaposes contrasting words or ideas, often in parallel structure. Silva quotes Lincoln: "folks who have no vices have very few virtues." It is close to the topic of contraries and to [[contrarium]], which uses the contrast to prove one side from the other.
+Antithesis, from the Greek for "setting against," juxtaposes contrasting words or ideas, often in parallel structure. Silva quotes Lincoln: "folks who have no vices have very few virtues." It is close to the topic of contraries and to [contrarium](../figures-of-reasoning/contrarium.md), which uses the contrast to prove one side from the other.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,8 +44,8 @@ Antithesis, from the Greek for "setting against," juxtaposes contrasting words o
 | Greek | antithesis |
 | Latin | contentio, comparatio, contrarium |
 | English | contrast |
-| Topic of invention | Contraries, in [[topics-of-invention]] |
-| Related | [[contrarium]], [[syncrisis]], [[parallelism]], [[chiasmus]] |
+| Topic of invention | Contraries, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Contrarium](../figures-of-reasoning/contrarium.md), [syncrisis](../figures-of-parallelism/syncrisis.md), [parallelism](../figures-of-parallelism/parallelism.md), [chiasmus](../figures-of-order/chiasmus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

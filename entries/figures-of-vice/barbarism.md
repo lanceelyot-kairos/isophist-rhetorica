@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What barbarism is
 <!-- type: concept -->
 
-Barbarism, from the Greek *barbarizein*, "to act like a foreigner," names three faults in Silva: nonstandard or foreign speech (see [[cacozelia]]), a word awkwardly forced into a poem's meter, and unconventional pronunciation, such as "bur-goy'-zee" for "bourgeoisie." Silva's literary example is Thomas Nashe's Latin-stuffed preface to Greene's *Menaphon*. Like [[solecism]], a barbarism can be made by any of the four kinds of change: adding, omitting, transposing or substituting. A fault in a single word is a barbarism; a fault in how words combine is a solecism. When the same changes are made on purpose, the tradition calls them [[metaplasm]].
+Barbarism, from the Greek *barbarizein*, "to act like a foreigner," names three faults in Silva: nonstandard or foreign speech (see [cacozelia](cacozelia.md)), a word awkwardly forced into a poem's meter, and unconventional pronunciation, such as "bur-goy'-zee" for "bourgeoisie." Silva's literary example is Thomas Nashe's Latin-stuffed preface to Greene's *Menaphon*. Like [solecism](../figures-of-grammar/solecism.md), a barbarism can be made by any of the four kinds of change: adding, omitting, transposing or substituting. A fault in a single word is a barbarism; a fault in how words combine is a solecism. When the same changes are made on purpose, the tradition calls them [metaplasm](../metaplasm/metaplasm.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Barbarism, from the Greek *barbarizein*, "to act like a foreigner," names three 
 | Latin | barbarismus |
 | English | barbarism |
 | Virtue of style | Correctness, the virtue barbarism violates |
-| Related | [[solecism]], [[cacozelia]], [[graecismus]], [[metaplasm]] |
+| Related | [Solecism](../figures-of-grammar/solecism.md), [cacozelia](cacozelia.md), [graecismus](graecismus.md), [metaplasm](../metaplasm/metaplasm.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

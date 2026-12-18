@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What catacosmesis is
 <!-- type: concept -->
 
-Catacosmesis, from the Greek for "setting in order," arranges words from greatest to least in dignity, or in their proper order of time: "sun and moon," "life and death," "First he planned the murder; then he carried it out." Silva names [[climax]], which moves from least to greatest, as its opposite.
+Catacosmesis, from the Greek for "setting in order," arranges words from greatest to least in dignity, or in their proper order of time: "sun and moon," "life and death," "First he planned the murder; then he carried it out." Silva names [climax](../figures-of-amplification/climax.md), which moves from least to greatest, as its opposite.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Catacosmesis, from the Greek for "setting in order," arranges words from greates
 | Greek | catacosmesis |
 | Latin | ordo |
 | English | order |
-| Related | [[climax]], [[anadiplosis]] |
+| Related | [Climax](../figures-of-amplification/climax.md), [anadiplosis](../figures-of-repetition/anadiplosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

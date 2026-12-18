@@ -32,7 +32,7 @@ date_drafted: 2026-12-16
 ## What assonance is
 <!-- type: concept -->
 
-Assonance repeats a vowel sound in stressed syllables while the consonants around it change: "the low, slow road home." It is subtler than rhyme, because the words do not end alike, and subtler than [[alliteration]], because the repetition sits inside the words.
+Assonance repeats a vowel sound in stressed syllables while the consonants around it change: "the low, slow road home." It is subtler than rhyme, because the words do not end alike, and subtler than [alliteration](alliteration.md), because the repetition sits inside the words.
 
 Writers often use assonance without planning it. It is one reason a sentence feels smooth when read aloud.
 
@@ -46,7 +46,7 @@ Writers often use assonance without planning it. It is one reason a sentence fee
 | Latin | None recorded |
 | English | None recorded |
 | Group | Repetition of letters, syllables and sounds |
-| Related figures | [[consonance]], [[alliteration]], [[paromoiosis]] |
+| Related figures | [Consonance](consonance.md), [alliteration](alliteration.md), [paromoiosis](paromoiosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

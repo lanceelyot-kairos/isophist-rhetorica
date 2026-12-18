@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 ## What confirmatio is
 <!-- type: concept -->
 
-The confirmatio follows the outline and forms the body of the speech, where the speaker offers arguments as proof. The appeal to [[logos]] dominates here.
+The confirmatio follows the outline and forms the body of the speech, where the speaker offers arguments as proof. The appeal to [logos](../persuasive-appeals/logos.md) dominates here.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ The confirmatio follows the outline and forms the body of the speech, where the 
 | Greek | pistis |
 | Latin | confirmatio |
 | English | proof, confirmation |
-| Related | [[logos]], [[progymnasma-confirmation]], [[refutatio]] |
+| Related | [Logos](../persuasive-appeals/logos.md), [confirmation](../progymnasmata/progymnasma-confirmation.md), [refutatio](refutatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

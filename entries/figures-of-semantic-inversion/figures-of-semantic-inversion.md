@@ -26,31 +26,31 @@ date_drafted: 2026-12-17
 ## What the semantic inversions are
 <!-- type: concept -->
 
-Silva's semantic inversions are tropes in which the words say one thing and the meaning runs another way: the rhetorical question ([[erotema]]), which asks without asking; [[irony]], which says the contrary of what it means; [[oxymoron]], which joins opposites; and [[paradox]], which contradicts itself to reach a truth. Silva's irony page lists the figures of irony, and this set gathers them: [[antiphrasis]], [[paralipsis]], [[sarcasmus]], [[mycterismus]] and [[epitrope]]. Most connect to the topic of contraries and contradictions.
+Silva's semantic inversions are tropes in which the words say one thing and the meaning runs another way: the rhetorical question ([erotema](../figures-of-refutation/erotema.md)), which asks without asking; [irony](irony.md), which says the contrary of what it means; [oxymoron](oxymoron.md), which joins opposites; and [paradox](paradox.md), which contradicts itself to reach a truth. Silva's irony page lists the figures of irony, and this set gathers them: [antiphrasis](antiphrasis.md), [paralipsis](paralipsis.md), [sarcasmus](sarcasmus.md), [mycterismus](mycterismus.md) and [epitrope](../figures-of-pathos/epitrope.md). Most connect to the topic of contraries and contradictions.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | The inversion |
 |---|---|
-| [[irony]] | Saying the contrary of what is meant |
-| [[antiphrasis]] | Irony in a single word |
-| [[paralipsis]] | Mentioning something while claiming to pass over it |
-| [[sarcasmus]] | Bitter, taunting irony |
-| [[mycterismus]] | Mockery carried by a gesture or look |
-| [[oxymoron]] | Two opposing words side by side |
-| [[synoeciosis]] | Contraries joined without being opposed |
-| [[paradox]] | A self-contradiction that points to a truth |
-| [[rhetorical-question]] | Stub: points to [[erotema]] |
+| [Irony](irony.md) | Saying the contrary of what is meant |
+| [Antiphrasis](antiphrasis.md) | Irony in a single word |
+| [Paralipsis](paralipsis.md) | Mentioning something while claiming to pass over it |
+| [Sarcasmus](sarcasmus.md) | Bitter, taunting irony |
+| [Mycterismus](mycterismus.md) | Mockery carried by a gesture or look |
+| [Oxymoron](oxymoron.md) | Two opposing words side by side |
+| [Synoeciosis](synoeciosis.md) | Contraries joined without being opposed |
+| [Paradox](paradox.md) | A self-contradiction that points to a truth |
+| [Rhetorical question](rhetorical-question.md) | Stub: points to [erotema](../figures-of-refutation/erotema.md) |
 
-Silva also lists [[erotema]] ([[figures-of-refutation]]) and [[epitrope]] ([[figures-of-pathos]]) here.
+Silva also lists [erotema](../figures-of-refutation/erotema.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)) and [epitrope](../figures-of-pathos/epitrope.md) ([figures of pathos](../figures-of-pathos/figures-of-pathos.md)) here.
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[proslepsis]] | Details what it claims to pass over |
-| [[cataphasis]] | Names faults it claims to pass over |
+| [Proslepsis](proslepsis.md) | Details what it claims to pass over |
+| [Cataphasis](cataphasis.md) | Names faults it claims to pass over |
 
 ## Using the set today
 <!-- type: principle -->

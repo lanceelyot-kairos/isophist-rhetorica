@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What ecphonesis is
 <!-- type: concept -->
 
-Ecphonesis, from the Greek for "to speak out," is an emotional exclamation. Cicero's "O tempora! O mores!" is the standard example. Puttenham called it "the outcry." Its Latin name is *exclamatio*. Particular kinds have their own names: indignation is [[aganactesis]], joy is [[paenismus]].
+Ecphonesis, from the Greek for "to speak out," is an emotional exclamation. Cicero's "O tempora! O mores!" is the standard example. Puttenham called it "the outcry." Its Latin name is *exclamatio*. Particular kinds have their own names: indignation is [aganactesis](aganactesis.md), joy is [paenismus](paenismus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Ecphonesis, from the Greek for "to speak out," is an emotional exclamation. Cice
 | Greek | ecphonesis, ecphonisis, epiphonesis |
 | Latin | exclamatio |
 | English | the outcry, exclamation |
-| Related | [[aganactesis]], [[paenismus]], [[apostrophe]] |
+| Related | [Aganactesis](aganactesis.md), [paenismus](paenismus.md), [apostrophe](apostrophe.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

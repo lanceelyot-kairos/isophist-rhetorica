@@ -37,7 +37,7 @@ date_drafted: 2026-12-17
 ## What meiosis is
 <!-- type: concept -->
 
-Meiosis, from the Greek for "to make smaller," refers to something by a name disproportionately smaller than its nature: "It's just a flesh wound," said of a lost leg. Silva calls it a kind of [[litotes]] and treats it as equivalent to tapinosis. Its opposite is [[auxesis]] in the sense of inflated naming.
+Meiosis, from the Greek for "to make smaller," refers to something by a name disproportionately smaller than its nature: "It's just a flesh wound," said of a lost leg. Silva calls it a kind of [litotes](../figures-of-refutation/litotes.md) and treats it as equivalent to tapinosis. Its opposite is [auxesis](../figures-of-amplification/auxesis.md) in the sense of inflated naming.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,7 +48,7 @@ Meiosis, from the Greek for "to make smaller," refers to something by a name dis
 | Greek | meiosis, tapinosis |
 | Latin | extenuatio, detractio, diminutio |
 | English | the disabler, belittling |
-| Related | [[litotes]], [[irony]], [[auxesis]] |
+| Related | [Litotes](../figures-of-refutation/litotes.md), [irony](../figures-of-semantic-inversion/irony.md), [auxesis](../figures-of-amplification/auxesis.md) |
 
 > [!note] For Lance
 > Silva says meiosis and tapinosis are equivalent, so tapinosis has a stub pointing here.

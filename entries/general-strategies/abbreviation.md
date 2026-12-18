@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What abbreviation is
 <!-- type: concept -->
 
-Abbreviation is the general strategy of condensing, the companion to [[amplification]]. Both were used in [[rhetorical-pedagogy]] to make students adept at handling form and content (see [[copia]]); Hermogenes recommended amplifying and abbreviating literary models in his progymnasmata, which ties abbreviation closely to [[imitation]]. The exercise of boiling a passage down to a pithy summary was called epitome (see [[rhetorical-exercises]]).
+Abbreviation is the general strategy of condensing, the companion to [amplification](amplification.md). Both were used in [rhetorical pedagogy](../rhetorical-pedagogy/rhetorical-pedagogy.md) to make students adept at handling form and content (see [copia](../rhetorical-pedagogy/copia.md)); Hermogenes recommended amplifying and abbreviating literary models in his progymnasmata, which ties abbreviation closely to [imitation](../rhetorical-pedagogy/imitation.md). The exercise of boiling a passage down to a pithy summary was called epitome (see [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md)).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -42,9 +42,9 @@ Abbreviation is the general strategy of condensing, the companion to [[amplifica
 | Greek | None recorded |
 | Latin | None recorded |
 | English | abbreviation, condensing, epitome |
-| Figures of abbreviation | [[meiosis]], [[antanagoge]] |
-| Related | [[subtraction]], [[brachylogia]] |
-| Related | [[subtraction]], [[rhetorical-exercises]], [[imitation]], [[copia]], [[brachylogia]] |
+| Figures of abbreviation | [Meiosis](../figures-of-definition/meiosis.md), [antanagoge](../figures-of-refutation/antanagoge.md) |
+| Related | [Subtraction](subtraction.md), [brachylogia](../figures-of-omission/brachylogia.md) |
+| Related | [Subtraction](subtraction.md), [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md), [imitation](../rhetorical-pedagogy/imitation.md), [copia](../rhetorical-pedagogy/copia.md), [brachylogia](../figures-of-omission/brachylogia.md) |
 
 ## How to use abbreviation
 <!-- type: task -->

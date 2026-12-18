@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What paenismus is
 <!-- type: concept -->
 
-Paenismus, from the Greek *paian*, "hymn," expresses joy for a blessing received or for a harm avoided. Silva's example is a comic one: relief that a toupee was self-adhesive. It is the glad counterpart of [[aganactesis]].
+Paenismus, from the Greek *paian*, "hymn," expresses joy for a blessing received or for a harm avoided. Silva's example is a comic one: relief that a toupee was self-adhesive. It is the glad counterpart of [aganactesis](aganactesis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Paenismus, from the Greek *paian*, "hymn," expresses joy for a blessing received
 | Greek | paenismus |
 | Latin | None recorded |
 | English | expression of joy |
-| Related | [[ecphonesis]], [[aganactesis]] |
+| Related | [Ecphonesis](ecphonesis.md), [aganactesis](aganactesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

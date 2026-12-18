@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 ## What litotes is
 <!-- type: concept -->
 
-Litotes, from Greek for "plain" or "small," is deliberate understatement, often by denying the opposite: "not bad," "no small feat." The *Rhetorica ad Herennium* recommends it for modesty, downplaying one's own achievements to win the audience's goodwill ([[ethos]]). Puttenham called it "the moderatour."
+Litotes, from Greek for "plain" or "small," is deliberate understatement, often by denying the opposite: "not bad," "no small feat." The *Rhetorica ad Herennium* recommends it for modesty, downplaying one's own achievements to win the audience's goodwill ([ethos](../persuasive-appeals/ethos.md)). Puttenham called it "the moderatour."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Litotes, from Greek for "plain" or "small," is deliberate understatement, often 
 | Greek | litotes, antenantiosis |
 | Latin | diminutio, extenuatio |
 | English | the moderatour, understatement |
-| Related | [[meiosis]], [[irony]], [[hyperbole]], [[ethos]] |
+| Related | [Meiosis](../figures-of-definition/meiosis.md), [irony](../figures-of-semantic-inversion/irony.md), [hyperbole](../figures-of-amplification/hyperbole.md), [ethos](../persuasive-appeals/ethos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

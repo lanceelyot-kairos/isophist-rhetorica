@@ -40,7 +40,7 @@ date_drafted: 2026-12-16
 
 Epistrophe repeats the ending of successive lines, clauses or sentences. Because English sentences tend to put their stress near the end, the repeated word becomes the point the reader hears again and again.
 
-It is the opposite of [[anaphora]], which repeats openings, and half of [[symploce]], which repeats both. A familiar English instance is the close of the Gettysburg Address: "of the people, by the people, for the people."
+It is the opposite of [anaphora](anaphora.md), which repeats openings, and half of [symploce](symploce.md), which repeats both. A familiar English instance is the close of the Gettysburg Address: "of the people, by the people, for the people."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +52,7 @@ It is the opposite of [[anaphora]], which repeats openings, and half of [[symplo
 | Latin | conversio |
 | English | the counter turn, conversion, counter turne |
 | Group | Repetition of words; Repetition of clauses and phrases |
-| Related figures | [[anaphora]], [[symploce]], [[coenotes]] |
+| Related figures | [Anaphora](anaphora.md), [symploce](symploce.md), [coenotes](coenotes.md) |
 
 ## How to use epistrophe
 <!-- type: task -->

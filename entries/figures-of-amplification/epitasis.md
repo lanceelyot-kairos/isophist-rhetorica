@@ -42,7 +42,7 @@ Epitasis, Greek for "a stretching," adds a concluding sentence that does nothing
 | Greek | epitasis |
 | Latin | None recorded |
 | English | intensification |
-| Related | [[epiphonema]], [[anesis]] |
+| Related | [Epiphonema](../figures-of-summary/epiphonema.md), [anesis](anesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

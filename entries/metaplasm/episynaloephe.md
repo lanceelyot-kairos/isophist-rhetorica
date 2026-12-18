@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What episynaloephe is
 <!-- type: concept -->
 
-Episynaloephe, from the Greek *synaleiphein*, "to smear or melt together," blends two syllables into one, rather than simply omitting one of two neighboring vowels, which is [[synaloepha]]. Silva calls it the opposite of diaeresis, the division of one syllable into two, and a kind of metaplasm. Its example is from Vergil's *Georgics*, where a word is pronounced with one fewer syllable to fit the meter. Our reading: in English verse it overlaps with [[synaeresis]].
+Episynaloephe, from the Greek *synaleiphein*, "to smear or melt together," blends two syllables into one, rather than simply omitting one of two neighboring vowels, which is [synaloepha](synaloepha.md). Silva calls it the opposite of diaeresis, the division of one syllable into two, and a kind of metaplasm. Its example is from Vergil's *Georgics*, where a word is pronounced with one fewer syllable to fit the meter. Our reading: in English verse it overlaps with [synaeresis](synaeresis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Episynaloephe, from the Greek *synaleiphein*, "to smear or melt together," blend
 | Greek | episynaloephe, episynaloepha |
 | Latin | conglutinatio |
 | English | blending syllables |
-| Related | [[synaloepha]], [[synaeresis]], [[syncope]], [[ecthlipsis]] |
+| Related | [Synaloepha](synaloepha.md), [synaeresis](synaeresis.md), [syncope](syncope.md), [ecthlipsis](ecthlipsis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

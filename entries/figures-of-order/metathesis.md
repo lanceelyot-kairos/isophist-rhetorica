@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What metathesis is
 <!-- type: concept -->
 
-Metathesis, Greek for "transposition," swaps letters within a word. Silva calls it a kind of metaplasm, the general term for changes to a word's spelling, and sometimes a kind of [[paronomasia]]. Its examples are a joke ("Elvis Lives in Evil Levis," built from transposed letters) and American spelling ("theatre" to "theater," "centre" to "center").
+Metathesis, Greek for "transposition," swaps letters within a word. Silva calls it a kind of metaplasm, the general term for changes to a word's spelling, and sometimes a kind of [paronomasia](../figures-of-wordplay/paronomasia.md). Its examples are a joke ("Elvis Lives in Evil Levis," built from transposed letters) and American spelling ("theatre" to "theater," "centre" to "center").
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Metathesis, Greek for "transposition," swaps letters within a word. Silva calls 
 | Greek | metathesis |
 | Latin | transpositio |
 | English | transposition |
-| Related | [[paronomasia]], [[hyperbaton]] |
+| Related | [Paronomasia](../figures-of-wordplay/paronomasia.md), [hyperbaton](hyperbaton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What anthropopatheia is
 <!-- type: concept -->
 
-Anthropopatheia, from the Greek *anthropos*, "human," and *pathos*, "feeling," ascribes human attributes to God. Its other names are syncatabasis and the Latin condescensio, "condescension." Silva's example is Genesis 22, where the angel tells Abraham "now I know that thou fearest God," as though God had not known. In the older theological sense, condescension means God speaking in human terms so that humans can understand. Silva relates it to personification ([[prosopopoeia]]).
+Anthropopatheia, from the Greek *anthropos*, "human," and *pathos*, "feeling," ascribes human attributes to God. Its other names are syncatabasis and the Latin condescensio, "condescension." Silva's example is Genesis 22, where the angel tells Abraham "now I know that thou fearest God," as though God had not known. In the older theological sense, condescension means God speaking in human terms so that humans can understand. Silva relates it to personification ([prosopopoeia](../figures-of-comparison/prosopopoeia.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Anthropopatheia, from the Greek *anthropos*, "human," and *pathos*, "feeling," a
 | Greek | anthropopatheia, syncatabasis |
 | Latin | condescensio, humanus affectus |
 | English | condescension |
-| Related | [[prosopopoeia]], [[antiprosopopoeia]] |
+| Related | [Prosopopoeia](../figures-of-comparison/prosopopoeia.md), [antiprosopopoeia](antiprosopopoeia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
@@ -53,7 +53,7 @@ Describing the divine in human terms makes it approachable, at the cost of preci
 ## Example: a broader use
 <!-- type: example -->
 
-In everyday speech the same move appears when people speak of an institution or a market as if it had feelings: "the market was nervous." Strictly that is [[prosopopoeia]]; anthropopatheia names the case where the subject is God.
+In everyday speech the same move appears when people speak of an institution or a market as if it had feelings: "the market was nervous." Strictly that is [prosopopoeia](../figures-of-comparison/prosopopoeia.md); anthropopatheia names the case where the subject is God.
 
 ## Machine rhetorics: see the set page
 <!-- type: machine-rhetorics -->

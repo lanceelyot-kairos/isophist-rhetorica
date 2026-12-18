@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What apothegm is
 <!-- type: concept -->
 
-Apothegm, from the Greek for "something clearly spoken," is another of Silva's terms for a short, pithy saying, along with adage, [[gnome]], maxim, [[paroemia]], proverb and sententia. Silva does not separate them sharply. Our reading follows the classical collections of apothegms, such as Plutarch's sayings of kings and commanders, which attach each saying to a speaker. That attachment links the apothegm to the [[progymnasma-chreia]], the exercise built on a remembered saying or deed of a known person.
+Apothegm, from the Greek for "something clearly spoken," is another of Silva's terms for a short, pithy saying, along with adage, [gnome](../figures-of-amplification/gnome.md), maxim, [paroemia](paroemia.md), proverb and sententia. Silva does not separate them sharply. Our reading follows the classical collections of apothegms, such as Plutarch's sayings of kings and commanders, which attach each saying to a speaker. That attachment links the apothegm to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise built on a remembered saying or deed of a known person.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Apothegm, from the Greek for "something clearly spoken," is another of Silva's t
 | Greek | apothegm, apophthegm |
 | Latin | apothegma |
 | English | something clearly spoken |
-| Topic of invention | Authorities (testimony), in [[topics-of-invention]] |
-| Related | [[paroemia]], [[gnome]], [[anamnesis]], [[progymnasma-chreia]] |
+| Topic of invention | Authorities (testimony), in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Paroemia](paroemia.md), [gnome](../figures-of-amplification/gnome.md), [anamnesis](../figures-of-ethos/anamnesis.md), [chreia](../progymnasmata/progymnasma-chreia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
@@ -58,7 +58,7 @@ An attributed saying borrows the speaker's authority as well as the saying's wit
 ## Machine rhetorics: attributed sayings
 <!-- type: machine-rhetorics -->
 
-**Claim:** Apothegms carry the same risk as [[anamnesis]] in generated text: the attribution may be invented or wrong.
+**Claim:** Apothegms carry the same risk as [anamnesis](../figures-of-ethos/anamnesis.md) in generated text: the attribution may be invented or wrong.
 
 **Grounds:** Our reading: famous sayings attract misattribution in human writing too, and models reproduce those errors. Check the source before keeping the name.
 

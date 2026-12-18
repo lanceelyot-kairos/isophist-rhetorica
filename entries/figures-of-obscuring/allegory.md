@@ -37,7 +37,7 @@ date_drafted: 2026-12-17
 ## What allegory is
 <!-- type: concept -->
 
-Allegory, from the Greek for "speaking otherwise," is a [[metaphor]] continued through whole sentences or a whole discourse. Its best-known forms are work-length narratives such as *Everyman* or *The Pilgrim's Progress*. Quintilian also calls allegory what later writers call a [[conceit]]: "The ship of state has sailed through rougher storms than the tempest of these lobbyists." Silva notes a third form, the unexplained allusion: "Well, the Eagle has landed. I thought you'd never make partner in the firm." Puttenham called it "the figure of false semblant." The *Rhetorica ad Herennium* calls it [[permutatio]].
+Allegory, from the Greek for "speaking otherwise," is a [metaphor](../figures-of-comparison/metaphor.md) continued through whole sentences or a whole discourse. Its best-known forms are work-length narratives such as *Everyman* or *The Pilgrim's Progress*. Quintilian also calls allegory what later writers call a [conceit](../figures-of-comparison/conceit.md): "The ship of state has sailed through rougher storms than the tempest of these lobbyists." Silva notes a third form, the unexplained allusion: "Well, the Eagle has landed. I thought you'd never make partner in the firm." Puttenham called it "the figure of false semblant." The *Rhetorica ad Herennium* calls it [permutatio](permutatio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,8 +48,8 @@ Allegory, from the Greek for "speaking otherwise," is a [[metaphor]] continued t
 | Greek | allegoria |
 | Latin | permutatio, inversio |
 | English | allegory, continued metaphor, the figure of false semblant |
-| Topic of invention | Comparison, in [[topics-of-invention]] |
-| Related | [[metaphor]], [[simile]], [[conceit]], [[catachresis]], [[parabola]], [[permutatio]], [[adianoeta]] |
+| Topic of invention | Comparison, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Metaphor](../figures-of-comparison/metaphor.md), [simile](../figures-of-comparison/simile.md), [conceit](../figures-of-comparison/conceit.md), [catachresis](../figures-of-vice/catachresis.md), [parabola](../figures-of-comparison/parabola.md), [permutatio](permutatio.md), [adianoeta](adianoeta.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

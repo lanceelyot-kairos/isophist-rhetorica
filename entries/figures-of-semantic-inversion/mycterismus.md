@@ -45,7 +45,7 @@ Mycterismus, from the Greek for "to sneer," is mockery delivered with a gesture:
 | Greek | mycterismus |
 | Latin | subsannatio |
 | English | the fleering frump, sneer |
-| Related | [[irony]], [[sarcasmus]], [[epitrope]] |
+| Related | [Irony](irony.md), [sarcasmus](sarcasmus.md), [epitrope](../figures-of-pathos/epitrope.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

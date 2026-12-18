@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 
 Diaphora repeats a common name or title so that it does two jobs: the first use points to a person or thing, and the second points to what that name is supposed to mean. "A manager who never manages is not a manager." The second and third uses call up the role and its duties, not the person.
 
-The figure is close to [[antanaclasis]], since the meaning shifts on repetition. In diaphora the shift is always from an individual to the qualities that individual's name or title should carry.
+The figure is close to [antanaclasis](antanaclasis.md), since the meaning shifts on repetition. In diaphora the shift is always from an individual to the qualities that individual's name or title should carry.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ The figure is close to [[antanaclasis]], since the meaning shifts on repetition.
 | Latin | None recorded |
 | English | None recorded |
 | Group | Repetition of words |
-| Related figures | [[antanaclasis]], [[traductio]], [[ploce]] |
+| Related figures | [Antanaclasis](antanaclasis.md), [traductio](traductio.md), [ploce](ploce.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -6,7 +6,7 @@ Current state, for whoever picks up the work next.
 - Repository structure and agent docs created.
 - Progymnasmata pilot drafted: the set entry plus all 14 exercise entries in `entries/progymnasmata/`, status draft. Lint passes with 0 errors; the 61 warnings are links to planned entries not yet written. home-page contents block built.
 - Home page `index.md` is now the table of contents plus context; progymnasmata has its own page (the set entry); `information-types.md` added; type labels removed from headings in favor of hidden markers (2026-12-16, Lance's request).
-- `_config.yml` added for GitHub Pages (2026-12-16). Pages is not turned on; that is Lance's step. Entries still use Obsidian `[[wikilinks]]`, which Pages shows as plain text.
+- `_config.yml` added for GitHub Pages (2026-12-16). Pages is not turned on; that is Lance's step. Entry bodies now use relative Markdown links (converted 2026-12-18), so links work on GitHub and on Pages.
 - Source pages fetched from Silva Rhetoricae with a plain script; raw HTML kept outside the repository.
 - Figures of repetition drafted (2026-12-16, Lance's request): the set page plus 38 figure entries in `entries/figures-of-repetition/`, from Silva's 42 linked names. Four synonym pairs merged (adnominatio into polyptoton, antistasis into antanaclasis, palilogia into epizeuxis, expolitio into exergasia); disjunctio is filed under diazeugma. Commoratio and epimone kept separate. Lance confirmed the merges and asked for stubs and Greek-first naming (2026-12-16); five stub pages added. Lint 0 errors.
 - Second batch (2026-12-16, Lance: "get everything into GitHub, edit later"): 50 entries and 3 stubs. Encompassing terms (set + 5), persuasive appeals (set + 3), branches of oratory (set + 3), canons of rhetoric (set + 5 canons + stasis), parts of an oration (set + 6), figures of summary (set + 5), figures of refutation (set + 15). Entries are leaner than the pilot. Lint 0 errors; 104 entries, 8 stubs.
@@ -29,6 +29,7 @@ Current state, for whoever picks up the work next.
 - Non-figure defaults, open to Lance's review: the declamation and imitation sets that sets.yaml once planned became terms inside a rhetorical pedagogy set; the general strategies set is a new tree; the qualities of style entry lists Silva's descriptive terms in groups rather than giving each its own page; metanoia, concessio and encomium were never written as entries, so the links to metanoia and concessio were removed and the link to encomium now points to special-topics-epideictic.
 - Left out on purpose: Silva's rhetoricians, primary texts, timeline and sources pages (biography and bibliography, not terms); pages that return 404 (DISTINCTIO-v, the General Rhetorical Strategies index); misspelling redirects such as hyberbaton.
 - Silva coverage is complete as of 2026-12-17. Remaining work is review and editing, not drafting.
+- Link conversion (2026-12-18, Lance: "You can convert the double-bracket links"): 2,784 body links in 433 entry files converted to relative Markdown links by `_tools/wikilinks_to_md.py`; link text is the target's title. Frontmatter keeps `[[id]]`. The linter now rejects body wiki links and unresolved link paths. Lint 0 errors, 0 warnings.
 - Every entry has `> [!note] For Lance` callouts where a decision or check is his. Search for "For Lance" to find them.
 
 ## Decisions so far
@@ -44,5 +45,4 @@ Current state, for whoever picks up the work next.
 - The relation set in `ontology/relations.yaml`.
 - Whether Example stays as its own part outside the five information types.
 - The Latin names (from Priscian) in the set entry.
-- Whether to convert `[[wikilinks]]` to Markdown links for GitHub Pages (asked, unanswered).
 - Batch 2 to 8 and non-figure naming defaults (above).

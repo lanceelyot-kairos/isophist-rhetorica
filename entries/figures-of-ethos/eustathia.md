@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What eustathia is
 <!-- type: concept -->
 
-Eustathia, Greek for "stability, vigor," promises constancy of purpose and affection. Silva relates it to [[euche]] and [[adhortatio]], and to oaths among the topics of testimony (see [[topics-of-invention]]). Our reading: where euche vows one act, eustathia promises a disposition that will last.
+Eustathia, Greek for "stability, vigor," promises constancy of purpose and affection. Silva relates it to [euche](euche.md) and [adhortatio](../figures-of-pathos/adhortatio.md), and to oaths among the topics of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Our reading: where euche vows one act, eustathia promises a disposition that will last.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Eustathia, Greek for "stability, vigor," promises constancy of purpose and affec
 | Greek | eustathia |
 | Latin | None recorded |
 | English | constancy |
-| Related | [[euche]], [[adhortatio]], [[orcos]] |
+| Related | [Euche](euche.md), [adhortatio](../figures-of-pathos/adhortatio.md), [orcos](orcos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

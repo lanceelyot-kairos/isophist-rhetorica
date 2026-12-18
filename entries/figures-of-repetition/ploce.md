@@ -36,7 +36,7 @@ date_drafted: 2026-12-16
 
 Ploce comes from a Greek verb meaning "to plait." It names the repetition of a single word for emphasis, the way a strand returns in a braid. George Puttenham called it "the doubler."
 
-Ploce is a general term. Writers have used it where a more exact name fits: [[polyptoton]] when the repeated word changes form, and [[antanaclasis]] when it changes meaning. In this collection, ploce covers plain repetition of the same word in the same sense.
+Ploce is a general term. Writers have used it where a more exact name fits: [polyptoton](polyptoton.md) when the repeated word changes form, and [antanaclasis](antanaclasis.md) when it changes meaning. In this collection, ploce covers plain repetition of the same word in the same sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,7 +48,7 @@ Ploce is a general term. Writers have used it where a more exact name fits: [[po
 | Latin | None recorded |
 | English | the doubler |
 | Group | General terms; Repetition of words |
-| Related figures | [[conduplicatio]], [[polyptoton]], [[antanaclasis]], [[diaphora]] |
+| Related figures | [Conduplicatio](conduplicatio.md), [polyptoton](polyptoton.md), [antanaclasis](antanaclasis.md), [diaphora](diaphora.md) |
 
 ## How to use ploce
 <!-- type: task -->

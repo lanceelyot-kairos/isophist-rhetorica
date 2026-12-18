@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What permutatio is
 <!-- type: concept -->
 
-Permutatio, Latin for "exchange" or "substitution," is sometimes simply the Latin term for [[allegory]]. The *Rhetorica ad Herennium* defines three kinds. Permutatio by comparison uses several metaphors from the same domain together, as in a sentence about "the dogs of war" barking up the wrong tree. Permutatio by argument draws a comparison to magnify or lessen: "Senator, you're no Jack Kennedy." Permutatio by contrast makes a mocking comparison, as when a penny-pincher is thanked for "your philanthropy." The second relates to [[auxesis]] and [[meiosis]], the third to [[irony]]. This collection keeps the Latin headword because the second and third senses go beyond allegoria.
+Permutatio, Latin for "exchange" or "substitution," is sometimes simply the Latin term for [allegory](allegory.md). The *Rhetorica ad Herennium* defines three kinds. Permutatio by comparison uses several metaphors from the same domain together, as in a sentence about "the dogs of war" barking up the wrong tree. Permutatio by argument draws a comparison to magnify or lessen: "Senator, you're no Jack Kennedy." Permutatio by contrast makes a mocking comparison, as when a penny-pincher is thanked for "your philanthropy." The second relates to [auxesis](../figures-of-amplification/auxesis.md) and [meiosis](../figures-of-definition/meiosis.md), the third to [irony](../figures-of-semantic-inversion/irony.md). This collection keeps the Latin headword because the second and third senses go beyond allegoria.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Permutatio, Latin for "exchange" or "substitution," is sometimes simply the Lati
 | Greek | None recorded |
 | Latin | permutatio |
 | English | exchange, substitution |
-| Related | [[allegory]], [[metaphor]], [[periphrasis]], [[auxesis]], [[meiosis]], [[irony]] |
+| Related | [Allegory](allegory.md), [metaphor](../figures-of-comparison/metaphor.md), [periphrasis](../figures-of-definition/periphrasis.md), [auxesis](../figures-of-amplification/auxesis.md), [meiosis](../figures-of-definition/meiosis.md), [irony](../figures-of-semantic-inversion/irony.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

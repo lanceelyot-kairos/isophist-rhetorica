@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What prosapodosis is
 <!-- type: concept -->
 
-Prosapodosis divides a statement into parts and supplies a reason for each, usually in the same order as the parts. Silva files it with both the figures of reasoning and the figures of division. It is [[aetiologia]] applied to every item of a list.
+Prosapodosis divides a statement into parts and supplies a reason for each, usually in the same order as the parts. Silva files it with both the figures of reasoning and the figures of division. It is [aetiologia](aetiologia.md) applied to every item of a list.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Prosapodosis divides a statement into parts and supplies a reason for each, usua
 | Greek | prosapodosis |
 | Latin | None recorded |
 | English | None recorded |
-| Related | [[aetiologia]], [[enthymeme]], [[partitio]] |
+| Related | [Aetiologia](aetiologia.md), [enthymeme](enthymeme.md), [partitio](../parts-of-an-oration/partitio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

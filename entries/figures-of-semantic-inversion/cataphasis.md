@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What cataphasis is
 <!-- type: concept -->
 
-Cataphasis, Greek for "an affirmation," is a kind of [[paralipsis]] in which the speaker explicitly names the negative qualities they then pass over. Silva's example: "I will say nothing here of his fraudulent practices." Our reading: where [[proslepsis]] gives full details, cataphasis names the fault in a single stroke and leaves it there.
+Cataphasis, Greek for "an affirmation," is a kind of [paralipsis](paralipsis.md) in which the speaker explicitly names the negative qualities they then pass over. Silva's example: "I will say nothing here of his fraudulent practices." Our reading: where [proslepsis](proslepsis.md) gives full details, cataphasis names the fault in a single stroke and leaves it there.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Cataphasis, Greek for "an affirmation," is a kind of [[paralipsis]] in which the
 | Greek | cataphasis |
 | Latin | None recorded |
 | English | affirmation |
-| Related | [[paralipsis]], [[proslepsis]], [[affirmatio]] |
+| Related | [Paralipsis](paralipsis.md), [proslepsis](proslepsis.md), [affirmatio](../figures-of-amplification/affirmatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

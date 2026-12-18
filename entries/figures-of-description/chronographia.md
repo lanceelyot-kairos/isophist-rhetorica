@@ -43,9 +43,9 @@ Chronographia, from the Greek *chronos*, "time," describes a time: a date in his
 | Greek | chronographia, cronographia |
 | Latin | None recorded |
 | English | counterfeit time, description of time |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Past fact, future fact | [[topics-of-invention]]: chronographia can serve the topic that deals with what has happened or will happen |
-| Related | [[pragmatographia]], [[topographia]], [[enargia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Past fact, future fact | [Topics of invention](../topics-of-invention/topics-of-invention.md): chronographia can serve the topic that deals with what has happened or will happen |
+| Related | [Pragmatographia](pragmatographia.md), [topographia](topographia.md), [enargia](enargia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

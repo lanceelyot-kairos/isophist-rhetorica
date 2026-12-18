@@ -46,9 +46,9 @@ Description draws on invention in two ways. It lists a subject's attributes (the
 | Greek | enargia, diatyposis, hypotyposis |
 | Latin | demonstratio, descriptio |
 | English | vivid description |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Not to be confused with | [[energia]] (vigor of expression), which Silva warns is not a synonym |
-| Related | [[ekphrasis]], [[energia]], [[progymnasma-description]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Not to be confused with | [Energia](../figures-of-pathos/energia.md) (vigor of expression), which Silva warns is not a synonym |
+| Related | [Ekphrasis](ekphrasis.md), [energia](../figures-of-pathos/energia.md), [description](../progymnasmata/progymnasma-description.md) |
 
 > [!note] For Lance
 > Silva lists hypotyposis as a synonym for enargia, so hypotyposis has a stub page pointing here rather than an entry of its own.

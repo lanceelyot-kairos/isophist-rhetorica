@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What charientismus is
 <!-- type: concept -->
 
-Charientismus, Greek for "gracefulness of style," softens harsh words by answering them with a smooth, appeasing mock. Silva's examples are "Bite not my nose off I pray you" and "Don't have a cow." Puttenham calls it "the privy nippe." Silva relates it to [[irony]], [[sarcasmus]], [[meiosis]] and [[asteismus]], and files it under the general strategy of subtraction. Our reading: the mock takes the sting out of the other person's harshness without returning it.
+Charientismus, Greek for "gracefulness of style," softens harsh words by answering them with a smooth, appeasing mock. Silva's examples are "Bite not my nose off I pray you" and "Don't have a cow." Puttenham calls it "the privy nippe." Silva relates it to [irony](../figures-of-semantic-inversion/irony.md), [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md), [meiosis](../figures-of-definition/meiosis.md) and [asteismus](../figures-of-wordplay/asteismus.md), and files it under the general strategy of subtraction. Our reading: the mock takes the sting out of the other person's harshness without returning it.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Charientismus, Greek for "gracefulness of style," softens harsh words by answeri
 | Greek | charientismus |
 | Latin | graciosa nugatio |
 | English | the privy nip |
-| Related | [[irony]], [[sarcasmus]], [[meiosis]], [[asteismus]], [[philophronesis]] |
+| Related | [Irony](../figures-of-semantic-inversion/irony.md), [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md), [meiosis](../figures-of-definition/meiosis.md), [asteismus](../figures-of-wordplay/asteismus.md), [philophronesis](philophronesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -28,19 +28,19 @@ date_drafted: 2026-12-16
 ## What the parts of an oration are
 <!-- type: concept -->
 
-The classical oration had six parts, the core of the canon of [[arrangement]]. Each had its job, and Cicero matched appeals to them: establish credibility in the introduction, argue through the middle, move the audience at the end.
+The classical oration had six parts, the core of the canon of [arrangement](../canons-of-rhetoric/arrangement.md). Each had its job, and Cicero matched appeals to them: establish credibility in the introduction, argue through the middle, move the audience at the end.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Part | Greek | Job | Main appeal |
 |---|---|---|---|
-| 1. [[exordium]] | prooimion | Introduce the subject and win goodwill | Ethos |
-| 2. [[narratio]] | diegesis | State the facts | Logos |
-| 3. [[partitio]] | | Outline what follows | Logos |
-| 4. [[confirmatio]] | pistis | Prove the case | Logos |
-| 5. [[refutatio]] | | Answer the opposition | Logos |
-| 6. [[peroratio]] | epilogos | Sum up and move the audience | Pathos |
+| 1. [Exordium](exordium.md) | prooimion | Introduce the subject and win goodwill | Ethos |
+| 2. [Narratio](narratio.md) | diegesis | State the facts | Logos |
+| 3. [Partitio](partitio.md) | | Outline what follows | Logos |
+| 4. [Confirmatio](confirmatio.md) | pistis | Prove the case | Logos |
+| 5. [Refutatio](refutatio.md) | | Answer the opposition | Logos |
+| 6. [Peroratio](peroratio.md) | epilogos | Sum up and move the audience | Pathos |
 
 ## Using the set today
 <!-- type: principle -->

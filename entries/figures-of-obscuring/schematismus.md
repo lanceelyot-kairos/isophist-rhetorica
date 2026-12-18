@@ -42,7 +42,7 @@ Schematismus, from the Greek *schematizein*, "to give form," conceals a meaning 
 | Greek | schematismus |
 | Latin | None recorded |
 | English | veiled speech |
-| Related | [[noema]], [[enigma]], [[allegory]], [[adianoeta]] |
+| Related | [Noema](noema.md), [enigma](enigma.md), [allegory](allegory.md), [adianoeta](adianoeta.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

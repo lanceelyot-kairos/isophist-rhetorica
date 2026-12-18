@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What gnome is
 <!-- type: concept -->
 
-Gnome, from the Greek for "to know," is one of several terms for a short, pithy saying, along with adage, apothegm, [[maxim]], paroemia, proverb and [[sententia]]. "A stitch in time saves nine." Puttenham called it "the director," since a saying directs conduct. It connects to the progymnasmata exercises on the [[progymnasma-chreia]] and the [[progymnasma-proverb]].
+Gnome, from the Greek for "to know," is one of several terms for a short, pithy saying, along with adage, apothegm, [maxim](../figures-of-place/maxim.md), paroemia, proverb and [sententia](../figures-of-place/sententia.md). "A stitch in time saves nine." Puttenham called it "the director," since a saying directs conduct. It connects to the progymnasmata exercises on the [chreia](../progymnasmata/progymnasma-chreia.md) and the [proverb](../progymnasmata/progymnasma-proverb.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,8 +43,8 @@ Gnome, from the Greek for "to know," is one of several terms for a short, pithy 
 | Greek | gnome |
 | Latin | None recorded |
 | English | director, maxim, saying |
-| Topic of invention | Testimony: maxims and proverbs, in [[topics-of-invention]] |
-| Related | [[maxim]], [[sententia]], [[progymnasma-proverb]], [[progymnasma-chreia]] |
+| Topic of invention | Testimony: maxims and proverbs, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Maxim](../figures-of-place/maxim.md), [sententia](../figures-of-place/sententia.md), [proverb](../progymnasmata/progymnasma-proverb.md), [chreia](../progymnasmata/progymnasma-chreia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

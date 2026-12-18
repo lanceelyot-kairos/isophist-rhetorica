@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What aetiologia is
 <!-- type: concept -->
 
-Aetiologia, from the Greek *aitia*, "cause," and *logos*, attributes a cause to a statement, often in a short explanatory clause: "I do not mistrust the judges, for they are just." Puttenham called it "the reason rend" and "the tell cause." It is the simplest figure of reasoning and the base of the [[enthymeme]].
+Aetiologia, from the Greek *aitia*, "cause," and *logos*, attributes a cause to a statement, often in a short explanatory clause: "I do not mistrust the judges, for they are just." Puttenham called it "the reason rend" and "the tell cause." It is the simplest figure of reasoning and the base of the [enthymeme](enthymeme.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Aetiologia, from the Greek *aitia*, "cause," and *logos*, attributes a cause to 
 | Greek | aetiologia, etiologia, apodeixis |
 | Latin | redditio causae, ratiocinatio |
 | English | etiology, the reason rend, the tell cause, cause shown |
-| Related | [[enthymeme]], [[ratiocinatio]], [[prosapodosis]], [[proecthesis]] |
+| Related | [Enthymeme](enthymeme.md), [ratiocinatio](ratiocinatio.md), [prosapodosis](prosapodosis.md), [proecthesis](proecthesis.md) |
 
 > [!note] For Lance
 > Silva lists ratiocinatio among aetiologia's Latin names but also gives ratiocinatio its own page with a distinct sense (reasoning by asking and answering). Both are kept as entries.

@@ -33,9 +33,9 @@ date_drafted: 2026-12-17
 ## What rhetorical exercises is
 <!-- type: concept -->
 
-Rhetoric has always been practical, and since the Sophists it has supplied exercises to prepare students to speak and write. Practice speeches dominate: the [[progymnasmata]], fourteen preliminary exercises in the skills a full speech needs, and [[declamation]], complete practice orations. Both rest on [[imitation]] and close [[rhetorical-analysis]] of models, from which students gathered commonplaces, descriptions, maxims and figures to reuse.
+Rhetoric has always been practical, and since the Sophists it has supplied exercises to prepare students to speak and write. Practice speeches dominate: the [progymnasmata](../progymnasmata/progymnasmata.md), fourteen preliminary exercises in the skills a full speech needs, and [declamation](declamation.md), complete practice orations. Both rest on [imitation](imitation.md) and close [rhetorical analysis](rhetorical-analysis.md) of models, from which students gathered commonplaces, descriptions, maxims and figures to reuse.
 
-Alongside the speeches ran exercises in imitation, [[amplification]] and variation, used both before practice speeches and to polish them. These draw on the four categories of change in [[general-strategies]]: change the content of a model while keeping its form, or change its form while keeping its content.
+Alongside the speeches ran exercises in imitation, [amplification](../general-strategies/amplification.md) and variation, used both before practice speeches and to polish them. These draw on the four categories of change in [general rhetorical strategies](../general-strategies/general-strategies.md): change the content of a model while keeping its form, or change its form while keeping its content.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -49,8 +49,8 @@ Alongside the speeches ran exercises in imitation, [[amplification]] and variati
 | Double translation | Vives: translate a passage out of Latin, wait a day, translate it back without the original |
 | Metaphrasis | Translating within one language from one genre to another, such as a prose letter into a poem |
 | Paraphrasis | Restating a passage in other words, not shortening it |
-| Epitome | Condensing a passage to a pithy summary; see [[abbreviation]] |
-| Related | [[progymnasmata]], [[declamation]], [[imitation]], [[copia]], [[general-strategies]], [[amplification]], [[abbreviation]] |
+| Epitome | Condensing a passage to a pithy summary; see [abbreviation](../general-strategies/abbreviation.md) |
+| Related | [Progymnasmata](../progymnasmata/progymnasmata.md), [declamation](declamation.md), [imitation](imitation.md), [copia](copia.md), [general rhetorical strategies](../general-strategies/general-strategies.md), [amplification](../general-strategies/amplification.md), [abbreviation](../general-strategies/abbreviation.md) |
 
 ## How to use rhetorical exercises
 <!-- type: task -->

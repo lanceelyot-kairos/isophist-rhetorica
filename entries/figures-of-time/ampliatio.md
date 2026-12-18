@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What ampliatio is
 <!-- type: concept -->
 
-Ampliatio, from the Latin *amplio*, "to extend," uses the name of something or someone before it has obtained that name or after the reason for the name has ceased. Silva's example: even after Jesus healed him, the man was still called "Simon the leper." Silva calls it a form of [[epitheton]] and pairs it with [[prolepsis]], since both name things out of their time. Silva gives no Greek name, so this collection keeps the Latin headword.
+Ampliatio, from the Latin *amplio*, "to extend," uses the name of something or someone before it has obtained that name or after the reason for the name has ceased. Silva's example: even after Jesus healed him, the man was still called "Simon the leper." Silva calls it a form of [epitheton](../figures-of-amplification/epitheton.md) and pairs it with [prolepsis](prolepsis.md), since both name things out of their time. Silva gives no Greek name, so this collection keeps the Latin headword.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Ampliatio, from the Latin *amplio*, "to extend," uses the name of something or s
 | Greek | None recorded |
 | Latin | ampliatio |
 | English | adjournment, an old name for a new thing |
-| Topic of invention | Notation and conjugates, in [[topics-of-invention]] |
-| Related | [[epitheton]], [[prolepsis]], [[antonomasia]] |
+| Topic of invention | Notation and conjugates, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Epitheton](../figures-of-amplification/epitheton.md), [prolepsis](prolepsis.md), [antonomasia](../figures-of-substitution/antonomasia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

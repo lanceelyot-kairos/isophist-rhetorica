@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 
 Diacope repeats a word with a few words in between: "Stop, please, stop." The name comes from a Greek verb meaning "to cut through," since the repetition is split by the words that interrupt it.
 
-It differs from [[epizeuxis]], where the repeated words come back to back. The short gap in diacope gives the repetition a beat of delay, which usually reads as urgency or strong feeling.
+It differs from [epizeuxis](epizeuxis.md), where the repeated words come back to back. The short gap in diacope gives the repetition a beat of delay, which usually reads as urgency or strong feeling.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ It differs from [[epizeuxis]], where the repeated words come back to back. The s
 | Latin | None recorded |
 | English | the doubler |
 | Group | Repetition of words |
-| Related figures | [[epizeuxis]], [[conduplicatio]], [[polysyndeton]] |
+| Related figures | [Epizeuxis](epizeuxis.md), [conduplicatio](conduplicatio.md), [polysyndeton](polysyndeton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

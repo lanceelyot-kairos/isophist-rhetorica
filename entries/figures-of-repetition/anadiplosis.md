@@ -50,7 +50,7 @@ The figure builds a chain. Each link hands the reader something already known an
 | Latin | reduplicatio |
 | English | the redouble |
 | Group | Repetition of words |
-| Related figures | [[epanalepsis]], [[symploce]] |
+| Related figures | [Epanalepsis](epanalepsis.md), [symploce](symploce.md) |
 
 ## How to use anadiplosis
 <!-- type: task -->

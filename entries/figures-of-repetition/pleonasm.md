@@ -51,7 +51,7 @@ Our reading: pleonasm is a vice by default and a figure by choice. Writers keep 
 | Latin | superabundancia, plus necessarium |
 | English | None recorded |
 | Group | Repetition of ideas |
-| Related figures | [[perissologia]], [[tautologia]], [[homiologia]] |
+| Related figures | [Perissologia](../figures-of-vice/perissologia.md), [tautologia](tautologia.md), [homiologia](homiologia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

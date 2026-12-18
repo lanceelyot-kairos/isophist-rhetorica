@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What anamnesis is
 <!-- type: concept -->
 
-Anamnesis, from the Greek for "to put in mind again," calls past matters to memory. More narrowly, it cites a past author from memory: "Was it not Socrates who said the unexamined life is not worth living?" Silva files it among the [[figures-of-ethos]], since recalling received wisdom shows that the speaker knows the tradition. It connects to the topic of authorities and to the [[progymnasma-chreia]], the exercise built on a remembered saying or deed.
+Anamnesis, from the Greek for "to put in mind again," calls past matters to memory. More narrowly, it cites a past author from memory: "Was it not Socrates who said the unexamined life is not worth living?" Silva files it among the [figures of ethos](figures-of-ethos.md), since recalling received wisdom shows that the speaker knows the tradition. It connects to the topic of authorities and to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise built on a remembered saying or deed.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,9 +42,9 @@ Anamnesis, from the Greek for "to put in mind again," calls past matters to memo
 | Greek | anamnesis |
 | Latin | recollectio, recordatio |
 | English | remembrance |
-| Topic of invention | Authorities (testimony), in [[topics-of-invention]] |
-| Canon | [[memory]] |
-| Related | [[progymnasma-chreia]], [[apothegm]], [[gnome]], [[paroemia]] |
+| Topic of invention | Authorities (testimony), in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Canon | [Memory](../canons-of-rhetoric/memory.md) |
+| Related | [Chreia](../progymnasmata/progymnasma-chreia.md), [apothegm](../figures-of-place/apothegm.md), [gnome](../figures-of-amplification/gnome.md), [paroemia](../figures-of-place/paroemia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

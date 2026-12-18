@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What brachylogia is
 <!-- type: concept -->
 
-Brachylogia, Greek for "short speech," omits conjunctions between single words, where [[asyndeton]] omits them between clauses. The effect is a broken, hurried delivery: "Phillip! Rise! Eat! Leave!" or Angel Day's "Love, hate, jealousy, frenzy, fury drew him from pity." Puttenham called it "the cutted comma." Silva's group page also cites Lincoln's "of the people, by the people, for the people" as brachylogia between phrases.
+Brachylogia, Greek for "short speech," omits conjunctions between single words, where [asyndeton](asyndeton.md) omits them between clauses. The effect is a broken, hurried delivery: "Phillip! Rise! Eat! Leave!" or Angel Day's "Love, hate, jealousy, frenzy, fury drew him from pity." Puttenham called it "the cutted comma." Silva's group page also cites Lincoln's "of the people, by the people, for the people" as brachylogia between phrases.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Brachylogia, Greek for "short speech," omits conjunctions between single words, 
 | Greek | brachylogia |
 | Latin | articulus |
 | English | the cut comma, the cutted comma |
-| Related | [[asyndeton]], [[polysyndeton]] |
+| Related | [Asyndeton](asyndeton.md), [polysyndeton](../figures-of-repetition/polysyndeton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

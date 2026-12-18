@@ -43,7 +43,7 @@ A solecism is a grammatical error. The Greek name refers to the people of Soloi,
 | Greek | soloecismus, solecismos |
 | Latin | inconveniens structura |
 | English | speaking incorrectly |
-| Related | [[barbarism]], [[enallage]], [[antiptosis]] |
+| Related | [Barbarism](../figures-of-vice/barbarism.md), [enallage](enallage.md), [antiptosis](antiptosis.md) |
 
 > [!note] For Lance
 > The id uses the common English form, solecism, which is also Silva's page title; the Latin and Greek forms are listed as names.

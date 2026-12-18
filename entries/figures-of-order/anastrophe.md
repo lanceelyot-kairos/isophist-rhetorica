@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What anastrophe is
 <!-- type: concept -->
 
-Anastrophe, Greek for "turning back," departs from normal word order for emphasis. Silva says it is usually a synonym for [[hyperbaton]] but is sometimes the narrower case of moving a single word. Its examples cover the common moves: verb before subject ("Glistens the dew upon the morning grass"), adjective after noun ("the sky dark and menacing"), object before verb ("Troubles, everybody's got"), and preposition after its object (Shakespeare's "Our lives upon").
+Anastrophe, Greek for "turning back," departs from normal word order for emphasis. Silva says it is usually a synonym for [hyperbaton](hyperbaton.md) but is sometimes the narrower case of moving a single word. Its examples cover the common moves: verb before subject ("Glistens the dew upon the morning grass"), adjective after noun ("the sky dark and menacing"), object before verb ("Troubles, everybody's got"), and preposition after its object (Shakespeare's "Our lives upon").
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Anastrophe, Greek for "turning back," departs from normal word order for emphasi
 | Greek | anastrophe, parallage, syncategorema |
 | Latin | inversio, reversio, trajectio |
 | English | reversal |
-| Related | [[hyperbaton]], [[synchysis]], [[hysterologia]] |
+| Related | [Hyperbaton](hyperbaton.md), [synchysis](synchysis.md), [hysterologia](../figures-of-interruption/hysterologia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

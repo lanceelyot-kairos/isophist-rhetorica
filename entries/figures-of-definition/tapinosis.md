@@ -15,8 +15,8 @@ date_drafted: 2026-12-17
 
 # Tapinosis
 
-Tapinosis, from the Greek for "reduction" or "humiliation," uses an undignified name that diminishes its subject. Silva Rhetoricae treats it as equivalent to meiosis, so this collection files the full entry under [[meiosis]].
+Tapinosis, from the Greek for "reduction" or "humiliation," uses an undignified name that diminishes its subject. Silva Rhetoricae treats it as equivalent to meiosis, so this collection files the full entry under [meiosis](meiosis.md).
 
-See **[[meiosis]]** for the full entry.
+See **[meiosis](meiosis.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/T/tapinosis.htm), adapted under CC BY 3.0.

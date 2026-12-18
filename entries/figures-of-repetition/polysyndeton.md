@@ -39,7 +39,7 @@ date_drafted: 2026-12-16
 
 Polysyndeton repeats conjunctions, usually "and" or "or," between every item in a series: "the forms and the policies and the templates and the training." Each conjunction slows the reader down and gives each item its own weight. Puttenham called it "couple clause."
 
-Its opposite is [[asyndeton]], which drops conjunctions altogether. Silva places polysyndeton among the figures of repetition because the repeated word is the conjunction itself.
+Its opposite is [asyndeton](../figures-of-omission/asyndeton.md), which drops conjunctions altogether. Silva places polysyndeton among the figures of repetition because the repeated word is the conjunction itself.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +51,7 @@ Its opposite is [[asyndeton]], which drops conjunctions altogether. Silva places
 | Latin | acervatio |
 | English | couple clause, many-ands |
 | Group | Repetition of words |
-| Related figures | [[asyndeton]], [[diacope]] |
+| Related figures | [Asyndeton](../figures-of-omission/asyndeton.md), [diacope](diacope.md) |
 
 ## How to use polysyndeton
 <!-- type: task -->

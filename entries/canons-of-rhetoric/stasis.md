@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 ## What stasis is
 <!-- type: concept -->
 
-Stasis, Greek for both "strife" and "standstill," is a procedure within [[invention]]. By asking set questions, a speaker finds the point at issue, the place where the dispute actually stands. The Greeks and Romans named four kinds of stasis.
+Stasis, Greek for both "strife" and "standstill," is a procedure within [invention](invention.md). By asking set questions, a speaker finds the point at issue, the place where the dispute actually stands. The Greeks and Romans named four kinds of stasis.
 
 Which stasis a case turns on decides the arguments to develop and how to arrange the speech. Quintilian shows a case moving from one stasis to another as each point is conceded.
 
@@ -49,7 +49,7 @@ Which stasis a case turns on decides the arguments to develop and how to arrange
 | Latin | constitutio, status |
 | English | the point at issue |
 | Four kinds | Conjectural (did it happen?), definitional (what was it?), qualitative (was it right or expedient?), translative (is this the right place to decide?) |
-| Related | [[invention]], [[judicial]], [[partitio]] |
+| Related | [Invention](invention.md), [judicial oratory](../branches-of-oratory/judicial.md), [partitio](../parts-of-an-oration/partitio.md) |
 
 ## How to find the stasis
 <!-- type: task -->

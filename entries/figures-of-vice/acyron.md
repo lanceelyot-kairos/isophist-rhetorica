@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What acyron is
 <!-- type: concept -->
 
-Acyron, Greek for "without authority," is the use of a word repugnant or contrary to what is meant. Silva's example is from the *Aeneid* (4.419): "Never could I have hoped for such great woe," where "hoped" runs against the sense of dreading. Silva advises reading the term within the larger classical discussion of the propriety of words, alongside [[acyrologia]] and [[catachresis]]. Susenbrotus treats acyron and acyrologia as one figure; Silva separates them by degree, acyron being the word that contradicts rather than merely misses.
+Acyron, Greek for "without authority," is the use of a word repugnant or contrary to what is meant. Silva's example is from the *Aeneid* (4.419): "Never could I have hoped for such great woe," where "hoped" runs against the sense of dreading. Silva advises reading the term within the larger classical discussion of the propriety of words, alongside [acyrologia](acyrologia.md) and [catachresis](catachresis.md). Susenbrotus treats acyron and acyrologia as one figure; Silva separates them by degree, acyron being the word that contradicts rather than merely misses.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Acyron, Greek for "without authority," is the use of a word repugnant or contrar
 | Greek | acyron |
 | Latin | improprietas |
 | English | uncouth |
-| Related | [[acyrologia]], [[catachresis]] |
+| Related | [Acyrologia](acyrologia.md), [catachresis](catachresis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

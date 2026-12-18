@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What exuscitatio is
 <!-- type: concept -->
 
-Exuscitatio, from the Latin for "to rouse," stirs others by displaying the speaker's own strong feeling. It often uses rhetorical questions ([[erotema]]) and often aims at anger: "Can I stand by and let this continue? Can any of us?" Silva also lists it with the figures of ethos and amplification.
+Exuscitatio, from the Latin for "to rouse," stirs others by displaying the speaker's own strong feeling. It often uses rhetorical questions ([erotema](../figures-of-refutation/erotema.md)) and often aims at anger: "Can I stand by and let this continue? Can any of us?" Silva also lists it with the figures of ethos and amplification.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Exuscitatio, from the Latin for "to rouse," stirs others by displaying the speak
 | Greek | None recorded |
 | Latin | exuscitatio |
 | English | stirring, rousing |
-| Related | [[pathopoeia]], [[erotema]], [[egersis]] |
+| Related | [Pathopoeia](pathopoeia.md), [erotema](../figures-of-refutation/erotema.md), [egersis](../figures-of-refutation/egersis.md) |
 
 > [!note] For Lance
 > Exuscitatio keeps its Latin name; Silva gives no Greek equivalent. It is distinct from egersis (excitatio), which rouses an inattentive audience rather than an angry one.

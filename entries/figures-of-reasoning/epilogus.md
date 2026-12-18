@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What epilogus is
 <!-- type: concept -->
 
-Epilogus, from the Greek *epi*, "in addition," and *logos*, "speech," provides an inference about what is likely to follow. The Latin name is conclusio. As a part of a speech, *epilogos* is the Greek name for the conclusion (see [[peroratio]]); as a figure, Silva defines it more narrowly, as drawing out the likely consequence of what has been said.
+Epilogus, from the Greek *epi*, "in addition," and *logos*, "speech," provides an inference about what is likely to follow. The Latin name is conclusio. As a part of a speech, *epilogos* is the Greek name for the conclusion (see [peroratio](../parts-of-an-oration/peroratio.md)); as a figure, Silva defines it more narrowly, as drawing out the likely consequence of what has been said.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Epilogus, from the Greek *epi*, "in addition," and *logos*, "speech," provides a
 | Greek | epilogus |
 | Latin | conclusio |
 | English | inference of what follows |
-| Related | [[peroratio]], [[ratiocinatio]], [[paraenesis]] |
+| Related | [Peroratio](../parts-of-an-oration/peroratio.md), [ratiocinatio](ratiocinatio.md), [paraenesis](../figures-of-pathos/paraenesis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

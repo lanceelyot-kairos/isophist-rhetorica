@@ -46,12 +46,12 @@ The idea of levels of style comes mainly from Roman rhetoric, which divided styl
 | Grand or high style | Latin supra, magniloquens; Greek hadros; purpose: to move |
 | Middle style | Latin aequabile, mediocre; Greek mesos; purpose: to please |
 | Plain or low style | Latin infimum, humile; Greek ischnos; purpose: to teach |
-| Related | [[style]], [[virtues-of-style]], [[qualities-of-style]], [[decorum]], [[pathos]], [[logos]] |
+| Related | [Style](style.md), [virtues of style](virtues-of-style.md), [qualities of style](qualities-of-style.md), [decorum](../encompassing-terms/decorum.md), [pathos](../persuasive-appeals/pathos.md), [logos](../persuasive-appeals/logos.md) |
 
 ## Choosing a level
 <!-- type: principle -->
 
-The levels are a matter of [[decorum]]: each fits some subjects, audiences and moments and not others. Cicero's ideal orator commands all three and shifts among them within a single speech. Each level has a matching fault: the grand style swells into bombast, the middle drifts into the merely pretty, the plain becomes dry.
+The levels are a matter of [decorum](../encompassing-terms/decorum.md): each fits some subjects, audiences and moments and not others. Cicero's ideal orator commands all three and shifts among them within a single speech. Each level has a matching fault: the grand style swells into bombast, the middle drifts into the merely pretty, the plain becomes dry.
 
 ## Example: three levels in one launch
 <!-- type: example -->

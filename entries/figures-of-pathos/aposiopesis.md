@@ -42,7 +42,7 @@ Aposiopesis, from the Greek for "to fall silent after speaking," breaks off mid-
 | Greek | aposiopesis |
 | Latin | praecisio, reticentia, obticentia, interruptio |
 | English | figure of silence |
-| Related | [[adynaton]], [[anapodoton]], [[syllogismus]] |
+| Related | [Adynaton](adynaton.md), [anapodoton](../figures-of-grammar/anapodoton.md), [syllogismus](../figures-of-reasoning/syllogismus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

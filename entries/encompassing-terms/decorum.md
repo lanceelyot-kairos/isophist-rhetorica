@@ -32,7 +32,7 @@ date_drafted: 2026-12-16
 ## What decorum is
 <!-- type: concept -->
 
-Decorum requires that words and subject matter fit each other, the occasion, the [[audience]] and the speaker. It began as one virtue of style (*aptum*) and grew into a governing concept for all of rhetoric: when ideas are fitly embodied and presented, speech is effective, and the rhetorical vices are all breaches of decorum of some kind.
+Decorum requires that words and subject matter fit each other, the occasion, the [audience](audience.md) and the speaker. It began as one virtue of style (*aptum*) and grew into a governing concept for all of rhetoric: when ideas are fitly embodied and presented, speech is effective, and the rhetorical vices are all breaches of decorum of some kind.
 
 Decorum also linked genres to occasions, as when Aristotle matched each branch of oratory to its setting and its time.
 
@@ -45,7 +45,7 @@ Decorum also linked genres to occasions, as when Aristotle matched each branch o
 | Greek | to prepon |
 | Latin | decorum, aptum |
 | English | propriety, fitness |
-| Related | [[kairos]], [[audience]], [[style]], [[branches-of-oratory]] |
+| Related | [Kairos](kairos.md), [audience](audience.md), [style](../canons-of-rhetoric/style.md), [branches of oratory](../branches-of-oratory/branches-of-oratory.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -42,8 +42,8 @@ Geographia, "writing about the earth," describes land and landforms to create an
 | Greek | geographia |
 | Latin | None recorded |
 | English | description of the earth |
-| Subject and adjuncts | [[topics-of-invention]]: description lists a subject's attributes, which is the work of this topic |
-| Related | [[topographia]], [[hydrographia]], [[enargia]] |
+| Subject and adjuncts | [Topics of invention](../topics-of-invention/topics-of-invention.md): description lists a subject's attributes, which is the work of this topic |
+| Related | [Topographia](topographia.md), [hydrographia](hydrographia.md), [enargia](enargia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

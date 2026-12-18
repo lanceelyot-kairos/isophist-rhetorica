@@ -36,7 +36,7 @@ date_drafted: 2026-12-16
 ## What anthypophora is
 <!-- type: concept -->
 
-Anthypophora is reasoning aloud: asking a question and answering it at once, or raising an imagined objection and settling it. It can also ask the audience or opponent what could be said, which brings in [[anacoenosis]]. Puttenham called it the "figure of responce."
+Anthypophora is reasoning aloud: asking a question and answering it at once, or raising an imagined objection and settling it. It can also ask the audience or opponent what could be said, which brings in [anacoenosis](../figures-of-dialogue/anacoenosis.md). Puttenham called it the "figure of responce."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Anthypophora is reasoning aloud: asking a question and answering it at once, or 
 | Greek | anthypophora, hypophora, antiphora |
 | Latin | subjectio, rogatio, contradictio |
 | English | figure of responce |
-| Related | [[procatalepsis]], [[erotema]], [[apophasis]], [[anacoenosis]] |
+| Related | [Procatalepsis](procatalepsis.md), [erotema](erotema.md), [apophasis](apophasis.md), [anacoenosis](../figures-of-dialogue/anacoenosis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -42,7 +42,7 @@ Elenchus, Greek for "cross-examination," is a logical refutation. Silva gives on
 | Greek | elenchus |
 | Latin | None recorded |
 | English | cross-examination, logical refutation |
-| Related | [[erotema]], [[apophasis]] |
+| Related | [Erotema](erotema.md), [apophasis](apophasis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -42,7 +42,7 @@ Philophronesis, from the Greek *philophroneomai*, "to show kindness," pacifies a
 | Greek | philophronesis |
 | Latin | None recorded |
 | English | kind pacification |
-| Related | [[charientismus]], [[protherapeia]], [[euche]] |
+| Related | [Charientismus](charientismus.md), [protherapeia](protherapeia.md), [euche](euche.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

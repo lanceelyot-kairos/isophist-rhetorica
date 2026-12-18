@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What epiplexis is
 <!-- type: concept -->
 
-Epiplexis, from the Greek for "to strike upon," asks questions in order to chide, to grieve or to inveigh. It is a kind of rhetorical question ([[erotema]]) whose purpose is reproach or lament rather than inquiry. Silva's example is Job's "Why died I not from the womb?"
+Epiplexis, from the Greek for "to strike upon," asks questions in order to chide, to grieve or to inveigh. It is a kind of rhetorical question ([erotema](../figures-of-refutation/erotema.md)) whose purpose is reproach or lament rather than inquiry. Silva's example is Job's "Why died I not from the womb?"
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Epiplexis, from the Greek for "to strike upon," asks questions in order to chide
 | Greek | epiplexis |
 | Latin | increpatio |
 | English | rebuke |
-| Related | [[erotema]], [[exuscitatio]], [[inter-se-pugnantia]] |
+| Related | [Erotema](../figures-of-refutation/erotema.md), [exuscitatio](exuscitatio.md), [inter se pugnantia](inter-se-pugnantia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

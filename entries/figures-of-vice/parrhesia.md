@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What parrhesia is
 <!-- type: concept -->
 
-Parrhesia, from the Greek for "saying everything," is either speaking candidly or asking forgiveness for speaking so. The *Rhetorica ad Herennium* calls it *licentia* and describes the speaker who tells powerful listeners an unwelcome truth, sometimes softening it afterward. Silva's example is Jesus's answer to the Pharisees who warned him about Herod: "Go ye, and tell that fox." Silva notes it is sometimes considered a vice, and links it to [[ethos]]. Puttenham called it "the licentious." Later thinkers, Foucault among them, made parrhesia a central idea about truth-telling at personal risk.
+Parrhesia, from the Greek for "saying everything," is either speaking candidly or asking forgiveness for speaking so. The *Rhetorica ad Herennium* calls it *licentia* and describes the speaker who tells powerful listeners an unwelcome truth, sometimes softening it afterward. Silva's example is Jesus's answer to the Pharisees who warned him about Herod: "Go ye, and tell that fox." Silva notes it is sometimes considered a vice, and links it to [ethos](../persuasive-appeals/ethos.md). Puttenham called it "the licentious." Later thinkers, Foucault among them, made parrhesia a central idea about truth-telling at personal risk.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Parrhesia, from the Greek for "saying everything," is either speaking candidly o
 | Greek | parrhesia, parresia, parisia |
 | Latin | licentia |
 | English | frank speech, candour, the licentious |
-| Related | [[ethos]], [[epitrope]] |
+| Related | [Ethos](../persuasive-appeals/ethos.md), [epitrope](../figures-of-pathos/epitrope.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

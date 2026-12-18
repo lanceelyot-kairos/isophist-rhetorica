@@ -34,9 +34,9 @@ date_drafted: 2026-12-16
 ## What delivery is
 <!-- type: concept -->
 
-Delivery concerns how something is presented. The Greek word, *hypokrisis*, means "acting," and rhetoric borrowed from acting its attention to voice and gesture. In antiquity delivery was thought to shape a speech's meaning and effect, especially through [[pathos]].
+Delivery concerns how something is presented. The Greek word, *hypokrisis*, means "acting," and rhetoric borrowed from acting its attention to voice and gesture. In antiquity delivery was thought to shape a speech's meaning and effect, especially through [pathos](../persuasive-appeals/pathos.md).
 
-Delivery originally meant oral performance in public, but Silva notes it can be read more broadly as the public presentation of discourse, oral or written. It bears on [[ethos]] and pathos as invention bears on logos.
+Delivery originally meant oral performance in public, but Silva notes it can be read more broadly as the public presentation of discourse, oral or written. It bears on [ethos](../persuasive-appeals/ethos.md) and pathos as invention bears on logos.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Delivery originally meant oral performance in public, but Silva notes it can be 
 | Greek | hypokrisis |
 | Latin | actio, pronuntiatio |
 | English | delivery, performance |
-| Related | [[style]], [[pathos]], [[ethos]] |
+| Related | [Style](style.md), [pathos](../persuasive-appeals/pathos.md), [ethos](../persuasive-appeals/ethos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

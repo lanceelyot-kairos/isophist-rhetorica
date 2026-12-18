@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 ## What partitio is
 <!-- type: concept -->
 
-The partitio (or *divisio*) follows the statement of facts. The speaker outlines what is coming, according to the point at issue ([[stasis]]). Quintilian says it blends with the *propositio* and helps the audience's [[memory]].
+The partitio (or *divisio*) follows the statement of facts. The speaker outlines what is coming, according to the point at issue ([stasis](../canons-of-rhetoric/stasis.md)). Quintilian says it blends with the *propositio* and helps the audience's [memory](../canons-of-rhetoric/memory.md).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -44,12 +44,12 @@ The partitio (or *divisio*) follows the statement of facts. The speaker outlines
 | Greek | None recorded |
 | Latin | partitio, divisio |
 | English | division, outline |
-| Related | [[stasis]], [[epanodos]], [[memory]] |
+| Related | [Stasis](../canons-of-rhetoric/stasis.md), [epanodos](../figures-of-repetition/epanodos.md), [memory](../canons-of-rhetoric/memory.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A preview helps readers of longer texts hold the structure in mind, and it commits the writer to delivering what was promised, a pattern taken up by [[epanodos]]. In short texts it is overhead.
+A preview helps readers of longer texts hold the structure in mind, and it commits the writer to delivering what was promised, a pattern taken up by [epanodos](../figures-of-repetition/epanodos.md). In short texts it is overhead.
 
 ## Example: a report roadmap
 <!-- type: example -->

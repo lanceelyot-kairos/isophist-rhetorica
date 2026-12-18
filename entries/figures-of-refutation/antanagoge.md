@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What antanagoge is
 <!-- type: concept -->
 
-Antanagoge, from the Greek *ant*, "against," and *anagoge*, "a leading up," puts a positive spin on something that is still acknowledged to be negative or difficult. The Latin name is compensatio; Puttenham calls it "the recompencer." Silva's examples are "Many are the paines and perils to be passed, but great is the gaine and glorie at the last" and "When life gives you lemons, make lemonade." Silva relates it to [[meiosis]] and [[medela]].
+Antanagoge, from the Greek *ant*, "against," and *anagoge*, "a leading up," puts a positive spin on something that is still acknowledged to be negative or difficult. The Latin name is compensatio; Puttenham calls it "the recompencer." Silva's examples are "Many are the paines and perils to be passed, but great is the gaine and glorie at the last" and "When life gives you lemons, make lemonade." Silva relates it to [meiosis](../figures-of-definition/meiosis.md) and [medela](medela.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Antanagoge, from the Greek *ant*, "against," and *anagoge*, "a leading up," puts
 | Greek | antanagoge, antenagoge |
 | Latin | compensatio |
 | English | the recompencer |
-| Related | [[meiosis]], [[medela]], [[paradiastole]] |
+| Related | [Meiosis](../figures-of-definition/meiosis.md), [medela](medela.md), [paradiastole](../figures-of-substitution/paradiastole.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

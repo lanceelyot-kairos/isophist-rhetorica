@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What synchysis is
 <!-- type: concept -->
 
-Synchysis, from the Greek for "mingling" or "confusing," is a confused arrangement of words, [[hyperbaton]] or [[anastrophe]] taken so far that it obscures the sense. Silva notes it can be accidental or deliberate. Latin poetry uses it on purpose, interleaving words that agree by inflection; English, which depends on word order, cannot follow it far.
+Synchysis, from the Greek for "mingling" or "confusing," is a confused arrangement of words, [hyperbaton](hyperbaton.md) or [anastrophe](anastrophe.md) taken so far that it obscures the sense. Silva notes it can be accidental or deliberate. Latin poetry uses it on purpose, interleaving words that agree by inflection; English, which depends on word order, cannot follow it far.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Synchysis, from the Greek for "mingling" or "confusing," is a confused arrangeme
 | Greek | synchysis |
 | Latin | confusio |
 | English | confusion |
-| Related | [[hyperbaton]], [[anastrophe]], [[cacosyntheton]] |
+| Related | [Hyperbaton](hyperbaton.md), [anastrophe](anastrophe.md), [cacosyntheton](cacosyntheton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

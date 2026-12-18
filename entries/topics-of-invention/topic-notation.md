@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What the topic of topic of notation and conjugates is
 <!-- type: concept -->
 
-The topic of notation and conjugates argues from the relationship between language and what language refers to. "Notation" recognizes that a word is a label; "conjugates" recognizes that words and things can be brought together, directly (as in "hum," which sounds like what it means) or suggestively (as in the unpleasant sound of "Scrooge"). Silva's examples include Cicero's argument that a common field (*compascuus*) may be used for common pasture (*compascere*), Juliet's "What's in a name?" and a long passage from Swift mocking the idea that banning words would ban vices. Silva says the topic corresponds to the [[figures-of-wordplay]].
+The topic of notation and conjugates argues from the relationship between language and what language refers to. "Notation" recognizes that a word is a label; "conjugates" recognizes that words and things can be brought together, directly (as in "hum," which sounds like what it means) or suggestively (as in the unpleasant sound of "Scrooge"). Silva's examples include Cicero's argument that a common field (*compascuus*) may be used for common pasture (*compascere*), Juliet's "What's in a name?" and a long passage from Swift mocking the idea that banning words would ban vices. Silva says the topic corresponds to the [figures of wordplay](../figures-of-wordplay/figures-of-wordplay.md).
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -41,8 +41,8 @@ The topic of notation and conjugates argues from the relationship between langua
 | Greek | None recorded |
 | Latin | notatio, conjugata |
 | English | notation and conjugates, etymology, words and things |
-| Related figures | [[figures-of-wordplay]], [[paronomasia]], [[onomatopoeia]], [[aphorismus]], [[metallage]] |
-| Related | [[figures-of-wordplay]], [[paronomasia]], [[onomatopoeia]], [[aphorismus]], [[metallage]] |
+| Related figures | [Figures of wordplay](../figures-of-wordplay/figures-of-wordplay.md), [paronomasia](../figures-of-wordplay/paronomasia.md), [onomatopoeia](../figures-of-sound/onomatopoeia.md), [aphorismus](../figures-of-refutation/aphorismus.md), [metallage](../figures-of-substitution/metallage.md) |
+| Related | [Figures of wordplay](../figures-of-wordplay/figures-of-wordplay.md), [paronomasia](../figures-of-wordplay/paronomasia.md), [onomatopoeia](../figures-of-sound/onomatopoeia.md), [aphorismus](../figures-of-refutation/aphorismus.md), [metallage](../figures-of-substitution/metallage.md) |
 
 ## How to use the topic to find arguments
 <!-- type: task -->

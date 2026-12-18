@@ -45,7 +45,7 @@ Tmesis, Greek for "a cutting," inserts a word or phrase inside a compound word o
 | Greek | tmesis |
 | Latin | dissectio |
 | English | a cutting |
-| Related | [[parenthesis]], [[hysterologia]], [[hyperbaton]], [[anastrophe]], [[diacope]] |
+| Related | [Parenthesis](parenthesis.md), [hysterologia](hysterologia.md), [hyperbaton](../figures-of-order/hyperbaton.md), [anastrophe](../figures-of-order/anastrophe.md), [diacope](../figures-of-repetition/diacope.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

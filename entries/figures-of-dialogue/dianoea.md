@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What dianoea is
 <!-- type: concept -->
 
-Dianoea, Greek for "a revolving in the mind," develops an argument through animated questions and answers. Silva notes it is sometimes simply the equivalent of [[anthypophora]], asking and answering one's own questions. The difference, where there is one, is scale and liveliness: dianoea carries a whole stretch of argument as a dialogue, often with changes of voice in [[delivery]].
+Dianoea, Greek for "a revolving in the mind," develops an argument through animated questions and answers. Silva notes it is sometimes simply the equivalent of [anthypophora](../figures-of-refutation/anthypophora.md), asking and answering one's own questions. The difference, where there is one, is scale and liveliness: dianoea carries a whole stretch of argument as a dialogue, often with changes of voice in [delivery](../canons-of-rhetoric/delivery.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,9 +42,9 @@ Dianoea, Greek for "a revolving in the mind," develops an argument through anima
 | Greek | dianoea |
 | Latin | None recorded |
 | English | animated dialogue |
-| See also | Rhetorical questions: [[erotema]] |
-| Canon | [[delivery]] |
-| Related | [[anthypophora]], [[sermocinatio]], [[communicatio]] |
+| See also | Rhetorical questions: [erotema](../figures-of-refutation/erotema.md) |
+| Canon | [Delivery](../canons-of-rhetoric/delivery.md) |
+| Related | [Anthypophora](../figures-of-refutation/anthypophora.md), [sermocinatio](../figures-of-amplification/sermocinatio.md), [communicatio](communicatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -26,18 +26,18 @@ date_drafted: 2026-12-17
 ## What the figures of omission are
 <!-- type: concept -->
 
-Silva's schemes of omission leave something out that the reader can restore: a word implied by context ([[ellipsis]]), the conjunctions between clauses ([[asyndeton]]), or the conjunctions between single words ([[brachylogia]]). Silva sets [[polysyndeton]], the excess of conjunctions, beside them as their opposite. Omission is also one of the four categories of change, subtraction.
+Silva's schemes of omission leave something out that the reader can restore: a word implied by context ([ellipsis](ellipsis.md)), the conjunctions between clauses ([asyndeton](asyndeton.md)), or the conjunctions between single words ([brachylogia](brachylogia.md)). Silva sets [polysyndeton](../figures-of-repetition/polysyndeton.md), the excess of conjunctions, beside them as their opposite. Omission is also one of the four categories of change, subtraction.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | What is left out |
 |---|---|
-| [[ellipsis]] | A word or phrase readily supplied from context |
-| [[asyndeton]] | Conjunctions between clauses |
-| [[brachylogia]] | Conjunctions between single words |
+| [Ellipsis](ellipsis.md) | A word or phrase readily supplied from context |
+| [Asyndeton](asyndeton.md) | Conjunctions between clauses |
+| [Brachylogia](brachylogia.md) | Conjunctions between single words |
 
-Silva lists [[polysyndeton]] ([[figures-of-repetition]]) here as the opposite of asyndeton. Other figures in this collection also omit: [[aposiopesis]] breaks off a sentence, [[anapodoton]] drops a main clause, and the zeugma figures ([[figures-of-division]]) leave a verb to be supplied.
+Silva lists [polysyndeton](../figures-of-repetition/polysyndeton.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)) here as the opposite of asyndeton. Other figures in this collection also omit: [aposiopesis](../figures-of-pathos/aposiopesis.md) breaks off a sentence, [anapodoton](../figures-of-grammar/anapodoton.md) drops a main clause, and the zeugma figures ([figures of division](../figures-of-division/figures-of-division.md)) leave a verb to be supplied.
 
 ## Using the set today
 <!-- type: principle -->

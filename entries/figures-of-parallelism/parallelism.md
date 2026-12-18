@@ -42,7 +42,7 @@ Parallelism, from the Greek *parallelos*, "side by side," is similarity of struc
 | Greek | parallelismus |
 | Latin | None recorded |
 | English | parallel structure |
-| Related | [[isocolon]], [[tricolon]], [[antithesis]], [[syncrisis]] |
+| Related | [Isocolon](../figures-of-repetition/isocolon.md), [tricolon](tricolon.md), [antithesis](../figures-of-balance/antithesis.md), [syncrisis](syncrisis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

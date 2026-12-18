@@ -42,7 +42,7 @@ Apocarteresis, from the Greek *apo*, "away from," and *karteresis*, "patient end
 | Greek | apocarteresis |
 | Latin | None recorded |
 | English | turning hope elsewhere |
-| Related | [[deprecatio]], [[euche]], [[paramythia]] |
+| Related | [Deprecatio](deprecatio.md), [euche](../figures-of-ethos/euche.md), [paramythia](paramythia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

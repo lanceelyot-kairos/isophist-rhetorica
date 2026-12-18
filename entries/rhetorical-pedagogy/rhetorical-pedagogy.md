@@ -28,23 +28,23 @@ date_drafted: 2026-12-17
 ## What rhetorical pedagogy is
 <!-- type: concept -->
 
-Rhetoric has been tied to schooling from Greek and Roman curricula through the medieval trivium and Renaissance humanist education. Methods varied, but a few assumptions held steady. Speaking and writing well are not only a gift; theory and practice can build on whatever talent a student brings ([[rhetorical-ability]]). Good communication has to be observed and taken apart before it can be learned ([[rhetorical-analysis]]), which is why the handbooks began as descriptions of what successful speakers did and only later hardened into an art, or *tekhne*.
+Rhetoric has been tied to schooling from Greek and Roman curricula through the medieval trivium and Renaissance humanist education. Methods varied, but a few assumptions held steady. Speaking and writing well are not only a gift; theory and practice can build on whatever talent a student brings ([rhetorical ability](rhetorical-ability.md)). Good communication has to be observed and taken apart before it can be learned ([rhetorical analysis](rhetorical-analysis.md)), which is why the handbooks began as descriptions of what successful speakers did and only later hardened into an art, or *tekhne*.
 
-Peter Ramus divided the whole enterprise into analysis and genesis: reading closely for strategies, then composing with them. Between the two sits [[imitation]], and around it a ladder of [[rhetorical-exercises]], from the [[progymnasmata]] up to full [[declamation]]. [[copia]] names both the goal of all this practice, a ready store of things to say and ways to say them, and the Renaissance textbook that taught it.
+Peter Ramus divided the whole enterprise into analysis and genesis: reading closely for strategies, then composing with them. Between the two sits [imitation](imitation.md), and around it a ladder of [rhetorical exercises](rhetorical-exercises.md), from the [progymnasmata](../progymnasmata/progymnasmata.md) up to full [declamation](declamation.md). [Copia](copia.md) names both the goal of all this practice, a ready store of things to say and ways to say them, and the Renaissance textbook that taught it.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Term | What it contributes |
 |---|---|
-| [[rhetorical-ability]] | The debate over talent, theory and practice that frames every curriculum |
-| [[rhetorical-analysis]] | Reading models for their figures, arguments and arrangement |
-| [[imitation]] | The bridge from reading to writing: borrowing form or content from a model |
-| [[rhetorical-exercises]] | Graded practice in varying, translating and condensing models |
-| [[copia]] | The abundance of ideas and expressions that practice is meant to build |
-| [[declamation]] | Complete practice speeches, the last stage of training |
+| [Rhetorical ability](rhetorical-ability.md) | The debate over talent, theory and practice that frames every curriculum |
+| [Rhetorical analysis](rhetorical-analysis.md) | Reading models for their figures, arguments and arrangement |
+| [Imitation](imitation.md) | The bridge from reading to writing: borrowing form or content from a model |
+| [Rhetorical exercises](rhetorical-exercises.md) | Graded practice in varying, translating and condensing models |
+| [Copia](copia.md) | The abundance of ideas and expressions that practice is meant to build |
+| [Declamation](declamation.md) | Complete practice speeches, the last stage of training |
 
-The [[progymnasmata]] form their own set: the fourteen preliminary exercises that come before declamation.
+The [progymnasmata](../progymnasmata/progymnasmata.md) form their own set: the fourteen preliminary exercises that come before declamation.
 
 ## Using the set today
 <!-- type: principle -->

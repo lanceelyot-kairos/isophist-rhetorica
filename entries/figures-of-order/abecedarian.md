@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What abecedarian is
 <!-- type: concept -->
 
-An abecedarian is an [[acrostic]] whose initial letters do not spell a word but follow, more or less, the order of the alphabet. Silva notes that it is not a figure from classical times. Its example: "Adorable, beautiful, charming, delightful, exciting, fantastic: you run the gamut from A to Z." Several Hebrew psalms, including Psalm 119, are alphabetic acrostics.
+An abecedarian is an [acrostic](acrostic.md) whose initial letters do not spell a word but follow, more or less, the order of the alphabet. Silva notes that it is not a figure from classical times. Its example: "Adorable, beautiful, charming, delightful, exciting, fantastic: you run the gamut from A to Z." Several Hebrew psalms, including Psalm 119, are alphabetic acrostics.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ An abecedarian is an [[acrostic]] whose initial letters do not spell a word but 
 | Greek | None recorded |
 | Latin | None recorded |
 | English | abecedarian, alphabetical acrostic |
-| Related | [[acrostic]], [[epanodos]] |
+| Related | [Acrostic](acrostic.md), [epanodos](../figures-of-repetition/epanodos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

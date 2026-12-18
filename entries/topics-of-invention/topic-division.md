@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What the topic of topic of division is
 <!-- type: concept -->
 
-The topic of division has two forms in Silva. Whole and parts amplifies or clarifies by describing a whole and its parts, or the parts that make it up; Thomas Wilson's example divides living creatures into those with reason and those without. It differs from [[topic-definition]] in that it does not classify the thing as a species in a genus. Subject and adjuncts considers what is essential to a thing (the subject) and what is accidental or characteristic (its adjuncts), as when the signs of spring, greening grass and singing birds, are used to argue that spring has come. Speeches of praise and blame used subject and adjuncts to list a person's characteristics (see [[progymnasma-encomium]]).
+The topic of division has two forms in Silva. Whole and parts amplifies or clarifies by describing a whole and its parts, or the parts that make it up; Thomas Wilson's example divides living creatures into those with reason and those without. It differs from [topic of definition](topic-definition.md) in that it does not classify the thing as a species in a genus. Subject and adjuncts considers what is essential to a thing (the subject) and what is accidental or characteristic (its adjuncts), as when the signs of spring, greening grass and singing birds, are used to argue that spring has come. Speeches of praise and blame used subject and adjuncts to list a person's characteristics (see [encomium](../progymnasmata/progymnasma-encomium.md)).
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ The topic of division has two forms in Silva. Whole and parts amplifies or clari
 | Latin | divisio, partitio |
 | English | division, whole and parts, subject and adjuncts |
 | Subtopics | Whole and parts; subject and adjuncts |
-| Related figures | [[figures-of-division]], [[merismus]], [[distributio]], [[taxis]], [[peristasis]], [[enargia]], [[epitheton]] |
-| Related | [[topic-definition]], [[partitio]], [[merismus]], [[distributio]], [[peristasis]], [[enargia]], [[progymnasma-encomium]] |
+| Related figures | [Figures of division](../figures-of-division/figures-of-division.md), [merismus](../figures-of-division/merismus.md), [distributio](../figures-of-division/distributio.md), [taxis](../figures-of-division/taxis.md), [peristasis](../figures-of-description/peristasis.md), [enargia](../figures-of-description/enargia.md), [epitheton](../figures-of-amplification/epitheton.md) |
+| Related | [Topic of definition](topic-definition.md), [partitio](../parts-of-an-oration/partitio.md), [merismus](../figures-of-division/merismus.md), [distributio](../figures-of-division/distributio.md), [peristasis](../figures-of-description/peristasis.md), [enargia](../figures-of-description/enargia.md), [encomium](../progymnasmata/progymnasma-encomium.md) |
 
 ## How to use the topic to find arguments
 <!-- type: task -->

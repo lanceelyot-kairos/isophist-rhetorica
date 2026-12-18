@@ -38,7 +38,7 @@ date_drafted: 2026-12-17
 ## What metonymy is
 <!-- type: concept -->
 
-Metonymy, Greek for "change of name," refers to something by naming an attribute or associated thing: "The pen is mightier than the sword," where the pen stands for writing and the sword for war. Other examples from Silva: "word from the crown," and the IRS sending "a couple of suits." Puttenham called it "the misnamer." Silva also lists it among the figures of naming, with [[antonomasia]].
+Metonymy, Greek for "change of name," refers to something by naming an attribute or associated thing: "The pen is mightier than the sword," where the pen stands for writing and the sword for war. Other examples from Silva: "word from the crown," and the IRS sending "a couple of suits." Puttenham called it "the misnamer." Silva also lists it among the figures of naming, with [antonomasia](../figures-of-substitution/antonomasia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,8 +49,8 @@ Metonymy, Greek for "change of name," refers to something by naming an attribute
 | Greek | metonymia |
 | Latin | denominatio, transnominatio |
 | English | the misnamer, change of name |
-| Topic of invention | Part and whole; subject and adjuncts, in [[topics-of-invention]] |
-| Related | [[synecdoche]], [[hypallage]], [[metalepsis]], [[antonomasia]] |
+| Topic of invention | Part and whole; subject and adjuncts, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Synecdoche](synecdoche.md), [hypallage](../figures-of-order/hypallage.md), [metalepsis](metalepsis.md), [antonomasia](../figures-of-substitution/antonomasia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

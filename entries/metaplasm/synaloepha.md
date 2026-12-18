@@ -46,7 +46,7 @@ Synaloepha, from the Greek for "to smear or melt together," omits one of two vow
 | Greek | synaloepha, synalepha, episynaloepha |
 | Latin | deletio |
 | English | contraction |
-| Related | [[ecthlipsis]], [[syncope]], [[synaeresis]] |
+| Related | [Ecthlipsis](ecthlipsis.md), [syncope](syncope.md), [synaeresis](synaeresis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

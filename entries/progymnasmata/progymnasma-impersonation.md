@@ -44,14 +44,14 @@ This is the first exercise that is dramatic in form. Until now the student spoke
 |---|---|
 | Greek | ethopoeia; prosopopoeia (for speech given to the dead, objects or abstractions, by some accounts) |
 | Latin | adlocutio (Priscian) |
-| Set and position | [[progymnasmata]], 11 of 14 |
-| Previous and next | [[progymnasma-comparison]], [[progymnasma-description]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 11 of 14 |
+| Previous and next | [Comparison](progymnasma-comparison.md), [description](progymnasma-description.md) |
 | Style qualities to fit | clarity, conciseness, floridity, lack of finish, absence of figures |
 | Time frame | past, present, future |
 | Classical example | Hercules answering Eurystheus when given his labors (Aphthonius) |
 
 > [!note] For Lance
-> The handbooks do not agree on where ethopoeia ends and prosopopoeia begins. I put both names on this entry and left the distinction to the figure entries, [[ethopoeia]] and [[prosopopoeia]], when they are written.
+> The handbooks do not agree on where ethopoeia ends and prosopopoeia begins. I put both names on this entry and left the distinction to the figure entries, [ethopoeia](../figures-of-description/ethopoeia.md) and [prosopopoeia](../figures-of-comparison/prosopopoeia.md), when they are written.
 
 ## How to write a speech in character
 <!-- type: task -->

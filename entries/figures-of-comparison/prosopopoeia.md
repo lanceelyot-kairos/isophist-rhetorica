@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What prosopopoeia is
 <!-- type: concept -->
 
-Prosopopoeia, from the Greek for "making a face" or "making a person," gives human qualities or speech to an abstraction or object. Silva files the figure under its English name, personification, and gives Iago's "jealousy... the green-ey'd monster which doth mock / The meat it feeds on." Puttenham called it "the counterfeit in personation." Silva notes the term also names the progymnasmata exercise of impersonation ([[progymnasma-impersonation]]), and that personification overlaps with [[ethopoeia]].
+Prosopopoeia, from the Greek for "making a face" or "making a person," gives human qualities or speech to an abstraction or object. Silva files the figure under its English name, personification, and gives Iago's "jealousy... the green-ey'd monster which doth mock / The meat it feeds on." Puttenham called it "the counterfeit in personation." Silva notes the term also names the progymnasmata exercise of impersonation ([impersonation](../progymnasmata/progymnasma-impersonation.md)), and that personification overlaps with [ethopoeia](../figures-of-description/ethopoeia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Prosopopoeia, from the Greek for "making a face" or "making a person," gives hum
 | Greek | prosopopoeia, prosopeia |
 | Latin | conformatio, personae confictio |
 | English | personification, the counterfeit in personation, counterfait in personation |
-| Related | [[ethopoeia]], [[prosopographia]], [[apostrophe]], [[enargia]], [[progymnasma-impersonation]], [[sermocinatio]] |
+| Related | [Ethopoeia](../figures-of-description/ethopoeia.md), [prosopographia](../figures-of-description/prosopographia.md), [apostrophe](../figures-of-pathos/apostrophe.md), [enargia](../figures-of-description/enargia.md), [impersonation](../progymnasmata/progymnasma-impersonation.md), [sermocinatio](../figures-of-amplification/sermocinatio.md) |
 
 > [!note] For Lance
 > Silva files the figure at personification and calls prosopopoeia its synonym, so under the Greek-first rule the entry is prosopopoeia and personification is a stub. The Silva link points to the prosopopoeia page; the personification page has the examples.

@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What diaeresis is
 <!-- type: concept -->
 
-Diaeresis, Greek for "division," has two senses in Silva. The first is logical: dividing a genus into its species, as a classification does. The second is a change in sound, a metaplasm: splitting one syllable into two, as in Silva's example of a professor who pronounced "medieval" as "medi-eval." The figure is related to [[partitio]], the part of an oration that lays out the divisions of a case.
+Diaeresis, Greek for "division," has two senses in Silva. The first is logical: dividing a genus into its species, as a classification does. The second is a change in sound, a metaplasm: splitting one syllable into two, as in Silva's example of a professor who pronounced "medieval" as "medi-eval." The figure is related to [partitio](../parts-of-an-oration/partitio.md), the part of an oration that lays out the divisions of a case.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,8 +45,8 @@ Diaeresis, Greek for "division," has two senses in Silva. The first is logical: 
 | Greek | diaeresis |
 | Latin | divisio, partitio |
 | English | division |
-| Topic of invention | Division, in [[topics-of-invention]] |
-| Related | [[merismus]], [[partitio]], [[distributio]] |
+| Topic of invention | Division, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Merismus](merismus.md), [partitio](../parts-of-an-oration/partitio.md), [distributio](distributio.md) |
 
 > [!note] For Lance
 > Silva's page sits at the URL spelling diaresis; the entry uses the standard spelling.

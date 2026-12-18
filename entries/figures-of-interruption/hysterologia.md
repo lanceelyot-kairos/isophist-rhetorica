@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What hysterologia is
 <!-- type: concept -->
 
-Hysterologia, from the Greek for "later speech," is a kind of [[hyperbaton]] or [[parenthesis]] that puts a phrase between a preposition and its object. Silva's example: "I jumped into, with as much enthusiasm as a teenager has hormones, my speech on abstinence." Silva notes that Sherry uses the term as a synonym for hysteron proteron, putting the later thing first.
+Hysterologia, from the Greek for "later speech," is a kind of [hyperbaton](../figures-of-order/hyperbaton.md) or [parenthesis](parenthesis.md) that puts a phrase between a preposition and its object. Silva's example: "I jumped into, with as much enthusiasm as a teenager has hormones, my speech on abstinence." Silva notes that Sherry uses the term as a synonym for hysteron proteron, putting the later thing first.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Hysterologia, from the Greek for "later speech," is a kind of [[hyperbaton]] or 
 | Greek | hysterologia |
 | Latin | prepostera loquutio |
 | English | later speech |
-| Related | [[parenthesis]], [[tmesis]], [[hyperbaton]], [[anastrophe]] |
+| Related | [Parenthesis](parenthesis.md), [tmesis](tmesis.md), [hyperbaton](../figures-of-order/hyperbaton.md), [anastrophe](../figures-of-order/anastrophe.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -42,7 +42,7 @@ Accismus, Greek for "coyness" or "affectation," is a feigned refusal of somethin
 | Greek | accismus |
 | Latin | None recorded |
 | English | apparent refusal |
-| Related | [[litotes]] |
+| Related | [Litotes](litotes.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

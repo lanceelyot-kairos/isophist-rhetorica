@@ -32,7 +32,7 @@ date_drafted: 2026-12-16
 ## What the vituperation exercise is
 <!-- type: concept -->
 
-Vituperation blames a particular person. It follows the encomium's headings exactly, turned to censure: bad origins, poor upbringing, and above all deeds that show vice. Where the [[progymnasma-commonplace]] attacked a general vice, vituperation attacks one person who embodies it.
+Vituperation blames a particular person. It follows the encomium's headings exactly, turned to censure: bad origins, poor upbringing, and above all deeds that show vice. Where the [commonplace](progymnasma-commonplace.md) attacked a general vice, vituperation attacks one person who embodies it.
 
 Silva points to famous invectives as the models behind the exercise, such as Demosthenes' speeches against Philip of Macedon and Cicero's against Mark Antony.
 
@@ -44,9 +44,9 @@ Silva points to famous invectives as the models behind the exercise, such as Dem
 | Greek | psogos |
 | Latin | vituperatio (Priscian) |
 | English | vituperation, invective |
-| Set and position | [[progymnasmata]], 9 of 14 |
-| Previous and next | [[progymnasma-encomium]], [[progymnasma-comparison]] |
-| Opposite | [[progymnasma-encomium]] |
+| Set and position | [Progymnasmata](progymnasmata.md), 9 of 14 |
+| Previous and next | [Encomium](progymnasma-encomium.md), [comparison](progymnasma-comparison.md) |
+| Opposite | [Encomium](progymnasma-encomium.md) |
 | Classical models | Demosthenes' *Philippics*; Cicero's *Philippics* against Antony |
 
 ## How to write a vituperation

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What tasis is
 <!-- type: concept -->
 
-Tasis, Latin extensio, sustains the pronunciation of a word or phrase because of its pleasant sound. Silva calls it a figure of [[delivery]] and gives a playful example: "I have no idea what 'mellifluous' means, but just saying it does me a world of good: 'mel-li-flu-ous.' Mmmm." Silva contrasts it with [[onomatopoeia]], which matches sound to meaning, while tasis cares only for the pleasure of the sound.
+Tasis, Latin extensio, sustains the pronunciation of a word or phrase because of its pleasant sound. Silva calls it a figure of [delivery](../canons-of-rhetoric/delivery.md) and gives a playful example: "I have no idea what 'mellifluous' means, but just saying it does me a world of good: 'mel-li-flu-ous.' Mmmm." Silva contrasts it with [onomatopoeia](onomatopoeia.md), which matches sound to meaning, while tasis cares only for the pleasure of the sound.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Tasis, Latin extensio, sustains the pronunciation of a word or phrase because of
 | Greek | tasis |
 | Latin | extensio |
 | English | sustained sound |
-| Related | [[onomatopoeia]], [[delivery]] |
+| Related | [Onomatopoeia](onomatopoeia.md), [delivery](../canons-of-rhetoric/delivery.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

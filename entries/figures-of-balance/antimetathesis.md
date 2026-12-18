@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What antimetathesis is
 <!-- type: concept -->
 
-Antimetathesis, from the Greek *anti*, "against," and *metatithenai*, "to transpose," inverts the members of an [[antithesis]]. Silva gives only the definition. Our reading: after stating a contrast, the speaker reverses its terms, which brings it close to [[antimetabole]], the repetition of words in reverse order; the difference is that antimetathesis works on the opposed members of a contrast.
+Antimetathesis, from the Greek *anti*, "against," and *metatithenai*, "to transpose," inverts the members of an [antithesis](antithesis.md). Silva gives only the definition. Our reading: after stating a contrast, the speaker reverses its terms, which brings it close to [antimetabole](../figures-of-order/antimetabole.md), the repetition of words in reverse order; the difference is that antimetathesis works on the opposed members of a contrast.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Antimetathesis, from the Greek *anti*, "against," and *metatithenai*, "to transp
 | Greek | antimetathesis |
 | Latin | None recorded |
 | English | counterchange |
-| Related | [[antithesis]], [[antimetabole]], [[chiasmus]] |
+| Related | [Antithesis](antithesis.md), [antimetabole](../figures-of-order/antimetabole.md), [chiasmus](../figures-of-order/chiasmus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

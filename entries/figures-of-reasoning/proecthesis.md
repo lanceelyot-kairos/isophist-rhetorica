@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What proecthesis is
 <!-- type: concept -->
 
-Proecthesis, from the Greek for "a setting out by way of conclusion," ends with a reason that justifies what came before. Silva's example is Matthew 9:13, where a saying closes with the reason for it: "for I am not come to call the righteous, but sinners to repentance." It is [[aetiologia]] placed at the end.
+Proecthesis, from the Greek for "a setting out by way of conclusion," ends with a reason that justifies what came before. Silva's example is Matthew 9:13, where a saying closes with the reason for it: "for I am not come to call the righteous, but sinners to repentance." It is [aetiologia](aetiologia.md) placed at the end.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Proecthesis, from the Greek for "a setting out by way of conclusion," ends with 
 | Greek | proecthesis |
 | Latin | expositio |
 | English | None recorded |
-| Related | [[aetiologia]], [[epiphonema]], [[enthymeme]] |
+| Related | [Aetiologia](aetiologia.md), [epiphonema](../figures-of-summary/epiphonema.md), [enthymeme](enthymeme.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

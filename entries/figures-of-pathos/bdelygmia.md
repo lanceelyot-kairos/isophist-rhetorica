@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What bdelygmia is
 <!-- type: concept -->
 
-Bdelygmia, Greek for "nausea, disgust," expresses hatred and abhorrence of a person, word or deed. Silva's example is from Shakespeare's *Troilus and Cressida*: "I do hate a proud man, as I do hate the engend'ring of toads." Where [[ara]] curses, bdelygmia recoils; the speaker's disgust is itself the argument. Silva relates it to [[apodioxis]], the indignant rejection of an argument as absurd.
+Bdelygmia, Greek for "nausea, disgust," expresses hatred and abhorrence of a person, word or deed. Silva's example is from Shakespeare's *Troilus and Cressida*: "I do hate a proud man, as I do hate the engend'ring of toads." Where [ara](ara.md) curses, bdelygmia recoils; the speaker's disgust is itself the argument. Silva relates it to [apodioxis](../figures-of-refutation/apodioxis.md), the indignant rejection of an argument as absurd.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Bdelygmia, Greek for "nausea, disgust," expresses hatred and abhorrence of a per
 | Greek | bdelygmia |
 | Latin | abominatio |
 | English | abomination |
-| Related | [[apodioxis]], [[exouthenismos]], [[ara]] |
+| Related | [Apodioxis](../figures-of-refutation/apodioxis.md), [exouthenismos](exouthenismos.md), [ara](ara.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

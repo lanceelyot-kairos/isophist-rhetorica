@@ -26,26 +26,26 @@ date_drafted: 2026-12-17
 ## What the figures of definition are
 <!-- type: concept -->
 
-Defining is a basic mode of discourse, Silva notes, and definition is one of the topics of invention. The figures of definition define directly ([[horismus]]), talk around a name ([[periphrasis]]), pile up qualities without a definition ([[systrophe]]), or rename something to shrink it ([[meiosis]]) or enlarge it ([[auxesis]]).
+Defining is a basic mode of discourse, Silva notes, and definition is one of the topics of invention. The figures of definition define directly ([horismus](horismus.md)), talk around a name ([periphrasis](periphrasis.md)), pile up qualities without a definition ([systrophe](systrophe.md)), or rename something to shrink it ([meiosis](meiosis.md)) or enlarge it ([auxesis](../figures-of-amplification/auxesis.md)).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | How it defines |
 |---|---|
-| [[horismus]] | A brief, clear definition, often by difference |
-| [[periphrasis]] | A descriptive phrase in place of a name |
-| [[systrophe]] | Many qualities listed, with no explicit definition |
-| [[meiosis]] | A name smaller than the thing deserves |
-| [[circumlocution]] | Stub: the Latin-English name for periphrasis |
-| [[tapinosis]] | Stub: a synonym for meiosis |
+| [Horismus](horismus.md) | A brief, clear definition, often by difference |
+| [Periphrasis](periphrasis.md) | A descriptive phrase in place of a name |
+| [Systrophe](systrophe.md) | Many qualities listed, with no explicit definition |
+| [Meiosis](meiosis.md) | A name smaller than the thing deserves |
+| [Circumlocution](circumlocution.md) | Stub: the Latin-English name for periphrasis |
+| [Tapinosis](tapinosis.md) | Stub: a synonym for meiosis |
 
-Silva also lists these figures of definition, filed in other sets here: [[auxesis]] ([[figures-of-amplification]]); [[correctio]] (a stub for [[epanorthosis]]); [[exergasia]] and [[synonymia]] ([[figures-of-repetition]]); and [[parenthesis]] ([[figures-of-interruption]]).
+Silva also lists these figures of definition, filed in other sets here: [auxesis](../figures-of-amplification/auxesis.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [correctio](../figures-of-amplification/correctio.md) (a stub for [epanorthosis](../figures-of-pathos/epanorthosis.md)); [exergasia](../figures-of-repetition/exergasia.md) and [synonymia](../figures-of-repetition/synonymia.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); and [parenthesis](../figures-of-interruption/parenthesis.md) ([figures of interruption](../figures-of-interruption/figures-of-interruption.md)).
 
 ## Using the set today
 <!-- type: principle -->
 
-Definitions are where arguments are often won: whoever sets the definition sets the terms of the dispute (the definitional [[stasis]]). In professional writing, a clear horismus in a policy or spec prevents more disputes than any later clause.
+Definitions are where arguments are often won: whoever sets the definition sets the terms of the dispute (the definitional [stasis](../canons-of-rhetoric/stasis.md)). In professional writing, a clear horismus in a policy or spec prevents more disputes than any later clause.
 
 ## Machine rhetorics: definitions that drift
 <!-- type: machine-rhetorics -->

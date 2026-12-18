@@ -33,7 +33,7 @@ date_drafted: 2026-12-16
 ## What metastasis is
 <!-- type: concept -->
 
-Metastasis, from Greek words meaning "beyond" and "placing," denies an opponent's arguments and turns them back against the opponent. Puttenham called it "the flitting figure" or "the remove." Where [[anticategoria]] turns back a charge, metastasis turns back an argument.
+Metastasis, from Greek words meaning "beyond" and "placing," denies an opponent's arguments and turns them back against the opponent. Puttenham called it "the flitting figure" or "the remove." Where [anticategoria](anticategoria.md) turns back a charge, metastasis turns back an argument.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Metastasis, from Greek words meaning "beyond" and "placing," denies an opponent'
 | Greek | metastasis |
 | Latin | transmotio |
 | English | the flitting figure, the remove |
-| Related | [[anticategoria]], [[refutatio]] |
+| Related | [Anticategoria](anticategoria.md), [refutatio](../parts-of-an-oration/refutatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -28,38 +28,38 @@ date_drafted: 2026-12-17
 ## What the metaplasm are
 <!-- type: concept -->
 
-Metaplasm, from the Greek *metaplasso*, "to mold differently," is Silva's general term for orthographical figures: changes to the letters or syllables of a single word. They follow the four categories of change the tradition used for all figures: addition, omission, transposition and substitution. Rhetoricians treated metaplasms as conscious choices made for eloquence or meter. Grammarians discussed the same changes, made by accident, as faults (see [[barbarism]]). The difference is intent and effect, not the change itself.
+Metaplasm, from the Greek *metaplasso*, "to mold differently," is Silva's general term for orthographical figures: changes to the letters or syllables of a single word. They follow the four categories of change the tradition used for all figures: addition, omission, transposition and substitution. Rhetoricians treated metaplasms as conscious choices made for eloquence or meter. Grammarians discussed the same changes, made by accident, as faults (see [barbarism](../figures-of-vice/barbarism.md)). The difference is intent and effect, not the change itself.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | The change | Where in the word |
 |---|---|---|
-| [[prothesis]] | Adds a letter or syllable | Beginning |
-| [[epenthesis]] | Adds a letter or syllable | Middle |
-| [[paragoge]] | Adds a letter or syllable | End |
-| [[diastole]] | Lengthens a vowel or syllable | Any |
-| [[aphaeresis]] | Omits a letter or syllable | Beginning |
-| [[syncope]] | Omits a letter or syllable | Middle |
-| [[apocope]] | Omits a letter or syllable | End |
-| [[ecthlipsis]] | Elides letters for meter (Latin) | Word ending |
-| [[synaloepha]] | Merges two vowels across words | Between words |
-| [[synaeresis]] | Contracts two syllables into one | Any |
-| [[systole]] | Shortens a long vowel | Any |
-| [[antisthecon]] | Substitutes one sound or letter for another | Any |
+| [Prothesis](prothesis.md) | Adds a letter or syllable | Beginning |
+| [Epenthesis](epenthesis.md) | Adds a letter or syllable | Middle |
+| [Paragoge](paragoge.md) | Adds a letter or syllable | End |
+| [Diastole](diastole.md) | Lengthens a vowel or syllable | Any |
+| [Aphaeresis](aphaeresis.md) | Omits a letter or syllable | Beginning |
+| [Syncope](syncope.md) | Omits a letter or syllable | Middle |
+| [Apocope](apocope.md) | Omits a letter or syllable | End |
+| [Ecthlipsis](ecthlipsis.md) | Elides letters for meter (Latin) | Word ending |
+| [Synaloepha](synaloepha.md) | Merges two vowels across words | Between words |
+| [Synaeresis](synaeresis.md) | Contracts two syllables into one | Any |
+| [Systole](systole.md) | Shortens a long vowel | Any |
+| [Antisthecon](antisthecon.md) | Substitutes one sound or letter for another | Any |
 
-Silva also lists these, filed in other sets here: [[diaeresis]] ([[figures-of-division]]), [[ellipsis]] ([[figures-of-omission]]) and [[metathesis]] ([[figures-of-order]]), the metaplasm by transposition.
+Silva also lists these, filed in other sets here: [diaeresis](../figures-of-division/diaeresis.md) ([figures of division](../figures-of-division/figures-of-division.md)), [ellipsis](../figures-of-omission/ellipsis.md) ([figures of omission](../figures-of-omission/figures-of-omission.md)) and [metathesis](../figures-of-order/metathesis.md) ([figures of order](../figures-of-order/figures-of-order.md)), the metaplasm by transposition.
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[episynaloephe]] | Blends two syllables into one |
+| [Episynaloephe](episynaloephe.md) | Blends two syllables into one |
 
 ## Using the set today
 <!-- type: principle -->
 
-The metaplasms come in pairs of opposites by position: [[prothesis]] and [[aphaeresis]] at the beginning, [[epenthesis]] and [[syncope]] in the middle, [[paragoge]] and [[apocope]] at the end, [[diastole]] and [[systole]] for length. Seeing them as a grid makes them easy to learn and shows that the same tool serves verse, dialect, wordplay and, by accident, error.
+The metaplasms come in pairs of opposites by position: [prothesis](prothesis.md) and [aphaeresis](aphaeresis.md) at the beginning, [epenthesis](epenthesis.md) and [syncope](syncope.md) in the middle, [paragoge](paragoge.md) and [apocope](apocope.md) at the end, [diastole](diastole.md) and [systole](systole.md) for length. Seeing them as a grid makes them easy to learn and shows that the same tool serves verse, dialect, wordplay and, by accident, error.
 
 ## Machine rhetorics: string changes
 <!-- type: machine-rhetorics -->

@@ -26,40 +26,40 @@ date_drafted: 2026-12-17
 ## What the figures of description are
 <!-- type: concept -->
 
-The figures of description share one aim: to place something before the audience's eyes, so that hearing about it feels close to seeing it. [[enargia]] is the general name for that aim. Most of the other figures in the set are enargia narrowed to one kind of subject, and their Greek names say which: *topo-* for place, *chrono-* for time, *pragmato-* for action, *prosopo-* for a face or person.
+The figures of description share one aim: to place something before the audience's eyes, so that hearing about it feels close to seeing it. [Enargia](enargia.md) is the general name for that aim. Most of the other figures in the set are enargia narrowed to one kind of subject, and their Greek names say which: *topo-* for place, *chrono-* for time, *pragmato-* for action, *prosopo-* for a face or person.
 
-Description also connects to invention. Silva ties nearly every figure here to the topic of subject and adjuncts, since describing something means listing its attributes, and to the progymnasmata exercise of [[progymnasma-description]].
+Description also connects to invention. Silva ties nearly every figure here to the topic of subject and adjuncts, since describing something means listing its attributes, and to the progymnasmata exercise of [description](../progymnasmata/progymnasma-description.md).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | What it describes |
 |---|---|
-| [[enargia]] | The general name: any vivid description |
-| [[ekphrasis]] | Vivid description; later, the description of a work of art |
-| [[hypotyposis]] | Stub: a synonym for enargia |
-| [[topographia]] | A real place |
-| [[topothesia]] | An imaginary place |
-| [[chorographia]] | A nation or country |
-| [[geographia]] | The earth |
-| [[hydrographia]] | Water |
-| [[anemographia]] | Wind |
-| [[dendrographia]] | A tree |
-| [[astrothesia]] | Stars |
-| [[chronographia]] | A time or season |
-| [[pragmatographia]] | An action or event |
-| [[prosopographia]] | A face or person, real or imagined |
-| [[characterismus]] | A person's character |
-| [[ethopoeia]] | A person's manners and habits |
-| [[effictio]] | A person's body, head to foot |
-| [[icon]] | A person's likeness, through imagery |
-| [[peristasis]] | The circumstances around a person or event |
+| [Enargia](enargia.md) | The general name: any vivid description |
+| [Ekphrasis](ekphrasis.md) | Vivid description; later, the description of a work of art |
+| [Hypotyposis](hypotyposis.md) | Stub: a synonym for enargia |
+| [Topographia](topographia.md) | A real place |
+| [Topothesia](topothesia.md) | An imaginary place |
+| [Chorographia](chorographia.md) | A nation or country |
+| [Geographia](geographia.md) | The earth |
+| [Hydrographia](hydrographia.md) | Water |
+| [Anemographia](anemographia.md) | Wind |
+| [Dendrographia](dendrographia.md) | A tree |
+| [Astrothesia](astrothesia.md) | Stars |
+| [Chronographia](chronographia.md) | A time or season |
+| [Pragmatographia](pragmatographia.md) | An action or event |
+| [Prosopographia](prosopographia.md) | A face or person, real or imagined |
+| [Characterismus](characterismus.md) | A person's character |
+| [Ethopoeia](ethopoeia.md) | A person's manners and habits |
+| [Effictio](effictio.md) | A person's body, head to foot |
+| [Icon](icon.md) | A person's likeness, through imagery |
+| [Peristasis](peristasis.md) | The circumstances around a person or event |
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[mimesis]] | Imitates another's words or manner |
+| [Mimesis](mimesis.md) | Imitates another's words or manner |
 
 ## Using the set today
 <!-- type: principle -->

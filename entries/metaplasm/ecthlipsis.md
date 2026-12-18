@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What ecthlipsis is
 <!-- type: concept -->
 
-Ecthlipsis, from the Greek for "squeezing out," omits or elides letters or syllables for the sake of meter, often a final "m" and the vowel before it. Silva calls it a metaplasm specific to Latin. Mosellanus's example scans "Multum ille et terris" as "Mult'ill'et terris." It is close to [[synaloepha]], which elides a vowel before another vowel.
+Ecthlipsis, from the Greek for "squeezing out," omits or elides letters or syllables for the sake of meter, often a final "m" and the vowel before it. Silva calls it a metaplasm specific to Latin. Mosellanus's example scans "Multum ille et terris" as "Mult'ill'et terris." It is close to [synaloepha](synaloepha.md), which elides a vowel before another vowel.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Ecthlipsis, from the Greek for "squeezing out," omits or elides letters or sylla
 | Greek | ecthlipsis |
 | Latin | elisio |
 | English | elision |
-| Related | [[synaloepha]], [[apocope]], [[synaeresis]] |
+| Related | [Synaloepha](synaloepha.md), [apocope](apocope.md), [synaeresis](synaeresis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

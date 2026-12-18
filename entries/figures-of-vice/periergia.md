@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What periergia is
 <!-- type: concept -->
 
-Periergia, from the Greek for "excessive work," is the overuse of words or figures of speech. Silva says it can be treated as a synonym of [[macrologia]], but Puttenham's term "over-labour" suggests a difference: periergia is language that sounds overworked, not merely long. Silva lists [[aschematiston]], plain unadorned speech, as its opposite.
+Periergia, from the Greek for "excessive work," is the overuse of words or figures of speech. Silva says it can be treated as a synonym of [macrologia](macrologia.md), but Puttenham's term "over-labour" suggests a difference: periergia is language that sounds overworked, not merely long. Silva lists [aschematiston](aschematiston.md), plain unadorned speech, as its opposite.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Periergia, from the Greek for "excessive work," is the overuse of words or figur
 | Greek | periergia |
 | Latin | sedulitas superflua |
 | English | over-labor, the curious |
-| Related | [[macrologia]], [[hyperbole]], [[aschematiston]] |
+| Related | [Macrologia](macrologia.md), [hyperbole](../figures-of-amplification/hyperbole.md), [aschematiston](aschematiston.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

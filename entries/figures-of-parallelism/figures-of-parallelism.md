@@ -26,18 +26,18 @@ date_drafted: 2026-12-17
 ## What the figures of parallelism are
 <!-- type: concept -->
 
-[[parallelism]] is a basic way of organizing discourse, Silva notes, at the scale of a whole document or of a single sentence, and it combines readily with other figures. The figures in this group are parallelism itself and its particular forms.
+[Parallelism](parallelism.md) is a basic way of organizing discourse, Silva notes, at the scale of a whole document or of a single sentence, and it combines readily with other figures. The figures in this group are parallelism itself and its particular forms.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
 
 | Figure | The parallel form |
 |---|---|
-| [[parallelism]] | Similar structure across related words, phrases or clauses |
-| [[tricolon]] | Three parallel members of equal length |
-| [[syncrisis]] | Comparison and contrast in parallel clauses |
+| [Parallelism](parallelism.md) | Similar structure across related words, phrases or clauses |
+| [Tricolon](tricolon.md) | Three parallel members of equal length |
+| [Syncrisis](syncrisis.md) | Comparison and contrast in parallel clauses |
 
-Silva also lists these figures of parallelism, filed in other sets here: [[antithesis]] ([[figures-of-balance]]); [[climax]] ([[figures-of-amplification]]); [[isocolon]], [[diazeugma]], [[homoioptoton]] and [[homoioteleuton]] ([[figures-of-repetition]]); [[zeugma]] and [[syllepsis]] ([[figures-of-division]]).
+Silva also lists these figures of parallelism, filed in other sets here: [antithesis](../figures-of-balance/antithesis.md) ([figures of balance](../figures-of-balance/figures-of-balance.md)); [climax](../figures-of-amplification/climax.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [isocolon](../figures-of-repetition/isocolon.md), [diazeugma](../figures-of-repetition/diazeugma.md), [homoioptoton](../figures-of-repetition/homoioptoton.md) and [homoioteleuton](../figures-of-repetition/homoioteleuton.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); [zeugma](../figures-of-division/zeugma.md) and [syllepsis](../figures-of-division/syllepsis.md) ([figures of division](../figures-of-division/figures-of-division.md)).
 
 ## Using the set today
 <!-- type: principle -->

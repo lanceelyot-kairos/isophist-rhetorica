@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What period is
 <!-- type: concept -->
 
-A period, from the Greek *periodos*, "going around, course," is a sentence that holds back the completion of its sense until the end. Silva notes that the form suits Greek and Latin, which favor the verb at the end, and that English can only approximate it. Its example is the opening of *Paradise Lost*, where the main verb, "Sing," arrives only in the sixth line. Silva relates the period to [[membrum]] and [[articulus]], the units it is built from. Aristotle contrasts the periodic style with the loose, running style.
+A period, from the Greek *periodos*, "going around, course," is a sentence that holds back the completion of its sense until the end. Silva notes that the form suits Greek and Latin, which favor the verb at the end, and that English can only approximate it. Its example is the opening of *Paradise Lost*, where the main verb, "Sing," arrives only in the sixth line. Silva relates the period to [membrum](membrum.md) and [articulus](articulus.md), the units it is built from. Aristotle contrasts the periodic style with the loose, running style.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ A period, from the Greek *periodos*, "going around, course," is a sentence that 
 | Greek | periodos, hirmos |
 | Latin | ambitus, circumductum, continuatio, conclusio |
 | English | periodic sentence, long loose |
-| Related | [[membrum]], [[articulus]], [[hyperbaton]] |
+| Related | [Membrum](membrum.md), [articulus](articulus.md), [hyperbaton](../figures-of-order/hyperbaton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

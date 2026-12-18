@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What paraenesis is
 <!-- type: concept -->
 
-Paraenesis, Greek for "exhortation, recommendation," is a warning of impending evil. Its Latin names are admonitio and sapientia. Silva relates it to [[ominatio]], the prophecy of evil, and to the topic of testimony from the supernatural (see [[topics-of-invention]]). Our reading: ominatio foretells, while paraenesis warns so that the evil can be avoided; the warning implies a course of action.
+Paraenesis, Greek for "exhortation, recommendation," is a warning of impending evil. Its Latin names are admonitio and sapientia. Silva relates it to [ominatio](ominatio.md), the prophecy of evil, and to the topic of testimony from the supernatural (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Our reading: ominatio foretells, while paraenesis warns so that the evil can be avoided; the warning implies a course of action.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Paraenesis, Greek for "exhortation, recommendation," is a warning of impending e
 | Greek | paraenesis |
 | Latin | admonitio |
 | English | warning, admonition |
-| Related | [[ominatio]], [[cataplexis]], [[ara]], [[dehortatio]] |
+| Related | [Ominatio](ominatio.md), [cataplexis](cataplexis.md), [ara](ara.md), [dehortatio](dehortatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

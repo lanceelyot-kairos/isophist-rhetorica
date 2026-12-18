@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What graecismus is
 <!-- type: concept -->
 
-Graecismus, Latin for "Greekism," is the use of Greek words, examples or grammatical structures in another language. Silva notes it is sometimes considered an affectation of erudition. In Latin and early English rhetoric it named a specific temptation for educated writers; in general terms it is a kind of [[soraismus]] centered on one prestige language. Silva gives no Greek name, so this collection keeps the Latin headword.
+Graecismus, Latin for "Greekism," is the use of Greek words, examples or grammatical structures in another language. Silva notes it is sometimes considered an affectation of erudition. In Latin and early English rhetoric it named a specific temptation for educated writers; in general terms it is a kind of [soraismus](soraismus.md) centered on one prestige language. Silva gives no Greek name, so this collection keeps the Latin headword.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Graecismus, Latin for "Greekism," is the use of Greek words, examples or grammat
 | Greek | None recorded |
 | Latin | graecismus |
 | English | Greekism |
-| Related | [[soraismus]], [[cacozelia]], [[barbarism]] |
+| Related | [Soraismus](soraismus.md), [cacozelia](cacozelia.md), [barbarism](barbarism.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

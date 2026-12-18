@@ -31,7 +31,7 @@ date_drafted: 2026-12-16
 ## What pathos is
 <!-- type: concept -->
 
-Pathos is the appeal to emotion. Cicero recommended it for the conclusion of a speech ([[peroratio]]), though it works anywhere. Aristotle's *Rhetoric* discusses at length how to move different emotions in different groups of people, which ties pathos closely to [[audience]].
+Pathos is the appeal to emotion. Cicero recommended it for the conclusion of a speech ([peroratio](../parts-of-an-oration/peroratio.md)), though it works anywhere. Aristotle's *Rhetoric* discusses at length how to move different emotions in different groups of people, which ties pathos closely to [audience](../encompassing-terms/audience.md).
 
 Silva notes that criticism of rhetoric usually targets an overuse of pathos at the expense of the message.
 
@@ -43,7 +43,7 @@ Silva notes that criticism of rhetoric usually targets an overuse of pathos at t
 | Greek | pathos |
 | Latin | None recorded |
 | English | appeal to emotion |
-| Related | [[logos]], [[ethos]], [[audience]], [[peroratio]] |
+| Related | [Logos](logos.md), [ethos](ethos.md), [audience](../encompassing-terms/audience.md), [peroratio](../parts-of-an-oration/peroratio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

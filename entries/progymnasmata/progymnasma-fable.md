@@ -46,9 +46,9 @@ The fable came first for practical reasons. The material is short and familiar, 
 | Greek | mythos |
 | Latin | fabula (Priscian) |
 | English | fable |
-| Set and position | [[progymnasmata]], 1 of 14 |
-| Next exercise | [[progymnasma-narrative]] |
-| Prepares for | [[progymnasma-impersonation]] (speech in character), [[progymnasma-description]] (vivid detail) |
+| Set and position | [Progymnasmata](progymnasmata.md), 1 of 14 |
+| Next exercise | [Narrative](progymnasma-narrative.md) |
+| Prepares for | [Impersonation](progymnasma-impersonation.md) (speech in character), [description](progymnasma-description.md) (vivid detail) |
 
 ## How to retell a fable
 <!-- type: task -->

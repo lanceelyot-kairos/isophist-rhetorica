@@ -42,7 +42,7 @@ Proclees, from the Greek *prokaleisthai*, "to call forth, challenge," is challen
 | Greek | proclees |
 | Latin | None recorded |
 | English | the challenge |
-| Related | [[epiplexis]], [[anthypophora]], [[apodioxis]] |
+| Related | [Epiplexis](epiplexis.md), [anthypophora](../figures-of-refutation/anthypophora.md), [apodioxis](../figures-of-refutation/apodioxis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

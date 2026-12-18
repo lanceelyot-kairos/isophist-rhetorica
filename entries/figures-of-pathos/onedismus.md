@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What onedismus is
 <!-- type: concept -->
 
-Onedismus, from the Greek *oneidizo*, "to reproach," reproaches someone for impiety or ingratitude. The Latin name is exprobratio. Silva gives only the definition. Our reading: the figure names a specific failure, a debt of gratitude or duty left unpaid, which separates it from general rebuke such as [[epiplexis]] or complaint such as [[mempsis]].
+Onedismus, from the Greek *oneidizo*, "to reproach," reproaches someone for impiety or ingratitude. The Latin name is exprobratio. Silva gives only the definition. Our reading: the figure names a specific failure, a debt of gratitude or duty left unpaid, which separates it from general rebuke such as [epiplexis](epiplexis.md) or complaint such as [mempsis](mempsis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Onedismus, from the Greek *oneidizo*, "to reproach," reproaches someone for impi
 | Greek | onedismus |
 | Latin | exprobratio |
 | English | reproach |
-| Related | [[epiplexis]], [[mempsis]], [[eucharistia]] |
+| Related | [Epiplexis](epiplexis.md), [mempsis](mempsis.md), [eucharistia](../figures-of-ethos/eucharistia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

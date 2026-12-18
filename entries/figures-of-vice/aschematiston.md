@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What aschematiston is
 <!-- type: concept -->
 
-Aschematiston, Greek for "without form or figure," has two senses in Silva: plain, unadorned language, or the unskilled use of figurative language. Either way the tradition counted it a vice. Silva notes that it may be considered the opposite of [[periergia]], overworked language.
+Aschematiston, Greek for "without form or figure," has two senses in Silva: plain, unadorned language, or the unskilled use of figurative language. Either way the tradition counted it a vice. Silva notes that it may be considered the opposite of [periergia](periergia.md), overworked language.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Aschematiston, Greek for "without form or figure," has two senses in Silva: plai
 | Greek | aschematiston, aschematismus |
 | Latin | male figuratum |
 | English | without figure |
-| Related | [[periergia]] |
+| Related | [Periergia](periergia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

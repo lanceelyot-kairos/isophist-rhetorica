@@ -43,7 +43,7 @@ Because rhetoric attends closely to how things are said, critics from Plato onwa
 | Greek | None recorded |
 | Latin | None recorded |
 | English | rhetoric, the art of persuasion |
-| Related | [[content-and-form]], [[invention]], [[style]] |
+| Related | [Content and form](content-and-form.md), [invention](../canons-of-rhetoric/invention.md), [style](../canons-of-rhetoric/style.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

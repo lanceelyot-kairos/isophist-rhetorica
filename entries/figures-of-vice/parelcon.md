@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What parelcon is
 <!-- type: concept -->
 
-Parelcon, from the Greek for "to draw along, spin out," is the use of redundant or superfluous terms, often two words in place of one. Silva also notes it as a synonym for [[paragoge]], adding a letter or syllable to the end of a word. Both senses describe something extra trailing along. English legal and bureaucratic doublets such as "cease and desist" and "null and void" began as parelcon of a useful kind, pairing a native and a borrowed word so every reader would understand.
+Parelcon, from the Greek for "to draw along, spin out," is the use of redundant or superfluous terms, often two words in place of one. Silva also notes it as a synonym for [paragoge](../metaplasm/paragoge.md), adding a letter or syllable to the end of a word. Both senses describe something extra trailing along. English legal and bureaucratic doublets such as "cease and desist" and "null and void" began as parelcon of a useful kind, pairing a native and a borrowed word so every reader would understand.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Parelcon, from the Greek for "to draw along, spin out," is the use of redundant 
 | Greek | parelcon |
 | Latin | None recorded |
 | English | superfluous word |
-| Related | [[tautologia]], [[pleonasm]], [[paragoge]] |
+| Related | [Tautologia](../figures-of-repetition/tautologia.md), [pleonasm](../figures-of-repetition/pleonasm.md), [paragoge](../metaplasm/paragoge.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -31,7 +31,7 @@ date_drafted: 2026-12-16
 ## What anticategoria is
 <!-- type: concept -->
 
-Anticategoria, Greek for "counter charge," turns an opponent's accusation back on them: *tu quoque*, "you, too." It is close to [[metastasis]], which turns an opponent's arguments rather than a charge.
+Anticategoria, Greek for "counter charge," turns an opponent's accusation back on them: *tu quoque*, "you, too." It is close to [metastasis](metastasis.md), which turns an opponent's arguments rather than a charge.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Anticategoria, Greek for "counter charge," turns an opponent's accusation back o
 | Greek | anticategoria |
 | Latin | tu quoque, accusatio adversa, translatio in adversarium |
 | English | counter charge |
-| Related | [[metastasis]], [[refutatio]] |
+| Related | [Metastasis](metastasis.md), [refutatio](../parts-of-an-oration/refutatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

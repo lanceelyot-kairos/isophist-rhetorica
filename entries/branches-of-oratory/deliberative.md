@@ -42,7 +42,7 @@ Deliberative oratory, sometimes called legislative, began in political assemblie
 | Greek | None recorded |
 | Latin | None recorded |
 | English | deliberative oratory, legislative oratory |
-| Related | [[judicial]], [[epideictic]] |
+| Related | [Judicial oratory](judicial.md), [epideictic oratory](epideictic.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

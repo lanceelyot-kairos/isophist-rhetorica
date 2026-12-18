@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What syncrisis is
 <!-- type: concept -->
 
-Syncrisis, from the Greek for "to compare," sets two things side by side in parallel clauses to compare and contrast them: "We support the victory; they decry the cost." It is the sentence-level form of the progymnasmata exercise in [[progymnasma-comparison]], whose Greek name is also syncrisis.
+Syncrisis, from the Greek for "to compare," sets two things side by side in parallel clauses to compare and contrast them: "We support the victory; they decry the cost." It is the sentence-level form of the progymnasmata exercise in [comparison](../progymnasmata/progymnasma-comparison.md), whose Greek name is also syncrisis.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Syncrisis, from the Greek for "to compare," sets two things side by side in para
 | Greek | syncrisis |
 | Latin | None recorded |
 | English | comparison |
-| Topic of invention | Comparison, in [[topics-of-invention]] |
-| Related | [[antithesis]], [[parallelism]], [[progymnasma-comparison]] |
+| Topic of invention | Comparison, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Antithesis](../figures-of-balance/antithesis.md), [parallelism](parallelism.md), [comparison](../progymnasmata/progymnasma-comparison.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

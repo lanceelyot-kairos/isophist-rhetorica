@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What aphaeresis is
 <!-- type: concept -->
 
-Aphaeresis, from the Greek for "a taking away," omits a letter or syllable at the beginning of a word. Silva's examples: "'rithmetic" for "arithmetic," and "The King hath cause to plain" for "complain" (*King Lear* 3.1.39). Its opposite is [[prothesis]]. Silva also lists it among the figures of omission. Many everyday English words began as aphaeresis: "bus" from "omnibus," "phone" from "telephone."
+Aphaeresis, from the Greek for "a taking away," omits a letter or syllable at the beginning of a word. Silva's examples: "'rithmetic" for "arithmetic," and "The King hath cause to plain" for "complain" (*King Lear* 3.1.39). Its opposite is [prothesis](prothesis.md). Silva also lists it among the figures of omission. Many everyday English words began as aphaeresis: "bus" from "omnibus," "phone" from "telephone."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Aphaeresis, from the Greek for "a taking away," omits a letter or syllable at th
 | Greek | aphaeresis, apheresis |
 | Latin | ablatio |
 | English | abstraction from the first |
-| Related | [[prothesis]], [[apocope]], [[syncope]] |
+| Related | [Prothesis](prothesis.md), [apocope](apocope.md), [syncope](syncope.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

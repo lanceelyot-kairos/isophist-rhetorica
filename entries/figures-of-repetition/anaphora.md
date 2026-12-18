@@ -39,7 +39,7 @@ date_drafted: 2026-12-16
 
 Anaphora repeats the opening of successive clauses, sentences or lines. The repeated words act like a drumbeat, and each new clause adds to a growing pile under the same heading. It is one of the most recognizable figures in speeches, sermons and poetry.
 
-Anaphora is the mirror of [[epistrophe]], which repeats endings. Combined, the two make [[symploce]]. The Latin rhetoricians called it repetitio; Puttenham called it "the figure of report."
+Anaphora is the mirror of [epistrophe](epistrophe.md), which repeats endings. Combined, the two make [symploce](symploce.md). The Latin rhetoricians called it repetitio; Puttenham called it "the figure of report."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +51,7 @@ Anaphora is the mirror of [[epistrophe]], which repeats endings. Combined, the t
 | Latin | repetitio, relatio, adjectio |
 | English | the figure of report |
 | Group | Repetition of words; Repetition of clauses and phrases |
-| Related figures | [[epistrophe]], [[symploce]], [[isocolon]] |
+| Related figures | [Epistrophe](epistrophe.md), [symploce](symploce.md), [isocolon](isocolon.md) |
 
 ## How to use anaphora
 <!-- type: task -->

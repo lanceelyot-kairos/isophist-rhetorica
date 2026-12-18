@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What icon is
 <!-- type: concept -->
 
-Icon, from the Greek *eikon*, "image," has two senses in Silva. It paints a person's likeness through imagery, and it compares a person to the explicit image of another. Puttenham called it "resemblance by imagerie." The figure sits between description and comparison, alongside [[parabola]] and [[paradigma]].
+Icon, from the Greek *eikon*, "image," has two senses in Silva. It paints a person's likeness through imagery, and it compares a person to the explicit image of another. Puttenham called it "resemblance by imagerie." The figure sits between description and comparison, alongside [parabola](../figures-of-comparison/parabola.md) and [paradigma](../figures-of-comparison/paradigma.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,9 +46,9 @@ Icon, from the Greek *eikon*, "image," has two senses in Silva. It paints a pers
 | Greek | icon, eikon |
 | Latin | imago |
 | English | image, resemblance by imagery |
-| Topic of invention | Comparison (similarity), in [[topics-of-invention]] |
-| Exercise | [[progymnasma-comparison]] |
-| Related | [[effictio]], [[parabola]], [[paradigma]] |
+| Topic of invention | Comparison (similarity), in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Exercise | [Comparison](../progymnasmata/progymnasma-comparison.md) |
+| Related | [Effictio](effictio.md), [parabola](../figures-of-comparison/parabola.md), [paradigma](../figures-of-comparison/paradigma.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

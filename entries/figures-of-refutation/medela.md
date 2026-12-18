@@ -42,7 +42,7 @@ Medela, Latin for "healing" or "remedy," applies when a friend's faults can be n
 | Greek | None recorded |
 | Latin | medela |
 | English | healing |
-| Related | [[dicaeologia]], [[pathos]] |
+| Related | [Dicaeologia](dicaeologia.md), [pathos](../persuasive-appeals/pathos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What enantiosis is
 <!-- type: concept -->
 
-Enantiosis, from the Greek *enantios*, "opposite," uses contrary descriptions together, often with a paradoxical edge. Silva's examples include "Money is an excellent servant but a cruel master," "I could neither continue listening nor turn away," and Psalm 1:1, which defines the blessed man by everything he does not do. Silva relates it to [[antithesis]], [[antitheton]], [[paradox]] and [[oxymoron]].
+Enantiosis, from the Greek *enantios*, "opposite," uses contrary descriptions together, often with a paradoxical edge. Silva's examples include "Money is an excellent servant but a cruel master," "I could neither continue listening nor turn away," and Psalm 1:1, which defines the blessed man by everything he does not do. Silva relates it to [antithesis](../figures-of-balance/antithesis.md), [antitheton](antitheton.md), [paradox](../figures-of-semantic-inversion/paradox.md) and [oxymoron](../figures-of-semantic-inversion/oxymoron.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Enantiosis, from the Greek *enantios*, "opposite," uses contrary descriptions to
 | Greek | enantiosis |
 | Latin | contentio |
 | English | contraries, contrariety |
-| Related | [[antithesis]], [[antitheton]], [[paradox]], [[oxymoron]], [[in-utramque-partem]] |
+| Related | [Antithesis](../figures-of-balance/antithesis.md), [antitheton](antitheton.md), [paradox](../figures-of-semantic-inversion/paradox.md), [oxymoron](../figures-of-semantic-inversion/oxymoron.md), [in utramque partem](../figures-of-balance/in-utramque-partem.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What exouthenismos is
 <!-- type: concept -->
 
-Exouthenismos, Greek for "scorn, contempt, disparagement," is an expression of contempt. Silva's example comes from Jeremiah 22:23, which mocks the inhabitant of Lebanon "that makest thy nest in the cedars" by asking how gracious they will be "when pangs come upon thee." The contempt there is ironic: mock praise that the coming pain will undo. Silva relates the figure to [[bdelygmia]] and [[irony]].
+Exouthenismos, Greek for "scorn, contempt, disparagement," is an expression of contempt. Silva's example comes from Jeremiah 22:23, which mocks the inhabitant of Lebanon "that makest thy nest in the cedars" by asking how gracious they will be "when pangs come upon thee." The contempt there is ironic: mock praise that the coming pain will undo. Silva relates the figure to [bdelygmia](bdelygmia.md) and [irony](../figures-of-semantic-inversion/irony.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Exouthenismos, Greek for "scorn, contempt, disparagement," is an expression of c
 | Greek | exouthenismos |
 | Latin | None recorded |
 | English | contempt |
-| Related | [[bdelygmia]], [[irony]], [[charientismus]] |
+| Related | [Bdelygmia](bdelygmia.md), [irony](../figures-of-semantic-inversion/irony.md), [charientismus](../figures-of-ethos/charientismus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

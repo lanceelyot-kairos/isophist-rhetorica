@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What antimetabole is
 <!-- type: concept -->
 
-Antimetabole, Greek for "turning about in the opposite direction," repeats words in successive clauses in reverse order. Silva's examples include Kennedy's "Ask not what your country can do for you; ask what you can do for your country" and Johnson's line on integrity and knowledge. Puttenham called it "the counterchange." Silva notes it is sometimes called [[chiasmus]].
+Antimetabole, Greek for "turning about in the opposite direction," repeats words in successive clauses in reverse order. Silva's examples include Kennedy's "Ask not what your country can do for you; ask what you can do for your country" and Johnson's line on integrity and knowledge. Puttenham called it "the counterchange." Silva notes it is sometimes called [chiasmus](chiasmus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ Antimetabole, Greek for "turning about in the opposite direction," repeats words
 | Greek | antimetabole |
 | Latin | commutatio |
 | English | the counterchange |
-| Related | [[chiasmus]], [[parallelism]], [[antithesis]], [[epanodos]] |
+| Related | [Chiasmus](chiasmus.md), [parallelism](../figures-of-parallelism/parallelism.md), [antithesis](../figures-of-balance/antithesis.md), [epanodos](../figures-of-repetition/epanodos.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

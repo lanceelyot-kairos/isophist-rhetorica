@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What euche is
 <!-- type: concept -->
 
-Euche, Greek for "prayer, vow," is a vow to keep a promise. Its Latin names are precatio, promissio and votum. Silva relates it to [[adhortatio]] and [[eustathia]], and to oaths as a topic of testimony (see [[topics-of-invention]]). Our reading: euche binds the speaker to a future act; [[orcos]] swears to a present truth.
+Euche, Greek for "prayer, vow," is a vow to keep a promise. Its Latin names are precatio, promissio and votum. Silva relates it to [adhortatio](../figures-of-pathos/adhortatio.md) and [eustathia](eustathia.md), and to oaths as a topic of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Our reading: euche binds the speaker to a future act; [orcos](orcos.md) swears to a present truth.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Euche, Greek for "prayer, vow," is a vow to keep a promise. Its Latin names are 
 | Greek | euche |
 | Latin | votum, precatio, promissio |
 | English | the vow |
-| Related | [[eustathia]], [[orcos]], [[adhortatio]], [[deprecatio]] |
+| Related | [Eustathia](eustathia.md), [orcos](orcos.md), [adhortatio](../figures-of-pathos/adhortatio.md), [deprecatio](../figures-of-pathos/deprecatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

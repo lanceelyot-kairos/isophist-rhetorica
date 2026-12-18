@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 
 Alliteration repeats a sound across nearby words, usually the first consonant: "bigger, bolder, brighter." The ear catches the pattern and groups the words together, which makes a phrase easier to remember.
 
-The term is younger than most in this collection. Silva reports that Giovanni Pontano coined "alliteratio" in 1519. Today the word usually means repeated initial consonants. Pushed to the point where nearly every word shares a sound, alliteration becomes [[paroemion]], which older rhetoric treated as a vice.
+The term is younger than most in this collection. Silva reports that Giovanni Pontano coined "alliteratio" in 1519. Today the word usually means repeated initial consonants. Pushed to the point where nearly every word shares a sound, alliteration becomes [paroemion](paroemion.md), which older rhetoric treated as a vice.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -46,7 +46,7 @@ The term is younger than most in this collection. Silva reports that Giovanni Po
 | Latin | alliteratio |
 | English | figure of like letter |
 | Group | Repetition of letters, syllables and sounds |
-| Related figures | [[paroemion]], [[assonance]], [[consonance]] |
+| Related figures | [Paroemion](paroemion.md), [assonance](assonance.md), [consonance](consonance.md) |
 
 ## How to use alliteration
 <!-- type: task -->

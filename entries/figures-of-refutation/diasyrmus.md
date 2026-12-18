@@ -44,7 +44,7 @@ Diasyrmus, Greek for "a tearing in pieces," rejects an argument by comparing it 
 | Greek | diasyrmus, diasyrmos |
 | Latin | elevatio, irrisio, vexatio |
 | English | None recorded |
-| Related | [[apodioxis]], [[hyperbole]] |
+| Related | [Apodioxis](apodioxis.md), [hyperbole](../figures-of-amplification/hyperbole.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

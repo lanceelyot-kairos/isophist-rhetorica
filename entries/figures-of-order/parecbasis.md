@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What parecbasis is
 <!-- type: concept -->
 
-Parecbasis, from the Greek for "going aside from the purpose," is a digression. Silva gives it a narrower sense too: a digression that comes after the [[narratio]] and bears on the case, though it looks like a break in the logical order. Puttenham called it "the straggler." Silva points to [[digressio]] for examples.
+Parecbasis, from the Greek for "going aside from the purpose," is a digression. Silva gives it a narrower sense too: a digression that comes after the [narratio](../parts-of-an-oration/narratio.md) and bears on the case, though it looks like a break in the logical order. Puttenham called it "the straggler." Silva points to [digressio](../figures-of-amplification/digressio.md) for examples.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,7 +44,7 @@ Parecbasis, from the Greek for "going aside from the purpose," is a digression. 
 | Greek | parecbasis |
 | Latin | digressio, egressus, egressio |
 | English | the straggler, figure of digression |
-| Related | [[digressio]], [[narratio]] |
+| Related | [Digressio](../figures-of-amplification/digressio.md), [narratio](../parts-of-an-oration/narratio.md) |
 
 > [!note] For Lance
 > Silva treats parecbasis as the Greek name with a narrower sense than digressio, so both have entries. A merge under the Greek name is possible if you prefer.

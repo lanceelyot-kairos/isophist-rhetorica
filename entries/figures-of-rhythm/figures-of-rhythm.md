@@ -34,16 +34,16 @@ Silva's rhythm group lists six figures without commentary. Taken together they d
 
 | Figure | What it controls |
 |---|---|
-| [[membrum]] | The clause as a unit that wants completion |
-| [[articulus]] | Short phrases or words joined without conjunctions, for speed |
+| [Membrum](membrum.md) | The clause as a unit that wants completion |
+| [Articulus](articulus.md) | Short phrases or words joined without conjunctions, for speed |
 
-Silva also lists these, filed in other sets here: [[isocolon]], [[polysyndeton]] and [[homoioteleuton]] ([[figures-of-repetition]]), and [[asyndeton]] ([[figures-of-omission]]).
+Silva also lists these, filed in other sets here: [isocolon](../figures-of-repetition/isocolon.md), [polysyndeton](../figures-of-repetition/polysyndeton.md) and [homoioteleuton](../figures-of-repetition/homoioteleuton.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)), and [asyndeton](../figures-of-omission/asyndeton.md) ([figures of omission](../figures-of-omission/figures-of-omission.md)).
 
 Silva does not group these figures; this collection files them here by function:
 
 | Figure | What it does |
 |---|---|
-| [[period]] | Suspends the sense until the end |
+| [Period](period.md) | Suspends the sense until the end |
 
 ## Using the set today
 <!-- type: principle -->

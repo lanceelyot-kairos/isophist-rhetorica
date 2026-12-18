@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What subtraction is
 <!-- type: concept -->
 
-Subtraction is one of the four [[general-strategies]] for changing discourse. It takes something out. In word forms it cuts letters or syllables; in phrasing it drops words or connectives; in thought it can reduce something by naming it with less than it deserves, as [[meiosis]] does, which Silva counts as semantic subtraction.
+Subtraction is one of the four [general rhetorical strategies](general-strategies.md) for changing discourse. It takes something out. In word forms it cuts letters or syllables; in phrasing it drops words or connectives; in thought it can reduce something by naming it with less than it deserves, as [meiosis](../figures-of-definition/meiosis.md) does, which Silva counts as semantic subtraction.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -41,10 +41,10 @@ Subtraction is one of the four [[general-strategies]] for changing discourse. It
 | Greek | None recorded |
 | Latin | detractio, subtrahendo |
 | English | subtraction, cutting, omission |
-| Figures of subtraction in word forms | [[syncope]] (cutting from the middle of a word), [[synaloepha]] (merging two vowels across words) |
-| Figures of reduction | [[anesis]], [[meiosis]], [[charientismus]], [[tapinosis]], [[restrictio]] |
-| See also | [[figures-of-omission]], [[abbreviation]] |
-| Related | [[abbreviation]], [[addition]], [[figures-of-omission]], [[transposition]], [[substitution]] |
+| Figures of subtraction in word forms | [Syncope](../metaplasm/syncope.md) (cutting from the middle of a word), [synaloepha](../metaplasm/synaloepha.md) (merging two vowels across words) |
+| Figures of reduction | [Anesis](../figures-of-amplification/anesis.md), [meiosis](../figures-of-definition/meiosis.md), [charientismus](../figures-of-ethos/charientismus.md), [tapinosis](../figures-of-definition/tapinosis.md), [restrictio](../figures-of-amplification/restrictio.md) |
+| See also | [Figures of omission](../figures-of-omission/figures-of-omission.md), [abbreviation](abbreviation.md) |
+| Related | [Abbreviation](abbreviation.md), [addition](addition.md), [figures of omission](../figures-of-omission/figures-of-omission.md), [transposition](transposition.md), [substitution](substitution.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

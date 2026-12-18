@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What aphorismus is
 <!-- type: concept -->
 
-Aphorismus, Greek for "a distinction, definition," calls into question the proper use of a word. Silva's example is Richard II, who asks how anyone can call him a king when "I live with bread like you, feel want, taste grief, need friends." Silva relates it to the topic of notation and conjugates, which argues from names and their forms (see [[topics-of-invention]]). Our reading: aphorismus refutes by attacking the label rather than the claim.
+Aphorismus, Greek for "a distinction, definition," calls into question the proper use of a word. Silva's example is Richard II, who asks how anyone can call him a king when "I live with bread like you, feel want, taste grief, need friends." Silva relates it to the topic of notation and conjugates, which argues from names and their forms (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Our reading: aphorismus refutes by attacking the label rather than the claim.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Aphorismus, Greek for "a distinction, definition," calls into question the prope
 | Greek | aphorismus |
 | Latin | None recorded |
 | English | questioning a word |
-| Related | [[paradiastole]], [[horismus]] |
+| Related | [Paradiastole](../figures-of-substitution/paradiastole.md), [horismus](../figures-of-definition/horismus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

@@ -34,7 +34,7 @@ date_drafted: 2026-12-16
 ## What paroemion is
 <!-- type: concept -->
 
-Paroemion is [[alliteration]] pushed so far that nearly every word in a sentence begins with the same consonant. Sometimes the term simply means alliteration, but its stronger sense names the excess.
+Paroemion is [alliteration](alliteration.md) pushed so far that nearly every word in a sentence begins with the same consonant. Sometimes the term simply means alliteration, but its stronger sense names the excess.
 
 Silva lists it among the stylistic vices. Its effect is comic or showy: the reader watches the pattern and stops following the meaning.
 
@@ -48,7 +48,7 @@ Silva lists it among the stylistic vices. Its effect is comic or showy: the read
 | Latin | None recorded |
 | English | figure of like letter |
 | Group | Repetition of letters, syllables and sounds |
-| Related figures | [[alliteration]] |
+| Related figures | [Alliteration](alliteration.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

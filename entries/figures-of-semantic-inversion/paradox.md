@@ -33,7 +33,7 @@ date_drafted: 2026-12-17
 ## What paradox is
 <!-- type: concept -->
 
-A paradox, from the Greek for "contrary to opinion," contradicts itself on the surface and still seems to state a truth: "Whosoever loses his life shall find it." Silva gives a second sense, *inopinatum*: professing that one cannot believe or conceive of something ("It seems impossible that this administration could so quickly reverse itself"), which works like a rhetorical question. Puttenham called it "the wonderer." [[oxymoron]] is the compressed form.
+A paradox, from the Greek for "contrary to opinion," contradicts itself on the surface and still seems to state a truth: "Whosoever loses his life shall find it." Silva gives a second sense, *inopinatum*: professing that one cannot believe or conceive of something ("It seems impossible that this administration could so quickly reverse itself"), which works like a rhetorical question. Puttenham called it "the wonderer." [oxymoron](oxymoron.md) is the compressed form.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -44,8 +44,8 @@ A paradox, from the Greek for "contrary to opinion," contradicts itself on the s
 | Greek | paradoxon |
 | Latin | paradoxum, inopinatum |
 | English | the wonderer |
-| Topic of invention | Contraries and contradictions, in [[topics-of-invention]] |
-| Related | [[oxymoron]], [[irony]], [[erotema]], [[aporia]] |
+| Topic of invention | Contraries and contradictions, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Oxymoron](oxymoron.md), [irony](irony.md), [erotema](../figures-of-refutation/erotema.md), [aporia](../figures-of-dialogue/aporia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

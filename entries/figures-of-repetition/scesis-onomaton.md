@@ -47,7 +47,7 @@ The two senses meet in practice: a verbless run of phrases often says the same k
 | Latin | None recorded |
 | English | None recorded |
 | Group | Repetition of ideas |
-| Related figures | [[synonymia]], [[isocolon]], [[asyndeton]] |
+| Related figures | [Synonymia](synonymia.md), [isocolon](isocolon.md), [asyndeton](../figures-of-omission/asyndeton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

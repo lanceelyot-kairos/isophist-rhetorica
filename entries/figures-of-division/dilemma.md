@@ -42,8 +42,8 @@ A dilemma, Greek for "double proposition," offers an opponent a choice between t
 | Greek | dilemma |
 | Latin | None recorded |
 | English | double proposition |
-| Topic of invention | Division, in [[topics-of-invention]] |
-| Related | [[dialysis]], [[expeditio]], [[contrarium]] |
+| Topic of invention | Division, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Dialysis](dialysis.md), [expeditio](../figures-of-refutation/expeditio.md), [contrarium](../figures-of-reasoning/contrarium.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

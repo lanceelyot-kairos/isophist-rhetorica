@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What ellipsis is
 <!-- type: concept -->
 
-Ellipsis, from the Greek for "falling short," omits a word or short phrase that context makes clear. Silva's examples: "The average person thinks he isn't," where "average" is understood at the end, and "John forgives Mary and Mary, John," where the comma marks the missing verb. Puttenham called it the "figure of default." It underlies the [[zeugma]] figures.
+Ellipsis, from the Greek for "falling short," omits a word or short phrase that context makes clear. Silva's examples: "The average person thinks he isn't," where "average" is understood at the end, and "John forgives Mary and Mary, John," where the comma marks the missing verb. Puttenham called it the "figure of default." It underlies the [zeugma](../figures-of-division/zeugma.md) figures.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Ellipsis, from the Greek for "falling short," omits a word or short phrase that 
 | Greek | ellipsis, eclipsis |
 | Latin | defectus |
 | English | figure of default |
-| Related | [[zeugma]], [[syllepsis]], [[prozeugma]], [[anapodoton]], [[asyndeton]] |
+| Related | [Zeugma](../figures-of-division/zeugma.md), [syllepsis](../figures-of-division/syllepsis.md), [prozeugma](../figures-of-division/prozeugma.md), [anapodoton](../figures-of-grammar/anapodoton.md), [asyndeton](asyndeton.md) |
 
 > [!note] For Lance
 > The figure is not the punctuation mark (...), though the mark takes its name from it.

@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What synthesis is
 <!-- type: concept -->
 
-Synthesis, Greek for "composition" (Latin *compositio*), is the apt arrangement of a composition, especially in how adjoining syllables and words sound together. Silva's page is brief. Our reading: it is the positive counterpart of [[cacosyntheton]], the vice of badly placed words.
+Synthesis, Greek for "composition" (Latin *compositio*), is the apt arrangement of a composition, especially in how adjoining syllables and words sound together. Silva's page is brief. Our reading: it is the positive counterpart of [cacosyntheton](cacosyntheton.md), the vice of badly placed words.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Synthesis, Greek for "composition" (Latin *compositio*), is the apt arrangement 
 | Greek | synthesis |
 | Latin | compositio |
 | English | composition |
-| Related | [[catacosmesis]], [[cacosyntheton]] |
+| Related | [Catacosmesis](catacosmesis.md), [cacosyntheton](cacosyntheton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

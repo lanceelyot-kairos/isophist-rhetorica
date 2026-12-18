@@ -33,12 +33,12 @@ A grammatical figure (*figura constructionis*) manipulates grammatical elements 
 
 | Figure | What is bent |
 |---|---|
-| [[anapodoton]] | A main clause that never arrives |
-| [[enallage]] | One construction swapped for an equivalent one |
-| [[antiptosis]] | One grammatical case swapped for another |
-| [[solecism]] | Vice: a grammatical error |
+| [Anapodoton](anapodoton.md) | A main clause that never arrives |
+| [Enallage](enallage.md) | One construction swapped for an equivalent one |
+| [Antiptosis](antiptosis.md) | One grammatical case swapped for another |
+| [Solecism](solecism.md) | Vice: a grammatical error |
 
-Silva also lists these figures of grammar, filed in other sets here: [[anacoluthon]] and [[appositio]] ([[figures-of-interruption]]); [[asyndeton]] ([[figures-of-omission]]); [[polysyndeton]] ([[figures-of-repetition]]); [[hyperbaton]] and [[synchysis]] ([[figures-of-order]]); [[zeugma]] and [[syllepsis]] ([[figures-of-division]]).
+Silva also lists these figures of grammar, filed in other sets here: [anacoluthon](../figures-of-interruption/anacoluthon.md) and [appositio](../figures-of-interruption/appositio.md) ([figures of interruption](../figures-of-interruption/figures-of-interruption.md)); [asyndeton](../figures-of-omission/asyndeton.md) ([figures of omission](../figures-of-omission/figures-of-omission.md)); [polysyndeton](../figures-of-repetition/polysyndeton.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); [hyperbaton](../figures-of-order/hyperbaton.md) and [synchysis](../figures-of-order/synchysis.md) ([figures of order](../figures-of-order/figures-of-order.md)); [zeugma](../figures-of-division/zeugma.md) and [syllepsis](../figures-of-division/syllepsis.md) ([figures of division](../figures-of-division/figures-of-division.md)).
 
 ## Using the set today
 <!-- type: principle -->

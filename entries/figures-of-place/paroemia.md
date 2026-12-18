@@ -38,7 +38,7 @@ date_drafted: 2026-12-17
 ## What paroemia is
 <!-- type: concept -->
 
-Paroemia, from the Greek for "by the way," is the proverb: a short traditional saying everyone has heard. Silva's example is "Returning like a dog to his vomit." It is one of several near-synonyms for pithy sayings that Silva lists together, with adage, [[apothegm]], [[gnome]], maxim, proverb and sententia. This collection files adage and proverb as stubs here. "Proverb" also names one of the progymnasmata, the [[progymnasma-proverb]], in which students amplify a saying.
+Paroemia, from the Greek for "by the way," is the proverb: a short traditional saying everyone has heard. Silva's example is "Returning like a dog to his vomit." It is one of several near-synonyms for pithy sayings that Silva lists together, with adage, [apothegm](apothegm.md), [gnome](../figures-of-amplification/gnome.md), maxim, proverb and sententia. This collection files adage and proverb as stubs here. "Proverb" also names one of the progymnasmata, the [proverb](../progymnasmata/progymnasma-proverb.md), in which students amplify a saying.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,8 +49,8 @@ Paroemia, from the Greek for "by the way," is the proverb: a short traditional s
 | Greek | paroemia, paremia, parimia |
 | Latin | adagium |
 | English | adage, proverb |
-| Topic of invention | Testimony: maxims or proverbs, in [[topics-of-invention]] |
-| Related | [[gnome]], [[apothegm]], [[anamnesis]], [[progymnasma-proverb]], [[progymnasma-chreia]] |
+| Topic of invention | Testimony: maxims or proverbs, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Gnome](../figures-of-amplification/gnome.md), [apothegm](apothegm.md), [anamnesis](../figures-of-ethos/anamnesis.md), [proverb](../progymnasmata/progymnasma-proverb.md), [chreia](../progymnasmata/progymnasma-chreia.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

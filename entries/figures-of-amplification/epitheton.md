@@ -34,7 +34,7 @@ date_drafted: 2026-12-17
 ## What epitheton is
 <!-- type: concept -->
 
-Epitheton, from the Greek *epithetos*, "placed upon, added," attributes a quality or description to a person or thing, sometimes by a single adjective and sometimes by a descriptive or metaphorical apposition. Silva notes that if the description replaces the name rather than accompanying it, it becomes [[antonomasia]] or [[periphrasis]]. Quintilian says the epithet is stronger when metaphorical, as in "unfettered joy." Oral poetry uses fixed epithets such as "rosy-fingered dawn" and "swift-footed Achilles."
+Epitheton, from the Greek *epithetos*, "placed upon, added," attributes a quality or description to a person or thing, sometimes by a single adjective and sometimes by a descriptive or metaphorical apposition. Silva notes that if the description replaces the name rather than accompanying it, it becomes [antonomasia](../figures-of-substitution/antonomasia.md) or [periphrasis](../figures-of-definition/periphrasis.md). Quintilian says the epithet is stronger when metaphorical, as in "unfettered joy." Oral poetry uses fixed epithets such as "rosy-fingered dawn" and "swift-footed Achilles."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -45,7 +45,7 @@ Epitheton, from the Greek *epithetos*, "placed upon, added," attributes a qualit
 | Greek | epitheton |
 | Latin | appositum, sequens |
 | English | epithet, qualifier, the figure of attribution |
-| Related | [[antonomasia]], [[periphrasis]], [[epergesis]], [[ampliatio]] |
+| Related | [Antonomasia](../figures-of-substitution/antonomasia.md), [periphrasis](../figures-of-definition/periphrasis.md), [epergesis](epergesis.md), [ampliatio](../figures-of-time/ampliatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

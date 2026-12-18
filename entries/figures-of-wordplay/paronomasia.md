@@ -37,7 +37,7 @@ date_drafted: 2026-12-17
 ## What paronomasia is
 <!-- type: concept -->
 
-Paronomasia, from the Greek for "altering slightly in naming," plays on words that sound alike but mean different things: the pun. Silva's examples include a friar's jab at Erasmus as *Errans mus* ("erring mouse") and "A pun is its own reword." The *Rhetorica ad Herennium* explains how the likeness is made, by adding, removing or changing letters (metaplasm). Puttenham called it "the nicknamer." This collection files adnominatio, which Silva also uses for [[polyptoton]], as a stub under polyptoton.
+Paronomasia, from the Greek for "altering slightly in naming," plays on words that sound alike but mean different things: the pun. Silva's examples include a friar's jab at Erasmus as *Errans mus* ("erring mouse") and "A pun is its own reword." The *Rhetorica ad Herennium* explains how the likeness is made, by adding, removing or changing letters (metaplasm). Puttenham called it "the nicknamer." This collection files adnominatio, which Silva also uses for [polyptoton](../figures-of-repetition/polyptoton.md), as a stub under polyptoton.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,8 +48,8 @@ Paronomasia, from the Greek for "altering slightly in naming," plays on words th
 | Greek | paronomasia, prosonomasia |
 | Latin | adnominatio, agnominatio, allusio |
 | English | the pun, the nicknamer |
-| Topic of invention | Notation and conjugates, in [[topics-of-invention]] |
-| Related | [[antanaclasis]], [[polyptoton]], [[syllepsis]], [[metathesis]], [[asteismus]] |
+| Topic of invention | Notation and conjugates, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Antanaclasis](../figures-of-repetition/antanaclasis.md), [polyptoton](../figures-of-repetition/polyptoton.md), [syllepsis](../figures-of-division/syllepsis.md), [metathesis](../figures-of-order/metathesis.md), [asteismus](asteismus.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

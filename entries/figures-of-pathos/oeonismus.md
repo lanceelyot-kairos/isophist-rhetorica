@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What oeonismus is
 <!-- type: concept -->
 
-Oeonismus is the Greek name for optatio, the expression of a wish, often an ardent one. The Greek root means "a divining by the flight of birds," a looking toward what might come. Silva files the full entry under the Latin optatio, with examples from Isaiah ("O that thou hadst hearkened to my commandments! then had thy peace been as a river") and from Shylock in *The Merchant of Venice*: "I would be friends with you, and have your love." Following the Greek-first rule, this collection files the entry under oeonismus, with a stub at [[optatio]].
+Oeonismus is the Greek name for optatio, the expression of a wish, often an ardent one. The Greek root means "a divining by the flight of birds," a looking toward what might come. Silva files the full entry under the Latin optatio, with examples from Isaiah ("O that thou hadst hearkened to my commandments! then had thy peace been as a river") and from Shylock in *The Merchant of Venice*: "I would be friends with you, and have your love." Following the Greek-first rule, this collection files the entry under oeonismus, with a stub at [optatio](optatio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Oeonismus is the Greek name for optatio, the expression of a wish, often an arde
 | Greek | oeonismus, oeonismos |
 | Latin | optatio |
 | English | wishing |
-| Related | [[euche]], [[ecphonesis]], [[deprecatio]] |
+| Related | [Euche](../figures-of-ethos/euche.md), [ecphonesis](ecphonesis.md), [deprecatio](deprecatio.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

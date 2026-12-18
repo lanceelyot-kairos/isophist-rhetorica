@@ -36,7 +36,7 @@ date_drafted: 2026-12-17
 ## What apocope is
 <!-- type: concept -->
 
-Apocope, from the Greek for "a cutting off," omits a letter or syllable at the end of a word. Silva's examples: Pope's "What oft was thought, but ne'er so well expressed," with "oft" for "often," and Shakespeare's "an attent ear" for "attentive" (*Hamlet* 1.2.192). Its opposite is [[paragoge]]. Modern English is full of settled apocopes: "info," "demo," "app."
+Apocope, from the Greek for "a cutting off," omits a letter or syllable at the end of a word. Silva's examples: Pope's "What oft was thought, but ne'er so well expressed," with "oft" for "often," and Shakespeare's "an attent ear" for "attentive" (*Hamlet* 1.2.192). Its opposite is [paragoge](paragoge.md). Modern English is full of settled apocopes: "info," "demo," "app."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,7 +47,7 @@ Apocope, from the Greek for "a cutting off," omits a letter or syllable at the e
 | Greek | apocope |
 | Latin | abscissio, abcisio |
 | English | cutting from the end |
-| Related | [[paragoge]], [[aphaeresis]], [[syncope]] |
+| Related | [Paragoge](paragoge.md), [aphaeresis](aphaeresis.md), [syncope](syncope.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

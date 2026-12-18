@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What distributio is
 <!-- type: concept -->
 
-Distributio, Latin for "apportionment," assigns roles or duties to each member of a list of people, sometimes drawing a conclusion from the division. Silva's example sets out the jobs of prosecutor, defense, witness and judge, then argues that a witness who accuses has taken the prosecutor's job. Silva adds that the term is sometimes simply a synonym for [[diaeresis]] or [[merismus]].
+Distributio, Latin for "apportionment," assigns roles or duties to each member of a list of people, sometimes drawing a conclusion from the division. Silva's example sets out the jobs of prosecutor, defense, witness and judge, then argues that a witness who accuses has taken the prosecutor's job. Silva adds that the term is sometimes simply a synonym for [diaeresis](diaeresis.md) or [merismus](merismus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,8 +42,8 @@ Distributio, Latin for "apportionment," assigns roles or duties to each member o
 | Greek | None recorded |
 | Latin | distributio |
 | English | apportionment, division |
-| Topic of invention | Division, in [[topics-of-invention]] |
-| Related | [[merismus]], [[diaeresis]], [[taxis]], [[dialysis]], [[prosapodosis]], [[enumeratio]], [[eutrepismus]] |
+| Topic of invention | Division, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
+| Related | [Merismus](merismus.md), [diaeresis](diaeresis.md), [taxis](taxis.md), [dialysis](dialysis.md), [prosapodosis](../figures-of-reasoning/prosapodosis.md), [enumeratio](../figures-of-amplification/enumeratio.md), [eutrepismus](../figures-of-amplification/eutrepismus.md) |
 
 > [!note] For Lance
 > Kept under its Latin name, since Silva gives no Greek one.

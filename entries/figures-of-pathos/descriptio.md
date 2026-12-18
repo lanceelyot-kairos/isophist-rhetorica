@@ -15,8 +15,8 @@ date_drafted: 2026-12-17
 
 # Descriptio
 
-Descriptio, Latin for "description," is synonymous with enargia in Silva Rhetoricae. The *Rhetorica ad Herennium* (4.39.51) gives it a narrower, emotional use: a vivid exposition of what will follow from an act, as when a prosecutor asks the jury to picture what a freed defendant will do next. That use is why Silva also lists it among the figures of pathos. This collection files the full entry under [[enargia]].
+Descriptio, Latin for "description," is synonymous with enargia in Silva Rhetoricae. The *Rhetorica ad Herennium* (4.39.51) gives it a narrower, emotional use: a vivid exposition of what will follow from an act, as when a prosecutor asks the jury to picture what a freed defendant will do next. That use is why Silva also lists it among the figures of pathos. This collection files the full entry under [enargia](../figures-of-description/enargia.md).
 
-See **[[enargia]]** for the full entry.
+See **[enargia](../figures-of-description/enargia.md)** for the full entry.
 
 Source: [Silva Rhetoricae](https://rhetoric.byu.edu/Figures/D/descriptio.htm), adapted under CC BY 3.0.

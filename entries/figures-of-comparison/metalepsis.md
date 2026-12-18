@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What metalepsis is
 <!-- type: concept -->
 
-Metalepsis, from the Greek *meta*, "change," and *lambanein*, "to take," refers to something through another thing that is only remotely related to it, either by a farfetched causal chain or by an implied intermediate substitution. Silva calls it a metonymic substitution of one word for another that is itself figurative, often comic in its exaggeration. Its examples include "pallid death," which credits death with the paleness it causes in the body, and "He is such a lead foot," which means "he drives fast" only through the chain of heavy lead, heavy foot, pressed accelerator. Puttenham calls it "the farfet." Silva relates it to [[metonymy]].
+Metalepsis, from the Greek *meta*, "change," and *lambanein*, "to take," refers to something through another thing that is only remotely related to it, either by a farfetched causal chain or by an implied intermediate substitution. Silva calls it a metonymic substitution of one word for another that is itself figurative, often comic in its exaggeration. Its examples include "pallid death," which credits death with the paleness it causes in the body, and "He is such a lead foot," which means "he drives fast" only through the chain of heavy lead, heavy foot, pressed accelerator. Puttenham calls it "the farfet." Silva relates it to [metonymy](metonymy.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Metalepsis, from the Greek *meta*, "change," and *lambanein*, "to take," refers 
 | Greek | metalepsis |
 | Latin | transumptio |
 | English | transumption, the farfet |
-| Related | [[metonymy]], [[catachresis]], [[hyperbole]] |
+| Related | [Metonymy](metonymy.md), [catachresis](../figures-of-vice/catachresis.md), [hyperbole](../figures-of-amplification/hyperbole.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

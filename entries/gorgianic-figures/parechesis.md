@@ -32,7 +32,7 @@ date_drafted: 2026-12-17
 ## What parechesis is
 <!-- type: concept -->
 
-Parechesis, from the Greek *para*, "beside," and *echein*, "to sound," is the repetition of the same or similar sounds in words placed near each other. Silva names it among the Gorgianic figures, "including alliteration," but gives it no page of its own. Greek grammarians used the term for sound likeness across words of different meaning, which places it between [[alliteration]] (repeated initial sounds) and [[paronomasia]] (a play on near-identical words). Our reading: treat parechesis as the wider family, with alliteration as its most common case.
+Parechesis, from the Greek *para*, "beside," and *echein*, "to sound," is the repetition of the same or similar sounds in words placed near each other. Silva names it among the Gorgianic figures, "including alliteration," but gives it no page of its own. Greek grammarians used the term for sound likeness across words of different meaning, which places it between [alliteration](../figures-of-repetition/alliteration.md) (repeated initial sounds) and [paronomasia](../figures-of-wordplay/paronomasia.md) (a play on near-identical words). Our reading: treat parechesis as the wider family, with alliteration as its most common case.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +43,7 @@ Parechesis, from the Greek *para*, "beside," and *echein*, "to sound," is the re
 | Greek | parechesis |
 | Latin | None recorded |
 | English | sound echo |
-| Related | [[alliteration]], [[paronomasia]], [[assonance]], [[homoioteleuton]] |
+| Related | [Alliteration](../figures-of-repetition/alliteration.md), [paronomasia](../figures-of-wordplay/paronomasia.md), [assonance](../figures-of-repetition/assonance.md), [homoioteleuton](../figures-of-repetition/homoioteleuton.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

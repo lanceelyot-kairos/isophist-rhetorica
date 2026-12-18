@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What apoplanesis is
 <!-- type: concept -->
 
-Apoplanesis, Greek for "a leading astray," promises to address an issue and then evades it through a digression. Silva relates it to [[parecbasis]], the digression. Our reading: the evasion is the point. The speaker appears responsive while steering the audience somewhere safer.
+Apoplanesis, Greek for "a leading astray," promises to address an issue and then evades it through a digression. Silva relates it to [parecbasis](../figures-of-order/parecbasis.md), the digression. Our reading: the evasion is the point. The speaker appears responsive while steering the audience somewhere safer.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -42,7 +42,7 @@ Apoplanesis, Greek for "a leading astray," promises to address an issue and then
 | Greek | apoplanesis |
 | Latin | None recorded |
 | English | the dodge |
-| Related | [[parecbasis]], [[digressio]], [[paralipsis]] |
+| Related | [Parecbasis](../figures-of-order/parecbasis.md), [digressio](../figures-of-amplification/digressio.md), [paralipsis](../figures-of-semantic-inversion/paralipsis.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->

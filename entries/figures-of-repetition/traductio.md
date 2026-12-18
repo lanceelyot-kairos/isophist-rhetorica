@@ -35,7 +35,7 @@ date_drafted: 2026-12-16
 ## What traductio is
 <!-- type: concept -->
 
-Traductio, Latin for "transference," repeats one word in various places through a sentence or a passage. It is the general case. Silva notes that some authorities narrow it to a word repeated with a different meaning (see [[ploce]], [[antanaclasis]] and [[diaphora]]) or in a different form (see [[polyptoton]]). If the repeated word falls at the start of parallel clauses it becomes [[anaphora]], and at their ends it becomes [[epistrophe]].
+Traductio, Latin for "transference," repeats one word in various places through a sentence or a passage. It is the general case. Silva notes that some authorities narrow it to a word repeated with a different meaning (see [ploce](ploce.md), [antanaclasis](antanaclasis.md) and [diaphora](diaphora.md)) or in a different form (see [polyptoton](polyptoton.md)). If the repeated word falls at the start of parallel clauses it becomes [anaphora](anaphora.md), and at their ends it becomes [epistrophe](epistrophe.md).
 
 Puttenham called it "the tranlacer." The *Rhetorica ad Herennium* example repeats "life" three times in one sentence to make a point about what makes a life worth living.
 
@@ -49,7 +49,7 @@ Puttenham called it "the tranlacer." The *Rhetorica ad Herennium* example repeat
 | Latin | traductio, traduccio |
 | English | traduccion, the tranlacer |
 | Group | Repetition of ideas |
-| Related figures | [[ploce]], [[antanaclasis]], [[diaphora]], [[polyptoton]], [[anaphora]], [[epistrophe]] |
+| Related figures | [Ploce](ploce.md), [antanaclasis](antanaclasis.md), [diaphora](diaphora.md), [polyptoton](polyptoton.md), [anaphora](anaphora.md), [epistrophe](epistrophe.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
