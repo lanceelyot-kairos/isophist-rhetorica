@@ -30,7 +30,7 @@ Current state, for whoever picks up the work next.
 - Left out on purpose: Silva's rhetoricians, primary texts, timeline and sources pages (biography and bibliography, not terms); pages that return 404 (DISTINCTIO-v, the General Rhetorical Strategies index); misspelling redirects such as hyberbaton.
 - Silva coverage is complete as of 2026-12-17. Remaining work is review and editing, not drafting.
 - Link conversion (2026-12-18, Lance: "You can convert the double-bracket links"): 2,784 body links in 433 entry files converted to relative Markdown links by `_tools/wikilinks_to_md.py`; link text is the target's title. Frontmatter keeps `[[id]]`. The linter now rejects body wiki links and unresolved link paths. Lint 0 errors, 0 warnings.
-- Licenses (2026-12-18, Lance agreed): content under CC BY 4.0 (`LICENSE`, verbatim legal code), scripts under MIT (`_tools/LICENSE`, holder "The Isophist Rhetorica authors"). README, home page and AGENTS.md explain the split and the Silva CC BY 3.0 credit that travels with adapted material. Same day: fixed 10 doubled words left by the link conversion ("[deliberative oratory](...) oratory").
+- Licenses (2026-12-18, Lance agreed): content under CC BY 4.0 (`LICENSE`, verbatim legal code), scripts under MIT (`_tools/LICENSE`, holder Lance Cummings). README, home page and AGENTS.md explain the split and the Silva CC BY 3.0 credit that travels with adapted material. Same day: fixed 10 doubled words left by the link conversion ("[deliberative oratory](...) oratory").
 - Every entry has `> [!note] For Lance` callouts where a decision or check is his. Search for "For Lance" to find them.
 
 ## Decisions so far
