@@ -25,6 +25,8 @@ silva_url: https://rhetoric.byu.edu/Figures/H/homiologia.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [homiologia, vice, monotony, repetition, sameness]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Homiologia

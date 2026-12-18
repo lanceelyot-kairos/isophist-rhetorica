@@ -31,6 +31,7 @@ Current state, for whoever picks up the work next.
 - Silva coverage is complete as of 2026-12-17. Remaining work is review and editing, not drafting.
 - Link conversion (2026-12-18, Lance: "You can convert the double-bracket links"): 2,784 body links in 433 entry files converted to relative Markdown links by `_tools/wikilinks_to_md.py`; link text is the target's title. Frontmatter keeps `[[id]]`. The linter now rejects body wiki links and unresolved link paths. Lint 0 errors, 0 warnings.
 - Licenses (2026-12-18, Lance agreed): content under CC BY 4.0 (`LICENSE`, verbatim legal code), scripts under MIT (`_tools/LICENSE`, holder Lance Cummings). README, home page and AGENTS.md explain the split and the Silva CC BY 3.0 credit that travels with adapted material. Same day: fixed 10 doubled words left by the link conversion ("[deliberative oratory](...) oratory").
+- Review tracking (2026-12-18, Lance's ask): all 406 term and set entries now have `review_status: unreviewed` and an empty `reviewed_on`; the linter accepts only unreviewed (no date) or reviewed (with a YYYY-MM-DD date). A weekday routine in the channel brings Lance one unreviewed entry; his edits and the reviewed mark come back to this task's thread.
 - Every entry has `> [!note] For Lance` callouts where a decision or check is his. Search for "For Lance" to find them.
 
 ## Decisions so far

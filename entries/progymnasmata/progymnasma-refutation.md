@@ -27,6 +27,8 @@ silva_url: https://rhetoric.byu.edu/Pedagogy/Progymnasmata/Refutation.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [refutation, anaskeue, criteria, credibility]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Refutation

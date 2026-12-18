@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Figures/M/mempsis.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [mempsis, complaint, request for help]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Mempsis

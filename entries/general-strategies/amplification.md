@@ -27,6 +27,8 @@ silva_url: https://rhetoric.byu.edu/General_Rhetorical_Strategies/Amplification.
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [amplification, amplificatio, expansion, copia, general strategies]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Amplification

@@ -26,6 +26,8 @@ silva_url: https://rhetoric.byu.edu/Figures/S/scesis%20onomaton.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [scesis onomaton, noun phrases, verbless, lists, taglines]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Scesis onomaton

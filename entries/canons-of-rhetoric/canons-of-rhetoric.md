@@ -22,6 +22,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Canons.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [canons, invention, arrangement, style, memory, delivery]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Canons of rhetoric

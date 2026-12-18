@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Figures/P/proslepsis.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [proslepsis, paralipsis, assumptio, pretended omission]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Proslepsis

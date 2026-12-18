@@ -29,6 +29,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Arrangement/Narratio.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [narratio, statement of facts, background, narrative]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Narratio

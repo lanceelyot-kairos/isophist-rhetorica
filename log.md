@@ -20,3 +20,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-17 | Claude | Non-figure pages: topics of invention, rhetorical pedagogy, general strategies, style subterms; lint 0 errors, 0 warnings; 406 entries, 27 stubs. Silva coverage complete.
 2026-12-18 | Claude | Converted 2,784 body wiki links in 433 entries to relative Markdown links (_tools/wikilinks_to_md.py); frontmatter keeps [[id]]; linter now checks Markdown link paths; lint 0 errors, 0 warnings.
 2026-12-18 | Claude | Added LICENSE (CC BY 4.0) and _tools/LICENSE (MIT); license notes in README, home page, AGENTS.md; fixed 10 doubled words from the link conversion.
+2026-12-18 | Claude | Added review_status and reviewed_on to all 406 term and set entries (unreviewed); linter and schema check them; AGENTS.md documents the rule. MIT holder now Lance Cummings.

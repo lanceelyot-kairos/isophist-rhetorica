@@ -20,6 +20,8 @@ silva_url: https://rhetoric.byu.edu/Figures/Groupings/Tropes%20of%20Substitution
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [substitution, naming, anthimeria, antonomasia]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Tropes of substitution

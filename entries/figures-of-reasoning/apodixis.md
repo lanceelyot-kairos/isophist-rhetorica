@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Figures/A/apodixis.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [apodixis, apodeixis, common knowledge, proof, general experience]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Apodixis

@@ -59,6 +59,15 @@ def main():
         for field, allowed in SCHEMA["allowed"].items():
             if field in fm and fm[field] not in allowed:
                 errors.append(f"{rel}: {field} '{fm[field]}' not in {allowed}")
+        if kind in ("term", "set"):
+            if "reviewed_on" not in fm:
+                errors.append(f"{rel}: missing field 'reviewed_on' (leave empty until reviewed)")
+            ro = fm.get("reviewed_on")
+            ok_date = ro is not None and re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(ro))
+            if fm.get("review_status") == "reviewed" and not ok_date:
+                errors.append(f"{rel}: review_status reviewed needs reviewed_on as YYYY-MM-DD")
+            if fm.get("review_status") == "unreviewed" and ro not in (None, ""):
+                errors.append(f"{rel}: reviewed_on is set but review_status is unreviewed")
         if fm.get("id") != stem:
             errors.append(f"{rel}: id '{fm.get('id')}' does not match file name")
         if fm.get("silva_url") and fm.get("attribution") != SCHEMA["attribution"]:

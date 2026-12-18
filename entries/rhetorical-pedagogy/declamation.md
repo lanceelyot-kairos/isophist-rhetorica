@@ -26,6 +26,8 @@ silva_url: https://rhetoric.byu.edu/Declamation.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [declamation, suasoria, controversia, practice speech, melete]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Declamation

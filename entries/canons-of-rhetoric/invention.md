@@ -25,6 +25,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Invention.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [invention, inventio, topics, brainstorming, argument]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Invention

@@ -30,6 +30,8 @@ silva_url: https://rhetoric.byu.edu/Figures/A/antiphrasis.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [antiphrasis, irony, one word, contradiction]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Antiphrasis

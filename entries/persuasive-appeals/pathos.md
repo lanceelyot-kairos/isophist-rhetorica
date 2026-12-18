@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Persuasive%20Appeals/Pathos.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [pathos, emotion, audience, psychology]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Pathos

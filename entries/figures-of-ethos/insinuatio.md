@@ -25,6 +25,8 @@ silva_url: https://rhetoric.byu.edu/Figures/I/insinuatio.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [insinuatio, exordium, goodwill, indirect opening]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Insinuatio

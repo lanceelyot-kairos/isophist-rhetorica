@@ -22,6 +22,8 @@ silva_url: https://rhetoric.byu.edu/Figures/Groupings/Vices.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [stylistic vices, faults of style, wordiness, barbarism, vices]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Stylistic vices

@@ -25,6 +25,8 @@ silva_url: https://rhetoric.byu.edu/Figures/E/ecphrasis.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [ekphrasis, ecphrasis, description, art writing]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Ekphrasis

@@ -27,6 +27,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Style.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [style, elocutio, virtues of style, levels of style, figures]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Style

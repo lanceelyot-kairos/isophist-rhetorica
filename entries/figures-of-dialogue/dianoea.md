@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Figures/D/dianoea.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [dianoea, animated dialogue, question and answer, argument]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Dianoea

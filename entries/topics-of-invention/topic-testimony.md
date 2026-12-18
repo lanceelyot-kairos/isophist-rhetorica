@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Invention/topics_of_invention/Testimo
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [testimony, authority, witnesses, documents, law, precedent, oaths]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Topic of testimony

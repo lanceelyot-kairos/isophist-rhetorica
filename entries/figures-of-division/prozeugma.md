@@ -27,6 +27,8 @@ silva_url: https://rhetoric.byu.edu/Figures/P/prozeugma.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [prozeugma, zeugma, ellipsis, verb first]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Prozeugma

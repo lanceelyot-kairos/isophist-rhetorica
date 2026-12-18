@@ -21,6 +21,8 @@ silva_url: https://rhetoric.byu.edu/Branches%20of%20Oratory/Branches%20of%20Orat
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [judicial, deliberative, epideictic, genres, purpose]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Branches of oratory

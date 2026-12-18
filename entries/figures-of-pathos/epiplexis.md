@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Figures/E/epiplexis.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [epiplexis, rhetorical question, rebuke, lament]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Epiplexis

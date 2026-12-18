@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Invention/topics_of_invention/Epideic
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [epideictic, virtue, vice, praise, blame, special topics]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Special topics of epideictic oratory

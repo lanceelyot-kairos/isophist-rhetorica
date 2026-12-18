@@ -19,6 +19,8 @@ silva_url: https://rhetoric.byu.edu/Figures/Groupings/of%20amplification.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [amplification, auxesis, copia, emphasis, figures of amplification]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Figures of amplification

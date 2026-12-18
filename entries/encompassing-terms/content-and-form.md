@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Encompassing%20Terms/Content%20and%20Form.ht
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [content, form, res, verba, copia, imitation]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Content and form

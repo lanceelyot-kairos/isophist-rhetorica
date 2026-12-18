@@ -28,6 +28,8 @@ silva_url: https://rhetoric.byu.edu/Figures/P/procatalepsis.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [procatalepsis, prolepsis, anticipating objections, FAQ]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Procatalepsis

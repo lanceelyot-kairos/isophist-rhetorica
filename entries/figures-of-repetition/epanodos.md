@@ -31,6 +31,8 @@ silva_url: https://rhetoric.byu.edu/Figures/E/epanodos.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [epanodos, regressio, return, structure, long documents]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Epanodos

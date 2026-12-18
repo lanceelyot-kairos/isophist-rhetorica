@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Invention/topics_of_invention/Notatio
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [notation, conjugates, etymology, words and things, res and verba]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Topic of notation and conjugates

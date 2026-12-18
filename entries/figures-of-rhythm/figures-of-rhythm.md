@@ -20,6 +20,8 @@ silva_url: https://rhetoric.byu.edu/Figures/Groupings/of%20Rhythm.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [rhythm, cadence, clause, phrase, figures of rhythm]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Figures of rhythm

@@ -20,6 +20,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Invention/topics_of_invention/topics.
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [topics of invention, topoi, invention, heuristics, commonplaces]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Topics of invention

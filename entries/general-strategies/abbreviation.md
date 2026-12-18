@@ -25,6 +25,8 @@ silva_url: https://rhetoric.byu.edu/General_Rhetorical_Strategies/Abbreviation.h
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [abbreviation, condensing, epitome, summary, general strategies]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Abbreviation

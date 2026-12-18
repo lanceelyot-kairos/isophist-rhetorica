@@ -3,11 +3,11 @@
 kinds:
   term:
     required: [id, title, kind, in_set, names, description, answers_question, part_of,
-               domain, status, sources, keywords, date_drafted]
+               domain, status, sources, keywords, date_drafted, review_status]
     required_parts: [concept, reference/names, principle, example, machine-rhetorics, reference/sources]
   set:
     required: [id, title, kind, names, description, answers_question, members, ordered,
-               domain, status, sources, keywords, date_drafted]
+               domain, status, sources, keywords, date_drafted, review_status]
     required_parts: [concept, reference/members, principle, machine-rhetorics, reference/sources]
   stub:
     # A page for an alternate name (usually Latin) that points to the main entry.
@@ -18,6 +18,8 @@ allowed:
   kind: [term, set, stub]
   domain: [stable, disputed]
   status: [idea, draft, review, ready, published, retired]
+  # Lance's own review. reviewed_on is empty until review_status is reviewed, then YYYY-MM-DD.
+  review_status: [unreviewed, reviewed]
 
 # Every level-2 heading is followed on the next line by a hidden marker:
 #   <!-- type: concept -->   or   <!-- type: reference; part: sources -->

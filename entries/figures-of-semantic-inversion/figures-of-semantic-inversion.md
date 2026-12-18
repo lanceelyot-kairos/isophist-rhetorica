@@ -19,6 +19,8 @@ silva_url: https://rhetoric.byu.edu/Figures/Groupings/Semantic%20Inversions.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [irony, inversion, paradox, rhetorical question]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Semantic inversions

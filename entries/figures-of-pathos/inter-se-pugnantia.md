@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Figures/I/inter%20se%20pugnantia.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [inter se pugnantia, contradiction, hypocrisy, reproof]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Inter se pugnantia

@@ -26,6 +26,8 @@ silva_url: https://rhetoric.byu.edu/Branches%20of%20Oratory/Judicial.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [judicial, forensic, accusation, defense, justice]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Judicial oratory

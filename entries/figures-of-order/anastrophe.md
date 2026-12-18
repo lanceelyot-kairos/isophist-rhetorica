@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Figures/A/anastrophe.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [anastrophe, inversion, word order, emphasis]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Anastrophe

@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Invention/topics_of_invention/Circums
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [circumstances, possible, impossible, feasibility, past fact, future fact]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Topic of circumstances

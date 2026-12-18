@@ -20,6 +20,8 @@ silva_url: https://rhetoric.byu.edu/Four_Changes/Four_Changes.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [four categories of change, quadripartita ratio, addition, subtraction, transposition, substitution, amplification, abbreviation]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # General rhetorical strategies

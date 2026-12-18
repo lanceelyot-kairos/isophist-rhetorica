@@ -26,6 +26,8 @@ silva_url: https://rhetoric.byu.edu/Figures/C/congeries.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [congeries, accumulation, amplification, heap]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Congeries

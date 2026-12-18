@@ -28,6 +28,8 @@ silva_url: https://rhetoric.byu.edu/Figures/L/litotes.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [litotes, understatement, modesty, ethos]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Litotes

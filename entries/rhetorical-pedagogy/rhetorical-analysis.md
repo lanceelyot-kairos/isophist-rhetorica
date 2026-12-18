@@ -26,6 +26,8 @@ silva_url: https://rhetoric.byu.edu/Pedagogy/Rhetorical_Analysis.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [analysis, close reading, models, commonplace book, copybook]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Rhetorical analysis

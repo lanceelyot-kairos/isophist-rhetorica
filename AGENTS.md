@@ -93,6 +93,9 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 **Keep the licenses and credits intact.**
 (Added 2026-12-18, Lance.) Content is CC BY 4.0 (`LICENSE`); scripts in `_tools/` are MIT (`_tools/LICENSE`). Material adapted from Silva Rhetoricae keeps its CC BY 3.0 credit: never drop an entry's `attribution` field or its Silva line in Sources. Don't change either license without Lance.
 
+**Track Lance's review in frontmatter.**
+(Added 2026-12-18, Lance.) Every term and set entry carries `review_status` (`unreviewed` or `reviewed`) and `reviewed_on` (empty, or the review date as YYYY-MM-DD). New entries start as `unreviewed` with `reviewed_on` empty. Set an entry to `reviewed`, with the date, only when Lance has reviewed it himself in the rhetoric channel, and make his requested edits in the same commit. A model's own check never counts as review. The `status` field (draft, ready and so on) is separate and tracks the writing, not his review. The linter checks both fields.
+
 **Write in Lance's style.**
 (Added 2026-12-16.) Sentence-case headings. Bullets only for short items; use tables for longer comparable items. Vary sentence structure. Avoid AI-tell words (delve, crucial, robust, seamless, tapestry, landscape) and stock phrases ("it's important to note"). AI does not "think"; content "shapes" models rather than "training" them. Let facts carry the weight.
 

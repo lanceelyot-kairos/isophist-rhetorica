@@ -24,6 +24,8 @@ silva_url:
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: []
 date_drafted: 
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Title

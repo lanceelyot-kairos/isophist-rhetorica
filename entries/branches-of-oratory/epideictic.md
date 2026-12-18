@@ -26,6 +26,8 @@ silva_url: https://rhetoric.byu.edu/Branches%20of%20Oratory/Epideictic.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [epideictic, ceremonial, praise, blame, values]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Epideictic oratory

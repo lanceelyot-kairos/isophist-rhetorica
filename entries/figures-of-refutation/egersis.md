@@ -24,6 +24,8 @@ silva_url: https://rhetoric.byu.edu/Figures/E/excitatio.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [egersis, excitatio, attention, audience]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Egersis

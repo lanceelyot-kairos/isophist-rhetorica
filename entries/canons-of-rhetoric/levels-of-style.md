@@ -26,6 +26,8 @@ silva_url: https://rhetoric.byu.edu/Canons/Style/Style-Levels.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [levels of style, grand style, middle style, plain style, genera dicendi]
 date_drafted: 2026-12-17
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Levels of style

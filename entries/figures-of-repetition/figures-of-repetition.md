@@ -20,6 +20,8 @@ silva_url: https://rhetoric.byu.edu/Figures/Groupings/of%20Repetition.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [figures of speech, repetition, schemes, style]
 date_drafted: 2026-12-16
+review_status: unreviewed
+reviewed_on:
 ---
 
 # Figures of repetition
