@@ -90,6 +90,9 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 **Link with relative Markdown links in the body; keep `[[id]]` in frontmatter.**
 (Added 2026-12-18, Lance.) In an entry's body, link to another entry with a relative Markdown link whose text is the target's title, such as `[epistrophe](epistrophe.md)` in the same folder or `[stasis](../canons-of-rhetoric/stasis.md)` in another. These resolve on GitHub and on GitHub Pages. Frontmatter fields (`in_set`, `part_of`, `members`, `see`, `related` and the other relations) keep the `"[[id]]"` form, because the linter, the index and the graph export read them as ids. If you draft a body with `[[id]]` links, run `python3 _tools/wikilinks_to_md.py path/to/entry.md` before linting; the linter rejects wiki links left in a body and any link path that does not resolve.
 
+**Keep the licenses and credits intact.**
+(Added 2026-12-18, Lance.) Content is CC BY 4.0 (`LICENSE`); scripts in `_tools/` are MIT (`_tools/LICENSE`). Material adapted from Silva Rhetoricae keeps its CC BY 3.0 credit: never drop an entry's `attribution` field or its Silva line in Sources. Don't change either license without Lance.
+
 **Write in Lance's style.**
 (Added 2026-12-16.) Sentence-case headings. Bullets only for short items; use tables for longer comparable items. Vary sentence structure. Avoid AI-tell words (delve, crucial, robust, seamless, tapestry, landscape) and stock phrases ("it's important to note"). AI does not "think"; content "shapes" models rather than "training" them. Let facts carry the weight.
 

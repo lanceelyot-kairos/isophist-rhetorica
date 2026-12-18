@@ -47,7 +47,7 @@ Arguing a law is deliberative rhetoric, the rhetoric of assemblies deciding what
 | Set and position | [Progymnasmata](progymnasmata.md), 14 of 14 (last) |
 | Previous | [Thesis](progymnasma-thesis.md) |
 | Headings | legality, justice, expediency, practicability, decency, consequences |
-| Leads to | [Deliberative oratory](../branches-of-oratory/deliberative.md) oratory and [declamation](../rhetorical-pedagogy/declamation.md) |
+| Leads to | [Deliberative oratory](../branches-of-oratory/deliberative.md) and [declamation](../rhetorical-pedagogy/declamation.md) |
 | Classical example | Aphthonius argues against a law allowing an adulterer caught in the act to be killed |
 
 ## How to argue for or against a law

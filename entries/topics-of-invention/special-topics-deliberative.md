@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What the deliberative topics are
 <!-- type: concept -->
 
-The topics special to [deliberative oratory](../branches-of-oratory/deliberative.md) oratory come in two pairs. The good and the unworthy asks what is good for the public, in a practical sense and also an ethical one, which its pairing with "the unworthy" brings out. The advantageous and the disadvantageous asks what benefits or harms a society, or anyone weighing a proposal; Silva calls it a more specific form of cause and effect or antecedent and consequence ([topic of relationship](topic-relationship.md)). Silva lists Aristotle's catalogue of conventional goods a deliberative speaker can draw on, among them wealth, reputation, honor, health, friendship, justice, courage, the ability to speak and act, and knowledge.
+The topics special to [deliberative oratory](../branches-of-oratory/deliberative.md) come in two pairs. The good and the unworthy asks what is good for the public, in a practical sense and also an ethical one, which its pairing with "the unworthy" brings out. The advantageous and the disadvantageous asks what benefits or harms a society, or anyone weighing a proposal; Silva calls it a more specific form of cause and effect or antecedent and consequence ([topic of relationship](topic-relationship.md)). Silva lists Aristotle's catalogue of conventional goods a deliberative speaker can draw on, among them wealth, reputation, honor, health, friendship, justice, courage, the ability to speak and act, and knowledge.
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->

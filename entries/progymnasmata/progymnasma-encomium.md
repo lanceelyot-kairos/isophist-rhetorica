@@ -47,7 +47,7 @@ The handbooks gave a fixed order of headings, from where the subject came from t
 | Set and position | [Progymnasmata](progymnasmata.md), 8 of 14 |
 | Previous and next | [Commonplace](progymnasma-commonplace.md), [vituperation](progymnasma-vituperation.md) |
 | Opposite | [Vituperation](progymnasma-vituperation.md), which uses the same headings to blame |
-| Leads to | [Epideictic oratory](../branches-of-oratory/epideictic.md) oratory; [comparison](progymnasma-comparison.md) doubles it |
+| Leads to | [Epideictic oratory](../branches-of-oratory/epideictic.md); [comparison](progymnasma-comparison.md) doubles it |
 
 ## How to write an encomium
 <!-- type: task -->

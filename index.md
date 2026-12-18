@@ -88,6 +88,10 @@ This collection draws on *Silva Rhetoricae* by Gideon O. Burton, Brigham Young U
 
 Primary sources, including Aphthonius, Hermogenes, Theon and Quintilian, are cited in each entry.
 
+## License
+
+The entries and other content are licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (full text in the [LICENSE file](https://github.com/lanceelyot-kairos/isophist-rhetorica/blob/main/LICENSE)), and the scripts that check and index them under the [MIT License](https://github.com/lanceelyot-kairos/isophist-rhetorica/blob/main/_tools/LICENSE). If you reuse an entry, credit both this collection and Silva Rhetoricae, whose CC BY 3.0 attribution travels with anything adapted from it.
+
 ## About
 
 Isophist Rhetorica is a project of Lance Cummings, professor of professional writing at the University of North Carolina Wilmington. The machine rhetorics sections draw on his article "Machine Rhetorics in the Classroom: Teaching Students to Write for AI," *Pedagogy* 26, no. 3 (2026).

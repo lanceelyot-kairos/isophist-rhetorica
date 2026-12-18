@@ -31,7 +31,7 @@ date_drafted: 2026-12-17
 ## What the judicial topics are
 <!-- type: concept -->
 
-Justice and injustice, right and wrong, are the topics special to [judicial oratory](../branches-of-oratory/judicial.md) oratory. Silva notes that before using them, a speaker had to settle the [stasis](../canons-of-rhetoric/stasis.md) of the case, the point at issue, and consider the topics that process suggested. The progymnasmata use justice in the commonplace and thesis exercises and in the exercise that defends or attacks a law ([law](../progymnasmata/progymnasma-law.md)). Aristotle's *Rhetoric* 1.10-15 treats the causes of wrongdoing and the kinds of law at length.
+Justice and injustice, right and wrong, are the topics special to [judicial oratory](../branches-of-oratory/judicial.md). Silva notes that before using them, a speaker had to settle the [stasis](../canons-of-rhetoric/stasis.md) of the case, the point at issue, and consider the topics that process suggested. The progymnasmata use justice in the commonplace and thesis exercises and in the exercise that defends or attacks a law ([law](../progymnasmata/progymnasma-law.md)). Aristotle's *Rhetoric* 1.10-15 treats the causes of wrongdoing and the kinds of law at length.
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->

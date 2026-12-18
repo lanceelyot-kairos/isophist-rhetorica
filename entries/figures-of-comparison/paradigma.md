@@ -35,7 +35,7 @@ date_drafted: 2026-12-17
 ## What paradigma is
 <!-- type: concept -->
 
-Paradigma, Greek for "a showing side by side," is an argument from example, used to exhort or dissuade. Bede counts it with [parabola](parabola.md) and [icon](../figures-of-description/icon.md) as a kind of [homoeosis](homoeosis.md), and Silva points to [deliberative oratory](../branches-of-oratory/deliberative.md) oratory, where examples from the past guide decisions about the future. Silva's separate page for "example" (Latin *exemplum*) describes amplifying a point with a true or feigned example. Aristotle treats the example as rhetoric's form of induction.
+Paradigma, Greek for "a showing side by side," is an argument from example, used to exhort or dissuade. Bede counts it with [parabola](parabola.md) and [icon](../figures-of-description/icon.md) as a kind of [homoeosis](homoeosis.md), and Silva points to [deliberative oratory](../branches-of-oratory/deliberative.md), where examples from the past guide decisions about the future. Silva's separate page for "example" (Latin *exemplum*) describes amplifying a point with a true or feigned example. Aristotle treats the example as rhetoric's form of induction.
 
 ## Names and related figures
 <!-- type: reference; part: names -->

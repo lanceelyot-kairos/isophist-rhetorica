@@ -33,4 +33,8 @@ Silva Rhetoricae is not affiliated with this project, and nothing here implies i
 
 ## License
 
-Not chosen yet. Whatever license is picked must keep the attribution that CC BY 3.0 requires for material adapted from Silva Rhetoricae.
+The written content (the entries, the ontology files, the home page and the other Markdown pages) is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/); the full text is in [LICENSE](LICENSE). Anyone may share and adapt it, commercially or not, if they credit this collection, link to the license and say what they changed.
+
+The scripts in `_tools/` are licensed under the [MIT License](_tools/LICENSE).
+
+Material adapted from Silva Rhetoricae also stays under its own CC BY 3.0 terms. When you reuse an entry, credit both this collection and Silva Rhetoricae; each entry's `attribution` field and Sources section give the Silva credit to keep. A suggested credit line: "Adapted from Isophist Rhetorica (CC BY 4.0), which adapts Silva Rhetoricae by Gideon O. Burton (CC BY 3.0)."
