@@ -51,17 +51,35 @@ Graecismus, Latin for "Greekism," is the use of Greek words, examples or grammat
 
 Every field has its own prestige vocabulary, and using it signals membership. The vice begins when the prestige terms replace plain ones the audience would understand.
 
-## Example: a rhetoric-heavy workshop
+## Example: accurate terms for the wrong audience
 <!-- type: example -->
 
-A facilitator tells a room of marketers to "attend to the kairos of your epideictic content." The Greek terms are accurate and the audience has no use for them. "Post when people are paying attention" carries the point.
+A facilitator at a marketing workshop tells the room to "attend to the kairos of your epideictic content." The Greek terms are accurate and the audience is lost. Half the room stops listening.
 
-## Machine rhetorics: see the set page
+Graecismus is the use of Greek words in another language, and it can read as an affectation of learning. The facilitator rephrases: "Think about timing: when your audience is ready to celebrate with you, and what they'd want to celebrate." The concepts survive in plain English. The Greek terms go in the handout's glossary for anyone who wants to look them up.
+
+## Machine rhetorics: this collection's own risk
 <!-- type: machine-rhetorics -->
+
+This collection is itself at risk of graecismus, since it prefers Greek headwords. The headwords serve as stable names for a reference work. In prose for a general audience, a writer drawing on these entries should use the plain English description first.
 
 **Claim:** This collection is itself at risk of graecismus, since it prefers Greek headwords.
 
-**Grounds:** The Greek-first rule serves lookup and the tradition; each entry's concept section opens in plain English so the reader is not left with the term alone.
+**Grounds:** Greek headwords are stable names for reference, and unfamiliar to most readers.
+
+The block below applies graecismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: graecismus
+Use the plain English description of each rhetorical term in the
+Reference section. Add the technical name only if the audience will
+use it.
+- Lead with the plain description.
+- Put technical names in parentheses or a glossary.
+
+## Reference: terms and audience
+[List the terms and describe the audience.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

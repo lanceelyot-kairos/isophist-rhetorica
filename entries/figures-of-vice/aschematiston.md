@@ -52,17 +52,34 @@ Aschematiston, Greek for "without form or figure," has two senses in Silva: plai
 
 Plainness was a fault for classical rhetoric when the occasion called for more: a ceremony, a moving appeal. Modern professional writing values plain style, so the first sense is now often a virtue. The second sense, figures used clumsily, is a vice in any period.
 
-## Example: a retirement speech
+## Example: a speech with no figure at all
 <!-- type: example -->
 
-A manager reads a list of the retiree's projects and dates, then sits down. Every fact is right; the occasion wanted a story or an image, and the plainness reads as indifference.
+At a retirement party, a manager reads a list of the retiree's projects and their dates, then sits down. Every fact is right. The room claps politely. The occasion wanted a story or an image, and the speech offered neither.
 
-## Machine rhetorics: see the set page
+Aschematiston, in its first sense, is plain language where the occasion calls for more. The next speaker, a colleague of twenty years, tells one story: the night the retiree drove to the data center in a snowstorm to swap a failed disk by hand. The room laughs and the retiree tears up. Plain style is a virtue in a procedure; at a farewell it reads as indifference.
+
+## Machine rhetorics: figures by habit
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text tends toward the second sense of aschematiston: figures used by habit rather than for effect.
+Generated text tends toward the second sense of aschematiston: figures used by habit rather than for the occasion. A model asked for a retirement speech produces metaphors about journeys and chapters. The fix is the same as for the plain speech: a specific story the writer supplies.
 
-**Grounds:** Stock metaphors and reflexive triads are clumsy figures. The figure-swap practice replaces them with figures chosen for the passage.
+**Claim:** Generated text tends toward the second sense of aschematiston: figures used by habit rather than for the occasion.
+
+**Grounds:** Stock metaphors like journeys and chapters appear whether or not they fit.
+
+The block below applies aschematiston inside a larger prompt that already states the task.
+
+```markdown
+## Principle: aschematiston
+Build the speech around one specific story from the Reference section.
+Use no stock metaphors.
+- Tell the story in under 150 words.
+- End with one line about what the story shows.
+
+## Reference: story
+[Describe one real event involving the person.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

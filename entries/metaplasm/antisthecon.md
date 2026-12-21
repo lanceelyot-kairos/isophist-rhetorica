@@ -54,17 +54,34 @@ Antisthecon, from the Greek for "against the letter order," substitutes one soun
 
 A one-letter swap keeps the old word audible inside the new one, which is why it drives so many puns and brand names. When it is accidental, it is a typo.
 
-## Example: a newsletter name
+## Example: a swapped sound in a newsletter name
 <!-- type: example -->
 
-"A design-system newsletter called "Grid Expectations" swaps the sounds of "great" for "grid." The changed word names the subject and keeps the famous title audible.
+A design-system newsletter is called "Grid Expectations," swapping the sound of "great" for "grid." The changed word names the subject and keeps the echo of the novel's title, so readers smile and remember it.
 
-## Machine rhetorics: see the set page
+Antisthecon substitutes one sound for another within a word. The name works because "grid" is central to design systems and the original phrase is famous. Subscribers mention the name when they recommend the newsletter.
+
+## Machine rhetorics: changed words and search
 <!-- type: machine-rhetorics -->
+
+Metaplasms matter to machine readers because they change the word a system sees. A search for "great expectations design" may not find "Grid Expectations." Where findability matters, the plain term should appear nearby.
 
 **Claim:** Metaplasms matter to machine readers because they change the word a system sees.
 
-**Grounds:** A antisthecon turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Grounds:** A system matching words will not connect a sound-swapped word to its original.
+
+The block below applies antisthecon inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antisthecon
+For a sound-swapped name, include the plain subject term in the
+subtitle or description.
+- Keep the playful name.
+- Add a plain description for search.
+
+## Reference: name and subject
+[Give the name and the plain subject it refers to.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

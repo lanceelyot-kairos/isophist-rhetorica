@@ -54,17 +54,33 @@ Transposition is one of the four [general rhetorical strategies](general-strateg
 
 Order carries emphasis: the beginning and end of a sentence are the strong positions. Transposition moves the important element into one of them. It fails when the reader can no longer follow the syntax.
 
-## Example: moving the warning
+## Example: moving the consequence to the end
 <!-- type: example -->
 
-"Data loss can occur if you skip this step" becomes "Skip this step and you can lose data." The consequence moves to the end, where it lands.
+A setup guide warns: "Data loss can occur if you skip this step." The editor transposes: "Skip this step and you can lose data." The consequence moves to the end, where it lands.
+
+Transposition changes order. In English, the end of a sentence carries stress, so moving the consequence there makes the warning harder to skim past. The revision also starts with the action, "skip this step," which is the thing the reader is tempted to do. Fewer users skip the step in the next release.
 
 ## Machine rhetorics: asking for reorders
 <!-- type: machine-rhetorics -->
 
-**Claim:** Transposition is the revision models handle least predictably when it is requested vaguely, and most reliably when it is named.
+Transposition is the revision models handle least predictably when it is requested vaguely. "Make this stronger" may reorder, rephrase or add. Asking specifically to "move the consequence to the end of the sentence" gets a reliable result.
 
-**Grounds:** "move the warning before the step" produces a clean transposition; "improve the order" often triggers a full rewrite that changes wording the writer wanted to keep.
+**Claim:** Transposition is the revision models handle least predictably when it is requested vaguely.
+
+**Grounds:** Vague requests for stronger phrasing may reorder, rephrase or add, inconsistently.
+
+The block below applies transposition inside a larger prompt that already states the task.
+
+```markdown
+## Principle: transposition
+Reorder each warning in the draft so the action comes first and the
+consequence comes last.
+- Do not change the words otherwise.
+
+## Reference: warnings
+[Paste the warnings.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,34 @@ Skotison, Greek for "darkened," is purposeful obscurity. Quintilian (8.2.17) men
 
 Obscurity can protect a speaker, mystify an audience or flatter insiders who can decode it. In professional writing it almost always fails the reader, and when it is deliberate it is a choice to exclude.
 
-## Example: a terms-of-service clause
+## Example: obscurity that is accurate and hidden
 <!-- type: example -->
 
-A clause buries a data-sharing permission in three nested conditions and two defined terms from another document. Every word is accurate and the effect is that no one understands what they agreed to.
+A terms-of-service clause buries a data-sharing permission in three nested conditions and two defined terms from another document. Every word is accurate, and almost no reader understands that it allows the company to share their usage data with advertisers.
 
-## Machine rhetorics: obscurity as a request
+Skotison is purposeful obscurity. Quintilian mocked teachers who told students to darken their speech. A consumer protection group publishes a plain-language version: "We share how you use the app with advertising partners. You can turn this off in Settings > Privacy." The company rewrites the clause the next quarter.
+
+## Machine rhetorics: obscurity on request
 <!-- type: machine-rhetorics -->
+
+Models will produce skotison on request, such as making text "sound more technical" or "more legal." The result can hide meaning from the readers who most need it. A plain-language summary next to any dense clause restores what the obscurity hid.
 
 **Claim:** Models will produce skotison on request, such as making text "sound more technical."
 
-**Grounds:** That instruction often means more jargon and longer sentences, which is obscurity rather than precision. Ask for the precise term instead.
+**Grounds:** Requests for technical or legal tone can push a model to obscure meaning.
+
+The block below applies skotison inside a larger prompt that already states the task.
+
+```markdown
+## Principle: skotison
+Write a plain-language summary of the clause in the Reference section
+that says what it allows or requires.
+- Use one or two sentences.
+- Say what the reader can do about it.
+
+## Reference: clause
+[Paste the clause.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

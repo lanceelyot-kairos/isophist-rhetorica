@@ -53,17 +53,33 @@ Cacemphaton, Greek for "ill-sounding," names an expression that is either delibe
 
 An unintended double meaning or a harsh run of sounds takes the audience out of the message. Writers check for it by reading aloud, because the problem is in the ear more than on the page.
 
-## Example: a product name
+## Example: a name nobody said aloud
 <!-- type: example -->
 
-A team proposes "Analytics Suite Service" for a new tool, until someone says the acronym aloud. The fix takes one meeting; the alternative is a launch the audience remembers for the wrong reason.
+A product team proposes "Analytics Suite Service" for a new tool. It looks fine on the slide until someone in the review says the acronym aloud. The room goes quiet, then laughs, and the name is gone in one meeting.
+
+Cacemphaton is an expression that sounds ugly or crude. The fix took one meeting; the alternative would have been a product name that every customer and reporter made jokes about. The team adds a step to its naming checklist: say the name and its acronym aloud, and search for both.
 
 ## Machine rhetorics: acronyms and sound
 <!-- type: machine-rhetorics -->
 
+Models generating names and acronyms do not reliably check how they sound or what they spell. A model asked for ten product names may offer several whose initials spell something unfortunate. Names should be said aloud and the initials checked by a person.
+
 **Claim:** Models generating names and acronyms do not reliably check how they sound or what they spell.
 
-**Grounds:** Reading generated names aloud, and checking initialisms, is a simple review step that catches cacemphaton.
+**Grounds:** A model generating names works from meaning and may miss what the initials or sounds produce.
+
+The block below applies cacemphaton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: cacemphaton
+For each proposed name in the Reference section, give its acronym and
+note any unfortunate word it spells or sounds like.
+- Flag names that sound awkward when said aloud.
+
+## Reference: names
+[List the proposed names.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

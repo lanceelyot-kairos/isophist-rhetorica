@@ -51,17 +51,33 @@ Parelcon, from the Greek for "to draw along, spin out," is the use of redundant 
 
 A doublet can clarify, add rhythm or mark a formal register. When neither word adds anything the other lacks, the second one is parelcon and the sentence is heavier for it.
 
-## Example: a policy draft
+## Example: three doublets in one sentence
 <!-- type: example -->
 
-"Each and every employee must review and approve the final and complete version." Three doublets; "Every employee must approve the final version" loses nothing.
+A policy draft says: "Each and every employee must review and approve the final and complete version." Three doublets: "each and every," "review and approve," "final and complete." The editor cuts them: "Every employee must approve the final version." Approving implies reviewing; final implies complete.
 
-## Machine rhetorics: synonym pairs
+Parelcon uses redundant terms, often two words where one would do. The legal team checks whether any doublet carries a legal distinction. "Review and approve" might, if review without approval counts for something, but in this policy it does not. The cut version is half the length and means the same.
+
+## Machine rhetorics: synonym pairs for rhythm
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text often pairs near-synonyms ("clear and concise," "robust and reliable") for rhythm.
+Generated text often pairs near-synonyms, "clear and concise," "robust and reliable," for rhythm. A reviser can test each pair: does each word name something different? If not, keep the stronger word.
 
-**Grounds:** These pairs are parelcon, and they are one of the patterns slop checks catch. Keep the more precise word.
+**Claim:** Generated text often pairs near-synonyms for rhythm.
+
+**Grounds:** Pairs like "clear and concise" sound complete and repeat one idea.
+
+The block below applies parelcon inside a larger prompt that already states the task.
+
+```markdown
+## Principle: parelcon
+Replace each pair of near-synonyms in the draft with the stronger
+single word, unless each names something distinct.
+- List each pair and your choice.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

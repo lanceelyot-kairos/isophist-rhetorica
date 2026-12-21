@@ -56,14 +56,31 @@ Subtraction sharpens and speeds a passage. It fails when it cuts what the reader
 ## Example: cutting to the step
 <!-- type: example -->
 
-"In order to begin the process of installation, you will first need to download the installer" becomes "Download the installer." Four phrases go and nothing is lost.
+An installation guide says: "In order to begin the process of installation, you will first need to download the installer." The editor subtracts: "Download the installer." Four phrases gone, and the step is clearer.
 
-## Machine rhetorics: subtraction as the main revision move
+Subtraction takes something out. It is the most common revision in technical writing, because drafts accumulate scaffolding: phrases that helped the writer think and do nothing for the reader. The edited guide is 40 percent shorter. Users complete installation faster in testing, mostly because the steps are easier to find.
+
+## Machine rhetorics: the main revision move
 <!-- type: machine-rhetorics -->
+
+Subtraction is the single most useful operation in revising AI-generated drafts. Generated text tends to pad, and cutting the padding usually improves clarity without losing information. A model can be asked to cut, but a human should check that nothing needed was removed.
 
 **Claim:** Subtraction is the single most useful operation in revising AI-generated drafts.
 
-**Grounds:** Model drafts often carry openers, restated summaries and hedges that can go without changing the meaning. A pass that only subtracts, before any rewriting, keeps the writer's control over what remains.
+**Grounds:** Generated text tends to pad, and cutting usually improves clarity without losing information.
+
+The block below applies subtraction inside a larger prompt that already states the task.
+
+```markdown
+## Principle: subtraction
+Cut every word from the draft that does not change the meaning or the
+action.
+- Keep every instruction and fact.
+- List what you removed.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

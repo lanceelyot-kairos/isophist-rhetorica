@@ -54,17 +54,33 @@ Perissologia, from the Greek for "redundant speech," is the general fault of wor
 
 Amplification and wordiness use the same tools. The difference is whether each added phrase moves the reader, and only the occasion and audience decide that.
 
-## Example: an email opener
+## Example: twenty words before the subject
 <!-- type: example -->
 
-"I wanted to take a moment to reach out and touch base with you regarding the status of the current draft." Twenty words before the subject; "Where is the draft?" is the content.
+An email opens: "I wanted to take a moment to reach out and touch base with you regarding the status of the current draft." Twenty words before the subject. The revision: "Where does the draft stand?"
+
+Perissologia is wordiness in general. The long opener is not rude, but it costs the reader time and buries the question. Multiplied across a day's email, it costs a lot. The writer starts putting the question first, and replies come faster.
 
 ## Machine rhetorics: padding
 <!-- type: machine-rhetorics -->
 
+Perissologia is one of the most frequently cited faults of generated prose. Models expand to fill space and soften requests with preamble. Asking for "the question in the first sentence" or a word limit is the simplest fix.
+
 **Claim:** Perissologia is one of the most frequently cited faults of generated prose.
 
-**Grounds:** Models expand to fill a requested length or a perceived formality. A word budget in the prompt, and cutting in revision, both address it.
+**Grounds:** Models expand to fill space and soften requests with preamble.
+
+The block below applies perissologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: perissologia
+Put the question or request in the first sentence. Cut any words that
+do not add information.
+- Keep the email under the word limit in the Reference section.
+
+## Reference: request and limit
+[State the request and a word limit.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

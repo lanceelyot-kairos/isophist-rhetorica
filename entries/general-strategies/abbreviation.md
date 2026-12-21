@@ -60,17 +60,34 @@ Abbreviation is the general strategy of condensing, the companion to [amplificat
 
 Abbreviation tests whether the writer knows what matters. It fails when it drops the condition or exception that changes the meaning.
 
-## Example: an epitome for the status page
+## Example: an incident report condensed to one line
 <!-- type: example -->
 
-A four-paragraph incident report becomes one line for the status page: "Logins failed for some users from 9:10 to 9:40; fixed, no data lost." Everything the customer needs survives the cut.
+A four-paragraph incident report becomes one line for the status page: "Logins failed for some users from 9:10 to 9:40 ET; fixed, no data lost." Abbreviation condenses the content to what a status-page reader needs: what broke, when, whether it is fixed and whether anything was lost.
+
+The full report stays linked for anyone who wants the cause and the follow-up work. Abbreviation is a skill: deciding which facts survive the cut. The writer kept the time window and the data reassurance because those are the questions customers ask first, and cut the cause because customers rarely need it on the status page.
 
 ## Machine rhetorics: abbreviation and summary
 <!-- type: machine-rhetorics -->
 
+Summarization is the most common request made of language models, and it is abbreviation in the classical sense. The skill is choosing what survives. A summary prompt that names the reader and the questions they will ask produces a better abbreviation than "summarize this."
+
 **Claim:** Summarization is the most common request made of language models, and it is abbreviation in the classical sense.
 
-**Grounds:** Model summaries tend to keep the most frequent points rather than the most important ones, and they drop qualifiers. Telling the model what the summary is for (who acts on it, and how) brings it closer to a true epitome.
+**Grounds:** Choosing what survives the cut is the skill, and a model needs to know the reader to choose well.
+
+The block below applies abbreviation inside a larger prompt that already states the task.
+
+```markdown
+## Principle: abbreviation
+Condense the text in the Reference section to one line for the named
+reader, keeping only the facts that reader needs.
+- Name what broke, when, whether it is fixed and any impact.
+- Leave out causes unless the reader needs them.
+
+## Reference: text and reader
+[Paste the full text and describe the reader.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

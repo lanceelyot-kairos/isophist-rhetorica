@@ -56,17 +56,35 @@ Parrhesia, from the Greek for "saying everything," is either speaking candidly o
 
 Frank speech builds credibility when it costs the speaker something and serves the audience. It becomes a vice when bluntness is the point, or when the speaker uses "I'm just being honest" to license rudeness.
 
-## Example: a project review
+## Example: candor that includes the speaker
 <!-- type: example -->
 
-"I'll say what no one wants to: the timeline was never realistic, and I signed off on it too." The admission of shared fault makes the candor credible instead of accusatory.
+In a project review after a missed launch, the program manager says: "I'll say what no one wants to: the timeline was never realistic, and I signed off on it too." The admission of shared fault makes the candor credible.
 
-## Machine rhetorics: candor on request
+Parrhesia is speaking candidly, sometimes with an apology for the frankness. Its force comes from the risk the speaker takes. By naming their own part, the manager makes it safe for others to name theirs, and the review produces a real lesson: estimates now need sign-off from the engineers who will do the work.
+
+## Machine rhetorics: candor without risk
 <!-- type: machine-rhetorics -->
+
+Models asked for "brutal honesty" tend to produce the tone of parrhesia without the risk that gives it weight. A generated critique can be blunt, but it costs the model nothing. Real candor comes from someone who has something to lose by saying it.
 
 **Claim:** Models asked for "brutal honesty" tend to produce the tone of parrhesia without the risk that gives it weight.
 
-**Grounds:** Classical parrhesia depends on the speaker having something to lose. Generated candor is useful feedback, but it is not the same act, and calling it courageous misdescribes it.
+**Grounds:** Candor persuades because of what the speaker risks, which a model does not.
+
+The block below applies parrhesia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: parrhesia
+State the hard truth in the Reference section plainly, including the
+writer's own part in it.
+- Name the problem directly.
+- Name the writer's share of responsibility.
+- Propose one change.
+
+## Reference: truth and share
+[State the hard truth and the writer's part in it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

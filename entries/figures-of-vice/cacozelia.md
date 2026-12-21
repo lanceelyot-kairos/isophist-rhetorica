@@ -51,17 +51,34 @@ Cacozelia, from the Greek for "bad imitation" or "ill zeal," has two senses in S
 
 Affected diction draws attention to the speaker's wish to impress, and audiences read that wish as insecurity or condescension. The test is whether a plainer word would say the same thing; if it would, the fancy one is cacozelia.
 
-## Example: a vendor proposal
+## Example: a proposal in borrowed jargon
 <!-- type: example -->
 
-"Our synergistic, best-of-breed paradigm operationalizes your content ecosystem." Every term is borrowed from a register meant to impress, and none tells the client what the vendor will do.
+A vendor's proposal says: "Our synergistic, best-of-breed paradigm operationalizes your content ecosystem." Every term is borrowed from a register meant to impress, and the client cannot tell what the vendor will do.
+
+Cacozelia is affected diction, words chosen to sound learned or important. The client asks for a plain version. The vendor's second draft says: "We'll set up your content in a structured system so writers can reuse sections across your help center, product docs and training materials." The plain version wins the contract.
 
 ## Machine rhetorics: register inflation
 <!-- type: machine-rhetorics -->
 
+Models drift toward an elevated business register, which produces cacozelia without intent. Asked for a "professional" proposal, a model reaches for jargon because jargon is common in professional writing. Asking for "plain language a client can act on" pulls it back.
+
 **Claim:** Models drift toward an elevated business register, which produces cacozelia without intent.
 
-**Grounds:** The AI-tell word lists that writers now keep are partly lists of cacozelia. Asking for the plainest accurate word is a direct counter.
+**Grounds:** Business jargon is common in the professional writing that shapes these models.
+
+The block below applies cacozelia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: cacozelia
+Describe what will be done in plain language the reader in the
+Reference section can act on.
+- Replace jargon with what it means.
+- Use no buzzwords such as "synergy," "paradigm" or "best-of-breed."
+
+## Reference: reader and service
+[Describe the reader and the service.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

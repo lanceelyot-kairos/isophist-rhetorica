@@ -51,17 +51,34 @@ Heterogenium, from the Greek for "of another kind," avoids an issue by changing 
 
 Changing the subject can work for a moment by giving the audience something easier to think about. It fails once the audience notices the original question was not answered, and then it reads as evasion.
 
-## Example: a vendor call
+## Example: answering a different question
 <!-- type: example -->
 
-Asked why the last two updates broke the integration, a vendor representative talks about the roadmap's new features. The client hears that the question will not be answered.
+On a client call, a vendor representative is asked why the last two updates broke the client's integration. The representative talks for three minutes about the roadmap's new features. The client hears that the question will not be answered.
 
-## Machine rhetorics: answering a different question
+Heterogenium avoids an issue by changing the subject. It rarely works on an attentive audience. The client's account lead sends a follow-up email that evening repeating the question in writing, and the vendor's engineering lead answers it the next day: the API had changed without a version bump. The client gets a commitment to versioning.
+
+## Machine rhetorics: answering a nearby question
 <!-- type: machine-rhetorics -->
+
+Models sometimes answer a nearby, easier question than the one asked. A question about why something failed may get an answer about how it works. Checking whether the first sentence of the answer addresses the actual question catches most of these.
 
 **Claim:** Models sometimes answer a nearby, easier question than the one asked.
 
-**Grounds:** This is heterogenium without intent, and it is easy to miss because the answer is fluent. Checking that the response answers the question as asked is part of review.
+**Grounds:** A model may produce related, available information when it lacks the specific answer.
+
+The block below applies heterogenium inside a larger prompt that already states the task.
+
+```markdown
+## Principle: heterogenium
+Answer the exact question in the Reference section in the first
+sentence. If you do not know the answer, say so.
+- Restate the question before answering.
+- Do not substitute related information.
+
+## Reference: question
+[State the question exactly.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

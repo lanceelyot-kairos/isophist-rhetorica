@@ -52,17 +52,33 @@ Periergia, from the Greek for "excessive work," is the overuse of words or figur
 
 Figures work by contrast with plain statement. When every sentence carries one, none stands out, and the reader notices effort instead of meaning. The fix is usually to keep the best figure and let the sentences around it go plain.
 
-## Example: a blog introduction
+## Example: one metaphor too many, and then several more
 <!-- type: example -->
 
-"In the swirling ocean of content, where every brand fights to be the lighthouse, our tool is the compass, the map and the wind in your sails." Four metaphors before the product is named.
+A software company's blog post opens: "In the swirling ocean of content, where every brand fights to be the lighthouse, our tool is the compass, the map and the wind in your sails." Four metaphors in one sentence, from one domain, and none tells the reader what the tool does.
+
+Periergia is the overuse of words or figures. The editor cuts to one figure and a fact: "Your content library is growing faster than your team can track. Our tool shows you which pages are out of date." The opening now does what openings are for: it names the reader's problem and the product's answer.
 
 ## Machine rhetorics: figures by habit
 <!-- type: machine-rhetorics -->
 
+Periergia is a signature of generated prose asked to be "engaging." Models stack metaphors and figures when they are told to make text lively. Asking for one concrete image, and no more, keeps the figure working.
+
 **Claim:** Periergia is a signature of generated prose asked to be "engaging."
 
-**Grounds:** Models stack metaphors and triads when told to add interest. The figure-swap practice keeps one deliberate figure per passage and cuts the rest.
+**Grounds:** Models stack metaphors and figures when told to make text lively.
+
+The block below applies periergia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: periergia
+Use at most one figure of speech in the opening, then state the
+problem and the product's answer plainly.
+- Use no extended or mixed metaphors.
+
+## Reference: problem and answer
+[State the reader's problem and what the product does.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

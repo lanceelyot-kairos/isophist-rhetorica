@@ -52,17 +52,33 @@ Soraismus is the affected or unskilled mixing of different languages. Silva's ex
 
 A borrowed phrase can be the most precise term available. Several in a row signal that the writer is displaying range rather than serving the reader, and readers who do not know the phrases are shut out.
 
-## Example: an internal memo
+## Example: three borrowings in one sentence
 <!-- type: example -->
 
-"The project's sine qua non is a gestalt view of the corpus, a kind of Weltanschauung for our content." Three borrowings where "the project needs a complete view of our content" would do.
+An internal memo says: "The project's sine qua non is a gestalt view of the corpus, a kind of Weltanschauung for our content." Three borrowings from three languages, where "The project needs a clear view of all our content" would do.
 
-## Machine rhetorics: see the set page
+Soraismus is the affected mixing of languages. The memo's author wanted to sound thoughtful; the readers found it hard to follow and a little pretentious. A colleague suggests the plain version, and the memo's argument, that the project needs a full content inventory before any redesign, comes through clearly.
+
+## Machine rhetorics: literary voice invites mixing
 <!-- type: machine-rhetorics -->
+
+Soraismus is uncommon in generated prose unless the prompt invites a literary voice. When it does, a model may scatter foreign phrases for flavor. A plain-language instruction keeps the borrowings out.
 
 **Claim:** Soraismus is uncommon in generated prose unless the prompt invites a literary voice.
 
-**Grounds:** When it appears, it tends to be the familiar Latin and French tags, which makes it easy to search for in review.
+**Grounds:** Literary or erudite tone requests can lead a model to scatter foreign phrases for flavor.
+
+The block below applies soraismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: soraismus
+Replace any foreign phrase in the draft with its plain English
+meaning, unless it is a standard technical term.
+- List each phrase and its replacement.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

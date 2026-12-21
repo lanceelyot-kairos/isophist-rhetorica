@@ -61,19 +61,33 @@ Catachresis, Greek for "misuse," applies a word to a context different from its 
 
 When no word exists, catachresis is how vocabulary grows: the "leg" of a table, the "mouse" of a computer. When a proper word exists and the writer strains past it, the result is a mixed or forced figure that distracts.
 
-## Example: software vocabulary
+## Example: a borrowed word that fits and one that strains
 <!-- type: example -->
 
-A product team names the space where content waits for review a "parking lot," then talks about content "idling" there. The first borrowing filled a gap; the second strains it.
+A product team names the space where content waits for review a "parking lot." The borrowing fits: content is stopped, waiting and easy to find. Then people start talking about content "idling" and "getting towed." The first borrowing became the standard term; the second and third strained the metaphor until new hires were confused.
+
+Catachresis applies a word to a context different from its proper one. Quintilian defended it as the way language adapts existing words where no proper term exists. "Parking lot" became a real term in the team's glossary. "Idling" and "towed" were dropped after a new writer asked whether towed content was deleted.
 
 ## Machine rhetorics: new terms for new things
 <!-- type: machine-rhetorics -->
 
-**Claim:** Much of the vocabulary around AI is catachresis: "hallucination," "memory," "reasoning" stretched from human use to machine processes.
+Much of the vocabulary around AI is catachresis: "hallucination," "memory," "reasoning" stretch existing words to name new behaviors. These borrowings are useful and can mislead readers about what the systems do. Writing about AI should define the borrowed terms.
 
-**Grounds:** Each term filled a gap when the processes were new.
+**Claim:** Much of the vocabulary around AI is catachresis: "hallucination," "memory," "reasoning" stretch existing words to name new behaviors.
 
-**Warrant:** The stretched word carries assumptions from its original context, so a writer should decide whether the borrowed sense helps or misleads the reader. This collection avoids saying models "think" for that reason.
+**Grounds:** Borrowed terms bring associations from their original contexts that may not apply.
+
+The block below applies catachresis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: catachresis
+Where the draft uses a borrowed term from the Reference section,
+define what it means in this context in one sentence.
+- Say where the borrowed sense differs from the ordinary one.
+
+## Reference: terms
+[List the borrowed terms and what they refer to here.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

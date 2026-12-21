@@ -53,17 +53,33 @@ Barbarism, from the Greek *barbarizein*, "to act like a foreigner," names three 
 
 Barbarism is measured against a standard, so the judgment shifts with the audience. A regional or technical form that one audience hears as a fault is normal for another. The useful question is whether the form will distract this audience from the point.
 
-## Example: a style guide entry
+## Example: a style guide that flags nonstandard forms
 <!-- type: example -->
 
-A team guide flags "irregardless" and "utilize" for revision. The first is a barbarism by most standards; the second is standard but affected. The guide's note distinguishes them so writers do not treat every flagged word as an error.
+A team style guide flags "irregardless" and "utilize" for revision. The first is a barbarism by most standards, a nonstandard form that readers will notice. The second is standard but affected, and the guide flags it for that reason instead: "use" says the same thing.
+
+Barbarism, in its first sense, is nonstandard or foreign speech. The guide treats the two differently because their costs are different: "irregardless" costs credibility with careful readers, while "utilize" only costs a syllable and a little warmth. Writers appreciate the distinction more than a blanket ban.
 
 ## Machine rhetorics: standard forms by default
 <!-- type: machine-rhetorics -->
 
+Generated text rarely contains barbarisms in the classical sense. Models default to standard forms, which removes one class of error and can also remove a speaker's voice in dialogue and quotation. Where nonstandard forms are deliberate, the prompt has to say so.
+
 **Claim:** Generated text rarely contains barbarisms in the classical sense.
 
-**Grounds:** Models default to the most common standard form, which can erase dialect or community usage a writer intended. The fault runs the other way: correctness where variety was wanted.
+**Grounds:** Models default to standard forms, which removes errors and can also flatten voice in dialogue.
+
+The block below applies barbarism inside a larger prompt that already states the task.
+
+```markdown
+## Principle: barbarism
+Use standard forms throughout, except in quoted speech where the
+Reference section says to keep the speaker's own words.
+- Flag nonstandard forms outside quotations.
+
+## Reference: quotations
+[List any quotations whose wording must be kept.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

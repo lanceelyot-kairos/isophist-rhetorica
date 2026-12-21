@@ -56,17 +56,33 @@ Acyrologia, from the Greek for "speech without authority," is an incorrect use o
 
 A wrong word that sounds right slips past the writer and stops the reader, who now has to guess the intent. The cost rises with the stakes: in instructions or contracts, a malapropism can change what someone does.
 
-## Example: a release note
+## Example: a sound-alike that changes the meaning
 <!-- type: example -->
 
-"This update will effect all users on the legacy plan." The writer meant "affect"; a careful reader might take it to mean the update will bring the users into existence. Small, common, and exactly the confusion Silva describes.
+A product team's release note says: "This update will effect all users on the legacy plan." The writer meant "affect," that the update will change things for those users. A careful reader might take "effect" to mean the update will bring those users into being, or at least will wonder whether the writer checked anything else.
 
-## Machine rhetorics: sound-alike errors
+Acyrologia is using a word that sounds like the intended one and means something different. The cost here is small but real: in a note about billing changes, readers trust the facts less when the words are wrong. The editor adds "affect/effect" to the team's pre-publish checklist, along with "complement/compliment" and "principal/principle."
+
+## Machine rhetorics: plausible wrong terms
 <!-- type: machine-rhetorics -->
 
-**Claim:** Models make fewer sound-alike errors than human typists but can produce plausible wrong terms in technical fields.
+Models make fewer sound-alike errors than human typists but can produce plausible wrong terms in technical contexts, such as "deprecate" where "depreciate" is meant, or a product name close to the real one. These errors survive spell check, so they need a human read.
 
-**Grounds:** A term that is close in meaning and form (a related API name, a near-synonym with a different legal sense) is the machine version of acyrologia, and it needs a subject expert to catch.
+**Claim:** Models make fewer sound-alike errors than human typists but can produce plausible wrong terms in technical contexts.
+
+**Grounds:** Errors that are real words survive spell check and read naturally.
+
+The block below applies acyrologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: acyrologia
+Check the draft for words that sound like the intended word but mean
+something else, especially in the term list in the Reference section.
+- Quote each suspected error and give the correct word.
+
+## Reference: terms
+[List the technical terms and names that must be exact.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

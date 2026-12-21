@@ -52,17 +52,35 @@ Acyron, Greek for "without authority," is the use of a word repugnant or contrar
 
 A word that pulls against the meaning makes the reader stop and reconcile two signals. Deliberately, that friction can produce irony. Accidentally, it reads as carelessness.
 
-## Example: a customer email
+## Example: a cheerful verb carrying bad news
 <!-- type: example -->
 
-"We're excited to announce that your account has been suspended." The template's cheerful verb contradicts the news it carries.
+A billing system sends: "We're excited to announce that your account has been suspended." The template's cheerful verb, written for product launches, contradicts the news it carries.
+
+Acyron is a word contrary to what is meant. The customer screenshots the email and posts it, and the support team spends a day apologizing. The fix is to give bad-news messages their own templates: "Your account has been suspended because the last two payments failed. Update your card to restore access." The new template states the cause and the remedy and has no emotional verb at all.
 
 ## Machine rhetorics: template collisions
 <!-- type: machine-rhetorics -->
 
+Acyron appears in generated and templated messages when a fixed upbeat frame meets bad news. A model asked to keep a brand's enthusiastic voice will carry it into a suspension notice. Messages should be classified by the news they carry before tone is applied.
+
 **Claim:** Acyron appears in generated and templated messages when a fixed upbeat frame meets bad news.
 
-**Grounds:** Models trained toward a positive tone can wrap unwelcome content in welcoming verbs. Tone instructions need an exception for bad news.
+**Grounds:** A fixed brand tone applied to every message will contradict messages that carry bad news.
+
+The block below applies acyron inside a larger prompt that already states the task.
+
+```markdown
+## Principle: acyron
+Before applying the brand voice, check whether the message in the
+Reference section carries bad news. If it does, use plain, neutral
+language.
+- State the news, the cause and the remedy.
+- Use no words of excitement or celebration.
+
+## Reference: message
+[Describe the news the message carries.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

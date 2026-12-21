@@ -52,17 +52,33 @@ Addition is one of the four [general rhetorical strategies](general-strategies.m
 
 Addition emphasizes, clarifies and slows a reader down. It misfires when it adds without purpose; the tradition's names for that are [pleonasm](../figures-of-repetition/pleonasm.md) and [periergia](../figures-of-vice/periergia.md).
 
-## Example: adding for emphasis
+## Example: adding the step people skip
 <!-- type: example -->
 
-"Back up the database" becomes "Back up the database, and confirm the backup restores, before you migrate." The added clause is the step people skip.
+A migration checklist says: "Back up the database." After a migration where the backup existed but could not be restored, the step becomes: "Back up the database, and confirm the backup restores, before you migrate."
+
+Addition puts something in. Here the addition is the step people skipped, placed where they will read it. The added clause turns a routine instruction into a safeguard. The next migration's checklist shows the restore test passed, and the team sleeps better.
 
 ## Machine rhetorics: models add by default
 <!-- type: machine-rhetorics -->
 
+Generated text tends toward addition: extra qualifiers, extra examples, extra summary. That makes addition the strategy a writer has to choose deliberately, adding only what the reader will miss without it.
+
 **Claim:** Generated text tends toward addition: extra qualifiers, extra examples, extra summary.
 
-**Grounds:** Much of revising model output is subtraction. Asking for addition should be specific (add the missing prerequisite, add one example) or the model adds everywhere.
+**Grounds:** Models expand by default, so additions need to be chosen rather than accepted.
+
+The block below applies addition inside a larger prompt that already states the task.
+
+```markdown
+## Principle: addition
+Add only the step or fact in the Reference section, at the point where
+the reader needs it. Add nothing else.
+- Place the addition in the same sentence as the related step.
+
+## Reference: addition
+[State what to add and why readers miss it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

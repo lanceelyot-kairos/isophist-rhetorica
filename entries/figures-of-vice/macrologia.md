@@ -53,17 +53,33 @@ Macrologia, from the Greek for "long speaking," is longwindedness: more words th
 
 Length that tries to signal eloquence signals the opposite, because the audience waits for the point while the speaker admires the approach. Polonius is funny because he cannot hear it.
 
-## Example: a meeting update
+## Example: a two-minute answer to a yes-or-no question
 <!-- type: example -->
 
-Asked whether the release is ready, a lead spends two minutes on the history of the release process before saying "yes, Thursday." The answer was the first thing the room needed.
+In a release meeting, the director asks a team lead whether the release is ready. The lead spends two minutes on the history of the release process, the improvements made this quarter and the people who helped, before saying "yes, Thursday." The answer was two words; the rest delayed it.
 
-## Machine rhetorics: see the set page
+Macrologia is longwindedness meant to appear eloquent. The director starts asking yes-or-no questions with "one word first." The lead adapts: "Yes. Thursday. One risk: the payment provider hasn't confirmed its maintenance window." Meetings get shorter.
+
+## Machine rhetorics: "more professional" means longer
 <!-- type: machine-rhetorics -->
+
+Asking a model to sound "more professional" often produces macrologia. The model equates professionalism with length and formality. Asking for "the answer first, then only what the reader needs" works better.
 
 **Claim:** Asking a model to sound "more professional" often produces macrologia.
 
-**Grounds:** The model equates professional with longer and more elaborate. "Shorter and more precise" is usually the instruction that was meant.
+**Grounds:** The model equates professionalism with length and formality.
+
+The block below applies macrologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: macrologia
+Give the answer first in one sentence, then only the facts from the
+Reference section the reader needs to act.
+- Keep the whole reply under 60 words.
+
+## Reference: question and facts
+[State the question and the relevant facts.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -52,17 +52,34 @@ Amphibologia, from the Greek for "thrown on both sides," is ambiguity of grammat
 
 Structural ambiguity hides from the writer, who knows the intended reading, and trips the reader, who does not. It matters most where readers act on the text: instructions, policies, contracts.
 
-## Example: a procedure step
+## Example: a step that parses two ways
 <!-- type: example -->
 
-"Notify the manager and the customer if the order is late." Does the condition apply to both notices or only the second? Splitting it into two steps, each with its condition, removes the second reading.
+A support procedure says: "Notify the manager and the customer if the order is late." Does the condition apply to both notices, or only to the customer? Agents split: some notify the manager about every order, others only about late ones.
+
+Amphibologia is ambiguity of grammatical structure. The fix is to split the sentence so each condition is attached to its action: "If the order is late, notify the customer. Notify the manager of every late order at the end of the shift." Two sentences, one reading each. The team finds four more ambiguous steps in the same procedure once it starts looking.
 
 ## Machine rhetorics: ambiguity in prompts
 <!-- type: machine-rhetorics -->
 
+Amphibologia in a prompt produces inconsistent output, since a model may take either reading on different runs. A prompt that says "summarize the reports and the emails from last week" may or may not limit the reports to last week. Splitting conditions into their own sentences makes output consistent.
+
 **Claim:** Amphibologia in a prompt produces inconsistent output, since a model may take either reading.
 
-**Grounds:** Prompts written as structured steps, one condition per line, avoid the ambiguities that long sentences invite. The same fix that helps human readers helps machine readers.
+**Grounds:** A structurally ambiguous instruction can be parsed differently from one run to the next.
+
+The block below applies amphibologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: amphibologia
+Check each instruction for conditions or modifiers that could attach
+to more than one part, and rewrite it as separate sentences.
+- Quote each ambiguous sentence and give both readings.
+- Give the rewritten version.
+
+## Reference: instructions
+[Paste the procedure or prompt.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

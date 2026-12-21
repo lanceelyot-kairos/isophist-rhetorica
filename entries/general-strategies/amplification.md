@@ -63,17 +63,33 @@ As a general strategy, amplification names three things. It is a family of figur
 
 Amplification gives a point the space and weight it deserves. It becomes padding when the expansion serves the writer's word count instead of the reader's understanding.
 
-## Example: amplifying a single claim
+## Example: one claim amplified into a paragraph
 <!-- type: example -->
 
-"The new search is faster" becomes a paragraph: what was measured, how much faster, which users notice it most and what they can now do that they could not before.
+A product update says: "The new search is faster." A writer amplifies it: "We measured search response on 10,000 real queries. The median dropped from 1.8 seconds to 0.4. The biggest gain is for teams with more than 50,000 documents, who were waiting up to six seconds. Those teams can now search as they type."
+
+Amplification develops a claim so its weight is felt. Each added sentence answers a question the reader would have: how was it measured, how much faster, who benefits most and what can they do now. The amplified version persuades; the one-line version only informs.
 
 ## Machine rhetorics: amplification as default output
 <!-- type: machine-rhetorics -->
 
+Language models amplify by default, which makes abbreviation the more valuable instruction. But default amplification adds generic detail; real amplification adds the specific facts that answer the reader's next questions.
+
 **Claim:** Language models amplify by default, which makes abbreviation the more valuable instruction.
 
-**Grounds:** Asked to "write about" a topic, models expand with examples, caveats and summary. Writers get more control by supplying the claim and asking for one specific kind of amplification (a cause, an example, a consequence).
+**Grounds:** Default amplification adds generic detail rather than the specific facts that answer the reader's questions.
+
+The block below applies amplification inside a larger prompt that already states the task.
+
+```markdown
+## Principle: amplification
+Amplify the claim in the Reference section by answering, in order: how
+it was measured, how much, who benefits most and what they can now do.
+- Use only facts from the Reference section.
+
+## Reference: claim and facts
+[State the claim and the supporting facts.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

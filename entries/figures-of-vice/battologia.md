@@ -51,17 +51,34 @@ Battologia, Greek for "vain repetition," is the fault of repeating without purpo
 
 Repetition earns its place when each return adds emphasis, structure or a new angle. Battologia is repetition that adds nothing, and readers feel it as being talked at.
 
-## Example: a status update
+## Example: "on track" three times
 <!-- type: example -->
 
-An update says the migration is "on track" in its first, third and last paragraphs, with no new information each time. One sentence with the date would carry the same message.
+A program manager's status update says the migration is "on track" in its first, third and last paragraphs, with no new information each time. The director reading it starts to wonder why the manager keeps saying so.
+
+Battologia is repetition without purpose. The revision says it once, with the evidence: "The migration is on track: 1,200 of 1,800 pages moved, ahead of the 1,000 planned for this week. The remaining risk is the 300 pages with custom scripts, scheduled for next week." One sentence with the data replaces three reassurances, and the director stops worrying.
 
 ## Machine rhetorics: repeated reassurance
 <!-- type: machine-rhetorics -->
 
+Generated summaries often restate their main point at the start, middle and end. The structure is meant to aid recall and reads as nervous repetition in a short update. A status message should say each thing once, with evidence.
+
 **Claim:** Generated summaries often restate their main point at the start, middle and end.
 
-**Grounds:** The habit comes from essay conventions and reads as battologia in short professional text. Cutting the restatements is usually safe.
+**Grounds:** The repetition is meant to aid recall and reads as nervous in a short message.
+
+The block below applies battologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: battologia
+State each status point once, with its evidence from the Reference
+section.
+- Remove any repeated reassurance.
+- Put the main risk last.
+
+## Reference: status and evidence
+[List each status point and its evidence.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

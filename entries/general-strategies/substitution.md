@@ -51,17 +51,34 @@ Substitution is one of the four [general rhetorical strategies](general-strategi
 
 Substitution can sharpen (a concrete word for an abstract one) or soften (a [euphemismus](../figures-of-substitution/euphemismus.md) for a harsh word). It misleads when the substitute carries connotations the writer did not intend.
 
-## Example: concrete for abstract
+## Example: a measurement in place of a category
 <!-- type: example -->
 
-"Users experienced performance degradation" becomes "Pages took eight seconds to load." The substitution puts a measurement where a category was.
+An incident report says: "Users experienced performance degradation." The editor substitutes: "Pages took eight seconds to load." The substitution puts a measurement where a category was.
 
-## Machine rhetorics: substitution and word choice
+Substitution puts one thing in place of another. Here the concrete replaces the abstract, and the reader can now judge how bad it was. The same report later substitutes "the payment team" for "stakeholders" and "Tuesday at 2 p.m." for "recently." Each substitution makes the report more useful to someone who was not there.
+
+## Machine rhetorics: substitutions that drift
 <!-- type: machine-rhetorics -->
 
-**Claim:** Models perform substitution constantly when paraphrasing, and their substitutions drift toward familiar words.
+Models perform substitution constantly when paraphrasing, and their substitutions drift toward the abstract. "Pages took eight seconds" may become "users experienced slowness." Asking for concrete substitutions, numbers for categories, names for roles, reverses the drift.
 
-**Grounds:** A model asked to vary a passage will replace precise terms with common synonyms. In technical writing, where terms are controlled, writers should name the terms that must not be substituted.
+**Claim:** Models perform substitution constantly when paraphrasing, and their substitutions drift toward the abstract.
+
+**Grounds:** Paraphrase tends to generalize, replacing specifics with categories.
+
+The block below applies substitution inside a larger prompt that already states the task.
+
+```markdown
+## Principle: substitution
+Replace each abstract term in the draft with the concrete fact from
+the Reference section.
+- Replace categories with numbers, roles with names, vague times with
+  dates.
+
+## Reference: facts
+[List the concrete facts behind the abstract terms.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
