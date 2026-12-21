@@ -52,17 +52,34 @@ Noema, Greek for "thought," is obscure and subtle speech. Puttenham called it "t
 
 Subtle speech flatters an attentive audience and costs nothing with an inattentive one, as long as nothing depends on the subtle meaning. When action depends on it, subtlety becomes a risk.
 
-## Example: a farewell note
+## Example: a farewell with a joke kept close
 <!-- type: example -->
 
-A departing team lead writes: "I'm leaving the style guide in better hands than the ones that wrote most of it." Readers who know the guide's history see the joke at the lead's own expense.
+A departing team lead writes a farewell note: "I'm leaving the style guide in better hands than the ones that wrote most of it." Readers who know the guide's history see the joke: the lead wrote most of it, and the hands it is going to belong to the junior writer who spent a year fixing its inconsistencies.
 
-## Machine rhetorics: see the set page
+Noema is subtle speech whose meaning is kept close. The line reads as a modest compliment to anyone outside the team and as a warmer, self-deprecating tribute to those inside it. It works in a farewell note because the stakes are low and the insiders will enjoy decoding it. In a project plan or a policy, noema would be a fault, since readers need the meaning stated.
+
+## Machine rhetorics: explicit by default
 <!-- type: machine-rhetorics -->
+
+Subtle second meanings are rare in generated prose unless requested. Models favor explicit statement, which is usually right for professional writing. Where noema fits, in a farewell or a toast, the writer has to supply the private meaning.
 
 **Claim:** Subtle second meanings are rare in generated prose unless requested.
 
-**Grounds:** Models favor explicit statement, which is usually right for professional writing and wrong where a light touch was wanted.
+**Grounds:** Models favor explicit statement, which is usually right for professional writing.
+
+The block below applies noema inside a larger prompt that already states the task.
+
+```markdown
+## Principle: noema
+Write one line with a plain meaning for all readers and a second
+meaning that the insiders in the Reference section will catch.
+- Make the plain meaning kind and complete on its own.
+- Base the second meaning only on the shared history given.
+
+## Reference: shared history
+[Describe the history only insiders know.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

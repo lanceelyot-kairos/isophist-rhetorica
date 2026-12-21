@@ -51,17 +51,34 @@ Paenismus, from the Greek *paian*, "hymn," expresses joy for a blessing received
 
 Shared relief or gratitude builds goodwill. It persuades when the blessing is real and specific; general cheer reads as filler.
 
-## Example: a message to a team after an outage
+## Example: joy for a harm avoided
 <!-- type: example -->
 
-"Thank goodness for Priya's backup script. Without it, Tuesday's outage would have cost us a week of customer data." The joy names what was avoided and who to thank.
+After an outage, a team lead posts in the team channel: "Thank goodness for Priya's backup script. Without it, Tuesday's outage would have cost us a week of customer data." The joy names what was avoided and who made it possible.
+
+Paenismus expresses joy for a blessing received or a harm avoided. The specificity makes it a recognition as well as a celebration: everyone learns that the backup script exists, that it worked and that Priya wrote it. The post gets more reactions than the incident report, and two other teams ask for the script.
 
 ## Machine rhetorics: generic gratitude
 <!-- type: machine-rhetorics -->
 
+Generated thank-you messages tend toward general gratitude: "So grateful for this amazing team!" Naming the specific thing avoided or gained is what gives the joy its weight, and what tells others what to value.
+
 **Claim:** Generated thank-you messages tend toward general gratitude rather than paenismus for a specific blessing.
 
-**Grounds:** Naming the specific thing avoided or gained is what the figure requires, and only the writer knows it.
+**Grounds:** Naming the specific thing avoided or gained gives the joy its weight.
+
+The block below applies paenismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paenismus
+Express relief or joy for the specific outcome in the Reference
+section and name who made it possible.
+- State what was avoided or gained, with a number if possible.
+- Name the person or thing responsible.
+
+## Reference: outcome
+[Describe what was avoided or gained and who is responsible.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

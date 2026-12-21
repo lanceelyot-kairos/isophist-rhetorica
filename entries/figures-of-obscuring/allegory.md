@@ -58,17 +58,35 @@ Allegory, from the Greek for "speaking otherwise," is a [metaphor](../figures-of
 
 A sustained metaphor organizes a complex subject around one familiar frame, which helps an audience follow and remember. It hides the point when the frame stops fitting and the speaker keeps going, or when the audience reads the surface story without the second level.
 
-## Example: a change management talk
+## Example: a migration told as a house move
 <!-- type: example -->
 
-A speaker frames a content migration as moving house: deciding what to pack, what to throw out, labeling boxes, living out of suitcases for a week. Each stage maps to a phase of the project, and the audience remembers the phases because they remember the move.
+A content strategist leads a three-month migration of 2,000 help articles to a new platform. The kickoff talk frames the whole project as moving house, and keeps the frame consistent through every stage. Deciding what to pack is the content audit. Throwing things out is retiring outdated articles. Labeling boxes is tagging content for the new structure. Living out of suitcases for a week is the freeze on edits during cutover. Finding the box marked "kitchen, urgent" is restoring the twenty most-visited articles first.
 
-## Machine rhetorics: sustained frames
+Each stage maps onto a real phase of the project, and the frame gives the team a shared vocabulary. "Are we still packing or are we unpacking?" becomes a quick way to ask where a piece of work stands. The allegory works because the mapping is close and because everyone has moved house.
+
+## Machine rhetorics: familiar vehicles
 <!-- type: machine-rhetorics -->
+
+Asked for an allegory of a content migration, a model keeps the metaphor going consistently but tends to choose the most familiar vehicles: a journey, a building, a garden. Supplying the vehicle and the stages to map lets the model extend the allegory without drifting.
 
 **Claim:** Models keep an assigned metaphor going consistently but tend to choose the most familiar vehicles.
 
-**Grounds:** Asked for an allegory of a project, models reach for journeys and buildings. The writer's job is picking a frame that fits this audience and this subject, then checking where the mapping breaks.
+**Grounds:** Asked for an allegory of a project, models default to journeys and buildings; the writer has to choose a vehicle that fits the audience.
+
+The block below applies allegory inside a larger prompt that already states the task.
+
+```markdown
+## Principle: allegory
+Sustain the allegory in the Reference section across every stage
+listed, one sentence per stage.
+- Keep the vehicle consistent.
+- Make each mapping correspond to a real stage of the project.
+- Stop when the stages are covered.
+
+## Reference: vehicle and stages
+[Name the allegory's vehicle and list the real stages it should map.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -54,17 +54,34 @@ Adhortatio, Latin for "exhortation," is a command, promise or exhortation design
 
 Exhortation persuades when it attaches the action to something the audience already wants, and when the promised result is believable. A call to action with no reason is just a command.
 
-## Example: a call to action in a newsletter
+## Example: an exhortation with a promise
 <!-- type: example -->
 
-"Reply with one sentence about the hardest document you wrote this year, and I'll feature five of them, with your name, in next month's issue." The exhortation comes with a promise the reader can weigh.
+A newsletter writer wants readers to send in examples of hard documents they wrote this year. The first draft says "Share your stories with us!" The revision is adhortatio in the classical sense, a command joined to a promise: "Reply with one sentence about the hardest document you wrote this year, and I'll feature five of them, with your name, in next month's issue."
+
+The exhortation is specific about what to do (one sentence), what it is about (the hardest document) and what the reader gets (a feature, with credit). Replies go from three to forty. The figure moves desire by making the action small and the reward concrete.
 
 ## Machine rhetorics: empty calls to action
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated calls to action tend to exhort without promising anything specific ("Join the conversation!").
+Generated calls to action tend to exhort without promising anything specific: "Join the conversation!" "Let us know your thoughts!" Adhortatio in its classical form pairs the command with a promise, and the writer has to decide what to promise.
 
-**Grounds:** Adhortatio in its classical sense couples the command with a promise or reason, which is the part a writer has to supply.
+**Claim:** Generated calls to action tend to exhort without promising anything specific.
+
+**Grounds:** Adhortatio in its classical form pairs the command with a promise; without one, it is a slogan.
+
+The block below applies adhortatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: adhortatio
+End with one call to action: a specific small task joined to the
+promise in the Reference section.
+- Say exactly what the reader should do and how much.
+- State what they get in return.
+
+## Reference: task and promise
+[State the action wanted and what the reader will receive.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -52,17 +52,35 @@ Cataplexis, Greek for "a striking down" or "terrifying menace," threatens or pro
 
 A threat of consequences can deter, but it hardens the person threatened. In professional settings the useful form is the neutral statement of what will follow, without menace.
 
-## Example: a vendor contract notice
+## Example: a consequence stated as a fact of the agreement
 <!-- type: example -->
 
-"This is the third missed delivery this quarter. Under section 8 of our agreement, a fourth will end the contract." The consequence is stated as a fact of the agreement, not as anger.
+A procurement manager writes to a vendor after a third missed delivery: "This is the third missed delivery this quarter. Under section 8 of our agreement, a fourth will end the contract." The consequence is stated as a fact of the agreement, not a threat of the writer's own invention.
+
+Cataplexis threatens payback for wrongdoing. In professional writing it works best when the payback is already established, as here, by contract. The manager does not raise their voice or add adjectives. The vendor's account manager calls the next morning with a recovery plan.
 
 ## Machine rhetorics: softened consequences
 <!-- type: machine-rhetorics -->
 
+Models tend to soften statements of consequence into suggestions: "We may need to reconsider our partnership." When a writer needs the consequence stated plainly, a model's draft has to be told the consequence and the basis for it.
+
 **Claim:** Models tend to soften statements of consequence into suggestions.
 
-**Grounds:** When a writer needs the consequence stated plainly, a model's draft may need its hedges removed, while keeping out the menace that would make it cataplexis.
+**Grounds:** When a writer needs the consequence stated plainly, a model's draft tends to hedge it.
+
+The block below applies cataplexis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: cataplexis
+State the consequence in the Reference section plainly, with its
+basis.
+- Name the offense and how many times it has happened.
+- State the consequence and the clause or rule that sets it.
+- Use no hedges.
+
+## Reference: offense and consequence
+[Describe the offense and the agreed consequence with its source.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

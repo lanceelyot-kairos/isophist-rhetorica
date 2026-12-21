@@ -55,17 +55,34 @@ Epanorthosis, from the Greek for "setting straight again," amends what was just 
 
 Correcting oneself mid-sentence dramatizes the search for the right word, and the second word lands harder for having been reached. It turns into a mannerism when every claim gets upgraded.
 
-## Example: a client update
+## Example: a correction that makes the point stronger
 <!-- type: example -->
 
-"The new pipeline is faster. Actually, 'faster' undersells it: reports that took an hour now take four minutes." The correction makes the improvement memorable.
+A data team writes a client update: "The new pipeline is faster. Actually, 'faster' undersells it: reports that took an hour now take four minutes."
 
-## Machine rhetorics: the 'actually' pivot
+Epanorthosis amends what was just said to make it stronger. The correction makes the improvement memorable because the reader experiences the upgrade from "faster" to the real number. Stating "four minutes" alone would have been informative; the self-correction adds a moment of emphasis that a plain statement lacks. Used once in a short update, it works. Used in every paragraph, it would read as a tic.
+
+## Machine rhetorics: the "actually" pivot
 <!-- type: machine-rhetorics -->
 
-**Claim:** The self-correcting pivot ("Actually, scratch that") appears in generated text as a conversational tic more than as epanorthosis.
+The self-correcting pivot ("Actually, let me rephrase that") appears in generated text as a conversational tic more than as epanorthosis. The figure works when the correction strengthens a claim with a specific fact.
 
-**Grounds:** The figure earns its place when the second term is a real upgrade, backed by a fact, as in the example above.
+**Claim:** The self-correcting pivot appears in generated text as a conversational tic more than as epanorthosis.
+
+**Grounds:** The figure works when the correction strengthens the claim with a fact; a pivot that only rephrases adds nothing.
+
+The block below applies epanorthosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epanorthosis
+State the claim in general terms, then correct it with the specific
+fact in the Reference section.
+- Use the correction once.
+- Make the correction stronger and more specific than the original.
+
+## Reference: claim and fact
+[State the general claim and the specific fact that strengthens it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,35 @@ Onedismus, from the Greek *oneidizo*, "to reproach," reproaches someone for impi
 
 Reproach for ingratitude reminds the audience of what was given, which recasts the target's present conduct as a broken obligation. It persuades when the gift is clear and the audience values the relationship, and it sounds petty when the gift was small or long past.
 
-## Example: a vendor escalation
+## Example: a reproach with a ledger
 <!-- type: example -->
 
-"We stayed on your platform through two outages and a price increase, and you sunset the one integration we asked you to keep." The reproach lists what the customer gave before naming the slight.
+A customer writes to a software vendor that has announced it will retire an integration: "We stayed on your platform through two outages and a price increase, and you are sunsetting the one integration we asked you to keep." The reproach lists what the customer gave before naming the vendor's failure.
 
-## Machine rhetorics: see the set page
+Onedismus reproaches ingratitude, and it depends on a ledger of past favors. The ledger is what gives the complaint weight: the customer has been loyal under strain, and the vendor's decision ignores that loyalty. The account manager escalates the email, and the vendor offers to keep the integration for another year for this customer.
+
+## Machine rhetorics: the missing ledger
 <!-- type: machine-rhetorics -->
+
+Generated reproach tends to drop the account of what was given and jump to the complaint: "We are very disappointed by your decision." Onedismus depends on a ledger of past favors, which the writer has to supply.
 
 **Claim:** Generated reproach tends to drop the account of what was given.
 
-**Grounds:** Onedismus depends on a ledger of past favors, and a model drafting a complaint usually lacks that history unless the writer supplies it.
+**Grounds:** Onedismus depends on a ledger of past favors, which a model drafting a complaint does not have.
+
+The block below applies onedismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: onedismus
+State what the writer has given or tolerated in the Reference section,
+then name the failure.
+- List the past loyalty specifically.
+- Name the failure in one sentence.
+- End with what the writer is asking for.
+
+## Reference: ledger and failure
+[List what the writer has given and describe the failure.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

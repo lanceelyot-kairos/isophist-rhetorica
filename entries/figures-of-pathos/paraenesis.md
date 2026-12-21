@@ -51,17 +51,35 @@ Paraenesis, Greek for "exhortation, recommendation," is a warning of impending e
 
 A warning persuades in proportion to the audience's trust in the speaker's foresight and the plausibility of the harm. Warnings that never come true wear out the speaker's credit for the next one.
 
-## Example: a security advisory
+## Example: a warning that names the harm and the date
 <!-- type: example -->
 
-"If the certificate is not renewed by Friday, every client app will refuse to connect on Monday." The warning names the harm, the date and, by implication, the fix.
+A security team sends an advisory: "If the certificate is not renewed by Friday, every client app will refuse to connect on Monday. Renewal takes ten minutes; the steps are linked below."
 
-## Machine rhetorics: see the set page
+Paraenesis warns of impending evil. This warning names the harm, the date and the fix, and the fix is small, which makes acting on the warning easy. The certificate is renewed Wednesday. A hedged warning, "Expiring certificates may cause connectivity issues," would have sounded routine and been ignored until Monday.
+
+## Machine rhetorics: hedged warnings
 <!-- type: machine-rhetorics -->
+
+Generated warnings often hedge the harm until it loses force: "may potentially cause issues." That is the opposite of paraenesis, which names the harm, the date and what to do.
 
 **Claim:** Generated warnings often hedge the harm until it loses force.
 
-**Grounds:** "may potentially cause issues" is the opposite of paraenesis, which names the evil and when it comes.
+**Grounds:** "May potentially cause issues" is the opposite of paraenesis, which names the harm and when it will happen.
+
+The block below applies paraenesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paraenesis
+Warn of the harm in the Reference section by naming it, its date and
+the fix.
+- State the harm plainly, without hedges.
+- Give the deadline.
+- Say how long the fix takes and where to find the steps.
+
+## Reference: harm and fix
+[Describe the harm, the deadline and the fix.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

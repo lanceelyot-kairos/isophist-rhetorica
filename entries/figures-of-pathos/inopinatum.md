@@ -51,17 +51,35 @@ Inopinatum, Latin for "unexpected," expresses the speaker's inability to believe
 
 Declaring something unthinkable puts it outside the range of acceptable conduct before anyone has argued that it should be. The figure persuades an audience that shares the speaker's norms and sounds naive or theatrical to one that does not.
 
-## Example: a policy memo
+## Example: disbelief that sets a standard
 <!-- type: example -->
 
-"It is hard to imagine that a records team would delete source files before the archive copy is verified." The disbelief sets the standard the memo then asks everyone to follow.
+A records manager writes a policy memo after an incident: "It is hard to imagine that a records team would delete source files before the archive copy is verified." Everyone knows it happened last month.
 
-## Machine rhetorics: see the set page
+Inopinatum expresses an inability to believe something, and here the disbelief sets the standard the memo then asks everyone to follow: verify the archive, then delete. The figure avoids naming the person who made the mistake while making clear that the mistake falls outside acceptable practice. It works because the audience recognizes the reality behind the feigned disbelief.
+
+## Machine rhetorics: cheap disbelief
 <!-- type: machine-rhetorics -->
+
+"It's unthinkable that" and similar disbelief formulas are cheap for models to produce. The figure only works when the audience recognizes a real, specific event behind it. Without one, it reads as melodrama.
 
 **Claim:** "It's unthinkable that" and similar disbelief formulas are cheap for models to produce.
 
-**Grounds:** The figure only works when the audience recognizes the norm being violated, which the writer has to establish.
+**Grounds:** The figure only works when the audience recognizes the reality behind it.
+
+The block below applies inopinatum inside a larger prompt that already states the task.
+
+```markdown
+## Principle: inopinatum
+Express disbelief once, about the specific practice in the Reference
+section, then state the rule.
+- Name the practice precisely.
+- Follow with the rule and the reason.
+- Name no person.
+
+## Reference: practice and rule
+[Describe the practice that happened and the rule that should apply.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

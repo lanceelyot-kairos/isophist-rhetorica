@@ -57,17 +57,35 @@ Asyndeton, Greek for "unconnected," omits the conjunctions between clauses, whic
 
 Dropping "and" makes a series feel fast and complete, as if the list could go on but needn't. It suits endings and emphatic claims. It can also make a list feel abrupt where readers need the relationships spelled out.
 
-## Example: a launch email
+## Example: three clauses with no conjunctions
 <!-- type: example -->
 
-"We listened. We rebuilt the editor. We cut load time in half." Three clauses, no conjunctions, and the pace carries the claim.
+A software company launches a rebuilt editor after a year of user complaints. The launch email opens: "We listened. We rebuilt the editor. We cut load time in half." Three clauses, no conjunctions, and the pace carries the claim.
+
+Asyndeton gives a hurried, vehement rhythm, and here it suits a company that wants to sound decisive after a year of slow progress. Each clause carries a distinct fact: the cause (complaints), the action (rebuilding) and the result (a number). The next paragraph slows down and gives the details, so the reader gets the punch first and the evidence second.
 
 ## Machine rhetorics: the clipped triple
 <!-- type: machine-rhetorics -->
 
-**Claim:** Asyndetic triples ("Fast. Simple. Secure.") are a familiar pattern in generated marketing copy.
+Asyndetic triples ("Fast. Simple. Secure.") are a familiar pattern in generated marketing copy. They are short and empty: three adjectives with no facts behind them. Asyndeton works when each clause carries a distinct, checkable fact.
 
-**Grounds:** Asyndeton works when each clause carries a fact; strung together from adjectives, it is a slogan template.
+**Claim:** Asyndetic triples are a familiar pattern in generated marketing copy.
+
+**Grounds:** Asyndeton works when each clause carries a distinct claim the reader can check; three adjectives in a row carry none.
+
+The block below applies asyndeton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: asyndeton
+Open with short clauses, without conjunctions, each stating one fact
+from the Reference section.
+- Make each clause a full statement with a verb.
+- Use two to four clauses, not always three.
+- Do not use single-adjective fragments.
+
+## Reference: facts
+[List the facts to state.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

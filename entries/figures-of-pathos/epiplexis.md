@@ -51,17 +51,33 @@ Epiplexis, from the Greek for "to strike upon," asks questions in order to chide
 
 A reproachful question makes the listener supply the answer, and the answer convicts them. That makes epiplexis sharper than a statement, and harder to receive gracefully.
 
-## Example: a code review that went too far
+## Example: a question that rebukes
 <!-- type: example -->
 
-"Did anyone run the tests before merging this?" The question is a rebuke. In a review, the plain statement ("The tests fail on this branch; let's fix them before merging") usually works better.
+A code review comment reads: "Did anyone run the tests before merging this?" The question is a rebuke, and the author knows it. Epiplexis asks in order to chide, not to learn.
 
-## Machine rhetorics: reproach detection
+The comment gets the tests fixed and costs some trust. A teammate suggests the plain statement instead: "The tests fail on this branch; let's fix them before merging. The failing test is in billing_spec, line 42." The statement gives the same information, plus the location, without the edge. Epiplexis has its place, in a speech or a letter of protest, but in a code review it reads as contempt.
+
+## Machine rhetorics: flagging rebuking questions
 <!-- type: machine-rhetorics -->
+
+Epiplexis is useful to recognize in review. A model can flag rebuking questions in a draft so the writer can decide whether the edge is intended. That is often more useful than generating the figure.
 
 **Claim:** Epiplexis is useful to recognize in review: a model can flag rebuking questions in a draft so the writer can decide whether the edge is intended.
 
-**Grounds:** Tone checks are a practical use of figure recognition, since a writer often does not hear the reproach in their own questions.
+**Grounds:** Rebuking questions are easy to write in frustration and easy to miss on rereading.
+
+The block below applies epiplexis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epiplexis
+Find any question in the draft that rebukes rather than asks.
+- Quote each one.
+- Offer a plain statement that gives the same information.
+
+## Reference: draft
+[Paste the review comments or message.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

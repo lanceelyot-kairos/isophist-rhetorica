@@ -54,17 +54,35 @@ Ominatio, Latin for "foreboding," prophesies evil. Silva's example is the Fool's
 
 Predictions of disaster draw attention, and attention is their only certain effect. They persuade when grounded in a visible trend; otherwise they read as alarmism.
 
-## Example: a risk register entry
+## Example: a forecast grounded in how things fail
 <!-- type: example -->
 
-"If the certificate renewal stays manual, sooner or later someone will be on vacation the week it expires, and the site will go down." The forecast is grounded in how the process actually works.
+A site reliability engineer writes a risk register entry: "If the certificate renewal stays manual, sooner or later someone will be on vacation the week it expires, and the site will go down." The forecast is grounded in how things usually fail: through ordinary absence, not dramatic error.
+
+Ominatio prophesies evil. The entry works because the prophecy is specific and plausible. Everyone knows people take vacations, and everyone knows certificates expire. The fix, automating the renewal, takes two days and is scheduled for the next sprint. A vaguer warning, "manual processes create risk," would have joined the rest of the backlog.
 
 ## Machine rhetorics: doom framing
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated commentary on technology often defaults to ominatio ("this could fundamentally reshape everything").
+Generated commentary on technology often defaults to ominatio: "This could fundamentally reshape everything." Dramatic forecasts are common in the text that shapes these models. A useful forecast names the specific failure and how it would happen.
 
-**Grounds:** Dramatic forecasts are common in the commentary that shapes these models. A forecast should name the mechanism that would produce the harm, or be cut.
+**Claim:** Generated commentary on technology often defaults to ominatio.
+
+**Grounds:** Dramatic forecasts are common in the text that shapes these models, and they rarely name a mechanism.
+
+The block below applies ominatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ominatio
+Forecast the harm in the Reference section by naming the specific way
+it would happen.
+- Describe the ordinary circumstances that would cause it.
+- Name the fix.
+- Use no dramatic language.
+
+## Reference: risk
+[Describe the risk and the circumstances that would trigger it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

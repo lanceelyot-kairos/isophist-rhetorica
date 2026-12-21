@@ -51,17 +51,35 @@ Aganactesis, from the Greek for "irritation," is an exclamation that comes from 
 
 Indignation persuades when the audience already shares the value that was violated; the exclamation names their feeling for them. Directed at an audience that does not share it, indignation reads as overreaction.
 
-## Example: a public comment on a zoning decision
+## Example: indignation that rests on a fact
 <!-- type: example -->
 
-"Three hundred residents signed the petition, and the board did not even put it on the agenda!" The indignation rests on a fact the audience can check.
+A resident speaks at a city council meeting about a zoning decision: "Three hundred residents signed the petition, and the board did not even put it on the agenda!" The exclamation comes from deep indignation, and it rests on a fact the audience can check.
+
+Aganactesis persuades when the anger is earned by something specific. The council members can confirm the petition's signatures and the agenda's omission, and several of them shift in their seats. The speaker then asks for one thing: a hearing at the next meeting. Indignation with a fact and a request lands; indignation alone would have been dismissed as venting.
 
 ## Machine rhetorics: calibrated anger
 <!-- type: machine-rhetorics -->
 
+Models tend to soften indignation in drafts, even when the writer asks for it. Assistant-style text is shaped toward a calm register. When a writer needs real anger, the draft has to be told the fact the anger rests on and the request it leads to.
+
 **Claim:** Models tend to soften indignation in drafts, even when the writer asks for it.
 
-**Grounds:** Assistant-style text is shaped toward a calm register. When aganactesis is warranted, the writer may need to restore it in revision.
+**Grounds:** Assistant-style text is shaped toward a calm register, which can drain an exclamation of its force.
+
+The block below applies aganactesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: aganactesis
+Express indignation in one exclamation, tied to the fact in the
+Reference section, then make one request.
+- State the fact in the exclamation.
+- Follow with a single, specific request.
+- Use no insults.
+
+## Reference: fact and request
+[State the fact that justifies the anger and what you want done.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

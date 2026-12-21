@@ -52,17 +52,34 @@ Deesis, Greek for "an entreating" or "a calling to witness," is an earnest plea,
 
 A plea in someone's name borrows that person's weight. It moves an audience that honors the name invoked and sounds hollow to one that does not.
 
-## Example: a request to a busy colleague
+## Example: a plea that names who benefits
 <!-- type: example -->
 
-"For the sake of everyone on the support rotation, please document the restart steps before you leave." The plea names who benefits, which gives it weight beyond the writer's own wish.
+A support engineer is leaving for three weeks, and the restart procedure for a critical service exists only in that engineer's head. The team lead writes: "For the sake of everyone on the support rotation, please document the restart steps before you leave. Last time it took four of us two hours to work it out at 3 a.m."
+
+Deesis is an earnest plea "for someone's sake." Naming who benefits gives it weight beyond the request itself, and the second sentence explains the stakes. The engineer writes the runbook that afternoon. A plain request would likely have worked too, but the plea makes clear this is not routine.
 
 ## Machine rhetorics: pleading tone
 <!-- type: machine-rhetorics -->
 
+Models avoid deesis in professional drafts, and that is usually the right default. The figure fits personal and high-stakes appeals, where the writer has to decide whether the situation justifies a plea.
+
 **Claim:** Models avoid deesis in professional drafts, and that is usually the right default.
 
-**Grounds:** The figure fits personal and high-stakes appeals, where a writer would add it deliberately.
+**Grounds:** The figure fits personal and high-stakes appeals, where the writer has to decide whether the situation justifies it.
+
+The block below applies deesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: deesis
+Make the request in the Reference section as a plea for the sake of
+the people who will benefit, followed by the reason.
+- Name who benefits.
+- Give one concrete reason the request matters.
+
+## Reference: request and beneficiaries
+[State the request and who benefits.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

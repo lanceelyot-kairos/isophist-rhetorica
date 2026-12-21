@@ -51,17 +51,34 @@ Schematismus, from the Greek *schematizein*, "to give form," conceals a meaning 
 
 Veiled speech lets a speaker say what cannot be said and keep deniability. It works when the intended audience shares the key and the unintended one does not, and it fails if either group guesses wrong.
 
-## Example: an internal email
+## Example: a veiled message the team reads clearly
 <!-- type: example -->
 
-A manager writes: "Let's make sure the next estimate has room for the things we always forget." Everyone on the team reads it as "the last estimate was too optimistic," and no one has to say so in writing.
+A team lead's last estimate was badly optimistic, and the project ran six weeks over. The lead's manager writes an email to the team: "Let's make sure the next estimate has room for the things we always forget." Everyone reads it as "the last estimate was too optimistic," and nobody is singled out.
 
-## Machine rhetorics: see the set page
+Schematismus conceals a meaning in figurative language, out of necessity or for tact. Here the necessity is the team lead's dignity: the manager makes the point to the whole team, in a way that lets the lead accept it without public blame. The figure depends on a shared key: the team knows what happened, so the veil is thin enough to see through and thick enough to be kind.
+
+## Machine rhetorics: too transparent or too vague
 <!-- type: machine-rhetorics -->
+
+Asked to veil a message, a model usually produces something either too transparent ("Let's not repeat the mistakes of the last estimate") or too vague to understand. Schematismus depends on a shared key between writer and audience, which the writer has to supply.
 
 **Claim:** Models can be asked to veil a message, and the result is usually too transparent or too vague.
 
-**Grounds:** Schematismus depends on a shared key between particular people, which the writer knows and the model does not.
+**Grounds:** Schematismus depends on a shared key between writer and audience, which a model cannot see.
+
+The block below applies schematismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: schematismus
+Convey the message in the Reference section indirectly, so that the
+audience understands it without anyone being named.
+- Use the shared knowledge given.
+- Offer three versions from more to less direct.
+
+## Reference: message and shared knowledge
+[State the real message and what the audience already knows.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

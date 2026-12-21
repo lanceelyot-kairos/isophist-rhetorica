@@ -51,17 +51,34 @@ Thaumasmus, Greek for "a marvelling," presents a fact as something to wonder at 
 
 Wonder frames a fact as exceptional and invites the audience to share the reaction. Turned toward the audience's own conduct, it rebukes without accusing, since the speaker only claims to be surprised.
 
-## Example: a team lead's note
+## Example: marvelling that names a habit
 <!-- type: example -->
 
-"I marvel that we keep scheduling launches for Friday afternoon." The marvelling names the habit and leaves the team to supply the criticism.
+A team lead writes in the weekly notes: "I marvel that we keep scheduling launches for Friday afternoon." The marvelling names the habit and leaves the team to supply the criticism: three of the last four Friday launches needed weekend fixes.
 
-## Machine rhetorics: see the set page
+Thaumasmus presents a fact as something to wonder at. Here the wonder is ironic, and it works because the team knows the history. The next launch is scheduled for a Tuesday. The figure let the lead make a point without issuing a rule, and the team made the rule themselves.
+
+## Machine rhetorics: manufactured wonder
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text overuses manufactured wonder ("It's remarkable that...").
+Generated text overuses manufactured wonder: "It's remarkable that..." "It's truly amazing how..." Thaumasmus works when the fact really is surprising to the audience or, as here, when the audience shares the irony.
 
-**Grounds:** Thaumasmus works when the fact really is surprising to the audience. Applied to ordinary facts it becomes filler that readers associate with machine prose.
+**Claim:** Generated text overuses manufactured wonder.
+
+**Grounds:** Thaumasmus works when the fact really is surprising to the audience or the audience shares the irony.
+
+The block below applies thaumasmus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: thaumasmus
+Present the fact in the Reference section as something to marvel at
+only if the audience will recognize it as surprising or ironic.
+- State the fact precisely.
+- Use the figure once.
+
+## Reference: fact and audience
+[State the fact and what the audience knows about it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

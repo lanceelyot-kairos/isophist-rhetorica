@@ -53,17 +53,35 @@ Brachylogia, Greek for "short speech," omits conjunctions between single words, 
 
 A run of single words with no conjunctions forces the reader to take each one as a separate stroke. It suits urgency and lists of tags or labels; in sentences it reads as breathless.
 
-## Example: a field label and an alert
+## Example: words without conjunctions where the reader scans
 <!-- type: example -->
 
-A form field reads "Name, email, phone (optional)." An outage banner reads "Login, payments, search: down." Both drop every conjunction, because the reader needs the items, not the syntax.
+A web form's field label reads: "Name, email, phone (optional)." An outage banner on the same site reads: "Login, payments, search: down." Both drop every conjunction between single words.
+
+Brachylogia gives a broken, hurried delivery, and in interface text that is what readers need. Someone scanning a form needs the fields; someone hitting an outage needs to know what is broken. Writing "Please enter your name and email, and optionally your phone number" adds words a user has to read past. Brachylogia here is not a figure of feeling but of efficiency, and it shows why interface writing borrows the clipped forms rhetoric once used for passion.
 
 ## Machine rhetorics: tag lists
 <!-- type: machine-rhetorics -->
 
+Brachylogia is the natural form of keyword and tag lists, which models produce constantly. The figure is useful to name because it marks where clipped form helps (labels, alerts) and where it hurts (explanations that need connected reasoning).
+
 **Claim:** Brachylogia is the natural form of keyword and tag lists, which models produce constantly.
 
-**Grounds:** The figure is useful to name because it marks where list syntax has crept into prose that needed sentences.
+**Grounds:** The figure is useful to name because it marks where clipped form helps and where it hurts.
+
+The block below applies brachylogia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: brachylogia
+Write labels and alerts as lists of single words without conjunctions.
+Write explanations in full sentences.
+- Use clipped lists only for labels, tags and status alerts.
+- Use connected prose for anything the reader must understand, not
+  just find.
+
+## Reference: interface elements
+[List each label, alert or explanation to write.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

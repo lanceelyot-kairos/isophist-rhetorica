@@ -51,17 +51,35 @@ Dehortatio, Latin for "dissuasion," urges an audience not to do something. Silva
 
 Dissuasion has an easier job than exhortation, since doing nothing is usually the safer default. It works best when it offers an alternative, so the audience is not left choosing between a bad plan and none.
 
-## Example: an architecture review
+## Example: dissuasion with one decisive reason
 <!-- type: example -->
 
-"Please don't rewrite the billing service this quarter. The current one is ugly but correct, and the rewrite would land in the middle of tax season." The dissuasion names the risk and the timing, and implies the alternative of waiting.
+An architect writes to the engineering director, who wants to rewrite the billing service: "Please don't rewrite the billing service this quarter. The current one is ugly but correct, and the rewrite would land in the middle of tax season, when we process 40 percent of the year's invoices."
 
-## Machine rhetorics: see the set page
+Dehortatio urges against an action. This one persuades through the one harm that matters most, timing, and concedes the strongest point on the other side: the code is ugly. The director agrees to schedule the rewrite for the following quarter. A list of ten risks would have been easier to argue with than one decisive reason.
+
+## Machine rhetorics: risks without weight
 <!-- type: machine-rhetorics -->
+
+Asked to argue against a plan, models tend to list risks without weighing them: technical debt, team capacity, unknown dependencies, potential delays. Dehortatio persuades through the one harm that matters most, which the writer has to identify.
 
 **Claim:** Asked to argue against a plan, models tend to list risks without weighing them.
 
-**Grounds:** Dehortatio persuades through the one harm that matters most to this audience, which requires knowing the audience.
+**Grounds:** Dehortatio persuades through the one harm that matters most, not through a list.
+
+The block below applies dehortatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: dehortatio
+Urge the reader not to take the action in the Reference section, using
+the single most important reason.
+- Concede the strongest point on the other side.
+- Give the one harm that decides it, with a fact.
+- Suggest when or how the action could be taken instead.
+
+## Reference: action and harm
+[Describe the action and the most important harm.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

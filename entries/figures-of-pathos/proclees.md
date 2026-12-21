@@ -51,17 +51,34 @@ Proclees, from the Greek *prokaleisthai*, "to call forth, challenge," is challen
 
 A public challenge shifts the burden: once it is issued, silence looks like concession. It backfires if the opponent can meet it easily, since the challenger has then staged their own defeat.
 
-## Example: a standards debate
+## Example: a challenge the other side must meet
 <!-- type: example -->
 
-"If the new format really cuts translation costs, show us one project where it did." The challenge sets a test the other side either passes or visibly avoids.
+In a debate over adopting a new content format, one side claims it will cut translation costs. A skeptical manager responds: "If the new format really cuts translation costs, show us one project where it did." The challenge sets a test the other side either passes or visibly avoids.
 
-## Machine rhetorics: see the set page
+Proclees challenges the adversary. It works when the speaker knows the test is fair and the answer matters. Here the advocates produce a pilot project with numbers, and the format is adopted. If they had not, the challenge would have exposed the claim as untested. Either way, the debate moves from assertion to evidence.
+
+## Machine rhetorics: challenges that cannot be met
 <!-- type: machine-rhetorics -->
+
+Generated debate text issues challenges without checking whether they can be met or are fair: "Prove that it has ever worked anywhere." A good challenge is chosen because the speaker knows the evidence that would answer it exists or should exist.
 
 **Claim:** Generated debate text issues challenges without checking whether they can be met.
 
-**Grounds:** A good challenge is chosen because the speaker knows the answer, which requires evidence the model may not have.
+**Grounds:** A good challenge is chosen because the speaker knows what evidence would answer it.
+
+The block below applies proclees inside a larger prompt that already states the task.
+
+```markdown
+## Principle: proclees
+Challenge the claim in the Reference section by asking for the one
+piece of evidence that would settle it.
+- Make the test fair and specific.
+- Say what would count as meeting it.
+
+## Reference: claim
+[State the claim and what evidence would support it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

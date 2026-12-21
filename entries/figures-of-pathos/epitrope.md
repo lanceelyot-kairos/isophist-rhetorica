@@ -54,17 +54,34 @@ Epitrope, from the Greek for "to yield," turns things over to the hearers. It ca
 
 Handing the decision to the audience flatters their judgment, or, ironically, exposes what will happen if they choose badly. The ironic version is a threat in polite form, and audiences hear it that way.
 
-## Example: a final review note
+## Example: deferring to a reader's knowledge
 <!-- type: example -->
 
-"You know this client better than I do, so I'll leave the tone of the cover letter to you." Sincere epitrope defers to the reader's knowledge and makes them responsible for the choice.
+A senior consultant reviews a junior colleague's proposal to a client and adds a final note: "You know this client better than I do, so I'll leave the tone of the cover letter to you." Epitrope turns the matter over to the hearer, and when it is sincere, it does two things: it shows respect for the reader's knowledge and it makes them responsible for the result.
+
+The junior consultant revises the cover letter with more care than any instruction would have produced. Epitrope works here because it is specific (the tone of the cover letter, not the whole proposal) and because the consultant really does think the colleague knows the client better.
 
 ## Machine rhetorics: deference by default
 <!-- type: machine-rhetorics -->
 
-**Claim:** Assistant-style text uses a mild epitrope constantly ("Ultimately, the choice is yours").
+Assistant-style text uses a mild epitrope constantly: "Ultimately, the choice is yours." Models are shaped to defer to the user. That deference is often appropriate, but it can become a way of avoiding a recommendation the user asked for.
 
-**Grounds:** Models are shaped to defer to the user. The reflexive version adds nothing; epitrope is useful when it names what the reader knows that the writer does not.
+**Claim:** Assistant-style text uses a mild epitrope constantly.
+
+**Grounds:** Models are shaped to defer to the user, which can replace a recommendation the user asked for.
+
+The block below applies epitrope inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epitrope
+Give a recommendation first. Then, if the Reference section names
+something the reader knows better, defer on that point only.
+- Name the specific point you are leaving to the reader.
+- Do not close with general deference.
+
+## Reference: reader's knowledge
+[Describe what the reader knows better than the writer.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

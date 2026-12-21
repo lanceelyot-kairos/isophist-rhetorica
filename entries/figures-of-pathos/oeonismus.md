@@ -52,17 +52,34 @@ Oeonismus is the Greek name for optatio, the expression of a wish, often an arde
 
 A wish shows what the speaker values without arguing for it, and a wish about the past ("O that thou hadst") turns into reproach. Shylock's line shows the risk: a wish that the audience suspects is false reads as manipulation.
 
-## Example: a retrospective
+## Example: a wish that states the lesson
 <!-- type: example -->
 
-"If only we had written the migration plan down before the first sprint." The wish states the lesson and assigns no blame.
+In a project retrospective, the lead writes: "If only we had written the migration plan down before the first sprint." The wish states the lesson and assigns no blame.
 
-## Machine rhetorics: see the set page
+Oeonismus expresses a wish, and here the wish does double work. It names what should have happened, which becomes the team's new rule: write the migration plan before the first sprint. It also lets the team regret the past together without anyone defending themselves. The retrospective's action item list starts with that sentence turned into a requirement.
+
+## Machine rhetorics: wishes without an object
 <!-- type: machine-rhetorics -->
+
+"If only" and "I wish" are common openings in generated reflection, often without a concrete object: "If only we had communicated better." The classical examples earn their force from a specific thing wished for. A wish that names an action becomes a lesson.
 
 **Claim:** "If only" and "I wish" are common openings in generated reflection, often without a concrete object.
 
-**Grounds:** The Isaiah example earns its force by naming the consequence of the unheeded command. A wish with no stated cost is decoration.
+**Grounds:** The figure earns its force from a specific thing wished for.
+
+The block below applies oeonismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: oeonismus
+Express the lesson in the Reference section as a wish that names the
+specific action that should have happened.
+- Name the action and when it should have happened.
+- Follow with the rule going forward.
+
+## Reference: lesson
+[State what should have happened and when.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

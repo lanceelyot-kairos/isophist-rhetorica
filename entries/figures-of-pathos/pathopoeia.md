@@ -54,17 +54,34 @@ Pathopoeia, from the Greek *pathos*, "feeling," and *poiia*, "making," is the ge
 
 Feeling spreads from speaker to audience when it seems earned by the situation. Melanchthon's point about circumstances is the practical one: emotion is moved by specifics (who, when, where), not by announcing that something is sad.
 
-## Example: a fundraising letter
+## Example: one scene that moves
 <!-- type: example -->
 
-"Last February, during the ice storm, Maria drove the shelter's van eleven times in one night because no one else could get there." One specific scene moves more than a paragraph of adjectives about need.
+A homeless shelter writes its annual fundraising letter. The first draft says: "Our volunteers work tirelessly to serve the community in all weather." The revision builds feeling from circumstances: "Last February, during the ice storm, Maria drove the shelter's van eleven times in one night, because the roads were closed to the city buses and no one else could get there."
+
+Pathopoeia moves hearers, and Melanchthon's advice is to build the feeling from the circumstances. One specific scene moves more than any general claim, because readers can picture the van, the ice and the eleventh trip. Donations rise over the previous year's letter.
 
 ## Machine rhetorics: announced emotion
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated appeals tend to announce emotion ("this heartbreaking situation") rather than build it from circumstances.
+Generated appeals tend to announce emotion ("this heartbreaking situation") rather than build it from circumstances. Melanchthon's advice still holds: give the reader the scene, and the feeling follows.
 
-**Grounds:** Melanchthon's advice works as a prompt. Ask for the moving circumstance (the time, the person, the place) and leave the adjectives out.
+**Claim:** Generated appeals tend to announce emotion rather than build it from circumstances.
+
+**Grounds:** Melanchthon's advice was to build feeling from circumstances; naming the feeling does not produce it.
+
+The block below applies pathopoeia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: pathopoeia
+Build the emotional appeal from one specific scene in the Reference
+section.
+- Describe what happened, with place, time and numbers.
+- Do not name the emotion the reader should feel.
+
+## Reference: scene
+[Describe one real event in detail.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

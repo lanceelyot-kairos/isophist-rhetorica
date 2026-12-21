@@ -51,17 +51,36 @@ Exouthenismos, Greek for "scorn, contempt, disparagement," is an expression of c
 
 Contempt lowers its target's standing with the audience, but it also lowers the speaker's if the audience thinks the target deserves better. It works best against pretension, where the audience already wants to see someone brought down a level.
 
-## Example: a market analysis
+## Example: contempt through mock admiration
 <!-- type: example -->
 
-"How proud the vendor will be of its 'AI-native' roadmap when the first customer asks for an export button." The mock admiration carries the scorn and points at a specific gap.
+An analyst writes a market brief about a competitor that has rebranded its product as "AI-native" without changing much: "How proud the vendor will be of its AI-native roadmap when the first customer asks for an export button." The mock admiration carries the scorn and points at a specific gap: the product still cannot export data.
 
-## Machine rhetorics: see the set page
+Exouthenismos expresses contempt. In a market analysis for internal readers, it can make a point memorable. The line works because the scorn rests on a concrete reversal: the roadmap promises sophistication, and the product lacks a basic feature. The brief follows the line with a table of features, so the scorn is backed by evidence.
+
+## Machine rhetorics: the generic sneer
 <!-- type: machine-rhetorics -->
+
+Generated contempt tends toward the generic sneer: "a laughable attempt." The Jeremiah example in the tradition works because the scorn rests on a concrete reversal. Without that reversal, contempt reads as bias.
 
 **Claim:** Generated contempt tends toward the generic sneer.
 
-**Grounds:** The Jeremiah example works because the scorn rests on a concrete reversal. Without that detail, contempt reads as tone without content.
+**Grounds:** The classical examples work because the scorn rests on a concrete reversal; without it, contempt reads as bias.
+
+The block below applies exouthenismos inside a larger prompt that already states the task.
+
+```markdown
+## Principle: exouthenismos
+If scorn is appropriate for this internal audience, express it through
+one concrete reversal in the Reference section, then back it with
+evidence.
+- Name the claim and the specific fact that undercuts it.
+- Follow with neutral evidence.
+- Keep the scorn out of external documents.
+
+## Reference: claim and reversal
+[State the claim being mocked and the fact that undercuts it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

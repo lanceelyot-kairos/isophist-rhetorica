@@ -54,17 +54,35 @@ Perclusio is a threat against someone or something: "You can walk on over here, 
 
 A threat can stop an action in the moment and costs trust afterward. It has little place in professional writing, where the same work is done by stating consequences and leaving the menace out.
 
-## Example: recognizing it in a thread
+## Example: recognizing a threat in a thread
 <!-- type: example -->
 
-"Ship this without my sign-off and see what happens." Recognizing perclusio in a team thread helps a manager see that the problem is the relationship, not the release.
+A manager reads a team thread in which a senior engineer writes: "Ship this without my sign-off and see what happens." Perclusio is a threat, and recognizing it helps the manager see that the problem is the relationship, not the release.
+
+The manager does not answer in the thread. In a one-to-one conversation, the manager asks what the engineer is worried about, and learns that the last two releases shipped without review and both caused incidents. The fix is a policy, required sign-off for that service, not a confrontation. Naming the figure helped the manager respond to what was underneath it.
 
 ## Machine rhetorics: refusals and threats
 <!-- type: machine-rhetorics -->
 
+Models are shaped to avoid producing threats, so perclusio appears mainly as something to recognize and analyze rather than generate. A model can help a manager or moderator identify threatening language in a thread and suggest a calmer response.
+
 **Claim:** Models are shaped to avoid producing threats, so perclusio appears mainly as something to recognize and analyze rather than generate.
 
-**Grounds:** As a figure it is mostly useful for spotting threats in drafts and threads, and for describing conflict in analysis.
+**Grounds:** Safety tuning steers models away from threatening language, which leaves recognition and response as the useful applications.
+
+The block below applies perclusio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: perclusio
+Identify any threatening statements in the thread and suggest a calm
+response that addresses the underlying concern.
+- Quote each threatening statement.
+- Name the likely concern behind it.
+- Draft a private, calm reply.
+
+## Reference: thread
+[Paste the thread or messages.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

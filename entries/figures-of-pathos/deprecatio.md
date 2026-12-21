@@ -53,17 +53,35 @@ Deprecatio, Latin for "a praying against," is a prayer against evil, whether aga
 
 A plea for removal admits that the evil is real and outside the speaker's control, which makes the speaker sympathetic. In its legal sense it is a last resort: it concedes the case and stakes everything on the judge's mercy.
 
-## Example: an incident update
+## Example: asking for patience while admitting the cost
 <!-- type: example -->
 
-"We ask for patience while we restore the last region; we know the outage has cost you a working day." The update asks the reader to bear an evil the team cannot yet remove, and admits the cost plainly.
+An incident update during a regional outage reads: "We ask for your patience while we restore the last region. We know the outage has cost many of you a working day, and we expect service to be fully back by 6 p.m. Eastern."
 
-## Machine rhetorics: see the set page
+Deprecatio pleads for an evil to be borne or removed. Here the update asks readers to bear an evil the team cannot yet remove, and it admits what that evil has cost them. The admission is what makes the plea acceptable: customers are being asked for patience by someone who understands what patience is costing.
+
+## Machine rhetorics: plea without admission
 <!-- type: machine-rhetorics -->
+
+Generated apologies often perform deprecatio without its admission: "We apologize for any inconvenience and appreciate your patience." That pleads for patience while refusing to say what went wrong or what it cost.
 
 **Claim:** Generated apologies often perform deprecatio without its admission.
 
-**Grounds:** "we apologize for any inconvenience" pleads for patience while refusing to name the evil, which is the part that earns sympathy.
+**Grounds:** "We apologize for any inconvenience" pleads for patience while refusing to say what the reader has lost.
+
+The block below applies deprecatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: deprecatio
+Ask the reader for patience, and in the same message admit what the
+problem has cost them.
+- Name the cost to the reader specifically.
+- Give the expected time of resolution.
+- Do not use "any inconvenience."
+
+## Reference: problem and cost
+[Describe the problem, its cost to the reader and the expected fix time.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,34 @@ Adianoeta carries an obvious meaning and a second, subtle one, often at odds wit
 
 A double meaning lets a speaker address two audiences at once. It works when each audience gets the meaning meant for it, and backfires when the wrong group catches the second sense.
 
-## Example: a retirement toast
+## Example: a toast with two meanings
 <!-- type: example -->
 
-"No one has ever doubted that Pat says exactly what Pat thinks." Colleagues who admired Pat's candor hear praise; colleagues who were on the other end of it hear something else, and both are right.
+At a retirement party for a long-serving engineering director, a colleague raises a glass: "No one has ever doubted that Pat says exactly what Pat thinks." The room laughs, and the laugh has two parts.
 
-## Machine rhetorics: audience-split language
+Colleagues who admired Pat's candor hear praise: a leader who never hid bad news. Colleagues who were on the other end of a blunt design review hear something drier: Pat was not always easy to work for. Adianoeta carries an obvious meaning and a subtle second one at odds with it. The toast works because both meanings are true and affectionate, and because Pat, who is laughing hardest, knows it. In a written performance review, the same sentence would be a problem, because a reader without the shared history could not tell which meaning was intended.
+
+## Machine rhetorics: meanings that depend on the group
 <!-- type: machine-rhetorics -->
+
+Ask a model whether the toast is a compliment and it will usually say yes. The second meaning depends on what a particular group knows about Pat, which the model does not. A model can be asked to flag sentences that might carry a second meaning for some readers, which is a useful check on any document that will be read outside its original group.
 
 **Claim:** Detecting adianoeta in text is harder for models than detecting plain irony.
 
-**Grounds:** The second meaning depends on what a particular group knows, so it rarely shows in the words alone. Content moderation and sentiment tools miss it for the same reason.
+**Grounds:** The second meaning depends on what a particular group knows, which a model reading the text alone cannot see.
+
+The block below applies adianoeta inside a larger prompt that already states the task.
+
+```markdown
+## Principle: adianoeta
+Check the draft for sentences that a reader in the Reference section
+could read in two ways.
+- Quote each sentence and give both readings.
+- Mark whether the second reading could embarrass or mislead.
+
+## Reference: readers
+[Describe who will read this and what they know about the people mentioned.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

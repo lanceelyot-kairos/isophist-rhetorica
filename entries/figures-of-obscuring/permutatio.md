@@ -51,17 +51,35 @@ Permutatio, Latin for "exchange" or "substitution," is sometimes simply the Lati
 
 The three kinds share one move: saying one thing through another. Comparison builds a picture, argument ranks the subject against a known figure, and contrast mocks by naming the opposite. The second is the most persuasive in debate because one name carries the whole comparison.
 
-## Example: a product review
+## Example: lowering a product by naming something plainer
 <!-- type: example -->
 
-"This isn't a content platform; it's a filing cabinet with a login screen." Permutatio by argument: the comparison lowers the product by naming something plainer.
+A consultant writes a review of a content management system for a client. One paragraph says: "This is a filing cabinet with a login screen." The comparison lowers the product by naming something plainer, which is permutatio by argument.
 
-## Machine rhetorics: see the set page
+The line works because the client already uses filing cabinets and knows what they can and cannot do: store things, not connect, reuse or publish them. The review then lists the features the client needs that the product lacks: structured fields, reuse and version history. The comparison makes the judgment memorable; the list makes it defensible. Without the list, the line would be a sneer.
+
+## Machine rhetorics: referents the audience must know
 <!-- type: machine-rhetorics -->
+
+Comparisons that lower a thing by naming a plainer one need a referent the audience knows. Generated text often reaches for the most common comparisons, which may not fit a particular audience. The writer has to choose the plainer thing from the audience's own world.
 
 **Claim:** Comparisons of the "you're no X" kind need a referent the audience knows, which generated text often gets wrong for a specific audience.
 
-**Grounds:** A comparison to a public figure lands only when the audience shares the reference; checking that is the writer's job.
+**Grounds:** The force of permutatio by argument depends on the audience recognizing the plainer thing and its limits.
+
+The block below applies permutatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: permutatio
+Make the judgment in the Reference section with one comparison to
+something plainer from the audience's world, then back it with
+specifics.
+- Choose a referent the audience uses or knows well.
+- Follow with the specific shortcomings that justify the comparison.
+
+## Reference: judgment and audience
+[State the judgment, the evidence and what the audience knows.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

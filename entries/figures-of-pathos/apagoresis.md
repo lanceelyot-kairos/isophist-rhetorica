@@ -52,17 +52,35 @@ Apagoresis, from the Greek *apagoreuo*, "to dissuade," tries to stop someone fro
 
 Warnings work when the consequence is credible and close. Exaggeration raises the emotional pressure and lowers credibility, so the balance between them decides whether a warning is heeded or dismissed.
 
-## Example: a security warning
+## Example: a warning with concrete consequences
 <!-- type: example -->
 
-"If you reuse this password on another site, one breach there gives an attacker your company email, your files and your payroll account." The warning names concrete consequences without inflating them.
+A security team writes a login page notice about password reuse. The old notice said "Using strong, unique passwords is important." The new one is apagoresis, dissuasion by naming unattractive consequences: "If you reuse this password on another site, one breach there gives an attacker your company email, your files and your payroll account."
+
+The warning names concrete consequences in the reader's own terms. "Payroll account" is the detail that changes behavior, because everyone cares about getting paid. Password manager sign-ups rise the month after the change. Apagoresis often borrows hyperbole, but here the consequences are literally true, which is why the warning persuades.
 
 ## Machine rhetorics: warning fatigue
 <!-- type: machine-rhetorics -->
 
+Generated text often attaches warnings to everything, which teaches readers to ignore apagoresis. Assistant-style text adds cautions by default. A warning should be reserved for real consequences, stated concretely.
+
 **Claim:** Generated text often attaches warnings to everything, which teaches readers to ignore apagoresis.
 
-**Grounds:** Assistant-style text adds cautions by default. A warning persuades when it is rare and specific, so cutting the routine ones strengthens the one that matters.
+**Grounds:** Assistant-style text adds cautions by default, and readers learn to skip them.
+
+The block below applies apagoresis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: apagoresis
+Dissuade the reader from the action in the Reference section by naming
+its concrete consequences.
+- Name consequences the reader cares about, in their terms.
+- Give one warning only.
+- Do not add general cautions elsewhere.
+
+## Reference: action and consequences
+[State the action to discourage and its real consequences.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

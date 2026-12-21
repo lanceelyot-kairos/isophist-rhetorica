@@ -56,17 +56,35 @@ Inter se pugnantia, Latin for "fighting among themselves," addresses someone dir
 
 Exposing a contradiction is persuasive because the audience does not need to accept the speaker's values, only the target's own. It is also one of the most damaging moves to use in public, and it invites the same treatment in return.
 
-## Example: a public accountability letter
+## Example: setting words against acts
 <!-- type: example -->
 
-"You announced a commitment to open data in March. In June, you stopped publishing the monthly reports." The letter sets the person's words against their actions, in their own terms.
+A transparency group writes an open letter to a city's data officer: "You announced a commitment to open data in March. In June, you stopped publishing the monthly spending reports. Which statement should residents believe?"
 
-## Machine rhetorics: fact-checking the contradiction
+Inter se pugnantia addresses someone directly and points out contradictions between what they say and what they do. The letter sets the official's words against their acts, with dates, and lets the contradiction make the argument. It is a pointed figure, and its legitimacy depends on the contradiction being real and fairly stated. The letter links to both the March announcement and the last published report.
+
+## Machine rhetorics: contradictions that may be false
 <!-- type: machine-rhetorics -->
+
+Models can find apparent contradictions in a person's record quickly, and some will be false. Statements taken out of context, or policies that changed for good reasons, can look like contradictions. Each one has to be checked before it is published.
 
 **Claim:** Models can find apparent contradictions in a person's record quickly, and some will be false.
 
-**Grounds:** Statements taken out of context or misattributed produce contradictions that do not exist. Inter se pugnantia is only as strong as the sources behind both halves.
+**Grounds:** Statements taken out of context or changed for good reasons can look like contradictions.
+
+The block below applies inter se pugnantia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: inter se pugnantia
+Set the statement and the action in the Reference section side by
+side, with dates and sources, and ask the reader to judge.
+- Quote the statement exactly.
+- Describe the action factually.
+- Link or cite both.
+
+## Reference: statement and action
+[Paste the statement and describe the action, with sources and dates.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -57,17 +57,35 @@ Enigma, from the Greek *ainos*, "fable," hides meaning in a riddle or in metapho
 
 A riddle makes the audience a participant: solving it is a small win, and the answer sticks because they found it. It fails when the audience cannot solve it or does not care to, and when the plain meaning was urgent.
 
-## Example: a conference teaser
+## Example: a riddle in a conference teaser
 <!-- type: example -->
 
-"It has no pages, no index and no table of contents, and it is still the documentation most of your users read first." The answer (the error message) arrives with the talk, and the audience has already started thinking about it.
+A documentation conference posts a teaser for a session: "It has no pages, no index and no table of contents, and it is still the documentation most of your users read first. What is it?" The answer, the error message, arrives with the talk title a day later.
 
-## Machine rhetorics: see the set page
+The enigma lists attributes that seem impossible together and dares the audience to solve it. It works because the difficulty is calibrated to the audience: technical writers can solve it in a minute or two, and solving it makes the point of the talk. The session fills. A riddle too easy would have been a slogan; one too hard would have been ignored.
+
+## Machine rhetorics: calibrating difficulty
 <!-- type: machine-rhetorics -->
+
+Generated riddles tend to be either too easy or unsolvable for a given audience. Calibrating difficulty to an audience is the skill in enigma, and it requires knowing what that audience knows. A model can draft options; the writer tests them on someone from the audience.
 
 **Claim:** Generated riddles tend to be either too easy or unsolvable.
 
-**Grounds:** Calibrating difficulty to an audience is the skill in enigma, and it requires testing the riddle on real readers.
+**Grounds:** Calibrating difficulty to an audience is the skill in enigma, and it requires knowing what that audience knows.
+
+The block below applies enigma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: enigma
+Write three riddles whose answer is the subject in the Reference
+section, at different difficulties.
+- List attributes that seem contradictory but are all true of the
+  subject.
+- Label each riddle easy, medium or hard for the named audience.
+
+## Reference: answer and audience
+[Name the answer and describe what the audience knows.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,34 @@ Ennoia, Greek for "a thought in the mind" or "intention," purposefully holds bac
 
 A hint lets the audience complete the thought, which can feel more convincing than being told. It also lets the speaker avoid saying something outright, which audiences may read as tact or as evasion.
 
-## Example: a reference call
+## Example: a hint that says enough
 <!-- type: example -->
 
-Asked about a former employee's reliability, a manager says, "You'll want to check in on deadlines early." Nothing negative is stated; the caller understands.
+A hiring manager calls a reference about a candidate. Asked about the candidate's reliability, the reference says, "You'll want to check in on deadlines early." Nothing negative is stated, and the caller understands.
 
-## Machine rhetorics: see the set page
+Ennoia holds back information while hinting at what is meant. The reference has a reason: company policy forbids negative references, and the reference also wants to be fair to a candidate who is good at many things. The hint lets the hiring manager adjust expectations without the reference making a claim that could be disputed. Ennoia is a figure of discretion, and it depends on a listener who knows how to hear it.
+
+## Machine rhetorics: hints that were never meant
 <!-- type: machine-rhetorics -->
+
+Generated text rarely uses ennoia unprompted, and readers sometimes find hints in it that were never intended. A hedge or an odd omission in a generated reference letter can read as a coded warning. Writers using drafts should check for unintended hints as well as missing ones.
 
 **Claim:** Generated text rarely uses ennoia unprompted, and readers sometimes find hints in it that were never intended.
 
-**Grounds:** A hedge or an odd omission in generated text can read as a hint. Review for what the text implies as well as what it states.
+**Grounds:** A hedge or an odd omission in a generated draft can read as a deliberate signal to an experienced reader.
+
+The block below applies ennoia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ennoia
+Review the draft for statements an experienced reader could take as a
+hint of something unsaid.
+- Quote each one and say what it might suggest.
+- Recommend whether to state it plainly, keep it or remove it.
+
+## Reference: reader
+[Describe who will read this and how they read between the lines.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

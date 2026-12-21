@@ -56,17 +56,34 @@ Congeries, Latin for "heap," piles up words of differing meaning toward one emot
 
 A heap of words builds pressure. It persuades when each word adds a new aspect of the thing, and the pile feels like it could go on. It tires the reader when the words are near-synonyms adding nothing.
 
-## Example: a customer complaint escalation
+## Example: a heap of failures
 <!-- type: example -->
 
-"The order arrived late, damaged, incomplete, and billed twice." Four separate failures, piled up, make the case for escalation without a single adjective.
+A customer escalates a complaint to the regional manager: "The order arrived late, damaged, incomplete, and billed twice." Four separate failures, piled up, make the case for escalation without a single adjective of feeling.
 
-## Machine rhetorics: lists of three adjectives
+Congeries heaps up words of differing meaning toward one emotional effect. The force here comes from the differences: late is a timing failure, damaged is a shipping failure, incomplete is a fulfillment failure and billed twice is an accounting failure. Each is a separate department's problem, and together they show a system that failed at every step. The manager calls the customer the same day.
+
+## Machine rhetorics: three near-synonyms
 <!-- type: machine-rhetorics -->
+
+Generated text produces a degraded congeries: three near-synonymous adjectives in a row, such as "frustrating, disappointing and unacceptable." The triple-adjective pattern is a recognized tell. Real congeries heaps up different things.
 
 **Claim:** Generated text produces a degraded congeries: three near-synonymous adjectives in a row.
 
-**Grounds:** The triple-adjective pattern is a recognized AI tell. Real congeries piles up distinct facts or aspects, which is the test a reviser can apply.
+**Grounds:** The triple-adjective pattern is a recognized tell. Congeries works when each item names a different thing.
+
+The block below applies congeries inside a larger prompt that already states the task.
+
+```markdown
+## Principle: congeries
+Heap up the separate failures or facts in the Reference section in one
+sentence.
+- Make each item a different kind of fact.
+- Use no adjectives of feeling.
+
+## Reference: items
+[List the separate facts or failures.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -52,17 +52,35 @@ Energia, from the Greek *energeia*, "activity," is a general term for the energy
 
 Vigor comes mostly from verbs. Sentences where things act, in the active voice and the present moment, carry energia; sentences built on nouns and "there is" lose it.
 
-## Example: revising a status update
+## Example: verbs in place of nouns
 <!-- type: example -->
 
-Before: "There was a decision made to postpone the rollout due to the identification of performance issues." After: "We postponed the rollout because the new build slowed checkout by two seconds." The revision gives the sentence an actor and a verb.
+A project manager's status update reads: "There was a decision made to postpone the rollout due to the identification of performance issues." The sentence is accurate and lifeless. The revision has energia: "We postponed the rollout because the new build loads pages two seconds slower than the old one."
+
+Energia is the vigor of an expression. Here it comes from three changes: a person as subject ("we"), an active verb ("postponed") and a specific fact in place of an abstraction ("two seconds slower" for "performance issues"). The revision is also shorter. Stakeholders who read the first version asked what the issues were; nobody asked after the second.
 
 ## Machine rhetorics: nominal style
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated professional prose often lacks energia because it favors nouns over verbs ("the implementation of," "the optimization of").
+Generated professional prose often lacks energia because it favors nouns over verbs: "the implementation of," "the optimization of," "the identification of." Nominal style is common in the formal writing that shapes these models. Asking for active verbs and a named actor fixes most of it.
 
-**Grounds:** Nominalized phrasing is common in the corporate and academic text that shapes these models. A revision pass that finds the hidden verbs restores energia.
+**Claim:** Generated professional prose often lacks energia because it favors nouns over verbs.
+
+**Grounds:** Nominal style is common in formal writing, and a model asked for a professional tone reproduces it.
+
+The block below applies energia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: energia
+Revise the draft for vigor.
+- Make the actor the subject of each sentence.
+- Replace nouns made from verbs with the verbs themselves.
+- Replace abstractions with the specific facts in the Reference
+  section.
+
+## Reference: facts
+[List the specific facts behind any abstract terms in the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

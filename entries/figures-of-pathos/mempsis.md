@@ -51,17 +51,35 @@ Mempsis, Greek for "blame" or "censure," expresses a complaint and asks for help
 
 A complaint that asks for help gives the listener something to do, which makes it easier to answer than a complaint alone. The request has to be concrete enough to act on.
 
-## Example: a support ticket
+## Example: a complaint that asks for help
 <!-- type: example -->
 
-"Our invoices have shown the wrong tax rate for three months, and our accountant has had to correct each one by hand. Can you fix the rate and reissue March through May?" The complaint ends in a request someone can fulfill.
+An accounting firm files a support ticket: "Our invoices have shown the wrong tax rate for three months, and our accountant has had to correct each one by hand. Can you fix the rate and reissue the invoices for March through May?"
 
-## Machine rhetorics: complaints that ask
+Mempsis expresses a complaint and asks for help. The ticket states the problem, its duration, the cost to the customer and the specific remedy. The support team fixes the rate and reissues the invoices within a day. A ticket that only complained, "Your invoices are a mess," would have taken several rounds of questions to get to the same place.
+
+## Machine rhetorics: turning venting into a request
 <!-- type: machine-rhetorics -->
+
+Models are good at turning a vented complaint into mempsis by adding a concrete request. This is one of the more useful revision moves for complaint letters: paste the angry draft and ask for the problem, the cost and the remedy.
 
 **Claim:** Models are good at turning a vented complaint into mempsis by adding a concrete request.
 
-**Grounds:** This is one of the more useful revision moves a model can make on a frustrated draft, as long as the writer checks the request is the one they want.
+**Grounds:** This is one of the more useful revision moves for complaint letters.
+
+The block below applies mempsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: mempsis
+Rewrite the complaint in the Reference section as a statement of the
+problem, its cost and a specific request.
+- State the problem and how long it has lasted.
+- State the cost to the writer.
+- End with exactly what you want done.
+
+## Reference: complaint
+[Paste the original complaint and the desired outcome.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

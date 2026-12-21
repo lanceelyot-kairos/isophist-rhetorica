@@ -51,17 +51,35 @@ Bdelygmia, Greek for "nausea, disgust," expresses hatred and abhorrence of a per
 
 Disgust spreads. An audience that watches a credible speaker recoil from something tends to recoil with them, which makes bdelygmia powerful and easy to abuse against people rather than acts.
 
-## Example: a code review comment
+## Example: disgust aimed at a practice
 <!-- type: example -->
 
-"I hate a hard-coded credential the way I hate finding a spider in my shoe." The comparison makes the reviewer's reaction vivid, and it is aimed at the practice, not the author.
+A senior engineer writes a code review comment: "I hate a hard-coded credential the way I hate finding a spider in my shoe." The comparison makes the reviewer's reaction vivid, and it is aimed at the practice, not the author.
 
-## Machine rhetorics: see the set page
+The junior developer who wrote the code laughs, moves the credential into the secrets manager, and remembers the rule. Bdelygmia expresses abhorrence, and in a team setting its force comes from a concrete, surprising comparison and a clear target. Aimed at a person, the same line would be cruel. Aimed at a practice, it is a mnemonic.
+
+## Machine rhetorics: stock disgust
 <!-- type: machine-rhetorics -->
+
+Generated text expresses disgust in stock phrases that carry little force: "This is completely unacceptable." Bdelygmia works through a concrete, surprising comparison like the spider in the shoe, which the writer has to supply.
 
 **Claim:** Generated text expresses disgust in stock phrases that carry little force.
 
-**Grounds:** Bdelygmia works through a concrete, surprising comparison like Shakespeare's toads, which a model reaches only when the prompt asks for specificity.
+**Grounds:** Bdelygmia works through a concrete, surprising comparison, which a model rarely produces unprompted.
+
+The block below applies bdelygmia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: bdelygmia
+Express strong dislike of the practice in the Reference section with
+one concrete comparison, then give the fix.
+- Aim the dislike at the practice only.
+- Choose a comparison from everyday life.
+- Follow with the specific fix.
+
+## Reference: practice
+[Describe the practice and the correct alternative.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -55,17 +55,35 @@ Exuscitatio, from the Latin for "to rouse," stirs others by displaying the speak
 
 Shared feeling builds solidarity, and anger is the easiest feeling to share. That is why exuscitatio is powerful and why it can push an audience past what the facts support.
 
-## Example: a union newsletter
+## Example: frustration that invites the reader's
 <!-- type: example -->
 
-"We were told the overtime cap was temporary. That was two years ago. How many more weekends are we supposed to give?" The writer's frustration invites the reader's.
+A union newsletter writes about a policy that capped overtime pay: "We were told the overtime cap was temporary. That was two years ago. How many more weekends are we supposed to give?"
+
+Exuscitatio stirs others by displaying the speaker's own strong feeling, often through rhetorical questions. The writer's frustration invites the reader's, and the facts beneath it, "temporary" and "two years ago," let the reader check that the frustration is earned. The newsletter's next paragraph gives the date of the vote and what members can do. The feeling leads to an action.
 
 ## Machine rhetorics: outrage by request
 <!-- type: machine-rhetorics -->
 
+Models can produce exuscitatio on demand, which makes outrage cheap to manufacture. Rousing questions are a common pattern in persuasive text. The figure is only honest when the feeling rests on real facts and leads to a real action.
+
 **Claim:** Models can produce exuscitatio on demand, which makes outrage cheap to manufacture.
 
-**Grounds:** Rousing questions are a common pattern in persuasive writing. The ethical question is not whether the figure works but whether the anger is warranted, which only the writer can judge.
+**Grounds:** Rousing questions are a common pattern in persuasive text, and they work whether or not the facts support them.
+
+The block below applies exuscitatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: exuscitatio
+Express the writer's frustration through the facts in the Reference
+section and end with one rousing question, then the action.
+- State the facts first.
+- Ask one question that the facts make pointed.
+- End with what the reader can do.
+
+## Reference: facts and action
+[State the facts behind the frustration and the action available.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

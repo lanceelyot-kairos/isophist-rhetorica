@@ -52,17 +52,34 @@ Ara, Greek for "a prayer for evil, a curse," is cursing a person or thing, or ex
 
 A curse states the speaker's moral verdict at full intensity. It rallies an audience that already shares the verdict and alienates one that does not, so it belongs late in a speech, after the case for the verdict has been made.
 
-## Example: a postmortem, in the hallway
+## Example: a curse on a practice
 <!-- type: example -->
 
-"A plague on every deploy script that fails silently." The engineer is not asking anyone to agree; the line names the evil (silent failure) so plainly that the team's fix almost writes itself.
+After a postmortem in which a silent deploy failure cost a weekend, an engineer says in the hallway: "A plague on every deploy script that fails silently." Nobody is being asked to agree; the line names the evil so plainly that it becomes the team's shorthand for the fix.
 
-## Machine rhetorics: see the set page
+Ara curses a person or thing for the harm it causes. Aimed at a practice rather than a person, it can be a healthy outlet and a memorable summary of a lesson. The team adds "no silent failures" to its deployment checklist the next week, and "a plague on it" becomes the phrase they use when they find another one.
+
+## Machine rhetorics: softened imprecation
 <!-- type: machine-rhetorics -->
+
+Models soften or refuse curses, so generated text rarely carries ara's force. Safety tuning pushes outputs away from imprecation, which is right when the target is a person. A writer who wants ara aimed at a practice may need to write the line personally.
 
 **Claim:** Models soften or refuse curses, so generated text rarely carries ara's force.
 
-**Grounds:** Safety tuning pushes outputs away from imprecation. A writer who wants the figure has to supply the heat and keep it aimed at a thing, not a person.
+**Grounds:** Safety tuning pushes outputs away from imprecation, even when the target is a practice rather than a person.
+
+The block below applies ara inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ara
+Name the harmful practice in the Reference section plainly, as the
+thing to eliminate, and state the fix.
+- Aim the language at the practice, never at a person.
+- Follow with the specific fix.
+
+## Reference: practice and harm
+[Describe the practice and the harm it caused.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

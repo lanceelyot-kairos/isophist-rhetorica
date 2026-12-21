@@ -59,17 +59,34 @@ Ellipsis, from the Greek for "falling short," omits a word or short phrase that 
 
 Ellipsis lets the reader supply what is obvious, which makes the sentence shorter and often sharper. It fails when the reader supplies the wrong word, which is a common source of ambiguity in requirements.
 
-## Example: a slide title and a requirement
+## Example: an omission that clarifies and one that confuses
 <!-- type: example -->
 
-A slide title, "Revenue up, costs down," drops the verbs and reads instantly. A requirement, "The user can export reports and the admin, settings," is ambiguous: export settings, or edit them? Ellipsis suits the slide and not the spec.
+A quarterly review slide is titled: "Revenue up, costs down." The verbs are omitted, and the title reads instantly. The same team's product requirements document says: "The user can export reports and the admin, settings." The omitted verb could be "export" or "manage," and two engineers build different things.
 
-## Machine rhetorics: explicit by default
+Ellipsis omits what context makes clear. On a slide, context does make it clear, and the omission speeds reading. In a requirements document, context is not enough, and the omission creates ambiguity that costs a sprint. The fix is simple: "The admin can manage settings." The same figure is a virtue in a headline and a defect in a specification.
+
+## Machine rhetorics: fragments in headings and bullets
 <!-- type: machine-rhetorics -->
+
+Models rarely use ellipsis in prose but use it heavily in headings and bullet fragments. Generated bullets often read as telegraphic notes that leave out the verb, so the reader has to guess what happens. In requirements and instructions, every omission should be checked.
 
 **Claim:** Models rarely use ellipsis in prose but use it heavily in headings and bullet fragments.
 
-**Grounds:** Generated bullets often read as telegraphic because of ellipsis, while the prose around them restates everything; a reviser can balance the two.
+**Grounds:** Generated bullets often read as telegraphic notes, omitting verbs a reader needs.
+
+The block below applies ellipsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ellipsis
+Omit words only where the context makes the meaning unmistakable.
+- In requirements and instructions, write full sentences with verbs.
+- In headings and slide titles, omission is allowed if the meaning
+  stays clear.
+
+## Reference: document type
+[State what kind of document this is and who will act on it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

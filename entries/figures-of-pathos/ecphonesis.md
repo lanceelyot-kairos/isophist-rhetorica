@@ -55,17 +55,34 @@ Ecphonesis, from the Greek for "to speak out," is an emotional exclamation. Cice
 
 An exclamation signals that the speaker can no longer state the matter calmly. Used once, at a turning point, it marks the moment. Used often, it stops meaning anything.
 
-## Example: a release note, done sparingly
+## Example: one exclamation in a plain release note
 <!-- type: example -->
 
-"After eleven years, dark mode is here." A single exclamatory line can mark a long-awaited change; the rest of the release note stays plain.
+A note-taking app finally ships a feature users have requested for over a decade. The release note opens: "After eleven years, dark mode is here." Then it continues in plain prose: how to turn it on, which platforms support it and what is coming next.
+
+One exclamatory line marks a long-awaited change, and the rest of the release note stays plain. The effect depends on scarcity. The app's release notes are usually dry, so readers notice the exclamation and share it. If every release note opened with excitement, this one would have disappeared among them.
 
 ## Machine rhetorics: exclamation inflation
 <!-- type: machine-rhetorics -->
 
+Generated marketing and social copy overuses exclamation, which lowers its value. Exclamation points and "What a day!" openers are common in promotional text, so a model asked for an announcement will reach for them by default.
+
 **Claim:** Generated marketing and social copy overuses exclamation, which lowers its value.
 
-**Grounds:** Exclamation points and "What a day!" openers are common in the promotional text that shapes these models. Limiting ecphonesis to one place per piece restores its force.
+**Grounds:** Exclamation points and "What a day!" openers are common in promotional text, so readers discount them.
+
+The block below applies ecphonesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ecphonesis
+Use at most one exclamatory line, and only for the news in the
+Reference section. Write the rest plainly.
+- Make the exclamation a factual statement with feeling, not a cheer.
+- Use no exclamation marks elsewhere.
+
+## Reference: news
+[State the news and why it matters to readers.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

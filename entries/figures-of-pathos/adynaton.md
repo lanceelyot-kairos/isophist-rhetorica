@@ -52,17 +52,34 @@ Adynaton, from the Greek for "powerless," declares something impossible, usually
 
 Adynaton is [hyperbole](../figures-of-amplification/hyperbole.md) aimed at possibility. It works as emphasis among people who share the joke. In a document someone might act on, it can be read literally, or read as a refusal to engage.
 
-## Example: a team chat
+## Example: an impossibility among colleagues
 <!-- type: example -->
 
-"That migration will finish on time when pigs fly." Among colleagues, the adynaton is a joke; in a status report, it would need to become an estimate with a reason.
+In the team chat, an engineer writes: "That migration will finish on time when pigs fly." Everyone laughs, because everyone has seen the plan. Adynaton declares something impossible through an exaggerated comparison, and among colleagues it is a quick, shared judgment.
+
+The trouble comes if the judgment needs to travel. In the weekly status report to the director, "when pigs fly" would be useless: it signals doubt without giving a reason or an alternative. The status report converts the adynaton into an estimate: "At current pace the migration finishes in week 14, not week 10. The main risk is the 300 pages that still need manual review." The feeling stays in the chat; the facts go up the chain.
 
 ## Machine rhetorics: the inexpressibility topos
 <!-- type: machine-rhetorics -->
 
+"Words cannot express how grateful we are" is a common opener in generated speeches and tributes. That is the second sense of adynaton, declaring that something cannot be described, and it has become a recognizable tell. The figure works only when the speaker then says something specific anyway.
+
 **Claim:** "Words cannot express" is a common opener in generated speeches and tributes, which makes the second sense of adynaton a recognizable tell.
 
-**Grounds:** The figure moves an audience when the speaker has tried to express something and failed, and reads as filler when it replaces the attempt.
+**Grounds:** The phrase appears so often that it no longer signals feeling; a specific detail does the work instead.
+
+The block below applies adynaton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: adynaton
+Do not declare anything impossible or inexpressible. State the
+specific estimate or detail from the Reference section instead.
+- Replace "when pigs fly" with an estimate and its main risk.
+- Replace "words cannot express" with one concrete detail.
+
+## Reference: facts
+[Give the estimate, risk or detail that replaces the exaggeration.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
