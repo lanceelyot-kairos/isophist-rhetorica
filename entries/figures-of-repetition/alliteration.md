@@ -62,22 +62,34 @@ The term is younger than most in this collection. Silva reports that Giovanni Po
 
 Alliteration helps when it binds words that belong together: the parts of a slogan, a section title, a list of three. It hurts when the pattern chooses the words instead of the meaning. If a word is there only because it starts with the right letter, the reader will notice.
 
-## Example: a release note heading
+## Example: a changelog heading that groups two fixes
 <!-- type: example -->
 
-"Faster filters, fewer freezes" ties two improvements together and is easy to recall in a changelog. "Fantastic, fabulous filter features" alliterates just as much and says almost nothing.
+A product team writes release notes for an update to its search feature. Two changes matter to users: filters now load in half the time, and the app no longer freezes when a filter returns thousands of results. The heading reads "Faster filters, fewer freezes."
+
+The shared f ties the two improvements together and makes the heading easy to recall when a user asks support "what changed in the last update?" It works because both words carry facts, and the body under the heading gives the numbers. An earlier draft, "Fantastic, fabulous filter features," also alliterated, and said nothing a user could check.
 
 ## Machine rhetorics: the alliterative headline
 <!-- type: machine-rhetorics -->
 
+Alliteration is a common marker of machine-generated marketing and headline copy. Prompts asking for "catchy" headings push models toward it whether or not the words carry information. The test is whether each alliterating word names a fact.
+
 **Claim:** Alliteration is a common marker of machine-generated marketing and headline copy.
 
-**Grounds:** Prompts for a "catchy" title often return alliterating phrases, and slop checklists, including the one used in this collection's workflow, flag alliterating headlines that carry little content.
+**Grounds:** Prompts asking for "catchy" headings push models toward sound patterns whether or not the words carry information.
 
-**Warrant:** A sound pattern draws attention; if the words under it are empty, the attention turns into distrust.
+The block below applies alliteration inside a larger prompt that already states the task.
 
-> [!principle]
-> Keep alliteration that joins words the reader needs. Cut alliteration that picked the words.
+```markdown
+## Principle: alliteration
+Write the heading so that every word names a fact from the Reference
+section. Use alliteration only if the factual words allow it.
+- Do not add words for sound.
+- Offer one version with alliteration and one without.
+
+## Reference: facts
+[List the changes the heading should name.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

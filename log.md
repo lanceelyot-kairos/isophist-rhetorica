@@ -31,3 +31,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-21 | Claude | Rollout batch 4: 44 terms (obscuring, omission, pathos).
 2026-12-21 | Claude | Rollout batch 5: 37 terms (order, parallelism, place, reasoning).
 2026-12-21 | Claude | Rollout batch 6: 50 terms (refutation, rhythm, semantic inversion, sound, substitution, summary, time).
+2026-12-21 | Claude | Rollout batch 7: 42 terms (repetition, wordplay, Gorgianic).

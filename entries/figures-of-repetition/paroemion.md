@@ -57,20 +57,33 @@ Silva lists it among the stylistic vices. Its effect is comic or showy: the read
 
 Paroemion has a place in play, such as a tongue twister, a comic headline or a children's book. In professional writing it almost always misfires, because the pattern visibly chose the words.
 
-## Example: a product page gone wrong
+## Example: alliteration that says less than it should
 <!-- type: example -->
 
-"Powerful, proven, private, personalized protection for your precious photos." Every adjective starts with p, and the sentence says less than "Private backup for your photos."
+A product page for a photo backup service reads: "Powerful, proven, private, personalized protection for your precious photos." Every adjective starts with p, and the sentence says less than a plain one would.
 
-## Machine rhetorics: when 'catchy' goes too far
+Paroemion is alliteration pushed so far that nearly every word begins with the same sound. The excess draws attention to the sound and away from the meaning. The marketing lead rewrites it: "Every photo, backed up automatically and encrypted on your device before upload." No alliteration, two facts. Sign-ups from the page rise.
+
+## Machine rhetorics: when "catchy" goes too far
 <!-- type: machine-rhetorics -->
+
+Requests for "catchy" or "memorable" copy can push generated text toward paroemion. Alliteration is an easy way to make text sound crafted, and a model will keep adding it. A limit of one alliterating pair per line keeps the figure useful.
 
 **Claim:** Requests for "catchy" or "memorable" copy can push generated text toward paroemion.
 
-**Grounds:** Alliteration is a cheap signal of catchiness, and a model asked for more of it can keep adding matching words until the phrase is mostly pattern.
+**Grounds:** Alliteration is an easy way to make text sound crafted, and a model asked for catchiness will keep adding it.
 
-> [!principle]
-> Ask for clarity first and sound second. Judge any alliterating phrase by what is left when you read it without the pattern.
+The block below applies paroemion inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paroemion
+Write the line so each word carries a fact. Allow at most one pair of
+words with the same opening sound.
+- Remove adjectives that are there for sound.
+
+## Reference: facts
+[List the facts the line should carry.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

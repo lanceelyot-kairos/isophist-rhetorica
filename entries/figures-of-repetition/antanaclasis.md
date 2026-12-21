@@ -65,20 +65,34 @@ Antistasis, the repetition of a word in a contrary sense, is often treated as th
 
 Antanaclasis works in titles, slogans and closing lines, where a moment of double meaning rewards attention. In instructions and policies it is risky: a reader who misses the shift may apply the wrong meaning.
 
-## Example: a team motto
+## Example: a motto that shifts one word
 <!-- type: example -->
 
-"Ship work that works." The first "work" is a noun for what the team produces; the second is a verb for whether it functions. The shift makes a short motto do two jobs.
+A small engineering team adopts a motto for its release checklist: "Ship work that works." The first "work" is a noun for what the team produces; the second is a verb for whether it functions. The shift makes a three-word motto carry a whole policy.
+
+The team uses it in code review: when a change compiles but fails a user test, someone writes "work that works?" in the comment, and everyone knows what it means. Antanaclasis repeats a word with a shifted meaning, and the reader enjoys catching the shift. It works here because both senses are about the same thing, the team's output.
 
 ## Machine rhetorics: one word, two senses, one confused model
 <!-- type: machine-rhetorics -->
 
-**Claim:** Unintended antanaclasis in a prompt, a word used in two senses, is a common source of confusing AI output.
+Unintended antanaclasis in a prompt is a common source of confusing output. A prompt that says "summarize the account" and later "take into account the dates" uses "account" in two senses, and a model may blend them. Checking a prompt for key words used in more than one sense prevents it.
 
-**Grounds:** A prompt that uses "model" for both the language model and the content model, or "source" for both a citation and source code, gives the system two readings to choose between. People resolve such shifts from context; a model may blend them.
+**Claim:** Unintended antanaclasis in a prompt, a word used in two senses, is a common source of confused output.
 
-> [!principle]
-> In prompts, specifications and policies, give each sense its own word. Save antanaclasis for writing where the double meaning is the point.
+**Grounds:** A model may blend two senses of the same word when both appear in one set of instructions.
+
+The block below applies antanaclasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antanaclasis
+Check the prompt or draft for any key word used in more than one
+sense, and replace one use.
+- Quote each repeated word and its two senses.
+- Keep a deliberate shift only in mottos or titles.
+
+## Reference: draft
+[Paste the prompt or draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

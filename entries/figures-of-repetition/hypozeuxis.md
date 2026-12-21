@@ -58,20 +58,34 @@ It sits close to [diazeugma](diazeugma.md), which gives one subject several verb
 
 Hypozeuxis is clear and fair: each actor gets an action of its own, so nobody is lumped together. Its cost is length. Where the verbs are the same, zeugma is shorter; where they differ, hypozeuxis is the only accurate choice.
 
-## Example: a meeting summary
+## Example: every actor gets its own verb
 <!-- type: example -->
 
-"Legal approved the contract, finance flagged the payment terms, and procurement asked for a second quote." Each group gets its own verb, so readers know exactly who did what.
+A program manager writes a meeting summary: "Legal approved the contract, finance flagged the payment terms, and procurement asked for a second quote." Each group gets its own verb, so readers know exactly who did what.
+
+Hypozeuxis gives every clause its own verb where zeugma would let one verb serve all. In a meeting summary, that matters: a single verb ("the teams reviewed the contract") would hide that finance raised a concern and procurement made a request. The vendor reads the summary and knows the next step is a second quote and a conversation with finance.
 
 ## Machine rhetorics: who did what
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated meeting summaries tend to merge actors under one verb ("the teams discussed the contract"), which loses the information hypozeuxis preserves.
+Generated meeting summaries tend to merge actors under one verb, "the teams discussed the contract," which loses who did what. Asking for one verb per actor restores the information readers need to act.
 
-**Grounds:** Summaries compress, and shared verbs are an easy compression. The compression hides who said or decided what.
+**Claim:** Generated meeting summaries tend to merge actors under one verb, which loses who did what.
 
-> [!task]
-> Prompt pattern: "Summarize the meeting in one sentence per group, each with its own verb for what that group did or decided."
+**Grounds:** Merged summaries hide which group raised which concern or made which decision.
+
+The block below applies hypozeuxis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: hypozeuxis
+Give each actor in the Reference section its own clause and its own
+verb.
+- Name the actor first.
+- Use a verb that says exactly what they did.
+
+## Reference: actors and actions
+[List each actor and what they did.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

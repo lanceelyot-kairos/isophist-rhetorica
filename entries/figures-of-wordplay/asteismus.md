@@ -56,17 +56,34 @@ Asteismus, from the Greek for "of the city," is urbane, polite mockery. More spe
 
 Repartee wins an exchange by turning the other speaker's words against them, which shows quickness and control. In professional settings it reads as confident if gentle and as hostile if not; the line between asteismus and [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md) is the bite.
 
-## Example: a panel exchange
+## Example: catching a word and throwing it back
 <!-- type: example -->
 
-Moderator: "So documentation is the boring part?" Panelist: "It's the part that stops your product from being boring to use." The reply catches "boring" and reverses it.
+At a conference panel, a moderator asks a documentation lead: "So documentation is the boring part?" The panelist replies: "It's the part that stops your product from being boring to use." The reply catches "boring" and throws it back with a twist.
+
+Asteismus is urbane, polite mockery: a reply that turns the first speaker's word. It works because it is quick, good-humored and makes a real point: good docs make a product easier and more enjoyable to use. The audience laughs, and the moderator laughs too, which is what keeps it polite.
 
 ## Machine rhetorics: reply generation
 <!-- type: machine-rhetorics -->
 
+Asteismus is hard to generate because it depends on the other speaker's exact words in the moment. A model can draft possible replies to anticipated questions, which helps a speaker prepare, but the live turn has to happen live.
+
 **Claim:** Asteismus is hard to generate because it depends on the other speaker's exact words in the moment.
 
-**Grounds:** Models can suggest comebacks to a quoted line, but timing, which makes repartee work, is out of their reach.
+**Grounds:** The figure turns a specific word just spoken, which preparation can only anticipate.
+
+The block below applies asteismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: asteismus
+For each anticipated question in the Reference section, draft a short
+reply that turns one of its words back with a twist.
+- Keep each reply good-humored.
+- Make each reply state a real point.
+
+## Reference: questions
+[List questions the speaker expects.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

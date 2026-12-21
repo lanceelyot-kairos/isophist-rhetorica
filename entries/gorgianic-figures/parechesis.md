@@ -52,17 +52,34 @@ Parechesis, from the Greek *para*, "beside," and *echein*, "to sound," is the re
 
 Echoed sounds tie words together in the ear, and listeners tend to read a sound link as a meaning link. That makes parechesis useful for pairing ideas the speaker wants remembered together, and risky when the sound promises a connection the argument cannot support.
 
-## Example: a product principle
+## Example: shared sounds that pull two words together
 <!-- type: example -->
 
-"Ship the fix, not the fuss." The shared *f* and the matched short vowels pull the two nouns into one unit, so the contrast is heard before it is parsed.
+A product team's principle reads: "Ship the fix, not the fuss." The shared f and the matched short vowels pull the two nouns into one unit, so the contrast is heard before it is parsed. The principle is about releases: deliver the correction without a long announcement.
+
+Parechesis repeats similar sounds in nearby words, one of the Gorgianic figures. The sound echo makes the principle memorable, and the contrast states a real rule. The team uses it to cut release announcements down to two sentences.
 
 ## Machine rhetorics: sound without sense
 <!-- type: machine-rhetorics -->
 
+Generated slogans lean on sound echo whether or not the paired words belong together. Sound pairing is easy to produce. The test is whether the two words name a real contrast or relationship.
+
 **Claim:** Generated slogans lean on sound echo whether or not the paired words belong together.
 
-**Grounds:** Sound patterns are easy to produce on request, while the judgment that two ideas deserve a sound link is not.
+**Grounds:** Sound pairing is easy to produce and can pair words with no real relation.
+
+The block below applies parechesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: parechesis
+Pair two words with similar sounds only if they name the real contrast
+in the Reference section.
+- State the rule the pair carries.
+- Offer one version with the sound echo and one without.
+
+## Reference: contrast
+[State the two things being contrasted.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

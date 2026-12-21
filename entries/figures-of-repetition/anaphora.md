@@ -67,24 +67,35 @@ Anaphora is the mirror of [epistrophe](epistrophe.md), which repeats endings. Co
 
 Anaphora suits moments that need weight: a closing paragraph, a call to action, a statement of values. It turns a list into a build. It misfires in ordinary explanation, where readers want information rather than rhythm, and it wears out fast. One anaphoric passage in a document is usually plenty.
 
-## Example: the close of a proposal
+## Example: a proposal that closes with commitments
 <!-- type: example -->
 
-"We will publish the style guide by March. We will train every new writer on it. We will review it each year with the people who use it."
+A documentation lead closes a proposal for a new style guide: "We will publish the style guide by March. We will train every new writer on it within their first month. We will review it each year with the people who use it."
 
-The repeated "We will" turns three plans into one commitment, and the last item, ongoing review, gets the final stress.
+The repeated "We will" acts like a drumbeat, and each sentence adds a commitment under the same heading. The repetition makes the commitments easy to count and hard to forget, and the dates and numbers make each one checkable. The director approves the proposal and puts the three commitments into the team's quarterly goals word for word.
 
 ## Machine rhetorics: the stacked opening
 <!-- type: machine-rhetorics -->
 
+Anaphora is overused in AI-generated prose, especially in conclusions and persuasive passages: "Together, we can... Together, we will... Together, we must..." The figure works when each repetition introduces a separate, checkable commitment, and it should appear once in a document.
+
 **Claim:** Anaphora is overused in AI-generated prose, especially in conclusions and persuasive passages.
 
-**Grounds:** Slop checklists, including the one used in this collection's workflow, flag runs of sentences that open the same way. Generated conclusions often reach for the figure to signal importance whether or not the content has earned it.
+**Grounds:** Revision checklists for AI-assisted writing flag stacked openings, which appear in generated conclusions far more often than in edited prose.
 
-**Warrant:** A device that signals weight draws attention to the content under it. If that content is thin, the device exposes it.
+The block below applies anaphora inside a larger prompt that already states the task.
 
-> [!principle]
-> Keep anaphora where the content builds. Where the clauses only restate one idea, cut to one clause.
+```markdown
+## Principle: anaphora
+Use anaphora once, to list the separate commitments in the Reference
+section.
+- Begin each sentence with the same short phrase.
+- Give each commitment a date or measure.
+- Do not use anaphora elsewhere in the document.
+
+## Reference: commitments
+[List each commitment with its date or measure.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

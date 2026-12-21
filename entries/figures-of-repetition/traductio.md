@@ -58,20 +58,33 @@ Puttenham called it "the tranlacer." The *Rhetorica ad Herennium* example repeat
 
 Traductio is the figure behind consistent terminology: repeating a key term, instead of varying it, tells readers that you mean the same thing each time. Repeating a word carelessly is a vice; repeating a key term on purpose is good technical writing.
 
-## Example: consistent terms in documentation
+## Example: one term repeated through a passage
 <!-- type: example -->
 
-"A workspace holds projects. Each project belongs to one workspace, and you can move a project to another workspace from its settings." "Workspace" and "project" recur instead of being swapped for "space," "area" or "file," so readers never wonder whether a new word means a new thing.
+A help article explains how a product is organized: "A workspace holds projects. Each project belongs to one workspace, and you can move a project to another workspace from its settings. Deleting a workspace deletes every project in it."
+
+Traductio repeats one word in various places through a passage. In technical writing, that repetition is the point: "workspace" and "project" appear every time they are meant, so readers never wonder whether a "space" or a "folder" is something different. Support tickets asking "what's the difference between a workspace and a space?" stop after the article is revised.
 
 ## Machine rhetorics: elegant variation
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated prose often avoids traductio when it should use it, varying a key term ("the company," "the firm," "the organization") as if repetition were a fault.
+Generated prose often avoids traductio when it should use it, varying a key term ("the company," "the firm," "the organization") for style. In technical writing, the variation suggests different things. A term list keeps the key words fixed.
 
-**Grounds:** Style advice against repetition is common in the writing that shapes these models, and the resulting variation, sometimes called elegant variation, is a recognized flaw in technical and professional writing.
+**Claim:** Generated prose often avoids traductio when it should use it, varying a key term for style.
 
-> [!principle]
-> Repeat key terms exactly. Vary only the words around them.
+**Grounds:** In technical writing, varying a term suggests that different things are meant.
+
+The block below applies traductio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: traductio
+Repeat each key term in the Reference section every time it is meant.
+Do not vary it.
+- Define each term once at first use.
+
+## Reference: terms
+[List the key terms.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -62,20 +62,34 @@ It is the opposite of [zeugma](../figures-of-division/zeugma.md), where one verb
 
 Diazeugma piles action onto one actor, which makes that actor look busy, powerful or relentless. It works when every verb names a different act. When the verbs are near synonyms, the sentence turns into padding.
 
-## Example: a project retrospective
+## Example: one subject driving a run of verbs
 <!-- type: example -->
 
-"The platform team rebuilt the pipeline, cut deploy time in half, retired three legacy services and documented every change." One subject and four verbs give the team credit for four distinct pieces of work.
+A project retrospective credits the platform team: "The platform team rebuilt the pipeline, cut deploy time in half, retired three legacy services and documented every change." One subject drives four verbs, and each verb names a different accomplishment.
+
+Diazeugma lets a single subject carry a run of verb phrases. The structure is efficient, and the variety of the verbs shows the range of the work. A reader learns four things in one sentence. The retrospective's next sentence gives the most important number, deploy time from forty minutes to eighteen, so the claim is backed.
 
 ## Machine rhetorics: verbs that do the same job
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated summaries of someone's work often produce weak diazeugma, with several verbs that name the same act.
+Generated summaries of someone's work often produce weak diazeugma, with several verbs that name the same thing: "The team drove, led and spearheaded the initiative." Strong diazeugma gives each verb a different accomplishment.
 
-**Grounds:** Strings such as "led, drove and spearheaded the initiative" are common in generated résumés and performance summaries, where verbs are chosen for sound more than meaning.
+**Claim:** Generated summaries of someone's work often produce weak diazeugma, with several verbs that name the same thing.
 
-> [!task]
-> Review pattern: for each verb in a run, name the distinct act it describes. Cut any verb that has no act of its own.
+**Grounds:** Verbs like "drove," "led" and "spearheaded" repeat one idea in different words.
+
+The block below applies diazeugma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: diazeugma
+Credit the subject in the Reference section with one sentence: the
+subject, then one verb phrase for each distinct accomplishment.
+- Make each verb name a different thing done.
+- Follow with the most important number.
+
+## Reference: accomplishments
+[List each accomplishment.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

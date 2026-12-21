@@ -55,22 +55,34 @@ It completes the family of figures named by position: [anaphora](anaphora.md) at
 
 Mesodiplosis is strong when each clause on either side of the hinge carries real information. A run of "not this but that" contrasts quickly becomes a formula, and readers stop believing the contrasts were found rather than manufactured.
 
-## Example: a status update
+## Example: a hinge repeated in the middle
 <!-- type: example -->
 
-"The launch is delayed, but not cancelled; the scope is smaller, but not reduced in quality." Two clauses with the same hinge give stakeholders the bad news and the reassurance in a fixed order.
+A program manager writes a status update about a delayed launch: "The launch is delayed, but not cancelled. The scope is smaller, but not reduced in quality." Two clauses with the same hinge give stakeholders the bad news and the reassurance in one rhythm.
+
+Mesodiplosis repeats a word or phrase in the middle of successive clauses. The repeated "but not" lets each clause turn at the same point. It works twice. The next sentence gives the new date and the features cut, because the reassurance needs facts behind it.
 
 ## Machine rhetorics: the negative parallelism pattern
 <!-- type: machine-rhetorics -->
 
+Runs of mesodiplosis built on "not X but Y" are a well-known marker of AI-generated prose. Style guides limit the construction to once per document. Two uses, with facts behind them, is as many as most readers will accept.
+
 **Claim:** Runs of mesodiplosis built on "not X but Y" are a well-known marker of AI-generated prose.
 
-**Grounds:** Slop checklists, including the one used in this collection's workflow, flag negative parallelisms such as "not just X, but Y" when they recur, because generated text reaches for them to sound insightful.
+**Grounds:** Style guides for AI-assisted writing limit negative parallelisms because readers recognize them.
 
-**Warrant:** A contrast persuades when the reader believes someone actually thought X. Manufactured contrasts set up a position nobody held.
+The block below applies mesodiplosis inside a larger prompt that already states the task.
 
-> [!principle]
-> Allow one "not X but Y" per document, and only when someone really believes X.
+```markdown
+## Principle: mesodiplosis
+Use one repeated hinge across at most two clauses, then give the
+facts.
+- Follow with the specific date, scope or number.
+- Do not use "not X but Y" elsewhere in the document.
+
+## Reference: news and facts
+[State the news, the reassurance and the facts.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

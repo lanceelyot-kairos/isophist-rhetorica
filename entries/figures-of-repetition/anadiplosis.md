@@ -66,24 +66,34 @@ The figure builds a chain. Each link hands the reader something already known an
 
 Anadiplosis works when each link moves the argument a step. It is a strong way to show cause and effect or a sequence of consequences. It misfires when the chain becomes a pattern for its own sake: after three or four links, readers start watching the device.
 
-## Example: a chain of consequences
+## Example: a chain of consequences in an accessibility case
 <!-- type: example -->
 
-"Missing alt text blocks screen readers. Screen readers are how many blind users reach our content. That content includes the forms they need to apply."
+An accessibility lead argues for fixing missing alt text across a government services site: "Missing alt text blocks screen readers. Screen readers are how many blind residents reach our content. That content includes the benefit forms they need to file by April 15."
 
-Each sentence starts with the term the last one ended on, so the reader follows the problem from a small omission to a lost applicant.
+Each sentence takes the last idea of the one before and starts from it, so the reader moves along a chain from a technical gap to a missed deadline. The repetition does the work of "therefore" without using the word. Leadership funds the fix the same week, because the chain made the cost visible in three steps.
 
 ## Machine rhetorics: chunks that keep their referent
 <!-- type: machine-rhetorics -->
 
-**Claim:** Opening a sentence or chunk with a repeated noun, as anadiplosis does, keeps the text readable when a retrieval system pulls the chunk out of its context.
+Opening a sentence or chunk with a repeated noun, as anadiplosis does, keeps text readable when it is split for retrieval. A chunk that starts "Screen readers are how..." still makes sense out of context; one that starts "They are how..." does not.
 
-**Grounds:** Retrieval-based AI systems split documents into chunks and return them separately. A chunk that opens with "This" or "It" loses its referent when separated; a chunk that opens with the noun itself still says what it is about.
+**Claim:** Opening a sentence or chunk with a repeated noun, as anadiplosis does, keeps the text readable when chunks are retrieved separately.
 
-**Qualifier:** Most writing will not be retrieved this way, and repeated nouns can feel heavy in prose read straight through.
+**Grounds:** Retrieval systems split text into passages, and a passage that opens with a pronoun loses its referent.
 
-> [!principle]
-> In content meant for retrieval, start each section by naming its subject, even if the previous section ended on the same word.
+The block below applies anadiplosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anadiplosis
+Build the argument as a chain: begin each sentence with the key noun
+that ended the sentence before.
+- Use the facts in the Reference section, in causal order.
+- End the chain on the consequence the reader cares about.
+
+## Reference: chain
+[List the links from cause to consequence.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

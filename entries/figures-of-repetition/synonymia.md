@@ -68,22 +68,34 @@ The names point to its two uses. The Latin *interpretatio*, "interpretation," su
 
 Synonymia helps when one word may be misread, or when one word is too weak for the moment. Without either reason, the synonyms are [tautologia](tautologia.md). The test is whether each new word adds a shade the others lacked.
 
-## Example: defining a term for a mixed audience
+## Example: synonyms that each add something
 <!-- type: example -->
 
-"We need a style guide: a shared reference, a set of agreed rules, a single source of answers when writers disagree." Each phrase explains "style guide" for a reader who has never used one.
+A documentation lead explains a proposal to a mixed audience of engineers and managers: "We need a style guide: a shared reference, a set of agreed rules, a single source of answers when writers disagree." Each phrase explains the term from a different angle.
+
+Synonymia puts several synonyms together to amplify or explain. It works here because each phrase adds something: "shared reference" for the engineers who want to look things up, "agreed rules" for the managers who want consistency and "single source of answers" for anyone tired of debates. The audience leaves with the same understanding of what a style guide is.
 
 ## Machine rhetorics: synonym chains
 <!-- type: machine-rhetorics -->
 
+Generated prose often strings synonyms together for sound rather than meaning, producing tautologia instead of synonymia: "clear, concise and easy to understand." The test is whether each synonym adds an angle.
+
 **Claim:** Generated prose often strings synonyms together for sound rather than meaning, producing tautologia instead of synonymia.
 
-**Grounds:** Doublets such as "clear and concise" or "robust and resilient" are common in generated text, where the second word repeats the first.
+**Grounds:** Chains like "clear, concise and easy to understand" repeat one idea three ways.
 
-**Warrant:** Synonymia works when each word adds a shade. A doublet that adds none signals filler.
+The block below applies synonymia inside a larger prompt that already states the task.
 
-> [!task]
-> Review pattern: for each pair or chain of near synonyms, name what the second word adds. If nothing, keep one word.
+```markdown
+## Principle: synonymia
+Explain the term in the Reference section with two or three phrases,
+each adding a different angle for a different reader.
+- Name the angle each phrase serves.
+- Remove any phrase that only repeats another.
+
+## Reference: term and readers
+[Name the term and the readers who need to understand it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

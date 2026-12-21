@@ -55,20 +55,34 @@ The figure is close to [antanaclasis](antanaclasis.md), since the meaning shifts
 
 Diaphora works for pointed judgments: a title is used once as a label and once as a standard the person has failed or met. It can feel accusatory, so it suits persuasive writing more than reports.
 
-## Example: a code review comment
+## Example: a name and what it should mean
 <!-- type: example -->
 
-"This test isn't really a test: it never fails." The first "test" names the file; the second names what a test is supposed to do. The comment makes the standard plain without a lecture.
+A senior engineer leaves a code review comment: "This test isn't really a test: it never fails." The first "test" names the file; the second names what a test is supposed to do. The comment makes its point in nine words.
+
+Diaphora repeats a name so that it does two jobs. The engineer could have written "This test always passes, which means it isn't checking anything," but the repetition is sharper and the author remembers it. The test is rewritten to check a real condition, and it fails on the first run, catching a bug.
 
 ## Machine rhetorics: names that point two ways
 <!-- type: machine-rhetorics -->
 
-**Claim:** Diaphora shows a distinction that matters for knowledge graphs and AI systems: the same word can name an individual or a type.
+Diaphora shows a distinction that matters for knowledge graphs and AI systems: the same word can name an instance and a concept. "Test" the file and "test" the concept are different things, and a system that conflates them will answer questions badly.
 
-**Grounds:** Ontologies separate instances (this manager) from classes (the role of manager). A text that slides between the two, as diaphora does on purpose, can lead an extraction system to merge them.
+**Claim:** Diaphora shows a distinction that matters for knowledge graphs and AI systems: the same word can name an instance and a concept.
 
-> [!principle]
-> In content meant for machine reading, keep the label for an individual distinct from the label for its role or type, even if the prose itself plays on the difference elsewhere.
+**Grounds:** Systems that conflate an instance and its concept give wrong answers about both.
+
+The block below applies diaphora inside a larger prompt that already states the task.
+
+```markdown
+## Principle: diaphora
+Where a term in the Reference section names both an instance and a
+concept, distinguish them in the text.
+- Use the term for the instance.
+- Define the concept in a separate sentence.
+
+## Reference: terms
+[List terms that name both a thing and a concept.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

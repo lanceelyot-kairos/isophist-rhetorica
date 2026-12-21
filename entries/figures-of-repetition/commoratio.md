@@ -68,20 +68,34 @@ Silva describes commoratio as the Latin equivalent of [epimone](epimone.md). The
 
 Commoratio works because readers remember what they meet more than once. It misfires when the return adds nothing: a point restated in the same terms reads as filler. Each return should deepen the point.
 
-## Example: a budget request
+## Example: dwelling on the strongest number
 <!-- type: example -->
 
-A request for a new documentation tool opens with the strongest argument, that support tickets about setup doubled last year. It returns to that figure after describing the tool ("this is aimed at those tickets") and again in the close ("we expect the setup tickets to fall by half").
+A documentation lead writes a budget request for a new authoring tool. The strongest argument is a number: support tickets about product setup doubled last year, from 1,200 to 2,400. The request opens with it, returns to it after describing the tool ("the tool targets exactly those setup topics"), and closes with it ("halving those 2,400 tickets would save support about 600 hours").
+
+Commoratio dwells on the strongest argument instead of moving on. Each return adds a new angle: the problem, the fit and the payoff. The weaker arguments, such as writer satisfaction, get one sentence each. The budget committee quotes the ticket number in its approval.
 
 ## Machine rhetorics: equal weight for every point
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated arguments tend to give every point equal weight, where commoratio would dwell on the strongest one.
+Generated arguments tend to give every point equal weight, where commoratio would dwell on the strongest. A model lists five benefits with a paragraph each. Naming the strongest point and asking the model to return to it changes the shape of the argument.
 
-**Grounds:** Assistant-style answers often present considerations as a balanced list of similar length, which leaves the reader to work out which point matters most.
+**Claim:** Generated arguments tend to give every point equal weight, where commoratio would dwell on the strongest.
 
-> [!task]
-> Prompt pattern: "Lead with the single strongest reason, return to it once in the middle with a new example, and end on it."
+**Grounds:** Models present points in parallel by default, without ranking them.
+
+The block below applies commoratio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: commoratio
+Open with the strongest point in the Reference section, return to it
+after each other point, and close with it.
+- Give each return a new angle.
+- Keep other points brief.
+
+## Reference: points
+[List the points and mark the strongest.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

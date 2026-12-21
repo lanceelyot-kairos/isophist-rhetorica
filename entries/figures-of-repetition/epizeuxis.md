@@ -61,20 +61,34 @@ Palilogia, repetition with none between for vehemence, is a synonym, and this co
 
 Epizeuxis is the loudest of the repetition figures. It suits speech, dialogue and short emphatic lines. In most professional writing, a doubled word reads as shouting, and the same emphasis is better carried by a short sentence.
 
-## Example: an onboarding reminder
+## Example: repetition that belongs in speech
 <!-- type: example -->
 
-"Test, test, test before you merge" is fine in a slide or a talk, where the voice carries it. In the written guide, "Run the full test suite before every merge" says the same thing with less noise.
+A team lead's onboarding slide says "Test, test, test before you merge." In the talk, the voice carries it, and new engineers remember the rule. In the written onboarding guide, the lead replaces it with: "Run the full test suite before you merge. A failing test blocks the merge automatically."
+
+Epizeuxis repeats a word immediately, signaling strong feeling. It belongs to speech and slides, where the repetition does the work of emphasis. In written instructions, readers want the specific action, and the repetition can look like a typo or a joke. The lead keeps both versions, each in its place.
 
 ## Machine rhetorics: emphasis or a loop
 <!-- type: machine-rhetorics -->
 
+Chosen epizeuxis and machine repetition loops look alike on the surface and differ in purpose. A generated text that repeats a word three times may be stuck in a loop. A writer reviewing output should treat unplanned immediate repetition as an error.
+
 **Claim:** Chosen epizeuxis and machine repetition loops look alike on the surface and differ in purpose.
 
-**Grounds:** Language models can fall into repeating the same word or phrase, a failure researchers have studied as neural text degeneration. Repetition penalties exist largely to prevent it. Epizeuxis is repetition a writer chooses for effect.
+**Grounds:** Immediate repetition in generated output is more often a loop than a chosen figure.
 
-> [!principle]
-> Judge immediate repetition by intent: keep it where it carries feeling the reader should share, and remove it where it is only the output stuck.
+The block below applies epizeuxis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epizeuxis
+Use immediate repetition only in spoken lines or slide text where the
+Reference section asks for emphasis. In written instructions, give the
+specific action.
+- Remove any unplanned repeated words.
+
+## Reference: medium
+[Say whether the text is spoken, a slide or written instructions.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

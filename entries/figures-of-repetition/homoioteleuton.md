@@ -67,22 +67,34 @@ Silva notes that it is often combined with [isocolon](isocolon.md) and [allitera
 
 A short run of matching endings marks a parallel and gives it rhythm. A long run turns into noise, and in English the most common long run is a stack of abstract nouns ending in "-tion" or "-ment," which weighs prose down without anyone choosing it.
 
-## Example: two versions of a mission line
+## Example: like endings that help and like endings that hurt
 <!-- type: example -->
 
-"We plan carefully, build quickly and fix openly" uses three -ly adverbs to mark three parallel verbs.
+A design studio's mission line reads: "We plan carefully, build quickly and fix openly." Three -ly adverbs mark three parallel verbs, and the repetition helps the reader see the three commitments.
 
-"Our organization's implementation of documentation standardization" also repeats an ending, -tion four times, and shows the figure gone wrong.
+The studio's old mission statement used homoioteleuton too, by accident: "Our organization's implementation of innovation and optimization enables transformation." Every noun ends in -tion, and the sentence says almost nothing. The like endings that helped in the first line, by marking parallel parts, hurt in the second, by stacking abstractions.
 
 ## Machine rhetorics: suffix stacks in generated prose
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated professional prose often falls into accidental homoioteleuton, especially stacks of abstract nouns with the same suffix.
+Generated professional prose often falls into accidental homoioteleuton, especially stacks of -tion nouns. Nominal style is common in formal writing, and the repeated suffix is a sign of it. Replacing each -tion noun with its verb usually fixes the sentence.
 
-**Grounds:** Abstract nominalizations such as "optimization," "implementation" and "enablement" are frequent in corporate text, and generated text in that register reproduces them, often several in a row.
+**Claim:** Generated professional prose often falls into accidental homoioteleuton, especially stacks of -tion nouns.
 
-> [!task]
-> Review pattern: search a draft for "-tion," "-ment" and "-ity." Where three come close together, turn at least one back into a verb.
+**Grounds:** Nominal style is common in formal writing, and the repeated suffix marks it.
+
+The block below applies homoioteleuton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: homoioteleuton
+Check the draft for runs of words with the same suffix. Keep them
+where they mark parallel parts; rewrite them where they stack
+abstractions.
+- Replace -tion nouns with verbs where possible.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

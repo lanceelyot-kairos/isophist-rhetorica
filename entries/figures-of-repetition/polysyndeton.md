@@ -67,20 +67,33 @@ Its opposite is [asyndeton](../figures-of-omission/asyndeton.md), which drops co
 
 Polysyndeton suits moments when a list should feel long, overwhelming or relentless, or when each item deserves a pause. In ordinary lists it only slows the reader down. The default for a list in professional writing is commas with a single conjunction.
 
-## Example: describing a backlog
+## Example: a backlog that feels endless
 <!-- type: example -->
 
-"We have open tickets and unanswered emails and untested patches and a migration nobody has scheduled." The repeated "and" makes the backlog feel as heavy to the reader as it feels to the team.
+A team lead describes the state of the work at a planning meeting: "We have open tickets and unanswered emails and untested patches and a migration nobody has scheduled." The repeated "and" makes the backlog feel as long as it is.
+
+Polysyndeton repeats conjunctions between every item. Each "and" slows the listener and gives each item its own weight, which is the point: the lead wants the room to feel the load before seeing the numbers. The next slide has them: 340 tickets, 60 emails, 12 patches. The team agrees to a week with no new work.
 
 ## Machine rhetorics: the tidy list
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text strongly favors tidy lists ("X, Y, and Z"), so polysyndeton rarely appears unless the writer asks for it.
+Generated text strongly favors tidy lists, "X, Y, and Z," so polysyndeton rarely appears unless the writer asks for it. When a writer wants a list to feel heavy, the conjunctions have to be added deliberately.
 
-**Grounds:** Standard list punctuation dominates the professional text that shapes these models, and assistant-style output tends toward neat, even structures.
+**Claim:** Generated text strongly favors tidy lists, so polysyndeton rarely appears unless the writer asks for it.
 
-> [!task]
-> Prompt pattern: "Describe [situation] in one sentence that joins every item with 'and,' to make the list feel overwhelming."
+**Grounds:** The standard comma-and list is the most common pattern in the text that shapes these models.
+
+The block below applies polysyndeton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: polysyndeton
+List the items in the Reference section with "and" between every item,
+in one sentence, then give the numbers.
+- Use the figure once.
+
+## Reference: items and numbers
+[List the items and their counts.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

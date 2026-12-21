@@ -69,20 +69,30 @@ It misfires when the repeated word is minor. Repeating "very" or "really" emphas
 ## Example: one term, used every time
 <!-- type: example -->
 
-A policy that says "contractor" in one paragraph, "vendor" in the next and "third party" in the third leaves readers guessing whether the rules differ. Rewritten with "contractor" throughout, it reads as one rule applied consistently, and the repetition itself becomes a signal of precision.
+A contractor policy says "contractor" in one paragraph, "vendor" in the next and "third party" in the third. Readers ask whether the rule about building access applies to all three. The policy owner revises it to use "contractor" every time and adds one definition at the top.
+
+Ploce repeats a single word for emphasis, and in technical and policy writing, its plainest form is simply using the same term each time. The repetition tells readers that the same thing is meant. Questions to HR about the policy drop by half.
 
 ## Machine rhetorics: against elegant variation
 <!-- type: machine-rhetorics -->
 
-**Claim:** AI-generated drafts often cycle through synonyms for a key term, the habit H. W. Fowler named "elegant variation," where ploce would serve the reader better.
+AI-generated drafts often cycle through synonyms for a key term, the habit H. W. Fowler named "elegant variation." In technical and policy writing, that variation suggests distinctions that do not exist. A term list in the prompt prevents it.
 
-**Grounds:** Generated text tends to avoid repeating a noun in nearby sentences, which can be read as a stylistic tuning against repetition. In instructions, policies and documentation, varied terms imply varied referents.
+**Claim:** AI-generated drafts often cycle through synonyms for a key term, the habit H. W. Fowler named "elegant variation."
 
-> [!principle]
-> Keep one term for one thing. When reviewing a generated draft, list the names it uses for each key concept and collapse each set to one.
+**Grounds:** Synonym cycling in policy and technical text suggests distinctions the writer did not intend.
 
-> [!task]
-> Prompt pattern: "Use the term [X] every time you refer to this. Do not substitute synonyms."
+The block below applies ploce inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ploce
+Use each term in the Reference section exactly as given, every time it
+appears. Do not use synonyms for these terms.
+- Define each term once.
+
+## Reference: terms
+[List the key terms and their definitions.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -55,22 +55,33 @@ It is a general term. Silva notes that it often, though not always, describes th
 
 Chosen, cognate repetition ties ideas together and can make a phrase memorable. Unchosen, it is one of the commonest clumsy echoes in drafting: "a helpful article to help you." Read aloud to catch the difference.
 
-## Example: chosen and unchosen echoes
+## Example: a chosen echo and an unchosen one
 <!-- type: example -->
 
-Chosen: "Design for the people who will use your designs." The echo makes the point that designers serve users.
+A design team's principles include: "Design for the people who will use your designs." The echo of "design" and "designs" makes the point that designers serve users.
 
-Unchosen: "This guide will guide you through the setup." The echo adds nothing and a careful editor would cut it.
+The same team's onboarding guide has an unchosen echo: "This guide will guide you through the guidelines." Three words from the same root in one sentence, none adding anything. Paregmenon repeats words from the same root; chosen, it emphasizes a relationship; unchosen, it sounds clumsy. The editor rewrites the second: "This guide walks you through the team's rules."
 
 ## Machine rhetorics: accidental cognates
 <!-- type: machine-rhetorics -->
 
+Accidental paregmenon is a common small flaw in generated drafts. A model avoiding exact word repetition often reaches for a cognate instead: "The solution solves..." A quick scan for same-root words in one sentence catches most of these.
+
 **Claim:** Accidental paregmenon is a common small flaw in generated drafts.
 
-**Grounds:** A model avoiding exact word repetition may still repeat a root in a different form, as in "a helpful help article," because the forms count as different words.
+**Grounds:** A model avoiding exact repetition often reaches for a word from the same root.
 
-> [!task]
-> Review pattern: scan a draft for the same root twice in one sentence. Keep the echo only if it makes a point.
+The block below applies paregmenon inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paregmenon
+Check each sentence for two or more words from the same root, and
+rewrite any that are not deliberate.
+- Keep a deliberate echo only where it states a relationship.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

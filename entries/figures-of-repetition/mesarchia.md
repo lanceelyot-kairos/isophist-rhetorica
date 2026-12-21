@@ -55,20 +55,34 @@ It is one of several figures named for exactly where a repetition falls. Compare
 
 Mesarchia is rare in modern prose, and it is mostly useful as a name for a pattern. Repeating a key verb at the start and middle of sentences can give a passage a steady, liturgical rhythm. Outside that register it tends to sound like a template.
 
-## Example: a feature list
+## Example: a verb that returns at start and middle
 <!-- type: example -->
 
-"Track every task and track who owns it. Track every deadline and track what it depends on." The repeated "track" opens each sentence and returns in the middle, which gives a product page a strong beat and risks sounding mechanical.
+A project management tool's feature list reads: "Track every task and track who owns it. Track every deadline and track what it depends on." The repeated "track" opens each sentence and returns in the middle.
+
+Mesarchia repeats a word at the start and again in the middle of successive sentences. The repetition makes the product's single purpose, tracking, impossible to miss, and each sentence adds two things it tracks. The pattern works for two sentences; a third would start to sound like a chant.
 
 ## Machine rhetorics: a name for template echoes
 <!-- type: machine-rhetorics -->
 
-**Claim:** Templated and generated product copy often produces mesarchia by accident, with the same verb recurring at the start and middle of each line.
+Templated and generated product copy often produces mesarchia by accident, with the same verb recurring at the start and middle of every bullet. A deliberate use is limited to two or three sentences; an accidental one runs through the whole page.
 
-**Grounds:** Generated lists of features or benefits tend to share one sentence frame, and a frame built around a key verb repeats that verb in fixed positions.
+**Claim:** Templated and generated product copy often produces mesarchia by accident, with the same verb recurring through every bullet.
 
-> [!task]
-> Review pattern: when a set of generated lines repeats a word in the same positions, decide whether the rhythm helps. If not, vary the frame of every other line.
+**Grounds:** Templates and generated lists repeat a lead verb across items without limit.
+
+The block below applies mesarchia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: mesarchia
+Repeat the key verb at the start and middle of no more than two
+sentences. Vary the verbs elsewhere.
+- Use the verb from the Reference section.
+- Make each sentence add two distinct things.
+
+## Reference: verb and items
+[Give the key verb and the items.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

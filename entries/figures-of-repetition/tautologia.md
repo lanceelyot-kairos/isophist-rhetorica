@@ -59,17 +59,30 @@ The difference between tautologia and its virtuous neighbors lies with the reade
 ## Example: an email that says it twice
 <!-- type: example -->
 
-"The deadline is firm and cannot be moved. It will not be extended under any circumstances." The second sentence repeats the first without adding a date, a reason or a consequence. One sentence and the date would be stronger.
+A manager's email to a team reads: "The deadline is firm and cannot be moved. It will not be extended under any circumstances." The second sentence repeats the first without adding anything.
+
+Tautologia repeats an idea in different words, and the repetition becomes tiresome. Here it also backfires: the insistence makes readers wonder whether the deadline is really as firm as stated. The revision gives one statement and the reason: "The deadline is March 15, because the regulator's filing window closes that day."
 
 ## Machine rhetorics: the summary that restates
 <!-- type: machine-rhetorics -->
 
-**Claim:** Tautologia is one of the most common forms of padding in generated text, especially in closing paragraphs that restate what was just said.
+Tautologia is one of the most common forms of padding in generated text, especially in closing paragraphs that restate what was said. A model may end a section by repeating its main point in new words. Cutting the restatement usually improves the text.
 
-**Grounds:** Generated answers often end with a summary of the content immediately above it, and slop checklists flag these restating closers.
+**Claim:** Tautologia is one of the most common forms of padding in generated text, especially in closing paragraphs.
 
-> [!principle]
-> End when the point is made. A closing paragraph should add a next step, a consequence or a question, not a restatement.
+**Grounds:** Generated sections often end by restating their main point in new words.
+
+The block below applies tautologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: tautologia
+Remove any sentence that repeats an idea already stated without adding
+a fact. Replace insistence with the reason.
+- List each sentence removed.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -58,17 +58,34 @@ Paronomasia, from the Greek for "altering slightly in naming," plays on words th
 
 A pun makes the reader hold two meanings at once, which can make a line memorable or make it groan. It works best when both meanings serve the point.
 
-## Example: a conference talk title
+## Example: a pun that carries both senses
 <!-- type: example -->
 
-"Content Models That Actually Model Content." The repeated word shifts from "pattern" to "represent," and both senses belong to the talk.
+A content strategist titles a conference talk "Content Models That Actually Model Content." The repeated word shifts from noun ("a model," a pattern) to verb ("to model," to represent), and both senses belong to the talk, which argues that most content models describe templates rather than the content itself.
 
-## Machine rhetorics: see the set page
+Paronomasia plays on words that sound alike. The title works because the pun states the thesis. It draws a full room, and the first slide unpacks the two senses.
+
+## Machine rhetorics: common sound-alikes
 <!-- type: machine-rhetorics -->
+
+Generated puns tend toward the most common sound-alikes, which audiences have heard before. A pun that fits a specific audience's vocabulary, as "model" does for content strategists, lands better. The writer knows that vocabulary better than the model does.
 
 **Claim:** Generated puns tend toward the most common sound-alikes.
 
-**Grounds:** A pun that fits a specific audience's vocabulary is usually one a human writer has to find.
+**Grounds:** A pun that fits a specific audience's vocabulary lands better than a familiar one.
+
+The block below applies paronomasia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paronomasia
+Suggest titles that play on a term from the audience's own vocabulary
+in the Reference section, where both senses state the thesis.
+- Offer five candidates.
+- Explain both senses for each.
+
+## Reference: audience and thesis
+[Describe the audience's vocabulary and the talk's thesis.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

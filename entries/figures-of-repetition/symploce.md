@@ -68,20 +68,34 @@ It combines [anaphora](anaphora.md) and [epistrophe](epistrophe.md). When whole 
 
 Symploce puts heavy stress on whatever changes, since everything around it is fixed. That makes it forceful in a speech or a manifesto and stiff almost anywhere else. Use it when the varying element is the whole point.
 
-## Example: a security reminder
+## Example: a fixed frame with one changing part
 <!-- type: example -->
 
-"Lock your screen at your desk. Lock your screen in meetings. Lock your screen at home." The fixed frame leaves the reader looking at the only thing that changes: the place, and the fact that there is no exception.
+A security reminder reads: "Lock your screen at your desk. Lock your screen in meetings. Lock your screen at home." The fixed frame leaves the reader looking at the only thing that changes: where.
+
+Symploce repeats both the opening and the ending of successive clauses. The repetition makes the rule universal by showing it in each place people forget it. The security team chose the three places from incident reports: an unlocked screen at a desk, in a meeting room and in a home office each led to an incident last year.
 
 ## Machine rhetorics: the structure of a prompt template
 <!-- type: machine-rhetorics -->
 
-**Claim:** A prompt template with a fixed opening and closing and a variable middle has the structure of symploce, and benefits from the same discipline.
+A prompt template with a fixed opening and closing and a variable middle has the structure of symploce. The fixed parts set the task and the output format; the middle changes with each request. Seeing the structure helps a writer keep the fixed parts consistent.
 
-**Grounds:** Templates and few-shot examples repeat the same frame around changing inputs, so the model learns that only the middle varies. If the frame drifts between examples, the model has to guess which differences matter.
+**Claim:** A prompt template with a fixed opening and closing and a variable middle has the structure of symploce.
 
-> [!principle]
-> Keep a template's fixed parts exactly fixed, word for word, so the only differences a model sees are the ones you meant.
+**Grounds:** The fixed parts hold the task and format constant while the middle varies.
+
+The block below applies symploce inside a larger prompt that already states the task.
+
+```markdown
+## Principle: symploce
+Repeat the same opening and closing in each sentence, changing only
+the middle, using the places or cases in the Reference section.
+- Use one sentence per case.
+- Choose cases from real incidents.
+
+## Reference: rule and cases
+[State the rule and the cases where people forget it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

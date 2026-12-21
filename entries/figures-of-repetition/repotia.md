@@ -55,20 +55,34 @@ Silva also records a second, unrelated sense: a speech celebrating a wedding fea
 
 Repotia helps when an audience is mixed: the formal version satisfies one reader and the plain version reaches the other. It misfires when the two versions drift apart in meaning, so the reader has to wonder which one is the commitment.
 
-## Example: a policy line, twice
+## Example: a rule said twice in two registers
 <!-- type: example -->
 
-"Access is restricted to authorized personnel. In plain terms: if you weren't given a badge for this room, don't go in." The second version repeats the rule in everyday words for readers who skim past legal phrasing.
+A sign on a server room door reads: "Access is restricted to authorized personnel. In plain terms: if you weren't given a badge for this room, don't go in." The second version repeats the first in a plainer style.
+
+Repotia repeats a phrase with a change of style or tone. The first sentence is the formal rule; the second makes sure everyone understands it, including new staff and contractors who skim past legal language. Since the sign was updated, the facilities team has stopped finding unbadged visitors inside.
 
 ## Machine rhetorics: restating for a new audience
 <!-- type: machine-rhetorics -->
 
-**Claim:** Asking a model to restate a passage for a different audience is repotia, and it carries the figure's risk: meaning drift.
+Asking a model to restate a passage for a different audience is repotia, and models do it well. The figure is most useful when both versions appear together, so readers get the formal rule and its plain meaning.
 
-**Grounds:** Register shifts change words, and changed words can change scope, as when "authorized personnel" becomes "staff," which is broader.
+**Claim:** Asking a model to restate a passage for a different audience is repotia, and it carries the figure well.
 
-> [!task]
-> Review pattern: after a generated restatement, compare the two versions clause by clause and confirm that each one commits to the same thing.
+**Grounds:** Models are good at changing register while keeping meaning.
+
+The block below applies repotia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: repotia
+State the rule in the Reference section formally, then restate it
+plainly with "In plain terms:".
+- Keep the meaning identical.
+- Make the plain version specific to what the reader should do.
+
+## Reference: rule
+[State the rule in its formal wording.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

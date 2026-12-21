@@ -52,17 +52,34 @@ Parisosis, from the Greek *parisos*, "almost equal," is the use of clauses of ne
 
 Near-equal clauses set up a rhythm the listener expects to continue, so the last clause lands with extra weight. Approximate balance sounds natural where strict balance can sound engineered.
 
-## Example: a release note
+## Example: clauses close in length, not identical
 <!-- type: example -->
 
-"We cut the load time, we fixed the export, and we kept every setting you saved." The clauses are close in length without being identical, so the sentence moves steadily and the last promise gets the stress.
+A release note opens: "We cut the load time, we fixed the export, and we kept every setting you saved." The clauses are close in length without being identical, so the sentence feels balanced without sounding mechanical.
+
+Parisosis uses clauses of nearly equal length, a looser cousin of isocolon. The slight variation in the last clause, a little longer, gives it weight, and the item it carries is the one users worried about most: their settings. The note's comment thread is mostly relief.
 
 ## Machine rhetorics: balance on autopilot
 <!-- type: machine-rhetorics -->
 
+Machine prose produces matched clauses at a rate readers notice. Triplets and paired clauses of the same shape appear so often that they start to sound generated. Parisosis, near but not exact balance, reads as more human, and the last clause can carry the most weight.
+
 **Claim:** Machine prose produces matched clauses at a rate readers notice.
 
-**Grounds:** Triplets and paired clauses of similar length are a familiar tell, and the fix is to vary length where the content does not call for balance.
+**Grounds:** Triplets and paired clauses of the same shape appear so often in generated text that readers recognize them.
+
+The block below applies parisosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: parisosis
+Write the items in the Reference section as clauses of similar but not
+identical length, with the most important item last and slightly
+longer.
+- Use the number of items given.
+
+## Reference: items
+[List the items and mark the most important.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

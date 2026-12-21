@@ -68,22 +68,35 @@ The loop gives a sentence a finished, proverbial feel. Compare [anadiplosis](ana
 
 Epanalepsis suits short, quotable statements and closing lines. In longer sentences the reader may lose the opening before the echo arrives, and the effect disappears.
 
-## Example: a retrospective takeaway
+## Example: a takeaway that closes in a loop
 <!-- type: example -->
 
-"Small releases catch problems early, and problems caught early stay small." The sentence opens and closes on smallness, so the takeaway sticks after the meeting.
+A team writes the main takeaway from a retrospective on a bad release: "Small releases catch problems early, and problems caught early stay small." The sentence opens and closes on smallness, so the takeaway sticks.
+
+Epanalepsis ends a clause with the words it began with. The loop makes the logic feel complete: small releases lead back to small problems. The team puts the line at the top of its release guidelines and adopts a rule of no more than 500 lines changed per release.
 
 ## Machine rhetorics: instructions at both ends
 <!-- type: machine-rhetorics -->
 
-**Claim:** Restating a key instruction at the start and end of a long prompt applies epanalepsis at the scale of a whole request.
+Restating a key instruction at the start and end of a long prompt applies epanalepsis at the scale of the whole prompt. Instructions in the middle of long prompts are more likely to be missed, so a writer can open and close with the one that matters most.
 
-**Grounds:** Some published prompting guides advise placing important instructions both before and after long supplied material, because a model may weigh instructions differently depending on where they fall in a long context.
+**Claim:** Restating a key instruction at the start and end of a long prompt applies epanalepsis at the scale of the whole prompt.
 
-**Qualifier:** Advice of this kind changes as models change; test it against the system in use.
+**Grounds:** Instructions placed only in the middle of a long prompt are more likely to be missed.
 
-> [!task]
-> Prompt pattern: state the task in one sentence, supply the long material, then repeat the same task sentence word for word at the end.
+**Qualifier:** This is a practice in prompt writing, not a guarantee; check the output against the instruction.
+
+The block below applies epanalepsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epanalepsis
+State the main lesson in the Reference section in one sentence that
+begins and ends with the same key word or idea.
+- Make the loop follow cause to effect.
+
+## Reference: lesson
+[State the lesson and its key word.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

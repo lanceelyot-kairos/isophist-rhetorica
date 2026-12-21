@@ -55,20 +55,35 @@ The gloss points to monotony as much as to repeated words. A text can commit hom
 
 Homiologia is the failure case that every other figure of repetition has to avoid. Repetition earns its place when it adds emphasis, structure or rhythm. When it adds none of these, readers notice the sameness and stop reading closely.
 
-## Example: a monotonous update
+## Example: an update that says the same thing every week
 <!-- type: example -->
 
-A weekly update in which every paragraph opens with "This week, the team made great progress on" and closes with "and we look forward to continuing this work." Each sentence is acceptable alone; together they say nothing the reader can use.
+A team's weekly update has the same shape every week: every paragraph opens with "This week, the team made great progress on" and closes with "and we look forward to continuing this work." By the third week, the director stops reading.
+
+Homiologia is tedious, empty repetition. The problem is not the structure but the sameness: every paragraph sounds alike, so nothing stands out. The team lead rewrites the template so each item states what changed and what is blocked, in plain sentences. The director starts replying to updates again within a month.
 
 ## Machine rhetorics: sameness as a signal
 <!-- type: machine-rhetorics -->
 
-**Claim:** Homiologia is a useful name for one of the most noticeable traits of unedited generated prose: sameness across a whole text.
+Homiologia is a useful name for one of the most noticeable traits of unedited generated prose: sameness across paragraphs. Each paragraph has the same opening, the same rhythm and the same closing tone. Varying the structure by content, not by template, fixes it.
 
-**Grounds:** Readers often describe generated text as monotonous, with paragraphs of similar length and shape, and slop checklists flag repeated sentence structures for this reason.
+**Claim:** Homiologia is a useful name for one of the most noticeable traits of unedited generated prose: sameness across paragraphs.
 
-> [!task]
-> Review pattern: read only the first sentence of every paragraph. If they share a shape, rewrite at least half of them.
+**Grounds:** Generated paragraphs often share openings, rhythm and closing tone.
+
+The block below applies homiologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: homiologia
+Write each item in the Reference section in plain sentences that state
+what changed and what is blocked, without a shared opening or closing
+phrase.
+- Vary sentence openings.
+- Put the most important item first.
+
+## Reference: items
+[List the week's items with status.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

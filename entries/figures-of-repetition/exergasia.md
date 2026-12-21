@@ -69,22 +69,34 @@ Silva compares exergasia to the [progymnasmata](../progymnasmata/progymnasmata.m
 
 Exergasia helps when an idea is hard, unfamiliar or easy to dismiss: each new treatment gives a different reader a way in. It fails when the treatments only swap words, which is [tautologia](tautologia.md). The test is whether each restatement shows the idea from a new side.
 
-## Example: explaining a security rule
+## Example: one rule worked out four ways
 <!-- type: example -->
 
-A help article states the rule ("Don't reuse passwords across work tools"), gives the reason (one breach would expose every system), offers an analogy (one key for your house, car and office), and ends by quoting a support engineer describing the clean-up after a reused password leaked. One idea, four treatments.
+A help article explains a security rule. It states the rule: "Don't reuse passwords across work tools." It gives the reason: one breach would expose every system that shares the password. It offers a comparison: using one password everywhere is like using one key for your house, car and office. It ends with an example: last year a contractor's reused password let an attacker into three internal tools.
+
+Exergasia stays with one idea and restates it in changing forms. Each restatement reaches a different reader: the rule for those who just want to know, the reason for the skeptical, the comparison for the non-technical and the example for those who need proof.
 
 ## Machine rhetorics: variation without new angles
 <!-- type: machine-rhetorics -->
 
-**Claim:** Asking a model to "explain this in different ways" invites exergasia, but the result often stays at the level of rewording.
+Asking a model to "explain this in different ways" invites exergasia, but the result often stays at one level: three paraphrases of the rule. Real exergasia changes the treatment: rule, reason, comparison and example. Naming the treatments in the prompt produces the figure.
 
-**Grounds:** Restatements that only change vocabulary are easier to produce than ones that change the treatment, such as moving from a rule to a case or an analogy.
+**Claim:** Asking a model to "explain this in different ways" invites exergasia, but the result often stays at one level.
 
-**Warrant:** Exergasia works because the treatments differ. Without that difference it becomes the vice of tautologia.
+**Grounds:** Unprompted variation tends to paraphrase rather than change the kind of treatment.
 
-> [!task]
-> Prompt pattern: "Explain [idea] four ways: as a plain rule, as a reason, as an analogy from everyday life, and as a short scene with dialogue."
+The block below applies exergasia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: exergasia
+Work out the idea in the Reference section four ways: state it, give
+the reason, offer a comparison and give a real example.
+- Use only the real example provided.
+- Keep each treatment to two sentences.
+
+## Reference: idea and example
+[State the idea and a real example of it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

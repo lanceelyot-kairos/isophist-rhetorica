@@ -68,20 +68,35 @@ The third sense is the most useful in practice: name your points briefly, then t
 
 Epanodos is a gift to readers of long documents. The opening list sets expectations and the returns confirm where they are. It fails when the returns change the terms or the order, because the reader is matching what they read against the list they were promised.
 
-## Example: a report structure
+## Example: a report that returns to its opening list
 <!-- type: example -->
 
-An audit summary opens: "We found problems in three areas: access, backups and logging." The report then has three sections, titled "Access," "Backups" and "Logging," in that order.
+An audit summary opens: "We found problems in three areas: access, backups and logging." The report then has three sections, titled "Access," "Backups" and "Logging," in that order. The conclusion returns to the same three words, one recommendation each.
+
+Epanodos is a return to items mentioned earlier. The structure tells readers where they are at every point and lets them jump to the area they own. The IT director forwards each section to the team responsible, which is possible because the report's structure matches its opening promise.
 
 ## Machine rhetorics: outline first, then return
 <!-- type: machine-rhetorics -->
 
-**Claim:** Epanodos is a sound structure for long generated documents, which tend to drift from their opening promises.
+Epanodos is a sound structure for long generated documents, which tend to drift from their opening promise. A model given the list of areas and asked to return to each by name stays organized; one given only the topic may add areas or skip one.
 
-**Grounds:** Long outputs can lose track of what they set out to cover. Generating an outline first and then each section against it applies epanodos as a working method.
+**Claim:** Epanodos is a sound structure for long generated documents, which tend to drift from their opening promise.
 
-> [!task]
-> Prompt pattern: "List the main points in one sentence. Then write one section per point, in the same order, each starting with the term used in the list."
+**Grounds:** Long generated texts often add or drop topics announced at the start.
+
+The block below applies epanodos inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epanodos
+Name the areas in the Reference section in the opening, give each its
+own section in the same order, and return to them by name in the
+conclusion.
+- Use the same words for each area throughout.
+- Do not add areas.
+
+## Reference: areas
+[List the areas in order.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

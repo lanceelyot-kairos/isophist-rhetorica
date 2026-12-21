@@ -56,20 +56,33 @@ The two senses meet in practice: a verbless run of phrases often says the same k
 
 Verbless runs of noun phrases suit taglines, headings, tributes and descriptions, where a reader wants qualities, not actions. They wear out quickly in running prose, because without verbs nothing happens.
 
-## Example: a job posting
+## Example: a verbless line in a job posting
 <!-- type: example -->
 
-"Clear writer, careful editor, patient teacher, steady collaborator." Four noun phrases describe the person a team wants. The pattern works for a heading or summary line and would tire a reader over a full paragraph.
+A documentation team's job posting opens with a line of noun phrases: "Clear writer, careful editor, patient teacher, steady collaborator." Four noun phrases describe the person the team wants. The pattern works for a heading because it sets a tone, and it is followed by the job's actual duties.
+
+Scesis onomaton builds a sentence from nouns and adjectives without a main verb. It is a figure for headings, slogans and lists, where readers expect fragments. In the body of the posting, the team writes full sentences about what the person will do, because candidates need to know the work, not just the ideal.
 
 ## Machine rhetorics: the verbless tagline
 <!-- type: machine-rhetorics -->
 
+Generated marketing copy frequently uses scesis onomaton, in strings of adjective-and-noun pairs: "Smart solutions. Seamless integration. Superior support." The pattern is easy to produce and says little unless each phrase is backed.
+
 **Claim:** Generated marketing copy frequently uses scesis onomaton, in strings of adjective-and-noun pairs.
 
-**Grounds:** Taglines such as "Smart tools. Simple workflows. Real results." are a recognizable pattern in generated product copy, often combined with a group of three.
+**Grounds:** The pattern is easy to produce and carries little information unless each phrase is backed.
 
-> [!principle]
-> Use a verbless run once, where a reader expects a list of qualities. Elsewhere, give the qualities verbs and evidence.
+The block below applies scesis onomaton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: scesis onomaton
+Use a verbless line of noun phrases only as a heading, and follow it
+with full sentences that back each phrase.
+- Give each phrase a concrete duty or fact.
+
+## Reference: phrases and facts
+[List the qualities and the facts behind them.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

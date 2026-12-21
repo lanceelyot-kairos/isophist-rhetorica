@@ -56,22 +56,34 @@ It differs from [epizeuxis](epizeuxis.md), where the repeated words come back to
 
 Diacope belongs to moments of real feeling or real urgency: a warning, a plea, a line of dialogue. Used in calm explanation, it sounds theatrical. One use is usually enough to carry the feeling.
 
-## Example: a data-loss warning
+## Example: a warning that cannot be missed
 <!-- type: example -->
 
-"Back up your files, today if you can, back up your files." In a migration notice, the split repetition makes the single action impossible to miss.
+A migration notice for a file service reads: "Back up your files, today if you can, back up your files. On Friday the old storage goes read-only, and on Monday it is deleted."
+
+Diacope repeats a word or phrase with a few words in between. The split repetition makes the single action impossible to miss, and the interruption adds urgency. It works because the stakes are real and the action is simple. The second sentence gives the dates that justify the urgency. The support team reports far fewer "where did my files go" tickets than after the last migration.
 
 ## Machine rhetorics: feeling that generated text leaves out
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text tends toward an even emotional register, so figures of feeling like diacope seldom appear unless the writer asks for them.
+Generated text tends toward an even emotional register, so figures of feeling like diacope rarely appear unless asked for. When a warning needs urgency, the writer may need to add the repetition by hand or ask for it explicitly.
 
-**Grounds:** Assistant-style output is commonly measured and calm, which suits most requests and flattens the few that need urgency, such as safety warnings or messages in a crisis.
+**Claim:** Generated text tends toward an even emotional register, so figures of feeling like diacope rarely appear unprompted.
 
-**Qualifier:** Urgency added by repetition should match real stakes, or readers learn to ignore it.
+**Grounds:** Assistant-style text is shaped toward a calm, even tone.
 
-> [!task]
-> Revision pattern: in a generated warning, find the one action the reader must take and repeat it once, with a short phrase between the two uses.
+The block below applies diacope inside a larger prompt that already states the task.
+
+```markdown
+## Principle: diacope
+State the one action in the Reference section, interrupt it with a
+short phrase, and repeat it. Then give the dates.
+- Use the figure once.
+- Keep the action short.
+
+## Reference: action and dates
+[State the action and the deadlines.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

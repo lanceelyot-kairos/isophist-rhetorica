@@ -68,20 +68,34 @@ It is the opposite of [anaphora](anaphora.md), which repeats openings, and half 
 
 Epistrophe keeps one idea in the stressed position, which makes it good for insisting on a single value or outcome. Like anaphora, it is strong medicine and works best once per piece.
 
-## Example: a set of policy names
+## Example: a naming pattern that groups sections
 <!-- type: example -->
 
-A handbook with sections titled "Access policy," "Retention policy" and "Device policy" uses a mild epistrophe: the shared final word tells readers these are the same kind of document, and the first word tells them which one.
+An employee handbook has sections titled "Access policy," "Retention policy," "Device policy" and "Travel policy." The shared final word is a mild epistrophe, and it tells readers the sections belong together.
+
+The repetition does structural work. A reader scanning the table of contents knows at once which sections are binding policies and which are guidance, since the guidance sections are titled "Working remotely" and "Getting help." Search inside the handbook improves too: a search for "policy" returns exactly the binding sections.
 
 ## Machine rhetorics: shared endings as a naming pattern
 <!-- type: machine-rhetorics -->
 
+Consistent endings in names and headings help both readers and machines group related items. A model generating headings may vary them for style, "Access rules," "Retention guidelines," "Device policy," which breaks the grouping.
+
 **Claim:** Consistent endings in names and headings help both readers and machines group related items.
 
-**Grounds:** Search, sorting and extraction tools rely on stable patterns in labels. A set of headings that share a final term ("… policy," "… guide," "… checklist") signals type in a way both a skimming reader and a parser can use.
+**Grounds:** A model generating headings tends to vary them for style, which breaks the pattern readers and search rely on.
 
-> [!principle]
-> When naming a family of documents, sections or fields, put the type word in the same position every time, usually at the end.
+The block below applies epistrophe inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epistrophe
+Give every heading of the same type the same final word, as listed in
+the Reference section.
+- Do not vary the shared word.
+- Use a different pattern for headings of a different type.
+
+## Reference: heading types
+[List each heading type and its shared final word.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

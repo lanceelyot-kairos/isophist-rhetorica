@@ -65,24 +65,34 @@ Conduplicatio works when the repeated word is the one the audience must not miss
 
 Use it sparingly. One doubling in a paragraph lands; three in a page start to sound like a speech.
 
-## Example: a security notice
+## Example: picking up the key word
 <!-- type: example -->
 
-"The breach exposed passwords. Passwords that many of you also use on other sites."
+A company's security notice after a breach reads: "The breach exposed passwords. Passwords that many of you also use on other sites." The second sentence picks up "passwords" and adds the fact that turns a company problem into the reader's problem.
 
-The second sentence picks up "passwords" and adds the fact that turns a company problem into the reader's problem.
+Conduplicatio repeats a key word in adjacent phrases so the second use gains emphasis. Here the repetition makes the reader stop on the word and think about their own accounts. The next line gives the action: change the password on any site that shares it. Reset rates in the first day are twice what the company saw after a previous notice that did not use the repetition.
 
-## Machine rhetorics: deliberate repetition and repetition penalties
+## Machine rhetorics: deliberate repetition against repetition penalties
 <!-- type: machine-rhetorics -->
 
-**Claim:** Text generators are often tuned to avoid repeating words, which works against figures like conduplicatio that depend on repetition.
+Text generators are often tuned to avoid repeating words, which works against figures like conduplicatio. A model may write "The breach exposed passwords, credentials that many users..." and lose the emphasis. Asking for the key word to be repeated restores it.
 
-**Grounds:** Many generation settings include a repetition, frequency or presence penalty that lowers the chance of reusing a word already in the output. These settings exist to stop loops and filler, and they also discourage purposeful doubling.
+**Claim:** Text generators are often tuned to avoid repeating words, which works against figures like conduplicatio.
 
-**Qualifier:** A penalty is a tendency, not a rule. A prompt that names the word to repeat can still get it.
+**Grounds:** Repetition penalties and stylistic training push models toward synonyms where a writer wants the same word.
 
-> [!principle]
-> When repetition is the point, say so in the request, and name the word to repeat.
+The block below applies conduplicatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: conduplicatio
+Repeat the key word in the Reference section at the start of the
+second sentence. Do not replace it with a synonym.
+- Use the second sentence to add the fact that makes it the reader's
+  concern.
+
+## Reference: key word and fact
+[Give the key word and the fact to add.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

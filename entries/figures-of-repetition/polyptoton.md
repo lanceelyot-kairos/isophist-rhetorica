@@ -68,22 +68,35 @@ Several names overlap here. Adnominatio is used as a synonym when it means repea
 
 Polyptoton keeps a concept in view while the sentence moves, which avoids both flat repetition and confusing synonyms. It works well in definitions and slogans. Too many forms in one sentence turn it into a word game.
 
-## Example: a definition of usability
+## Example: one root across word forms
 <!-- type: example -->
 
-"A usable form is one people can use without help, and usability testing is how we find out whether they can." The root appears three times in three forms, and the reader never loses track of the concept.
+A UX team's guide defines its core term: "A usable form is one people can use without help, and usability testing is how we find out whether they can." The root appears three times in different forms: usable, use and usability.
+
+Polyptoton repeats a root in different grammatical forms. Here it keeps the definition tight: the concept, the action and the method are visibly the same idea. New team members understand that usability is not an abstraction but a question of whether people can use the thing.
 
 ## Machine rhetorics: one concept across word forms
 <!-- type: machine-rhetorics -->
 
-**Claim:** Polyptoton suits content meant for search and retrieval, because it keeps one concept present across word forms instead of swapping in synonyms.
+Polyptoton suits content meant for search and retrieval, because it keeps one concept present across the forms people search with. Someone may search "usable," "use" or "usability," and a passage with all three will match.
 
-**Grounds:** Search systems commonly reduce word forms to a shared stem or base, so "use," "usable" and "usability" can match one another. Synonyms such as "functional" or "user-friendly" may not.
+**Claim:** Polyptoton suits content meant for search and retrieval, because it keeps one concept present across the forms people search with.
 
-**Qualifier:** Meaning-based retrieval narrows the gap but does not remove the value of a stable root.
+**Grounds:** Users search with different forms of the same word, and a passage that uses several forms matches more queries.
 
-> [!principle]
-> When a key concept needs variety, vary its form, not its root.
+**Qualifier:** Use it where it reads naturally; forcing forms in hurts readability.
+
+The block below applies polyptoton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: polyptoton
+Define the concept in the Reference section in one or two sentences
+that use the root in several grammatical forms.
+- Keep the definition natural to read.
+
+## Reference: concept
+[Name the concept and its root forms.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

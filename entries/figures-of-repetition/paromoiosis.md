@@ -62,20 +62,34 @@ The figure is common in verse, where line lengths are already fixed, and in slog
 
 Paromoiosis works for short, memorable pairs: a tagline, a slide title, a closing line in a talk. In running prose it draws too much attention to itself. Match the meaning first; sound that matches without forcing is a bonus.
 
-## Example: a two-part tagline
+## Example: two halves that match in length and sound
 <!-- type: example -->
 
-"Write it once, ship it twice" for a content reuse tool has two four-syllable halves with matching rhythm, and "once" and "twice" fall in the same position.
+A content reuse tool's tagline is "Write it once, ship it twice." The two four-syllable halves have matching rhythm, and "once" and "twice" fall in the same position. The tagline is easy to say, and it states the product's promise.
+
+Paromoiosis joins equal clause length with echoing sounds. The match makes the tagline feel complete. It also makes a claim the product can back: one source, two outputs, the web help and the PDF manual. The sales team uses it as the opening line of every demo.
 
 ## Machine rhetorics: counting what a model cannot see
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text often misses exact syllable counts, so figures that depend on equal length need checking by hand.
+Generated text often misses exact syllable counts, so figures that depend on equal length need checking. A model asked for two halves of equal length may produce halves that look equal on the page and differ when spoken.
 
-**Grounds:** Language models work with tokens, which do not map neatly onto syllables or stresses. Requests for "a seven-syllable line" often come back close but not exact.
+**Claim:** Generated text often misses exact syllable counts, so figures that depend on equal length need checking.
 
-> [!task]
-> Prompt pattern: "Write two parallel clauses for [purpose], each [n] syllables, with matching vowel sounds in the stressed words." Then count the syllables yourself.
+**Grounds:** Models work with written tokens, not syllables, so spoken length can differ from what they produce.
+
+The block below applies paromoiosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paromoiosis
+Write a two-part line where both halves have the same number of
+syllables and parallel structure.
+- Count and state the syllables in each half.
+- Make the line state the product's main promise.
+
+## Reference: promise
+[State the promise the line should carry.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

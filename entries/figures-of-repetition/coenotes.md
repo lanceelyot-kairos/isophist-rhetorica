@@ -55,20 +55,34 @@ Silva calls it a more specific kind of [symploce](symploce.md): symploce repeats
 
 Coenotes suits writing meant to be recited or heard many times, where a refrain is a comfort, not a delay. In documents read once for information, repeated framing phrases are padding.
 
-## Example: a release ritual
+## Example: a frame that makes a ritual
 <!-- type: example -->
 
-A team's weekly release note opens every section with "This week we shipped" and closes every section with "Thanks to everyone who tested." For a familiar internal audience, the frame makes the note easy to scan and gives credit consistently.
+A team's weekly release note opens every section with "This week we shipped" and closes every section with "Thanks to everyone who tested." Readers know where each section starts and ends, and testers see their thanks every week.
+
+Coenotes frames successive passages with two repeated phrases. For a familiar weekly ritual it works: the frame tells readers the note's structure at a glance, and the closing thanks has become something the testers look for. If the same frame appeared in a one-off report, it would feel like boilerplate.
 
 ## Machine rhetorics: framing boilerplate
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated reports often contain accidental coenotes: each section opens and closes with the same stock phrases.
+Generated reports often contain accidental coenotes: each section opens and closes with the same stock phrase ("In this section..." and "Overall, this shows..."). A deliberate frame serves a recurring reader; an accidental one is padding.
 
-**Grounds:** Section openers such as "In this section" and closers such as "In summary" are common in generated documents, and when every section has both, the result is a repeated frame that carries no information.
+**Claim:** Generated reports often contain accidental coenotes: each section opens and closes with the same stock phrase.
 
-> [!principle]
-> Keep a repeated frame only when readers benefit from the ritual. Otherwise, start each section with its point and end when the point is made.
+**Grounds:** Stock section openers and closers are common in generated long-form text.
+
+The block below applies coenotes inside a larger prompt that already states the task.
+
+```markdown
+## Principle: coenotes
+Use the opening and closing phrases in the Reference section for every
+section, and no other stock phrases.
+- Keep the frame identical each time.
+- Put the substance between the frames.
+
+## Reference: frame
+[Give the opening and closing phrases.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

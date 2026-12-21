@@ -66,22 +66,34 @@ It is a kind of [parallelism](../figures-of-parallelism/parallelism.md), and it 
 
 Isocolon makes ideas feel balanced and complete, which is why it shows up in slogans and closing lines. Its danger is the balance itself: forcing unequal ideas into equal phrases flattens the difference between them, and forcing a list into three members invents or hides an item.
 
-## Example: a team charter
+## Example: a charter with three equal phrases
 <!-- type: example -->
 
-"Write it down, share it early, fix it fast." Three members, three verbs, three short phrases. The charter is easy to remember because the shape is regular.
+A team charter fits on one line: "Write it down, share it early, fix it fast." Three members, three verbs, three short phrases of equal length. The charter is easy to remember because the shape is regular.
+
+Isocolon repeats a shape rather than a word. Here the shape carries three rules the team actually follows: every decision goes in the decision log, drafts are shared within a day and bugs reported by customers get fixed within a week. The facts behind each phrase are in the charter's second paragraph.
 
 ## Machine rhetorics: the rule of three
 <!-- type: machine-rhetorics -->
 
+AI-generated prose overuses tricolon isocolon, the balanced list of three. Slop checklists flag it, and readers recognize it. The figure works when there are exactly three things and each has a fact behind it.
+
 **Claim:** AI-generated prose overuses tricolon isocolon, the balanced list of three.
 
-**Grounds:** Slop checklists, including the one used in this collection's workflow, flag reflexive groups of three as one of the most frequent markers of generated text. Three balanced items sound complete whether or not the content has three parts.
+**Grounds:** Revision checklists for AI-assisted writing flag reflexive triads, which readers now recognize.
 
-**Warrant:** The count of a list should come from the subject. A list padded or trimmed to three tells the reader the shape came first.
+The block below applies isocolon inside a larger prompt that already states the task.
 
-> [!principle]
-> Count the real items before writing the list. Two or four is fine.
+```markdown
+## Principle: isocolon
+Write the rules in the Reference section as parallel phrases of equal
+length, using the number of rules given, not always three.
+- Give each phrase one verb.
+- Back each phrase with a fact in the next paragraph.
+
+## Reference: rules
+[List the rules and the fact behind each.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

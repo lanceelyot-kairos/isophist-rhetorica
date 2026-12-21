@@ -57,20 +57,34 @@ Where [commoratio](commoratio.md) dwells on an argument, epimone dwells on an as
 
 Epimone works in speeches, appeals and campaigns where the request is the whole point and the audience is willing to hear it more than once. It misfires when the audience feels pressured rather than persuaded, which happens quickly in writing that reaches people uninvited.
 
-## Example: a volunteer appeal
+## Example: a refrain that drives a recruitment appeal
 <!-- type: example -->
 
-A department newsletter closes three short stories about the mentoring program with the same line: "We need ten more mentors by March." The refrain ties three separate stories to one ask.
+A department newsletter tells three short stories about the mentoring program: a new hire who found a home team, a mid-career writer who learned editing, a manager who learned from the people they mentored. Each story ends with the same line: "We need ten more mentors by March."
+
+Epimone repeats a plea in nearly the same words. The refrain turns three separate stories into one argument, and readers who skim still see the request three times. Twelve people sign up, two more than asked for. A fourth repetition would likely have started to feel like nagging.
 
 ## Machine rhetorics: persistence at scale
 <!-- type: machine-rhetorics -->
 
+Automated messaging makes epimone cheap, and cheap persistence quickly turns into nagging. A plea repeated across three stories in one newsletter persuades; the same plea sent in five automated reminders annoys. The number of repetitions should be chosen.
+
 **Claim:** Automated messaging makes epimone cheap, and cheap persistence quickly turns into nagging.
 
-**Grounds:** Generated email sequences, reminders and notifications can repeat the same request many times at no cost to the sender, while the cost of attention falls on the reader.
+**Grounds:** Generated reminders and follow-ups repeat requests without judging when repetition stops helping.
 
-> [!principle]
-> Repeat a request only as often as a person would be willing to ask it face to face.
+The block below applies epimone inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epimone
+End each section with the same plea from the Reference section, word
+for word, no more than three times.
+- Keep the plea short and specific.
+- Make each section give a different reason to answer it.
+
+## Reference: plea and sections
+[Give the plea and the stories or reasons for each section.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

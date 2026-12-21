@@ -60,20 +60,33 @@ Pleonasm is a vice by default and a figure by choice. Writers keep redundant wor
 
 Redundancy can carry feeling or insistence: "with my own eyes" is a claim of certainty, not a description of how sight works. In professional writing, most pleonasm is simply wordiness ("past history," "advance planning," "end result"), and cutting it is one of the quickest edits available.
 
-## Example: a style edit
+## Example: cutting redundant words
 <!-- type: example -->
 
-Before: "We will plan in advance for any unexpected surprises in the final outcome." After: "We will plan for surprises in the outcome." Three redundant words go, and the meaning stays the same.
+A project plan says: "We will plan in advance for any unexpected surprises in the final outcome." The editor cuts three redundant words: "in advance" (planning is always in advance), "unexpected" (surprises are always unexpected) and "final" (an outcome is final). The revision: "We will plan for surprises in the outcome."
+
+Pleonasm uses more words than the meaning needs. Occasionally it is a deliberate figure of emphasis, as in "I saw it with my own eyes." In a project plan, it is padding that slows readers and makes the writer seem unsure. The edited plan is a third shorter.
 
 ## Machine rhetorics: padding and emphasis
 <!-- type: machine-rhetorics -->
 
+Pleonasm is a common form of padding in generated text, often in fixed phrases: "end result," "past history," "future plans." A model asked to sound formal adds them. A redundancy check is a quick revision pass.
+
 **Claim:** Pleonasm is a common form of padding in generated text, often in fixed phrases.
 
-**Grounds:** Phrases such as "end result," "each and every" and "completely eliminate" are common in the professional prose that shapes these models, so they recur in generated drafts.
+**Grounds:** Phrases such as "end result" and "future plans" appear often in formal writing that shapes these models.
 
-> [!task]
-> Review pattern: for each modifier, ask whether the noun or verb already says it. Keep the redundancy only when it is there for emphasis.
+The block below applies pleonasm inside a larger prompt that already states the task.
+
+```markdown
+## Principle: pleonasm
+Remove redundant words from the draft. Keep a redundancy only where it
+adds deliberate emphasis.
+- List each phrase you shortened.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

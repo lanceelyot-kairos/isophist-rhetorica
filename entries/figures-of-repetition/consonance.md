@@ -54,20 +54,34 @@ Silva notes that consonance belongs more to modern poetics than to historical rh
 
 Consonance gives a phrase a clipped, finished feel, which suits short headings and spoken lines. Like assonance, it works best unnoticed. In prose, a cluster of hard repeated endings can sound like a tongue twister.
 
-## Example: a training module title
+## Example: a title built on a repeated ending
 <!-- type: example -->
 
-"Test fast, ship last" repeats the -st ending three times. As a title for a module on release checks, it is short and easy to repeat in a meeting.
+A training team names a module on release checks "Test fast, ship last." The -st ending repeats three times, and the title is short and easy to say in a meeting. The module teaches exactly that order: run the quick tests first, and ship only after the full suite passes.
+
+Consonance repeats consonant sounds while vowels change. The repeated ending makes the title stick, and the title carries the rule. Six months later, engineers still say "ship last" in release discussions.
 
 ## Machine rhetorics: writing for voice interfaces
 <!-- type: machine-rhetorics -->
 
+Sound figures matter more when text is written to be spoken, as in voice assistants and generated audio. A text that reads well can sound clumsy aloud, and a model working from text may not catch it. Scripts for audio should be read aloud before publishing.
+
 **Claim:** Sound figures matter more when text is written to be spoken, as in voice assistants and generated audio.
 
-**Grounds:** Text-to-speech turns written phrasing into sound, so consonant clusters that look fine on a screen can come out crowded or hard to follow when spoken.
+**Grounds:** A text that reads well on a screen can sound clumsy aloud, and text-only checks will not catch it.
 
-> [!task]
-> Review pattern: for any text that will be spoken aloud by a person or a synthetic voice, listen to it once before publishing.
+The block below applies consonance inside a larger prompt that already states the task.
+
+```markdown
+## Principle: consonance
+Write the title or line in the Reference section so it is easy to say
+aloud, and mark any repeated consonant sounds.
+- Keep it under six words.
+- State the rule it carries.
+
+## Reference: rule
+[State the rule the title should carry.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

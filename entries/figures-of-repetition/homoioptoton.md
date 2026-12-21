@@ -59,20 +59,34 @@ English has few case endings, so the figure barely exists in it. Silva notes tha
 
 In English, the useful lesson of homoioptoton is about parallel form: words doing the same job in parallel positions can share an ending, and the shared ending makes the parallel easy to see. Forced rhyme, the English stand-in, usually costs more than it gives outside verse.
 
-## Example: parallel endings in a list
+## Example: matching endings in interface labels
 <!-- type: example -->
 
-In a set of interface labels, "Saved, Shared, Synced" shares the -ed ending across three past-tense verbs. The matching endings tell the user at a glance that all three report a finished state.
+A file-sharing app shows a status label after each action: "Saved," "Shared," "Synced." The shared -ed ending across three past-tense verbs tells the user that each label reports something already done.
+
+Homoioptoton, in inflected languages, lines up words in the same grammatical case so their endings chime. English has little case, but the same effect appears with shared verb endings. The labels are easy to scan and consistent. When a designer proposes "Uploading" for a new status, the team notices it breaks the pattern and uses it only for an action still in progress, which is what the different ending signals.
 
 ## Machine rhetorics: figures that do not survive translation
 <!-- type: machine-rhetorics -->
 
-**Claim:** Figures built on a language's grammar, like homoioptoton, are lost in machine translation and localization unless someone rebuilds them in the target language.
+Figures built on a language's grammar, like homoioptoton, are lost in machine translation. The three -ed labels become three different endings in German or Japanese. Writers localizing interface text should check whether a pattern they relied on still exists in the target language.
 
-**Grounds:** Translation carries meaning across, not inflection. A parallel ending in one language rarely lands on a parallel ending in another.
+**Claim:** Figures built on a language's grammar, like homoioptoton, are lost in machine translation.
 
-> [!principle]
-> When content will be localized, treat sound and ending patterns as optional. Put the meaning in the words, not in the pattern.
+**Grounds:** A shared ending in one language becomes unrelated endings in another.
+
+The block below applies homoioptoton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: homoioptoton
+Write the labels in the Reference section with a shared grammatical
+ending, and note whether the pattern will survive translation.
+- Use the same verb form for labels of the same type.
+- Flag any label that breaks the pattern.
+
+## Reference: labels and languages
+[List the labels and the target languages.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
