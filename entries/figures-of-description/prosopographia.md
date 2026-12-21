@@ -55,17 +55,34 @@ It describes a person; [prosopopoeia](../figures-of-comparison/prosopopoeia.md) 
 
 A description of a person persuades when its details point toward a judgment the audience can share. Piled-up insult, as in the Erasmus passage, is effective in invective and damaging anywhere a writer needs to seem fair.
 
-## Example: a user persona
+## Example: a persona built from research
 <!-- type: example -->
 
-"Dana is a night-shift nurse who checks the scheduling app on her phone between patients, with gloves on, in under thirty seconds." A persona is prosopographia written to guide design decisions.
+A design team building a hospital scheduling app writes a persona from interviews with twelve nurses: "Dana is a night-shift nurse who checks the scheduling app between patients, with gloves on, in under thirty seconds. Dana has been a nurse for nine years, trusts paper more than software, and will stop using any tool that logs out during a shift."
+
+Prosopographia here guides design decisions. Each detail comes from something nurses said and points to a requirement: large tap targets, no login timeout during a shift, and the schedule on the first screen. When a developer proposes a feature, the team asks whether Dana would use it in thirty seconds with gloves on.
 
 ## Machine rhetorics: personas from nowhere
 <!-- type: machine-rhetorics -->
 
+Generated personas read like prosopographia but are often built from stereotypes rather than research. A model fills in a persona with typical traits for a demographic. A persona is only as good as the interviews behind it.
+
 **Claim:** Generated personas read like prosopographia but are often built from stereotypes rather than research.
 
 **Grounds:** A model fills in a persona with typical traits for a demographic. A persona is only as good as the interviews behind it.
+
+The block below applies prosopographia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: prosopographia
+Write the persona using only details from the research notes in the
+Reference section.
+- Tie each detail to a design requirement.
+- Do not add demographic details that the research does not mention.
+
+## Reference: research notes
+[Paste interview notes and observations.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

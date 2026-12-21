@@ -52,17 +52,34 @@ Metalepsis, from the Greek *meta*, "change," and *lambanein*, "to take," refers 
 
 Metalepsis makes the audience walk the chain, and the walk is the pleasure. When the chain is too long or too obscure, the audience gives up and the figure fails.
 
-## Example: a team chat
+## Example: a chain the team can follow
 <!-- type: example -->
 
-"Who fed the build server after midnight?" means "who merged code that broke the overnight build," through the chain of feeding, eating, sickness and failure.
+In a team chat, someone posts: "Who fed the build server after midnight?" Everyone knows what it means: who merged code that broke the overnight build. The phrase runs through a chain. Feeding leads to eating, eating something bad leads to sickness, and a sick build server is a failed build. No one has to spell out the links, because the team has said "the build server is sick" for months.
 
-## Machine rhetorics: see the set page
+Metalepsis like this works because the audience can reconstruct the chain from shared context. Posted in a company-wide channel, the same question would confuse most readers. Inside the team it is quick, a little funny, and pointed without being an accusation.
+
+## Machine rhetorics: new chains and shared context
 <!-- type: machine-rhetorics -->
 
-**Claim:** Models handle conventional metalepsis ("lead foot") well and invent new ones poorly.
+Models handle conventional metalepsis well: they know "lead foot" means driving fast. Asked to invent a new one, they produce chains too long or too private for any audience to follow. A new metalepsis needs a chain the audience can reconstruct, which depends on context the writer has and the model may not.
+
+**Claim:** Models handle conventional metalepsis well and invent new ones poorly.
 
 **Grounds:** A new metalepsis needs a chain the audience can reconstruct, which depends on shared context.
+
+The block below applies metalepsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: metalepsis
+Use a metalepsis only if every link in its chain is listed in the
+Reference section as familiar to this audience.
+- Keep the chain to two or three steps.
+- If any link is unfamiliar, say the thing plainly instead.
+
+## Reference: shared expressions
+[List the phrases and images this audience already uses.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

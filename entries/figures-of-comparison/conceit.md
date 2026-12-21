@@ -50,17 +50,35 @@ A conceit is an extended metaphor, popular in the Renaissance and typical of Joh
 
 A conceit rewards attention: each new quality of the vehicle reveals something new about the subject. It wears out when the comparison is pushed past the point where it illuminates.
 
-## Example: an onboarding guide
+## Example: an extended metaphor that teaches
 <!-- type: example -->
 
-The guide treats the codebase as a city: the old core is the historic district, where nothing gets torn down without a permit; the services are suburbs, each with its own zoning; the build system is the transit network that everyone complains about and no one can live without.
+An onboarding guide for engineers joining a large codebase treats the code as a city. The old core is the historic district, where nothing gets torn down without a permit, meaning an architecture review. The services are suburbs, each with its own zoning rules and its own owner. The build system is the transit network: everyone complains about it, and no one can get anywhere without it. The shared libraries are utilities, and you do not dig near them without calling first.
 
-## Machine rhetorics: metaphor that won't stop
+Each extension of the metaphor carries a working rule a new engineer needs. The guide stops there. It does not describe the city's parks or its mayor, because those qualities of the vehicle would teach nothing about the subject.
+
+## Machine rhetorics: metaphor that will not stop
 <!-- type: machine-rhetorics -->
+
+Asked to explain a codebase "using a city metaphor," a model extends the comparison through parks, traffic lights, city council and weather, well past the point of usefulness. Extending a comparison is easy to generate. Choosing which qualities of the vehicle map onto real rules is the writer's job.
 
 **Claim:** Asked for a metaphor, models often extend it well past usefulness.
 
 **Grounds:** Extending a comparison is easy to generate. Deciding which qualities of the vehicle actually teach something about the subject is the writer's job.
+
+The block below applies conceit inside a larger prompt that already states the task.
+
+```markdown
+## Principle: conceit
+Extend the metaphor in the Reference section only through the mappings
+listed there.
+- Give each mapping one sentence that states the real rule it stands
+  for.
+- Stop when the listed mappings are done.
+
+## Reference: metaphor and mappings
+[Name the subject, the vehicle and each quality of the vehicle paired with the rule it teaches.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

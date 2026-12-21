@@ -51,17 +51,35 @@ Apologue, Greek for "story, tale, fable," persuades through a comparison made in
 
 A fable distances the audience from the point by moving it to animals or invented characters, which lowers defenses. The moral then lands on a listener who has already accepted it about someone else.
 
-## Example: a retrospective opener
+## Example: a fable from the team's own world
 <!-- type: example -->
 
-A facilitator opens with the fable of the ant and the grasshopper, then asks which of the two wrote the team's deployment scripts. The room laughs, and the conversation about planning is easier to start.
+A facilitator opens a retrospective after a release that slipped because nobody had updated the deployment scripts in a year. Instead of starting with the timeline, the facilitator tells a short fable: a cartographer who kept drawing beautiful new maps of the coast and never corrected the old ones, until a ship ran aground following a chart of a harbor that had silted up.
 
-## Machine rhetorics: see the set page
+Then the question: "Which maps are we still sailing by?" The room laughs and starts listing them: the deployment scripts, the on-call runbook, the architecture diagram from two reorganizations ago. The fable makes the comparison before anyone has to admit fault, which is why it opens a conversation that a direct accusation would have closed.
+
+## Machine rhetorics: Aesop by default
 <!-- type: machine-rhetorics -->
+
+Asked for a fable to open a retrospective, a model reaches for the ant and the grasshopper or the tortoise and the hare. A familiar fable is quick to recognize, but its moral is general. A fable built from the audience's own domain makes the comparison sharper, and the model can draft one when given the situation.
 
 **Claim:** Generated fables tend to reuse Aesop's best-known plots.
 
 **Grounds:** A familiar fable is quick to recognize, but a fable built from the audience's own domain makes the comparison sharper.
+
+The block below applies apologue inside a larger prompt that already states the task.
+
+```markdown
+## Principle: apologue
+Write a short fable that compares the situation in the Reference
+section to a story from a related field.
+- Keep it under 100 words.
+- Do not use well-known fables.
+- End with a question for the audience, not a stated moral.
+
+## Reference: the situation
+[Describe what happened and what the audience should recognize.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

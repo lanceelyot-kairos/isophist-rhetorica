@@ -52,17 +52,36 @@ Dendrographia, from the Greek *dendron*, "tree," describes a tree to create an i
 
 The figure is a reminder that a single object, closely described, can carry the mood of a whole scene. It also shows how easily description turns into metaphor.
 
-## Example: an arborist's report
+## Example: one tree, described for a decision
 <!-- type: example -->
 
-"The oak leans about fifteen degrees toward the house. A crack runs down the trunk from the main fork, and the bark on that side has lifted." Close description of one tree supports the recommendation to remove it.
+A homeowners' association asks an arborist whether a large oak near a house should be removed. The report describes one tree closely: "The oak leans about fifteen degrees toward the house. A crack runs down the trunk for roughly four feet from the main fork, and the bark on that side has lifted and is soft to the touch. Fungal growth is visible at the base on the same side."
+
+Each detail is literal and measurable, and together they support the recommendation to remove the tree before the storm season. The report could have called the tree "ailing" or "a danger." Close description lets the association's board see what the arborist saw and agree without needing to trust a characterization.
 
 ## Machine rhetorics: metaphor by default
 <!-- type: machine-rhetorics -->
 
+Asked to describe a tree, a model slides quickly into metaphor: "gnarled limbs reaching like fingers toward the sky." Figurative description is common in literary text. Technical writing that needs dendrographia without metaphor has to ask for literal, measurable details.
+
 **Claim:** Generated descriptions of objects slide quickly into metaphor.
 
 **Grounds:** Figurative description is common in literary text. Technical writing that needs dendrographia without metaphor has to ask for literal, measurable details.
+
+The block below applies dendrographia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: dendrographia
+Describe the tree literally, using the observations in the Reference
+section.
+- Give measurements, positions and conditions.
+- Use no metaphor or simile.
+- Order the details from the most to the least relevant to the
+  decision.
+
+## Reference: observations
+[List what was measured or seen, and the decision the description supports.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

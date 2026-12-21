@@ -68,17 +68,35 @@ Description draws on invention in two ways. It lists a subject's attributes (the
 
 Vivid description persuades by giving the audience the experience of witnessing. Quintilian valued it because a judge who can see the scene is moved more than one who is told about it. It misfires when the vividness is decoration: a reader who is shown everything is shown nothing in particular.
 
-## Example: an accessibility audit
+## Example: an audit finding the reader can see
 <!-- type: example -->
 
-"The ramp meets the door at a lip about two inches high. A wheelchair user rolling up has to stop, tilt back, and push the front wheels over it, with the door swinging shut on them." The reader sees the problem instead of reading "entrance not compliant."
+An accessibility consultant writes up a building audit. The checklist line says "Main entrance not compliant." The finding in the report uses enargia: "The ramp meets the door at a lip about two inches high. A wheelchair user rolling up has to stop, tilt back and push the front wheels over the lip, while holding open a door that swings shut on its own."
 
-## Machine rhetorics: specific versus stock
+The board that reads the report can see the problem instead of reading a status. The details are selected, not exhaustive: the lip, its height, the tilt and the closing door. Each one is a fact the consultant measured or watched, and together they explain why the fix needs both a threshold ramp and an automatic opener.
+
+## Machine rhetorics: adjectives instead of details
 <!-- type: machine-rhetorics -->
+
+Asking a model to "make it vivid" tends to add adjectives: "a dangerously steep and inaccessible entrance." Vividness in the classical sense comes from selected, concrete details. A prompt that names the reader, the decision and the subject's own details gets closer to enargia.
 
 **Claim:** Asking a model to "make it vivid" tends to add adjectives rather than enargia.
 
 **Grounds:** Vividness in the classical sense comes from selected, concrete details. A prompt that names the reader, the decision, and the subject's own details gets closer to enargia than a request for vivid language.
+
+The block below applies enargia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: enargia
+Make the reader see the situation using only the observed details in
+the Reference section.
+- Choose the three or four details that matter most for the decision.
+- Describe what a person would see or do, in order.
+- Add no evaluative adjectives.
+
+## Reference: observations and decision
+[List what was observed and the decision the reader must make.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

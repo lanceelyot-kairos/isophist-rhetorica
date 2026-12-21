@@ -51,17 +51,35 @@ Systrophe, from the Greek for "turning together," lists many qualities or descri
 
 Listing qualities lets the reader assemble the definition, which can be more moving than a definition given. In technical writing it is a weakness: a requirement described by a list of qualities ("fast, intuitive, flexible") still has not been defined.
 
-## Example: a job ad, revised
+## Example: replacing qualities with the job
 <!-- type: example -->
 
-Before: "We want someone driven, curious, collaborative and detail-oriented." After: "You'll own the API reference: you'll write it, test every example, and fix it when engineers change the code." The revision replaces the systrophe with a definition of the job.
+A documentation team's job ad reads: "We want someone driven, curious, collaborative and detail-oriented." The list of qualities never says what the job is, and applications come in from people of every background, few of them suited.
+
+The revision replaces the systrophe with a definition of the job: "You will own the API reference. You will write it, test every code example against the current release, and fix it when engineers change the endpoints, often before they tell you." Each quality from the old list is still there, but shown in the work: detail-orientation in testing every example, collaboration in tracking engineers' changes. Applications fall by half and the shortlist improves.
 
 ## Machine rhetorics: adjective lists
 <!-- type: machine-rhetorics -->
 
+Asked to describe an ideal candidate or product, a model often stops at systrophe: a list of positive qualities with no defining fact. Asking what would show each quality turns the list into evidence.
+
 **Claim:** Generated descriptions often stop at systrophe: a list of positive qualities with no defining fact.
 
 **Grounds:** Asking "what would show this?" for each quality turns the list into evidence.
+
+The block below applies systrophe inside a larger prompt that already states the task.
+
+```markdown
+## Principle: systrophe
+Replace any list of qualities with the specific tasks or facts in the
+Reference section that show them.
+- For each quality, name the concrete task or fact that demonstrates
+  it.
+- Use at most one quality word in the whole description.
+
+## Reference: the role or thing
+[Describe what the person will do, or what the thing does, in concrete terms.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

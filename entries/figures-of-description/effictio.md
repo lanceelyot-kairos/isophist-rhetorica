@@ -54,17 +54,36 @@ Effictio, from the Latin *effingere*, "to fashion," depicts a person's body, oft
 
 Physical description identifies; it rarely persuades on its own. In forensic use its value is precision. In praise or blame, it works only when the body stands for something about the person.
 
-## Example: a missing-person notice
+## Example: a description made for recognition
 <!-- type: example -->
 
-"About five foot six, slim build, short gray hair, a scar across the left eyebrow. Last seen wearing a green rain jacket and white sneakers." The description exists so that a stranger can recognize someone, as in effictio's forensic origin.
+A community center posts a notice about a missing resident with dementia. The description is effictio in its forensic sense, made so a stranger can recognize someone: "About five foot six, slim build, short gray hair, a scar across the left eyebrow. Last seen at 2 p.m. near the library, wearing a green rain jacket, gray trousers and white sneakers. May seem confused and may give a different name."
+
+The order runs from what a passerby notices first to what only closer contact shows. Every detail is visible or audible, none is a judgment. The notice works because it was written by someone who knows the person, from a recent photograph, and for a reader who has a few seconds to compare a stranger against it.
 
 ## Machine rhetorics: describing real people
 <!-- type: machine-rhetorics -->
 
+A model can produce a confident physical description of a named person from scattered sources, and it may be wrong or out of date. Effictio of real people is where generated description raises the most privacy and accuracy concerns, and it belongs with someone who has seen them.
+
 **Claim:** Effictio of real people is where generated description raises the most privacy and accuracy concerns.
 
 **Grounds:** A model can produce a confident physical description of a named person from scattered sources. Effictio of a real person belongs with someone who has seen them.
+
+The block below applies effictio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: effictio
+Order the physical description in the Reference section for quick
+recognition. Add nothing.
+- Start with what a stranger would notice first: height, build, hair,
+  clothing.
+- Then distinguishing marks.
+- Use only details from the Reference section.
+
+## Reference: description
+[Paste the description from someone who knows the person.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -53,17 +53,35 @@ Homoeosis, Greek for "a becoming like," beautifies, strengthens and enlarges lan
 
 Comparison carries the known over to the unknown. It persuades when the shared quality is the one that matters for the point, and misleads when the likeness is real but beside the point.
 
-## Example: explaining a concept to new staff
+## Example: three kinds of comparison in one session
 <!-- type: example -->
 
-A trainer explains structured content three ways in one session: a recipe card (icon of the thing), a parable about a library with no catalog (parabola), and the story of the team down the hall that cut translation costs by reusing topics (paradigma). All three are homoeosis.
+A trainer has an hour to explain structured content to a group of marketing writers who have never heard the term. The trainer uses all three kinds of homoeosis Bede names. First an icon, an image of the thing: a recipe card, where ingredients and steps always sit in the same places. Then a parabola, a parallel between unlike things: a library with no catalog, where every book is good and nothing can be found. Then a paradigma, an argument from a real example: the product team down the hall, which cut translation costs by 30 percent by reusing approved topics.
 
-## Machine rhetorics: see the set page
+Each comparison does a different job. The image makes the idea visible, the parable makes the problem felt, and the example proves it works here.
+
+## Machine rhetorics: simile by default
 <!-- type: machine-rhetorics -->
+
+Asked to "explain structured content with comparisons," a model tends to give three similes of the same kind. Bede's three kinds give the writer more options, especially the argument from a real example, which a model can only supply if the example is in what it was given.
 
 **Claim:** Models default to simile among comparison figures.
 
 **Grounds:** Bede's three kinds give a writer more options, especially the argument from a real example, which models can only supply if it exists in what they were given.
+
+The block below applies homoeosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: homoeosis
+Explain the concept in the Reference section with three kinds of
+comparison.
+- An image of the thing itself (icon).
+- A parallel from an unlike field (parabola).
+- A real example, taken only from the Reference section (paradigma).
+
+## Reference: concept and example
+[Name the concept, the audience and one real example of it working.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

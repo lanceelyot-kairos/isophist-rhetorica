@@ -56,17 +56,35 @@ Periphrasis, from the Greek for "speaking around," replaces a name with a descri
 
 Talking around a name can soften, enlarge or hint. It is also the root of bureaucratic vagueness: "workforce reduction" for layoffs. The figure is honest when the reader can still tell what is meant.
 
-## Example: describing a feature to non-specialists
+## Example: a description the reader recognizes
 <!-- type: example -->
 
-Instead of "two-factor authentication," a help page says "the code we text you after you enter your password." The periphrasis trades the name for a description the reader recognizes.
+A help article for a bank's mobile app has a section titled "Two-factor authentication." Analytics show older customers skip it, and support calls about locked accounts keep coming. The writer retitles the section with a periphrasis: "The code we text you after you enter your password."
+
+The descriptive phrase replaces the name with something the reader recognizes from experience. It is longer, but it names the thing the reader actually sees on the phone. The technical term stays in the body, introduced once, for readers who will meet it elsewhere. Periphrasis here clarifies, which is its legitimate use; the same figure turns into euphemism when it softens bad news, as in "a reduction in force" for layoffs.
 
 ## Machine rhetorics: euphemism by default
 <!-- type: machine-rhetorics -->
 
+Generated corporate prose leans on periphrasis to soften bad news: "a pricing adjustment" for a price increase, "a change in our service offering" for a discontinued product. A reviser can ask of each periphrasis whether the plain name would be clearer, and use it unless there is a reason not to.
+
 **Claim:** Generated corporate prose leans on periphrasis to soften bad news, sometimes to the point of hiding it.
 
 **Grounds:** A reviser can ask of each periphrasis whether the plain name would be clearer, and use it unless there is a reason not to.
+
+The block below applies periphrasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: periphrasis
+Use the plain name for every thing, except where a descriptive phrase
+is clearer for the reader in the Reference section.
+- Never use periphrasis to soften bad news: say "price increase," not
+  "pricing adjustment."
+- Where you describe instead of naming, give the name once as well.
+
+## Reference: reader and terms
+[Describe the reader and list terms they may not recognize.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

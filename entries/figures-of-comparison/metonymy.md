@@ -59,17 +59,35 @@ Metonymy, Greek for "change of name," refers to something by naming an attribute
 
 Metonymy compresses: "the White House said" is shorter than naming the press secretary. It can also hide agency, since an institution or object becomes the speaker and no person is responsible.
 
-## Example: a press release
+## Example: who, specifically, regrets it
 <!-- type: example -->
 
-"The company regrets the outage" uses the company as metonymy for its leaders. Readers may ask who, specifically, regrets it.
+After a data exposure, a company's statement reads: "The company regrets the incident and is committed to protecting customer data." The company stands in for the people who run it, a metonymy so common it hardly registers. Customers and reporters noticed anyway: who regrets it, and who is committed?
+
+The revised statement replaces the metonymy where accountability matters: "I am sorry. Our security team found the exposed database on March 3, and I have asked for an outside audit, which will be published by April 15," signed by the chief executive. Metonymy is useful shorthand, and "the company will be closed Monday" needs no change. When the sentence assigns responsibility, naming the people behind the institution is the honest choice.
 
 ## Machine rhetorics: agentless metonymy
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated corporate prose uses institutional metonymy heavily ("the team believes," "the platform enables").
+Generated corporate prose uses institutional metonymy heavily: "the team believes," "the platform enables," "leadership has decided." It is grammatical and hides who acted. Asking a model to name the person or role behind each institutional subject, where the sentence carries responsibility, produces prose readers can hold to account.
+
+**Claim:** Generated corporate prose uses institutional metonymy heavily.
 
 **Grounds:** When accountability matters, replace the metonymy with the people or the action it stands for.
+
+The block below applies metonymy inside a larger prompt that already states the task.
+
+```markdown
+## Principle: metonymy
+Where a sentence assigns responsibility, name the person or role, not
+the institution.
+- Replace "the company," "the team" or "leadership" with the role
+  named in the Reference section.
+- Keep institutional names where no responsibility is at stake.
+
+## Reference: who acted
+[List the actions and the person or role responsible for each.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -62,17 +62,35 @@ Synecdoche, Greek for "taking together," names a part for the whole ("five hundr
 
 Synecdoche chooses which part stands for the whole, and that choice directs attention. "Hands" for workers stresses labor; "heads" for people stresses counting. In workplace writing, "headcount" and "seats" are synecdoches that shape how people are discussed.
 
-## Example: a staffing memo
+## Example: the part that says what people are for
 <!-- type: example -->
 
-"We need two more pairs of eyes on the release." The part, eyes, says what the new people are for: reviewing.
+A release manager writes a staffing request: "We need two more pairs of eyes on the release." The part, eyes, stands for the whole person, and it says exactly what the new people are for: reviewing. The request is approved for two reviewers, not two developers, which is what the manager wanted.
 
-## Machine rhetorics: the parts that stand for people
+Synecdoche chooses which part stands for the whole, and that choice carries meaning. The same company's planning documents talk about "headcount" and "seats." Those synecdoches name people by the space or count they occupy. A team lead revising the hiring plan changes "fill four seats" to "hire four writers who can test what they document," which states the work instead of the slot.
+
+## Machine rhetorics: parts that stand for people
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated business prose reproduces workplace synecdoches ("headcount," "talent," "seats") without noticing what they stress.
+Generated business prose reproduces workplace synecdoches such as "headcount," "talent" and "resources" without noticing what they stress. When people are the subject, it is worth asking a model to name them by the work they will do.
+
+**Claim:** Generated business prose reproduces workplace synecdoches without noticing what they stress.
 
 **Grounds:** When people are the subject, it is worth checking which part of them the language has chosen to name.
+
+The block below applies synecdoche inside a larger prompt that already states the task.
+
+```markdown
+## Principle: synecdoche
+When referring to people, name them by the work they do, unless the
+Reference section approves a synecdoche.
+- Avoid "headcount," "resources" and "seats" for people.
+- If a part stands for the whole, choose a part that says what the
+  person is for.
+
+## Reference: roles
+[Describe the people and the work they will do.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

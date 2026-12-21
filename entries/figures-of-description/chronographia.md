@@ -54,17 +54,35 @@ Chronographia, from the Greek *chronos*, "time," describes a time: a date in his
 
 Setting the time early orients the reader and tells them what kind of account follows. A date alone is a fact; chronographia adds what that time was like.
 
-## Example: an incident timeline
+## Example: a time that explains the error
 <!-- type: example -->
 
-"It was 4:40 on a Friday, the hour before the weekend deploy freeze, with half the team already offline." The time is described because it explains why the error went unnoticed.
+An incident timeline for a bad deployment could start with the error. It starts with the time instead: "It was 4:40 on a Friday, twenty minutes before the weekend deploy freeze, with half the team already offline and the on-call engineer driving home."
+
+The chronographia is not atmosphere. It explains why a configuration error went unnoticed for three hours: the people who would have caught it were not at their desks, and the rush to beat the freeze skipped the second review. The fix the team adopts follows from the description of the time. Deploys after 3 p.m. on Fridays now need a second reviewer who is on call for the weekend.
 
 ## Machine rhetorics: time without dates
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text often gestures at time ("in today's fast-paced world") without fixing it.
+Generated text often gestures at time ("in today's fast-paced world," "in recent years") without fixing it. Chronographia asks for a particular time and what that time meant for the people in it, which a model can only supply if the writer does.
+
+**Claim:** Generated text often gestures at time without fixing it.
 
 **Grounds:** Vague temporal openers are common in content writing. Chronographia asks for a particular time, which a model can only supply if the writer does.
+
+The block below applies chronographia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: chronographia
+Describe the time in the Reference section and what it meant for the
+people involved.
+- Give the exact time and day.
+- Say what that time meant: who was present, what deadline was near.
+- Do not use vague openers such as "in today's world."
+
+## Reference: time and context
+[Give the date, time and the circumstances of that moment.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

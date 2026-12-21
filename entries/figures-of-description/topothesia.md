@@ -52,17 +52,34 @@ Topothesia describes a place that does not exist. Silva's example is Thomas More
 
 Concrete, almost administrative detail is what makes an imaginary place believable. Vague grandeur makes it feel invented.
 
-## Example: a product vision document
+## Example: a place that does not exist yet
 <!-- type: example -->
 
-"In the finished app, a new user lands on one screen with three choices and a search bar. Nothing else is on it." A product vision describes a place that does not exist yet, and its credibility depends on the same precision.
+A product team writes a vision document for an app redesign. Its opening describes a place that does not exist: "A new user lands on one screen. It has three large buttons, Record, Review and Share, and a search bar. Nothing else. No menu, no banner, no tour. The first recording takes two taps."
 
-## Machine rhetorics: worldbuilding drafts
+Topothesia borrows the precision of topographia to make an invented place credible. The vision document's force comes from that precision: designers can sketch it, engineers can estimate it, and stakeholders can disagree with something specific. A vision written as "a clean, intuitive experience" gives nobody anything to build or argue with.
+
+## Machine rhetorics: invented places and real ones
 <!-- type: machine-rhetorics -->
+
+Models produce topothesia readily, which suits fiction and design fiction. The same fluency that builds an invented screen or island can describe a real place that is not as described. The line between topothesia and topographia is one a reader has to be told about.
 
 **Claim:** Models produce topothesia readily, which suits fiction and design fiction and needs labeling everywhere else.
 
 **Grounds:** The same fluency that builds an invented island can describe a real place that is not as described. The line between topothesia and topographia is one a reader has to be told about.
+
+The block below applies topothesia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: topothesia
+Describe the imagined place with the precision of a real one, and
+label it as imagined.
+- Give exact counts, positions and steps.
+- State clearly that this describes a future or invented state.
+
+## Reference: the imagined place
+[List the elements that must appear and what the reader should be able to do there.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

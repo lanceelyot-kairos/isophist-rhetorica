@@ -52,17 +52,35 @@ Geographia, "writing about the earth," describes land and landforms to create an
 
 Landscape description earns its place when the land matters to what happens: where water runs, where a road can go, what a slope does to a building.
 
-## Example: a flood risk notice
+## Example: the shape of the land explains the risk
 <!-- type: example -->
 
-"The neighborhood sits in a shallow bowl. Rain from the ridge to the west runs downhill along Market Street and pools at the corner of Fifth, which is the lowest point." The shape of the land explains the risk.
+A city sends residents of one neighborhood a flood risk notice. The first draft says the area is "at elevated risk of flooding." Residents ignore it. The revision uses geographia: "The neighborhood sits in a shallow bowl. Rain from the ridge to the west runs downhill along Market Street and pools at the corner of Fifth, which is the lowest point, about eight feet below the ridge. In the 2019 storm, water reached the second step of the houses on that corner."
+
+The shape of the land explains the risk, and residents can check it against what they see on their walk home. Sign-ups for the flood alert list triple.
 
 ## Machine rhetorics: scenery as filler
 <!-- type: machine-rhetorics -->
 
+Models often add landscape description as atmosphere: "nestled among rolling hills." Scenic openings are common in narrative writing. Geographia should be asked for when the land matters, as it does here, and cut when it does not.
+
 **Claim:** Models often add landscape description where none is needed, as atmosphere.
 
 **Grounds:** Scenic openings are common in the narrative writing that shapes these models. Geographia should be asked for when the land matters, and cut when it does not.
+
+The block below applies geographia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: geographia
+Describe the land only as it bears on the risk or decision in the
+Reference section.
+- Use direction, elevation and named places.
+- Connect the landform to the effect the reader cares about.
+- Add no scenic description.
+
+## Reference: land and decision
+[Describe the terrain and what the reader needs to decide.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

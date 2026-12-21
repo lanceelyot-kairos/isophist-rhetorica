@@ -63,17 +63,37 @@ In utramque partem, Latin for "on either side," means arguing both sides of an i
 
 Arguing both sides is training as much as technique: it is how the progymnasmata's refutation and confirmation exercises taught students to find arguments. A writer who has argued the other side knows which objection must be answered.
 
-## Example: an options paper
+## Example: arguing both sides before deciding
 <!-- type: example -->
 
-Before recommending a move to a new platform, a team writes one page for moving and one page for staying, each by its strongest advocate. The recommendation that follows answers the best point on the losing page.
+A team deciding whether to move its documentation to a new platform has a strong advocate on each side. Instead of a meeting, the lead asks each advocate to write one page: the best case for moving and the best case for staying. The staying page argues that the current system's search works well and that migration would freeze updates for six weeks during the busiest quarter.
 
-## Machine rhetorics: steelmanning on request
+The recommendation that follows chooses to move but answers the best point on the losing page directly: the migration will wait until the slow quarter, and search will be tested against fifty real queries before launch. Arguing both sides surfaced the strongest objection while it could still change the plan, and the losing advocate signs off on the result.
+
+## Machine rhetorics: a sparring partner on request
 <!-- type: machine-rhetorics -->
+
+A writer drafting the recommendation asks a model to argue against it as strongly as possible, given the facts. The model produces a fluent case for staying, including a risk the writer had not considered: two integrations depend on the old URLs. The writer still decides; the model supplied the other side.
 
 **Claim:** Asking a model to argue the side you disagree with is one of its most useful applications in drafting.
 
 **Grounds:** Models argue either side fluently, which makes them good sparring partners for in utramque partem, as long as the writer still decides.
+
+**Qualifier:** A model may argue both sides with equal confidence; weigh the arguments against the facts, not their fluency.
+
+The block below applies in utramque partem inside a larger prompt that already states the task.
+
+```markdown
+## Principle: in utramque partem
+Argue both sides of the question in the Reference section before any
+recommendation.
+- Write the strongest case for each side, using only the facts given.
+- Name the single strongest point on each side.
+- Do not recommend; the writer will decide.
+
+## Reference: question and facts
+[State the decision and paste the relevant facts.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

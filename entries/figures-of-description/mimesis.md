@@ -52,17 +52,35 @@ Mimesis, Greek for "imitation," has two senses in Silva. It is the Greek name fo
 
 Imitating an opponent's words lets the audience hear them in a light the speaker chooses, which can expose or mock. Fair imitation persuades; caricature that the audience recognizes as unfair backfires.
 
-## Example: a design review
+## Example: imitation that sets up a critique
 <!-- type: example -->
 
-A designer quotes, in the brisk tone stakeholders used, "Just make it pop," and then shows what "pop" did to the contrast ratio. The imitation sets up the critique.
+A designer presents a review of a landing page redesign. Before showing the problem, the designer imitates the feedback the team had received, in the brisk tone stakeholders used: "Just make it pop." Then the slide shows what "pop" did: bright orange text on a yellow banner, with a contrast ratio of 1.8 to 1, far below the 4.5 to 1 accessibility guidelines require.
+
+The imitation is brief and recognizable to everyone in the room, and it sets up the critique without naming anyone. It works because the quote is accurate and the point is about the request, not the person. A cruel or exaggerated imitation would have turned the room against the designer.
 
 ## Machine rhetorics: voices on request
 <!-- type: machine-rhetorics -->
 
+Models imitate voices and styles readily, which makes mimesis cheap to generate. The ethical line is the same as in speech: imitation for analysis or fair critique is legitimate, and imitation presented as the person's real words is not.
+
 **Claim:** Models imitate voices and styles readily, which makes mimesis cheap to generate.
 
 **Grounds:** The ethical line is the same as in speech. Imitation for analysis or fair critique is legitimate; imitation presented as the person's real words is not.
+
+The block below applies mimesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: mimesis
+Imitate only the words quoted in the Reference section, and mark them
+as quoted.
+- Keep the imitation brief.
+- Aim the critique at the request or idea, not the person.
+- Do not invent words for a real person.
+
+## Reference: quoted words
+[Paste the exact words being imitated and their context.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -26,3 +26,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-21 | Claude | Removed inline Silva citations from the branches of oratory pages (all general knowledge); AGENTS.md citation rule updated per Lance.
 2026-12-21 | Claude | Removed 360 "Our reading" labels from 314 entries.
 2026-12-21 | Claude | Rollout batch 1: new examples, AI examples and prompt blocks for 34 terms (canons, encompassing terms, amplification).
+2026-12-21 | Claude | Rollout batch 2: 37 terms (balance, comparison, definition, description).

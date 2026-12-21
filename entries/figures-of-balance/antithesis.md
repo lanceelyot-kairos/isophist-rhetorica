@@ -54,17 +54,35 @@ Antithesis, from the Greek for "setting against," juxtaposes contrasting words o
 
 Antithesis is memorable because the parallel form makes the contrast easy to hold, and the contrast makes each half sharper. It persuades when the opposition is real; a manufactured contrast is easy to see through.
 
-## Example: a product principle
+## Example: a principle in one balanced line
 <!-- type: example -->
 
-"Make the common task fast and the rare task possible." The contrast sets two priorities against each other in one line.
+A product team writing its design principles keeps arguing about edge cases. The lead proposes one line: "Make the common task fast and the rare task possible." The antithesis sets two priorities against each other in parallel clauses, common against rare, fast against possible.
+
+The line settles arguments. When someone proposes a setting that adds a click to the main export flow in order to support a format three customers use, the team can point to the principle: the rare task can live behind a menu, but it cannot slow the common one. The contrast does the work because each half is concrete and because the two halves really are in tension; it is not a slogan that sets up a claim no one made.
 
 ## Machine rhetorics: the not-this-but-that habit
 <!-- type: machine-rhetorics -->
 
+Generated prose overuses one antithesis: "It's not just a tool, it's a revolution." Nobody claimed it was just a tool. The construction sets up a straw position in order to knock it down. Antithesis works when both sides are real positions or real priorities, stated in parallel.
+
 **Claim:** Generated prose overuses a specific antithesis: "It's not X, it's Y."
 
-**Grounds:** The construction appears so often in AI-assisted writing that revision guides, including Lance's, limit it to once per document. Antithesis is a real figure, and the fault is the reflexive version that sets up a claim no one made.
+**Grounds:** The construction appears so often in AI-assisted writing that revision guides limit it to once per document. Antithesis is a real figure, and the fault is the reflexive version that sets up a claim no one made.
+
+The block below applies antithesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antithesis
+Use antithesis only to set two real, competing priorities or positions
+against each other.
+- State both sides in parallel form.
+- Do not use "not X but Y" or "not just X, it's Y" constructions.
+- Use the figure at most once.
+
+## Reference: the two sides
+[State the two priorities or positions and who holds each.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

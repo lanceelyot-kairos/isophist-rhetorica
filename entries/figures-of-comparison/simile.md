@@ -57,17 +57,34 @@ A simile, from the Latin *similis*, "like," makes a comparison explicit, often w
 
 Stating the comparison makes it easier to follow and easier to qualify, which suits explanations for newcomers. A metaphor asserts; a simile proposes.
 
-## Example: explaining caching
+## Example: an explanation built on a familiar habit
 <!-- type: example -->
 
-"A cache is like keeping the files you use every day on your desk instead of in the archive downstairs." The simile maps a familiar habit onto the technical idea.
+A support article explains why a web app loads faster on the second visit. The engineering version says the browser caches static assets. The article for customers uses a simile: "A cache is like keeping the files you use every day on your desk instead of in the archive downstairs. The first time, you have to go downstairs. After that, they are within reach."
 
-## Machine rhetorics: analogies on request
+The simile maps a familiar habit onto the technical idea, and it explains the one behavior customers notice: the first visit is slow, later ones are fast. It also explains the fix for a common complaint, since clearing the cache is like clearing the desk. The comparison is explicit, which is what separates simile from metaphor and what makes it a good teaching tool: the reader can see where the likeness holds.
+
+## Machine rhetorics: the most common analogy
 <!-- type: machine-rhetorics -->
+
+Asked to explain caching, a model reaches for the most common analogies, often a library or a fridge. They work, but they may not fit the reader. Asking for an analogy drawn from the reader's own field, a chef's prep station for a restaurant software team, gives a simile that fits that reader.
 
 **Claim:** Models produce explanatory similes well, and they default to the most common analogy for a concept.
 
 **Grounds:** Asking for an analogy drawn from the reader's own field gives a simile that fits that reader.
+
+The block below applies simile inside a larger prompt that already states the task.
+
+```markdown
+## Principle: simile
+Explain the concept with one simile drawn from the reader's field in
+the Reference section.
+- State the comparison explicitly with "like" or "as."
+- Say where the likeness holds and where it stops.
+
+## Reference: concept and reader
+[Name the concept and the reader's field or daily work.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

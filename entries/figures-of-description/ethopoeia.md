@@ -55,17 +55,34 @@ Ethopoeia, from the Greek *ethos*, "character," and *poeia*, "making," describes
 
 Ethopoeia persuades when the portrayed character behaves consistently. A single detail out of character breaks the illusion.
 
-## Example: a customer support style guide
+## Example: a voice described as a character
 <!-- type: example -->
 
-"Our support voice is a patient colleague who knows the product well: never rushed, never chirpy, and willing to say 'I don't know yet, I'll find out.'" The guide describes a character so writers can produce it.
+A software company's support style guide used to say "be friendly and helpful." Every writer interpreted it differently. The revision describes a character: "Our support voice is a patient colleague who knows the product well. Never rushed, never chirpy. Willing to say 'I don't know yet; I'll find out by tomorrow.' Explains the why when a customer is frustrated, and skips it when they just want the fix."
+
+Ethopoeia describes tendencies, manners and feelings so others can produce them. The guide adds two sample replies in that voice. New support writers sound consistent within a week, because they are imitating a person they can picture rather than applying adjectives.
 
 ## Machine rhetorics: system prompts as ethopoeia
 <!-- type: machine-rhetorics -->
 
+A system prompt that describes a persona is a form of ethopoeia, and a model's output reflects how well that description was written. "Friendly and helpful" produces the default assistant voice. Specific habits and limits, like the ones above, produce a recognizable character.
+
 **Claim:** A system prompt that describes a persona is a form of ethopoeia, and a model's output reflects how well that description was written.
 
-**Grounds:** Models adopt the manners described to them. Vague persona descriptions ("friendly and helpful") produce the default voice, while specific habits and limits produce a recognizable character.
+**Grounds:** Models adopt the manners described to them. Vague persona descriptions produce the default voice, while specific habits and limits produce a recognizable character.
+
+The block below applies ethopoeia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ethopoeia
+Write in the voice of the character described in the Reference
+section.
+- Follow its habits and limits exactly.
+- Match the sample replies in length and tone.
+
+## Reference: character
+[Describe the character's habits, limits and what it never does, with two sample replies.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

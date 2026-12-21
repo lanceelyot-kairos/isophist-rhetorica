@@ -54,17 +54,34 @@ Characterismus, from the Greek for "designation by a characteristic mark," descr
 
 A character description is an argument about a person. It persuades when the traits chosen add up to a judgment the reader can check against what the person did.
 
-## Example: a reference letter
+## Example: character shown through habits
 <!-- type: example -->
 
-"She is the first to volunteer for the unglamorous jobs, like rewriting the style guide, and the last to take credit when they go well." The letter describes character through habits the reader can picture.
+A manager writes a reference letter for a technical writer moving to a new company. The first draft says the writer is "hardworking, reliable and a great team player." The revision describes character through conduct: "Jordan is the first to volunteer for the unglamorous jobs, like rewriting our 80-page style guide, and the last to take credit when they go well. When a release slipped last year, Jordan stayed late to update every affected page and then wrote the post-mortem section on what documentation could have caught."
+
+Characterismus works through habits a reader can picture. A hiring manager reading the revision knows what Jordan will do in the first difficult week, which the adjectives never told them.
 
 ## Machine rhetorics: praise in general terms
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated reference letters describe character in general terms ("hardworking," "passionate") that carry little weight.
+Generated reference letters describe character in general terms such as "hardworking" and "passionate," which carry little weight because every letter uses them. Characterismus works through specific conduct, which only the writer can supply.
+
+**Claim:** Generated reference letters describe character in general terms that carry little weight.
 
 **Grounds:** Reviewers discount generic praise. Characterismus works through specific conduct, which only the writer can supply.
+
+The block below applies characterismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: characterismus
+Describe the person's character only through the specific actions in
+the Reference section.
+- Give two or three concrete habits or incidents.
+- Use at most one general trait word, and only after the evidence.
+
+## Reference: conduct
+[List specific things the person did, with context.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

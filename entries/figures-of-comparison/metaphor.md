@@ -60,17 +60,36 @@ Metaphor, from the Greek for "carrying over," compares two things by referring t
 
 A metaphor argues by framing: it carries the logic of one domain into another. "Technical debt" implies interest, repayment and default; once the team accepts the term, those inferences follow. Good metaphors make a hard idea graspable. Mixed or stock ones make prose feel careless.
 
-## Example: a framing choice
+## Example: two metaphors, two arguments
 <!-- type: example -->
 
-Calling documentation "the product's front door" argues that it deserves the same design attention as the interface. Calling it "a safety net" argues it is only for when things go wrong. Same subject, two arguments.
+A documentation lead is asking for budget. In one draft of the proposal, documentation is "the product's front door." In another, it is "a safety net." The subject is the same, but each metaphor carries an argument.
+
+"Front door" says that documentation is where customers first meet the product, so it deserves the same design attention and research as the interface. "Safety net" says documentation matters only when something goes wrong, which supports a maintenance budget and nothing more. The lead chooses the first and backs it with data: 40 percent of trial users visit the docs before they open the product. The metaphor makes the claim; the data makes it believable.
 
 ## Machine rhetorics: stock metaphors
 <!-- type: machine-rhetorics -->
 
-**Claim:** Models favor a narrow band of metaphors that appear often in their sources ("navigate the landscape," "a rich tapestry," "unlock potential").
+Generated prose favors a narrow band of metaphors: navigating a landscape, a rich tapestry, unlocking potential. These carry no argument because readers have stopped hearing them as comparisons. A reviser can ask of each metaphor what inferences it carries and whether the claim wants them.
 
-**Grounds:** These phrases appear on lists of AI-associated words, including Lance's. A reviser can ask of each metaphor what inferences it carries and whether the claim wants them.
+**Claim:** Models favor a narrow band of metaphors that appear often in their sources.
+
+**Grounds:** These phrases appear on lists of AI-associated words. A reviser can ask of each metaphor what inferences it carries and whether the claim wants them.
+
+The block below applies metaphor inside a larger prompt that already states the task.
+
+```markdown
+## Principle: metaphor
+Use a metaphor only where it carries the argument stated in the
+Reference section.
+- State what the metaphor implies about the subject.
+- Back the metaphor with a fact in the next sentence.
+- Do not use stock metaphors such as journeys, landscapes, tapestries
+  or unlocking.
+
+## Reference: argument
+[State the claim the metaphor should make and the fact that supports it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

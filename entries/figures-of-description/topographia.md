@@ -54,17 +54,35 @@ Topographia, "writing about a place," describes a place so the audience can pict
 
 A place description works when it is organized the way someone would move through or look at the place. It misfires when it lists features in no order, leaving the reader to assemble the map.
 
-## Example: directions to a field site
+## Example: directions in the order of the walk
 <!-- type: example -->
 
-"Park in the gravel lot past the boat ramp. The trailhead is behind the kiosk; after a quarter mile the boardwalk forks, and the monitoring station is on the left fork, just past the second bench." The order of the description is the order of the walk.
+A field research team writes directions to a monitoring station for new volunteers. The first draft described the site from above: the lot, the trail system, the station's coordinates. Volunteers got lost. The revision describes the place in the order of the walk: "Park in the gravel lot past the boat ramp. The trailhead is behind the kiosk with the green roof. After a quarter mile the boardwalk forks; take the left fork. The monitoring station is just past the second bench, on the right, behind a low fence."
 
-## Machine rhetorics: places it has not seen
+Topographia here does more than let the reader picture the place. It lets them move through it. Every landmark is one a volunteer will see, in the order they will see it.
+
+## Machine rhetorics: places a model has not seen
 <!-- type: machine-rhetorics -->
+
+A model can describe a real place fluently without any knowledge of it, inventing plausible features such as a visitor center or a parking area that does not exist. Generated place descriptions draw on typical features of that kind of place. For real places, topographia from a model needs checking against a map or a visit.
 
 **Claim:** A model can describe a real place fluently without any knowledge of it, inventing plausible features.
 
 **Grounds:** Generated place descriptions draw on typical features of that kind of place. For real places, topographia from a model needs checking against a map or a visit.
+
+The block below applies topographia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: topographia
+Describe the place in the order the reader will move through it, using
+only the landmarks in the Reference section.
+- Name each landmark the reader will see.
+- Give distances and directions.
+- Do not add features that are not listed.
+
+## Reference: route
+[List the landmarks in order, with distances, from someone who has walked the route.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

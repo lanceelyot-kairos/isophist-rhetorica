@@ -60,17 +60,35 @@ Meiosis, from the Greek for "to make smaller," refers to something by a name dis
 
 Understatement can persuade by showing restraint, which reads as confidence, or it can belittle an opponent's point by naming it small. It misfires when the reader takes the small name at face value and misses how serious the thing is.
 
-## Example: an incident summary, and its risk
+## Example: the hiccup that cost trust
 <!-- type: example -->
 
-"We had a small hiccup with the payment service on Tuesday." If the hiccup was four hours of failed payments, the meiosis will cost more trust than the outage did.
+A payment company's status email opens: "We had a small hiccup with the payment service on Tuesday." The hiccup was four hours in which card payments failed for 18,000 merchants during the lunch rush.
+
+Merchants who lost a day's sales read "small hiccup" as a sign that the company did not understand what had happened to them. The meiosis cost more trust than the outage. The follow-up email, written the next day, names the event at its true size: "On Tuesday, card payments failed for four hours, from 11:20 a.m. to 3:25 p.m. If you lost sales, here is how to claim a credit." Meiosis can be charming in speech among peers. In an incident report it reads as minimizing.
 
 ## Machine rhetorics: minimizing language
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated status updates and apologies often minimize ("a minor issue," "a brief disruption").
+Asked for a customer update about an outage, a model often reaches for softening terms: "a minor issue," "a brief disruption," "some users may have experienced." These are meiosis by default. Asking the model to state duration, scope and impact in numbers before any characterization keeps the description at its true size.
+
+**Claim:** Generated status updates and apologies often minimize.
 
 **Grounds:** Softening language is common in corporate communication. Meiosis in an incident report should be checked against the facts it describes.
+
+The block below applies meiosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: meiosis
+Describe the event at its true size, using the numbers in the
+Reference section.
+- State duration, scope and impact before any characterization.
+- Do not use minimizing words such as "small," "minor," "brief" or
+  "hiccup" unless the numbers support them.
+
+## Reference: facts
+[Give the duration, number affected and impact.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

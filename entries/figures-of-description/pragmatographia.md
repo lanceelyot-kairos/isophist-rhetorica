@@ -52,17 +52,35 @@ Pragmatographia, from the Greek *pragma*, "a thing done," describes an action or
 
 Describing an action persuades when it gives the sequence clearly and includes the witnesses' reactions, which tell the audience how to take it. It misfires when the order of events is confused.
 
-## Example: a bug report
+## Example: a bug report written as a witness
 <!-- type: example -->
 
-"I clicked Save, the spinner ran for about ten seconds, then the form cleared and showed no error. When I reopened the record, none of my changes were there." The report describes the action step by step, as a witness.
+A user files a bug report about lost data. The first report said "Saving doesn't work." The developer asks for more, and the second report is pragmatographia: "I clicked Save at about 3:15. The spinner ran for about ten seconds. Then the form cleared and showed no error message. When I reopened the record from the list, none of my changes were there. This happened twice; the third time, with fewer fields filled in, it saved."
+
+The description gives the action step by step, as a witness would, including timing and the one variation that worked. The developer reproduces the bug in five minutes: a timeout on large forms that failed silently.
 
 ## Machine rhetorics: reconstructed events
 <!-- type: machine-rhetorics -->
 
+A model asked to describe an event it did not witness, such as a meeting from partial notes, will produce a plausible sequence that may not match what happened. Pragmatographia from a model is reconstruction, so for incident reports and meeting notes, the source of each step should be traceable.
+
 **Claim:** A model asked to describe an event it did not witness will produce a plausible sequence that may not match what happened.
 
 **Grounds:** Pragmatographia from a model is reconstruction, so for incident reports and meeting notes, the source of each step should be traceable.
+
+The block below applies pragmatographia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: pragmatographia
+Describe the event step by step, using only the observations in the
+Reference section.
+- Keep the order of events as observed.
+- Give times where known.
+- Where the record is incomplete, say so instead of filling the gap.
+
+## Reference: observations
+[Paste the notes, logs or witness accounts.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

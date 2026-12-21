@@ -52,17 +52,35 @@ Hydrographia, "writing about water," describes water (a river, the sea, rain) to
 
 Like the other narrow figures of description, hydrographia matters when the water does something in the account: rises, floods, carries, blocks.
 
-## Example: a boating safety notice
+## Example: water described so the warning makes sense
 <!-- type: example -->
 
-"At the inlet, the outgoing tide runs against the wind and stands the waves up short and steep, close enough together that a small boat cannot ride over one before the next arrives." The description explains why the warning exists.
+A harbor authority posts a boating safety notice at a launch ramp. The first version said "Dangerous conditions at the inlet." Boaters went anyway. The revision uses hydrographia: "At the inlet, the outgoing tide runs against the wind and stands the waves up short and steep, close enough together that a small boat cannot ride over one before the next arrives. This happens most afternoons when the tide is falling and the wind is from the east."
+
+The description explains why the warning exists and when it applies, so boaters can plan around it instead of guessing. The notice includes a tide table for the week.
 
 ## Machine rhetorics: stock water imagery
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated water description tends toward a small set of stock images (glistening, shimmering, lapping).
+Generated water description tends toward a small set of stock images: glistening, shimmering, lapping. Asking what the water is doing, and why it matters to the reader, gets past them.
+
+**Claim:** Generated water description tends toward a small set of stock images.
 
 **Grounds:** Those phrases dominate descriptive writing about water. Asking what the water is doing, and why it matters to the reader, gets past them.
+
+The block below applies hydrographia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: hydrographia
+Describe what the water is doing and when, as it bears on the reader's
+safety or decision.
+- Name the conditions that cause the behavior.
+- Say when it happens.
+- Use no decorative water imagery.
+
+## Reference: conditions
+[Describe the water's behavior and its causes.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

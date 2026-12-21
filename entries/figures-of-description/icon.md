@@ -57,17 +57,34 @@ Icon, from the Greek *eikon*, "image," has two senses in Silva. It paints a pers
 
 An icon persuades when the image it compares to is one the audience knows well and judges the same way the writer does. An image the audience does not recognize, or values differently, does nothing.
 
-## Example: a hiring brief
+## Example: a role described by a familiar image
 <!-- type: example -->
 
-"We need someone who works like a good editor: comfortable telling a senior engineer that a paragraph doesn't make sense." The role is described by an image the reader already knows.
+A documentation team writes a hiring brief for a developer documentation editor. The brief uses an icon, describing the person by the image of another familiar figure: "We need someone who works like a good newspaper editor: comfortable telling a senior engineer that a paragraph doesn't make sense, and able to fix it in ten minutes without losing the engineer's meaning."
+
+The image does work a list of qualities could not. Everyone on the hiring panel knows what a good newspaper editor does, so the image sets a shared standard for interviews. The panel adds an editing exercise based on it: a real engineer's draft, with thirty minutes to fix it.
 
 ## Machine rhetorics: borrowed images
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated comparisons often borrow the most familiar images ("like a Swiss Army knife"), which makes the icon recognizable and flat.
+Generated comparisons often borrow the most familiar images: "like a Swiss Army knife," "the Swiss Army knife of tools." That makes the icon recognizable and flat. An icon drawn from the reader's own field lands better than a stock one.
+
+**Claim:** Generated comparisons often borrow the most familiar images, which makes the icon recognizable and flat.
 
 **Grounds:** Common comparisons are the most frequent in training data. An icon drawn from the reader's own field lands better than a stock one.
+
+The block below applies icon inside a larger prompt that already states the task.
+
+```markdown
+## Principle: icon
+Describe the person or role by comparing it to one image drawn from
+the reader's field.
+- Say which qualities of the image apply.
+- Do not use stock comparisons such as a Swiss Army knife.
+
+## Reference: role and reader
+[Describe the role and the reader's field.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

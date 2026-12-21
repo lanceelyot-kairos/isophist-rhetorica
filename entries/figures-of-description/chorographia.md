@@ -52,17 +52,36 @@ Chorographia, from the Greek *choros*, "country," and *grapho*, "to write," desc
 
 Describing a whole country invites generalization, and generalization about a people slides easily into stereotype. The figure works best when it describes what can be observed (land, institutions, customs) and names its sources.
 
-## Example: a country brief for a study abroad program
+## Example: a practical description of a country
 <!-- type: example -->
 
-"Poland uses the złoty, not the euro. Trains between Kraków and Warsaw run about every hour and take two and a half hours. Most shops close early on Saturday and many stay closed on Sunday." The description is practical and checkable.
+A university's study abroad office writes a pre-departure brief for students going to Poland. The first draft describes the country's "rich history and warm hospitality." The revision is practical chorographia: "Poland uses the złoty, not the euro; most places take cards. Trains between Kraków and Warsaw run about every hour and take two and a half hours. Most shops close early on Saturday, and under Sunday trading rules many stay closed on Sunday, so buy groceries on Saturday."
+
+Every sentence is checkable and every one changes what a student will do in the first week. The history can come in the orientation session; the brief is for getting through the arrival.
 
 ## Machine rhetorics: national generalizations
 <!-- type: machine-rhetorics -->
 
+Asked to describe a country for travelers, a model leads with the most repeated generalizations about the nation: its hospitality, its cuisine, its history. Frequency in source text, not accuracy or usefulness, shapes what comes first. Chorographia from a model needs the same source check as any travel brief.
+
 **Claim:** Generated country descriptions lean on the most repeated generalizations about a nation.
 
-**Grounds:** Frequency in source text, not accuracy, shapes what a model says first. Chorographia from a model needs the same source check as any travel brief.
+**Grounds:** Frequency in source text, not accuracy, shapes what a model says first.
+
+The block below applies chorographia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: chorographia
+Describe the country only through practical, checkable facts the
+reader in the Reference section will act on.
+- Cover money, transport, opening hours and any rules that differ from
+  home.
+- Use no generalizations about national character.
+- Mark any fact that should be checked before publication.
+
+## Reference: reader and facts
+[Describe the traveler and paste verified facts.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

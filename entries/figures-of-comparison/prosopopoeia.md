@@ -58,17 +58,38 @@ Prosopopoeia, from the Greek for "making a face" or "making a person," gives hum
 
 Giving a thing a voice makes it easier to care about and easier to blame. Interfaces do this constantly ("Your phone wants to update"). Done well, it makes systems approachable; overdone, it makes them seem to have intentions they do not.
 
-## Example: an onboarding message
+## Example: personification that sets expectations
 <!-- type: example -->
 
-"Your dashboard is still learning what you care about." The personification explains why the first results are generic and invites patience.
+A recommendation app shows new users generic suggestions for the first few days, and early reviews complain that it is useless. The team adds an onboarding message: "Your dashboard is still learning what you care about. Give it a week of use." The personification explains why the first results are generic and invites patience.
+
+It works because the figure is light and the behavior it describes is real: the system does adjust to use. The team considered a fuller persona, a named assistant that "gets to know you," and rejected it, because users would expect understanding the system does not have. Prosopopoeia sets expectations, so its strength has to match what the thing can actually do.
 
 ## Machine rhetorics: the AI as a person
 <!-- type: machine-rhetorics -->
 
-**Claim:** Prosopopoeia is the central figure in how people talk about AI systems: they "think," "understand," "want" and "decide."
+Writing about AI systems is full of prosopopoeia: models "think," "understand," "want" and "decide." Each verb is a rhetorical choice that shapes how much trust and responsibility readers assign to the system. Asking a model to describe its own behavior in non-personifying terms is a useful check on how a draft frames it.
 
-**Grounds:** Lance's terminology rules avoid saying AI "thinks." Personifying a model is a rhetorical choice with consequences for trust and responsibility, and writing about AI should make it on purpose.
+**Claim:** Prosopopoeia is the central figure in how people talk about AI systems.
+
+**Grounds:** Personifying a model is a rhetorical choice with consequences for trust and responsibility, and writing about AI should make it on purpose.
+
+**Qualifier:** Some personification is unavoidable in ordinary speech; the point is to choose it deliberately.
+
+The block below applies prosopopoeia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: prosopopoeia
+Describe the system's behavior without personifying it, except where
+the Reference section allows.
+- Use verbs that describe what the system does (generates, retrieves,
+  ranks), not mental states (thinks, understands, wants).
+- If a personifying phrase is used, keep it light and accurate to the
+  behavior.
+
+## Reference: system behavior
+[Describe what the system actually does and any personifying phrase approved for use.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -55,17 +55,35 @@ Ekphrasis, from the Greek for "to speak out," has three senses in Silva. It is v
 
 In its narrow sense, ekphrasis has to do two things at once: describe the work and say what it means. A description that only lists what is in the painting leaves out why anyone should look; one that only interprets loses the reader who has not seen it.
 
-## Example: alt text for a chart
+## Example: alt text as everyday ekphrasis
 <!-- type: example -->
 
-"Line chart of weekly sign-ups from January to June. Sign-ups hold near 200 a week until the April redesign, then climb to about 450 and stay there." Alt text is an everyday ekphrasis: a word picture of a visual work, written for someone who cannot see it.
+A product team publishes a blog post with a chart of weekly sign-ups. The default alt text says "Chart." A writer replaces it with ekphrasis, a word picture of a visual work for someone who cannot see it: "Line chart of weekly sign-ups from January to June. Sign-ups hold near 200 a week until the April redesign, then climb to about 450 and stay there through June."
 
-## Machine rhetorics: describing images
+The description does not list every axis label and gridline. It gives the kind of image, the range and the one point the chart makes, which is the point the post is arguing. A screen reader user gets the same argument a sighted reader gets from a glance.
+
+## Machine rhetorics: listing instead of meaning
 <!-- type: machine-rhetorics -->
 
-**Claim:** Image-description models produce ekphrasis in the narrow sense, and their weakness is the same one the handbooks warned about: listing contents without saying what matters.
+Image-description models produce ekphrasis in the narrow sense, and their weakness is the one the handbooks warned about: listing contents without saying what matters. Generated alt text often names every element in a chart. Asking for the one point the image makes, then the details that support it, matches the older advice.
+
+**Claim:** Image-description models list contents without saying what matters.
 
 **Grounds:** Generated alt text often names every object in an image. Asking for the one point the image makes, then the details that support it, matches the older advice.
+
+The block below applies ekphrasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ekphrasis
+Describe the image for a reader who cannot see it, leading with the
+point it makes.
+- Name the kind of image in a few words.
+- State the one point it makes in the surrounding text.
+- Give only the details that support that point.
+
+## Reference: image and context
+[Describe the image and paste the paragraph it appears in.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

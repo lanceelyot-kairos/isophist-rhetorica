@@ -53,17 +53,34 @@ Parabola, from the Greek *para*, "beside," and *ballein*, "to throw," explicitly
 
 A parable lets an audience reach a conclusion about something close to them by first judging something distant. By the time they see the parallel, they have already agreed.
 
-## Example: a talk on technical debt
+## Example: a parable told before the point
 <!-- type: example -->
 
-A speaker tells of a farmer who skipped rotating fields because the harvest deadline was always close, until the soil gave nothing at all. Only then does the speaker turn to the team's backlog.
+A senior engineer gives a talk on technical debt. It opens with a story: a farmer who skipped rotating fields because the harvest deadline was always close, planting the same crop in the same soil year after year. The yields held for a while, then fell, until one spring the field gave almost nothing, and the farmer had to leave it fallow for two seasons.
 
-## Machine rhetorics: see the set page
+Only then does the speaker turn to the team's backlog and its two years of postponed refactoring. The audience has already made the connection, which is how parabola persuades: through delayed recognition. Spelling out the parallel before the story ends would have turned it into an illustration of a point the audience had not yet accepted.
+
+## Machine rhetorics: the moral stated too early
 <!-- type: machine-rhetorics -->
+
+A model asked for a parable about technical debt tends to state the parallel in the first or second sentence ("Just like technical debt, the farmer..."). That removes the step that persuades. A parable prompt has to ask for the story to stand alone until its end.
 
 **Claim:** Generated parables tend to state their moral too early or too plainly.
 
 **Grounds:** Parabola works through the audience's delayed recognition. Spelling out the parallel at once removes the step that persuades.
+
+The block below applies parabola inside a larger prompt that already states the task.
+
+```markdown
+## Principle: parabola
+Tell a short parable from an unlike field that parallels the situation
+in the Reference section.
+- Do not mention the real situation until the story is finished.
+- End with one sentence that turns to the real situation.
+
+## Reference: situation
+[Describe the situation the parable should parallel.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

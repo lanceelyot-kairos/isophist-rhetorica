@@ -55,17 +55,34 @@ Paradigma, Greek for "a showing side by side," is an argument from example, used
 
 An example shows that something has happened, which makes it seem likely to happen again. The argument is as strong as the likeness between the example's situation and the audience's.
 
-## Example: a proposal to adopt a style guide
+## Example: an argument from a real example
 <!-- type: example -->
 
-"When the support team adopted a style guide last spring, their average ticket length dropped by a third. Our release notes have the same problem." The example argues by showing the result elsewhere.
+A documentation lead proposes that the release notes team adopt a style guide. The proposal could argue from principle. Instead it argues from example: "When the support team adopted a style guide last spring, their average ticket reply dropped from 240 words to 160, and customer satisfaction scores held steady. Our release notes run long for the same reason theirs did: every writer explains things differently."
+
+Paradigma argues by showing a result elsewhere and claiming the situations are alike. Its strength depends on the example being real and close. A neighboring team in the same company, with numbers anyone can check, is about as strong as it gets. The proposal is approved in one meeting.
 
 ## Machine rhetorics: examples that never happened
 <!-- type: machine-rhetorics -->
 
+Asked to support a proposal with an example, a model can produce a plausible case study complete with percentages, none of it real. In the classroom a feigned example was acceptable; in professional writing a feigned example presented as real is a false claim. Examples should come from the writer's sources.
+
 **Claim:** Models can fabricate plausible examples, which turns paradigma into its most dangerous form.
 
-**Grounds:** A "true or feigned" example was acceptable in the classroom; in professional writing a feigned example presented as real is a false claim. Examples should come from the writer's sources.
+**Grounds:** A "true or feigned" example was acceptable in the classroom; in professional writing a feigned example presented as real is a false claim.
+
+The block below applies paradigma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paradigma
+Argue from the real example in the Reference section.
+- State the example, its result and its source.
+- Say how the example's situation resembles this one.
+- Do not invent examples or figures. If none is given, say so.
+
+## Reference: example
+[Describe the real case, its numbers and where they come from.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
