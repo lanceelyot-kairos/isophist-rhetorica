@@ -83,15 +83,25 @@ The case study is unclear about what counted as documentation time (obscure). An
 ## Machine rhetorics: a rubric for checking output
 <!-- type: machine-rhetorics -->
 
+A writer asks a model to summarize a vendor report and gets a confident summary of an 80 percent time saving. Run through the refutation exercise's six criteria, the summary shows its weak points: the report is unclear about what was measured, and the saving is not possible given the team sizes it describes. The criteria work as a checklist for any generated claim.
+
 **Claim:** The six criteria make a usable checklist for reviewing AI-generated text, which often fails on credibility and internal logic while reading smoothly.
 
 **Grounds:** Fluent output can hide claims that do not follow from each other or figures with no source. Smoothness is not one of the six criteria; the criteria ask about the content.
 
-> [!task]
-> Review pattern: for each factual claim in a draft, ask whether it is clear, credible, possible, consistent with the rest of the draft, fitting for the source and the audience, and useful. Mark any claim that fails one test for checking.
+The block below applies refutation inside a larger prompt that already states the task.
 
-> [!note] For Lance
-> This entry and [confirmation](progymnasma-confirmation.md) could share one machine-rhetorics rubric. I kept them separate for now so each entry stands alone.
+```markdown
+## Principle: refutation
+Test the claim in the Reference section against the six criteria:
+unclear, incredible, impossible, illogical, inconsistent and
+unfitting.
+- Give one sentence of evidence for each criterion that applies.
+- Say which criterion most weakens the claim.
+
+## Reference: claim
+[Paste the claim or report to test.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

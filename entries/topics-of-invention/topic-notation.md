@@ -58,17 +58,34 @@ The topic of notation and conjugates argues from the relationship between langua
 
 Arguments from words persuade through apparent naturalness: the name seems to confirm the claim. They are weak logically, as Juliet and Swift both point out, and work best as support for a point already made on other grounds.
 
-## Example: naming a feature
+## Example: an argument from a feature's name
 <!-- type: example -->
 
-"We called it 'autosave,' so users assume it saves everything automatically. It doesn't save attachments. Either the name changes or the feature does." The argument turns on what the word promises.
+A product team named a feature "autosave," and users assume it saves everything automatically. It does not save attachments, and support tickets pile up from people who lost files. A designer argues: "We called it autosave, so users read it as a promise. Either the name changes or the feature does."
 
-## Machine rhetorics: see the set page
+The topic of notation and conjugates argues from the relationship between a word and what it names. The name made a claim the feature did not keep. The team extends autosave to attachments, because the name is too well known to change.
+
+## Machine rhetorics: word choice in prompts
 <!-- type: machine-rhetorics -->
+
+Models are sensitive to word choice in prompts in ways that resemble this topic. Naming a task "summary" or "brief" or "overview" changes what the model produces, because each word carries expectations. Choosing the task word deliberately is part of writing the prompt.
 
 **Claim:** Models are sensitive to word choice in prompts in ways that resemble this topic.
 
-**Grounds:** Naming a task "summary" or "brief" changes the output, since the label carries associations. Choosing the label is an argument about the thing.
+**Grounds:** Naming a task "summary," "brief" or "overview" changes the output, because each word carries expectations.
+
+The block below applies topic of notation and conjugates inside a larger prompt that already states the task.
+
+```markdown
+## Principle: topic of notation and conjugates
+Check each name or label in the Reference section against what it
+promises, and flag any that promise more than the thing delivers.
+- State what the name leads users to expect.
+- State what the thing actually does.
+
+## Reference: names
+[List the names or labels and what each refers to.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -68,17 +68,34 @@ Alongside the speeches ran exercises in imitation, [amplification](../general-st
 
 Each exercise isolates one kind of control. Paraphrase trains saying the same thing differently; epitome trains finding what matters; metaphrasis trains genre awareness. Double translation is the oldest form of the round trip that tests whether meaning survives a change of form.
 
-## Example: metaphrasis at work
+## Example: one memo, three metaphrases
 <!-- type: example -->
 
-A writer turns a dense policy memo into an FAQ, then into a two-sentence banner. Each version is a metaphrasis, and writing the banner (an epitome) exposes which point in the memo actually matters.
+A policy team turns a dense two-page memo about a new expense rule into three forms. First an FAQ, with the eight questions employees are most likely to ask. Then a three-sentence email for managers. Then a two-sentence banner for the expense tool: "Receipts are now required for purchases over $25. Submit them with your claim."
+
+Each version is a metaphrasis, a change of form. Writing the banner, an epitome, exposed which point mattered most: the threshold. The team moved that sentence to the top of the original memo too. The classical exercises survive in professional writing because they make writers see what the content really is.
 
 ## Machine rhetorics: exercises as prompts
 <!-- type: machine-rhetorics -->
 
+The classical exercises translate directly into prompt patterns: paraphrase, epitome, metaphrasis and sentence variation are among the most common requests made of language models. Naming the exercise and its rule in the prompt gives a clearer target than "rewrite this."
+
 **Claim:** The classical exercises translate directly into prompt patterns: paraphrase, epitome, metaphrasis and sentence variation are all one-line requests.
 
 **Grounds:** The exercises remain useful for the writer, not only the model. Asking for twenty variations of a sentence and choosing among them is Erasmus's exercise with the drafting outsourced and the judging kept.
+
+The block below applies rhetorical exercises inside a larger prompt that already states the task.
+
+```markdown
+## Principle: rhetorical exercises
+Rewrite the source in the Reference section in each form listed: an
+FAQ, a three-sentence email and a two-sentence banner.
+- Keep every fact consistent across forms.
+- Lead each form with the point that matters most.
+
+## Reference: source and forms
+[Paste the source and the forms needed.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -65,17 +65,34 @@ A passage could be read three ways. Grammatically, students parsed it into parts
 
 Analysis pays off only when it feeds composing. Naming a figure is useful because the name lets a student find and use it again, which is why the copybook mattered as much as the marked text.
 
-## Example: analyzing a strong release note
+## Example: marking up a strong model
 <!-- type: example -->
 
-A team lead hands a junior writer three release notes the support team praised. The writer marks each one: a one-line summary first, the affected users named in the second sentence, every action written as a numbered step. Those marks become the team's template.
+A team lead hands a junior writer three release notes that the support team praised. The writer marks each one: a one-line summary first, the affected users named in the second sentence, the steps to take as a numbered list and no more than one sentence of background. The writer then drafts the next release note in the same pattern.
+
+Rhetorical analysis of strong models makes intelligent imitation possible. The junior writer could have copied the release notes; marking them shows why they work, which lets the writer handle a release that looks nothing like the models. The writer's first release note needs two edits instead of the usual ten.
 
 ## Machine rhetorics: models as analysts
 <!-- type: machine-rhetorics -->
 
+Language models are useful rhetorical analysts as long as the writer supplies the vocabulary. Asking a model to "analyze this release note" gets a general summary. Asking it to identify the order of information, the audience named and the information types used gets an analysis the writer can apply.
+
 **Claim:** Language models are useful rhetorical analysts as long as the writer supplies the vocabulary.
 
 **Grounds:** Asking a model to "analyze this text" yields generic praise; asking it to identify the figures, the topics of invention and the arrangement, using the names in this collection, yields an analysis the writer can check and reuse. The named terms work like the old copybook headings, giving the output a structure.
+
+The block below applies rhetorical analysis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: rhetorical analysis
+Analyze the model text in the Reference section using the terms given.
+- Identify the order of information, the audience addressed and the
+  information type of each part.
+- Say what a writer should imitate.
+
+## Reference: model text and terms
+[Paste the model text and the analytical terms to use.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

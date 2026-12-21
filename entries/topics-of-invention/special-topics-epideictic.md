@@ -57,17 +57,34 @@ Virtue (the noble) and vice (the base) are the topics special to [epideictic ora
 
 Praise and blame persuade by reinforcing values the audience already holds. The topics work when the virtues are shared, and sound hollow when the speaker's virtues are not the audience's.
 
-## Example: a team award
+## Example: praise that teaches a value
 <!-- type: example -->
 
-The award citation praises an engineer's patience with new hires and honesty about mistakes, virtues the team has said it wants to see more of. The praise teaches the values as much as it honors the person.
+A team gives an annual award to an engineer. The citation praises two things: patience with new hires, shown in forty hours of pairing sessions over the year, and honesty about mistakes, shown in a post-incident review where the engineer described their own error first. The team has said for two years that it wants more of both.
 
-## Machine rhetorics: see the set page
+The special topics of epideictic oratory are virtue and vice. Praise in their terms does more than honor one person; it tells everyone else what the group values. New hires read the citation in their first week and understand what the team rewards.
+
+## Machine rhetorics: generic virtues
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated praise draws on generic virtues ("dedicated," "passionate").
+Generated praise draws on generic virtues: "dedicated," "passionate," "a true team player." The epideictic topics work through virtues the community has named and deeds that show them. A writer supplies both, and the model can then shape the citation.
 
-**Grounds:** The epideictic topics work through virtues the particular audience values, shown in specific acts.
+**Claim:** Generated praise draws on generic virtues.
+
+**Grounds:** The epideictic topics work through virtues the community has named, which a model does not know.
+
+The block below applies special topics of epideictic oratory inside a larger prompt that already states the task.
+
+```markdown
+## Principle: special topics of epideictic oratory
+Praise the person in the Reference section for the named virtues, each
+shown by a specific deed.
+- Name each virtue the team has said it values.
+- Give one deed for each, with a number or date.
+
+## Reference: virtues and deeds
+[List the team's stated values and the person's deeds.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

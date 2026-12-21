@@ -60,14 +60,34 @@ Declamation trained the whole art at once: invention, arrangement and style unde
 ## Example: a modern suasoria
 <!-- type: example -->
 
-In a product strategy course, each student writes a one-page memo advising a named founder whether to open-source the company's core library. The founder and the dilemma are specific; the memo has to persuade that person, not a general reader. That is a suasoria.
+In a product strategy course, each student writes a one-page memo advising a named founder whether to open-source the company's core library. The founder and the dilemma are realistic: competitors are catching up, but the library is the company's main asset. The memo must recommend one course and answer the strongest objection to it.
 
-## Machine rhetorics: declamation with a sparring partner
+A suasoria was the declamation in which students advised a historical figure facing a decision. The modern version keeps the structure: a specific person, a real dilemma, a recommendation. Students who write the memo learn more about deliberative argument than students who write a general essay about open source, because they have to commit.
+
+## Machine rhetorics: a sparring partner
 <!-- type: machine-rhetorics -->
+
+A model can play the opposing side or the audience in a declamation exercise. A student drafts the memo, then asks the model to respond as the founder, raising the objection a founder would most likely raise. The student revises to answer it. The model does not write the memo; it plays the listener.
 
 **Claim:** A language model can play the opposing side or the audience in a declamation exercise.
 
-**Grounds:** Assigning the model the role of the figure being advised, or of opposing counsel in a controversia, gives students a responsive audience. **Qualifier:** the model's objections tend to be predictable, so the exercise works best when students are also asked to anticipate objections it did not raise.
+**Grounds:** Assigning the model the listener's role gives the student a responsive audience without the model writing the argument.
+
+**Qualifier:** The student should still test the argument on a human reader before treating it as finished.
+
+The block below applies declamation inside a larger prompt that already states the task.
+
+```markdown
+## Principle: declamation
+Respond to the memo in the Reference section as the person it
+addresses, raising the strongest objection that person would have.
+- Stay in role.
+- Raise one objection, specifically.
+- Do not rewrite the memo.
+
+## Reference: memo and person
+[Paste the memo and describe the person it advises.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

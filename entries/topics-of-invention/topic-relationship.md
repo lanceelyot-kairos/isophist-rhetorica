@@ -60,17 +60,34 @@ The topic of relationship gathers four kinds of argument. Cause and effect consi
 
 Causal and conditional arguments are the backbone of persuasion about the future. They fail through the familiar fallacies: mistaking sequence for cause, ignoring other causes, and treating contraries as if no middle ground existed.
 
-## Example: a case for code review
+## Example: an argument from cause and effect
 <!-- type: example -->
 
-"If every change gets a second reader, then most defects are caught before release. Skipping review does not save time; it moves the time to the incident queue." The argument uses antecedent and consequence, then the contrary.
+An engineering lead argues for mandatory code review: "If every change gets a second reader, most defects are caught before release. Skipping review does not save time; it moves the time to the incident queue. Last quarter, 70 percent of our incidents came from unreviewed changes."
 
-## Machine rhetorics: see the set page
+The topic of relationship includes cause and effect, antecedent and consequence, contraries and contradictions. The lead argues from cause to effect, then backs the causal claim with the team's own data. The data is what makes the cause credible. Review becomes mandatory the next week.
+
+## Machine rhetorics: confident causation
 <!-- type: machine-rhetorics -->
+
+Generated text states causal claims more confidently than the evidence warrants. "X leads to Y" is easy to write. The topic of relationship is strongest when each causal claim is backed by data, and a prompt can ask for that.
 
 **Claim:** Generated text states causal claims more confidently than the evidence warrants.
 
-**Grounds:** "X leads to Y" is easy to write. The topic asks what else could cause Y, which the writer must check.
+**Grounds:** Causal phrasing is easy to produce, and it carries weight whether or not evidence supports it.
+
+The block below applies topic of relationship inside a larger prompt that already states the task.
+
+```markdown
+## Principle: topic of relationship
+State each causal claim in the Reference section with the evidence for
+it, and mark any claim without evidence.
+- Use "because" or "leads to" only where evidence is given.
+- Name the evidence in the same sentence.
+
+## Reference: claims and evidence
+[List each causal claim and its evidence.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

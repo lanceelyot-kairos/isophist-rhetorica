@@ -52,17 +52,35 @@ How rhetorical skill comes about has been argued since the beginning of the disc
 
 Most of the tradition settles on all three working together, with practice doing more than either side of the old argument usually admits. Silva's sample analysis makes the point with Lincoln: his limited schooling invites talk of homespun genius, but the Gettysburg Address is better explained by long years of speaking to crowds and learning what worked.
 
-## Example: a new technical writer
+## Example: talent, theory and practice in one quarter
 <!-- type: example -->
 
-A new hire writes clear sentences (talent), learns the team's style guide and information types (theory) and drafts fifty task topics under review in the first quarter (practice). By the end of the quarter, the practice is what shows in the work.
+A newly hired technical writer writes clear sentences from the first week; that is talent. In the first month the writer learns the team's style guide and its five information types; that is theory. By the end of the quarter the writer has drafted fifty task topics, each reviewed by a senior writer; that is practice.
+
+Cicero's speakers weighed three sources of rhetorical skill: nature, art and exercise. The writer's manager sees the three combine. Talent made the early drafts readable. Theory made them consistent with the rest of the docs. Practice, with review, is what made them good: the last ten topics needed half the edits of the first ten.
 
 ## Machine rhetorics: ability and the tool
 <!-- type: machine-rhetorics -->
 
+Generative AI reopens Cicero's question: if a model supplies fluent prose, which of the three sources is the writer still developing? Fluency was once the visible sign of talent. Now theory, knowing what a text needs, and practice in judging and revising carry more of the load.
+
 **Claim:** Generative AI reopens Cicero's question: if a model supplies fluent prose, which of the three sources is the writer still developing?
 
 **Grounds:** The model covers some surface fluency, so theory (knowing what a genre needs) and practice in judging and revising carry more of the load. **Qualifier:** this holds for writers who still compose and revise; writers who only accept outputs develop little of any of the three.
+
+The block below applies rhetorical ability inside a larger prompt that already states the task.
+
+```markdown
+## Principle: rhetorical ability
+Review the draft in the Reference section as a coach for a developing
+writer. Name one strength, one principle to apply and one exercise to
+practice.
+- Tie the principle to the style guide or information types given.
+- Make the exercise specific and short.
+
+## Reference: draft and standards
+[Paste the draft and the relevant style rules.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

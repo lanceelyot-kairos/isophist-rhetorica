@@ -57,17 +57,35 @@ The topics special to [deliberative oratory](../branches-of-oratory/deliberative
 
 Deliberative audiences decide between futures, so arguments from advantage persuade most directly. The good and the unworthy matter when advantage alone would lead somewhere the audience would be ashamed of.
 
-## Example: choosing a vendor
+## Example: the good and the advantageous in a vendor choice
 <!-- type: example -->
 
-"The cheaper vendor saves us money this year (advantageous) but stores customer data in a way we'd be embarrassed to explain to customers (unworthy)." The recommendation weighs both pairs.
+A procurement lead compares two cloud vendors for customer data storage. The cheaper vendor saves $40,000 a year, which is advantageous. It also stores customer data in a region the company's privacy notice says it does not use, which customers would find unworthy if they learned of it. The recommendation weighs both pairs: "The cheaper vendor wins on cost, and choosing it would mean either changing our privacy notice or breaking it. I recommend the second vendor."
 
-## Machine rhetorics: see the set page
+The special topics of deliberative oratory come in two pairs: the advantageous and the disadvantageous, and the good and the unworthy. The memo uses both, and the second pair decides it.
+
+## Machine rhetorics: the missing pair
 <!-- type: machine-rhetorics -->
+
+Generated pro-and-con lists cover advantage and disadvantage, cost, speed and risk, and often omit the good and the unworthy. The ethical question has to be asked for. A prompt that names both pairs produces a fuller deliberation.
 
 **Claim:** Generated pro-and-con lists cover advantage and disadvantage and often omit the good and the unworthy.
 
-**Grounds:** Asking explicitly about what would be honorable or shameful brings in the ethical pair.
+**Grounds:** Asking explicitly for the good and the unworthy brings in the ethical considerations a cost-benefit list leaves out.
+
+The block below applies special topics of deliberative oratory inside a larger prompt that already states the task.
+
+```markdown
+## Principle: special topics of deliberative oratory
+Weigh each option in the Reference section under both pairs of
+deliberative topics: advantageous and disadvantageous, good and
+unworthy.
+- Give one sentence for each pair for each option.
+- Recommend one option and say which pair decided it.
+
+## Reference: options
+[Describe the options and the facts about each.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

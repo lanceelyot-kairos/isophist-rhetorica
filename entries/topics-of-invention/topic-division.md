@@ -60,17 +60,34 @@ The topic of division has two forms in Silva. Whole and parts amplifies or clari
 
 Division makes a large claim manageable by showing its parts, and it persuades through apparent completeness. It misleads when the division leaves out a part, or when an adjunct is treated as proof of a subject it does not always accompany.
 
-## Example: scoping a project
+## Example: dividing a vague status into parts
 <!-- type: example -->
 
-"The migration has three parts: content, links and redirects. Content is done; links are half done; redirects have not started." Division turns a vague status into a checkable one.
+A program manager is asked how a website migration is going. "Mostly done" is the first answer. The manager divides it instead: "The migration has three parts: content, links and redirects. Content is done. Links are half done. Redirects have not started, and they're the part that breaks search rankings if we get them wrong."
 
-## Machine rhetorics: see the set page
+The topic of division describes a whole by its parts. It turns a vague status into a checklist and shows where the risk is. The director moves an engineer onto redirects that afternoon. "Mostly done" would have hidden the one part that mattered most.
+
+## Machine rhetorics: tidy groups of three
 <!-- type: machine-rhetorics -->
+
+Models divide subjects readily, often into tidy groups of three whether or not the subject has three parts. A division should follow the subject's real parts. Supplying the parts, or asking the model to justify its division, keeps it honest.
 
 **Claim:** Models divide subjects readily, often into tidy groups of three whether or not the subject has three parts.
 
-**Grounds:** A division should follow the subject. Checking for missing or overlapping parts is the writer's job.
+**Grounds:** A division should follow the subject's real structure, not a preferred number.
+
+The block below applies topic of division inside a larger prompt that already states the task.
+
+```markdown
+## Principle: topic of division
+Divide the subject in the Reference section into its real parts and
+give the status of each.
+- Use the number of parts the subject has.
+- Mark the part with the most risk.
+
+## Reference: subject and parts
+[Describe the subject and its parts with status.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

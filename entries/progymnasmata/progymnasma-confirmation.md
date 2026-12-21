@@ -82,12 +82,24 @@ Set beside the refutation, the example shows that the dispute turns on one quest
 ## Machine rhetorics: argue it, then check it
 <!-- type: machine-rhetorics -->
 
+A product manager asks a model whether a vendor's case study is credible. The answer is balanced and vague. Asked instead to confirm the case study under the six criteria, and then in a separate request to refute it under the same criteria, the model produces two arguments whose differences show exactly which criteria are weak: the measurement period is clear, but the comparison group is missing.
+
 **Claim:** Asking a model to confirm and then refute the same claim exposes the weak points faster than asking it for a balanced view.
 
 **Grounds:** A request for balance tends to produce a hedged middle position. Two separate one-sided cases, each held to the six criteria, show where each side is strong and where it is thin.
 
-> [!task]
-> Prompt pattern: "Make the strongest case that this claim is true, testing it against clarity, probability, possibility, consistency, fit and usefulness. Then make the strongest case that it is false, using the opposite tests. Do not reconcile them."
+The block below applies confirmation inside a larger prompt that already states the task.
+
+```markdown
+## Principle: confirmation
+Confirm the claim in the Reference section under each of the six
+criteria: clear, credible, possible, logical, consistent and fitting.
+- Give one sentence of evidence for each criterion.
+- Mark any criterion where the evidence is thin.
+
+## Reference: claim
+[Paste the claim or story to confirm.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

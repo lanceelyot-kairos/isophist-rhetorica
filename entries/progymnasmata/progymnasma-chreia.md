@@ -79,20 +79,31 @@ Blaise Pascal ended the sixteenth of his *Provincial Letters* (1656) by apologiz
 
 A sketch through the headings: Pascal, a mathematician as well as a writer, knew what compression costs (praise). Short writing takes longer than long writing (paraphrase), because cutting means deciding what matters (cause). A writer who never cuts hands those decisions to the reader (contrast). Editing a draft is like packing a small suitcase (comparison). A two-page proposal that went through four drafts gets read; a ten-page one sent on the first pass does not (example). Style guides from Strunk onward say the same (testimony). So the hour spent cutting is time given back to the reader (epilogue).
 
-## Machine rhetorics: attribution and amplification
+## Machine rhetorics: a verified saying, then the headings
 <!-- type: machine-rhetorics -->
+
+A writer asks a model for a LinkedIn post "built on a famous quote about editing." The model offers a line attributed to Hemingway that Hemingway never wrote, then expands it fluently. The writer catches it only because the quotation sounds too neat. Supplying a verified quotation with its source and asking the model to expand it through the chreia's headings produces a post whose authority holds up.
 
 **Claim:** The testimony step is where AI-assisted chreiai most often go wrong, because language models can produce quotations and attributions that sound right and are not.
 
 **Grounds:** Misattributed quotations are common in circulation, and a model that has absorbed that circulation can repeat or blend them. A chreia depends on a named source, so the error lands on the part of the piece that carries authority.
 
-> [!principle]
-> Check every attributed saying against a primary source before it stays in a draft, and record where you found it.
+**Qualifier:** The headings give the expansion its shape; the writer still checks the source before the post goes out.
 
-The chreia's headings also make a sturdy outline for a quote-led post or short essay, a common genre on professional networks.
+The block below applies chreia inside a larger prompt that already states the task.
 
-> [!task]
-> Prompt pattern: "Expand this verified quotation into a short post using these moves, in order, dropping any that do not fit: paraphrase, reason, contrast, comparison, example, conclusion. Do not add other quotations."
+```markdown
+## Principle: chreia
+Expand the verified saying in the Reference section into a short piece
+using the chreia's moves in order: praise of the speaker, paraphrase,
+cause, contrast, comparison, example, testimony, conclusion.
+- Drop any move that does not fit.
+- Add no other quotations.
+- Name the source of the saying in the first two sentences.
+
+## Reference: saying and source
+[Paste the exact quotation and where it appears, with the speaker's name.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

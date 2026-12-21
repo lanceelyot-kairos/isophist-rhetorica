@@ -63,17 +63,34 @@ Most imitative exercises took one of two shapes: keep the model's form and suppl
 
 A common misreading holds that imitation meant copying style only. Quintilian and Erasmus both teach students to imitate a model's arguments and content as well. The method can go wrong: servile imitation of one author (the Renaissance cult of Cicero) or copying a model's worst habits. Its strength is that it gives students ready ways to express themselves and trains them to see exactly what makes a model work.
 
-## Example: imitating a competitor's onboarding guide
+## Example: borrowing a form, writing new content
 <!-- type: example -->
 
-A writer admires how a competitor's onboarding guide opens each chapter with the user's goal. She keeps that form and writes her own product's chapters inside it: same opening move, different content.
+A technical writer admires how a competitor's onboarding guide opens each chapter with the user's goal in one sentence, then lists what the user needs before starting. The writer keeps that form and writes the product's own chapters in it: "Goal: send your first invoice. You'll need: a customer record and a product price."
+
+Imitation was the practical counterpart to theory in Roman and Renaissance schooling. The writer does not copy a word of the competitor's content. What transfers is the shape, and with it the insight about what readers need first. Usability testing shows new users finish setup faster with the new chapter openings.
 
 ## Machine rhetorics: imitation is what models do
 <!-- type: machine-rhetorics -->
 
+Imitation is the closest classical analogue to how language models produce text, and it is also the best way to direct them. Giving a model one strong example of the form wanted, with a note on what to imitate and what not to, produces closer results than any description of the form.
+
 **Claim:** Imitation is the closest classical analogue to how language models produce text, and it is also the best way to direct them.
 
-**Grounds:** Models reproduce patterns found in the content that shaped them. Supplying a model text and asking for "this form with new content" or "this content in a new form" uses the two classic imitation moves. **Qualifier:** The old warning about servile imitation applies; a single example invites close copying, so several varied models give better results.
+**Grounds:** A model given an example of the target form produces it more reliably than one given only a description.
+
+The block below applies imitation inside a larger prompt that already states the task.
+
+```markdown
+## Principle: imitation
+Write new content in the form of the model passage in the Reference
+section. Imitate its structure, not its wording or content.
+- Name the features of the form you are imitating.
+- Use only the new content given.
+
+## Reference: model and content
+[Paste one model passage and the new content to write.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -79,16 +79,25 @@ Each of the six questions has an answer in that paragraph. The account saves its
 ## Machine rhetorics: accounts a machine can reuse
 <!-- type: machine-rhetorics -->
 
+A help center's incident summaries are stored in a knowledge base that an internal assistant draws on. Summaries written as stories ("It was a hectic afternoon...") are hard for the assistant to use; it cannot tell when, what or who. Summaries that answer the narrative exercise's six questions in plain sentences are retrieved and quoted accurately.
+
 **Claim:** A narrative that answers the six questions explicitly is easier for retrieval systems to split, store and cite than one that leaves them implied.
 
 **Grounds:** Who, when and where correspond to fields that structured content and schema.org already define (agent, date, location). Stated outright, they survive when a passage is cut out of its document and served on its own.
 
-**Claim:** When a model is asked to write an account from incomplete notes, it tends to supply missing facts that sound right.
+The block below applies narrative inside a larger prompt that already states the task.
 
-**Qualifier:** How often this happens depends on the model and the request; it is a risk to check for, not a certainty.
+```markdown
+## Principle: narrative
+Retell the event in the Reference section so that it answers who,
+what, when, where, how and why, in clear sentences.
+- Put the facts in the order they happened.
+- Answer each question explicitly.
+- Add no interpretation.
 
-> [!principle]
-> Give the model the facts for all six questions, and ask it to mark any gap rather than fill it.
+## Reference: event
+[Paste the notes or logs about what happened.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

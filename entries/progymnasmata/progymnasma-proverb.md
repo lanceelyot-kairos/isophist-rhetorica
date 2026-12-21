@@ -80,14 +80,26 @@ A sketch through the headings: the advice is old in journalism and still underus
 ## Machine rhetorics: the unearned maxim
 <!-- type: machine-rhetorics -->
 
+Generated paragraphs often close on a maxim the paragraph did not earn: "After all, clarity is kindness." The proverb exercise reverses the order. It starts from the maxim and earns it through the headings, so the maxim arrives as a conclusion the reader has been led to.
+
 **Claim:** The aphoristic closing line is one of the most recognizable marks of machine-generated prose.
 
 **Grounds:** Checklists for spotting AI-sounding writing, including the slop check used in this collection's workflow, flag the one-line closer: a short, quotable maxim appended to a paragraph that did not argue for it.
 
-**Warrant:** A maxim persuades only when the reader has seen why it holds. Appended without support, it reads as filler.
+The block below applies proverb inside a larger prompt that already states the task.
 
-> [!principle]
-> Treat a maxim as a thesis to amplify, not a line to end on. If a draft closes with one, either add the reasons and examples that earn it or cut it.
+```markdown
+## Principle: proverb
+Expand the maxim in the Reference section into a short essay using the
+proverb exercise's headings: praise, paraphrase, cause, contrast,
+comparison, example, testimony, conclusion.
+- Drop any heading that does not fit.
+- Use only real examples and verified testimony.
+- Do not close with a new maxim.
+
+## Reference: maxim and example
+[State the maxim and one real example of it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -71,21 +71,32 @@ Praise also needs specifics. Adjectives tell the audience what to feel; a descri
 ## Example: a retirement tribute
 <!-- type: example -->
 
-Subject: a technical editor retiring after many years.
+Subject: Robin, a technical editor retiring after many years.
 
-She came to editing from lab science, and kept a scientist's patience with evidence (origins). She learned the trade on a print manual that went through nine editions (upbringing). She rewrote the team's style guide so that a new hire could use it on day one, and she answered every question in the review queue with an example, not a rule (deeds). Other editors corrected sentences; she taught writers to correct their own (comparison). If any of us leaves a page clearer than we found it, that is her work continuing (epilogue).
+Robin came to editing from lab science and kept a scientist's patience with evidence (origins). Robin learned the trade on a print manual that went through nine editions (upbringing). Robin rewrote the team's style guide so that a new hire could use it on day one, and answered every question in the review queue with an example, not a rule (deeds). Other editors corrected sentences; Robin taught writers to correct their own (comparison). If any of us leaves a page clearer than we found it, that is Robin's work continuing (epilogue).
 
 ## Machine rhetorics: praise and sycophancy
 <!-- type: machine-rhetorics -->
+
+A writer pastes a draft into a model and asks for feedback. The reply opens: "This is a thoughtful, well-structured piece that showcases your expertise." The writer asked for evaluation and got an encomium. The headings of praise are useful when praise is the task, as in a retirement tribute, and misplaced when the writer needs to know what to fix.
 
 **Claim:** Unprompted praise in AI output is a misplaced encomium: the headings of praise applied where the user asked for evaluation.
 
 **Grounds:** Language models are often observed to praise a user's work or idea before, or instead of, assessing it. The encomium shows why such praise rings hollow: it skips the deeds and offers adjectives.
 
-**Qualifier:** Praise is not the problem. Praise without specifics, or in place of an assessment, is.
+The block below applies encomium inside a larger prompt that already states the task.
 
-> [!principle]
-> Ask for praise and critique separately, and require that any praise point to a specific feature of the work.
+```markdown
+## Principle: encomium
+Write praise for the subject in the Reference section using the
+encomium's headings: origins, upbringing, deeds and comparison.
+- Ground every heading in a fact given.
+- Spend the most words on deeds.
+- Use no praise that would fit anyone.
+
+## Reference: subject
+[Give facts about the person's background, development and specific deeds.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

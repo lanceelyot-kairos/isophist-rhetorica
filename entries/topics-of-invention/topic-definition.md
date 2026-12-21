@@ -61,17 +61,34 @@ The topic of definition invites a speaker to consider the larger group a thing b
 
 Whoever sets the definition often wins the argument, since the conclusion follows from the class. Definitions persuade when the audience accepts the class and fail when the subject's differences from the class matter more than its likeness.
 
-## Example: classifying a change
+## Example: arguing from the class
 <!-- type: example -->
 
-"This is a breaking change, like every change that removes a public field, so it needs a major version." The argument moves from the class (changes that remove public fields) to the rule.
+In an API review, an engineer argues: "This is a breaking change, like every change that removes a public field, so it needs a major version." The argument moves from the class, changes that remove public fields, to the case, and the class carries a rule: breaking changes need major versions.
+
+The topic of definition considers the larger group a thing belongs to. Here the definition does the work. Once the change is classified, the versioning rule follows without further debate. Someone asks whether the field was really public; the docs show it was, and the major version is approved.
 
 ## Machine rhetorics: definitions in prompts
 <!-- type: machine-rhetorics -->
 
+Definitions supplied in a prompt shape a model's output more than almost any other instruction. If the prompt defines "breaking change," the model will classify changes by that definition. If it does not, the model will use a general sense that may not match the team's rule.
+
 **Claim:** Definitions supplied in a prompt shape a model's output more than almost any other instruction.
 
-**Grounds:** If the prompt defines "a good release note," the model argues from that class. Writing the definition deliberately is applying this topic to the model itself.
+**Grounds:** If the prompt defines a key term, the model classifies by that definition; otherwise it uses a general sense.
+
+The block below applies topic of definition inside a larger prompt that already states the task.
+
+```markdown
+## Principle: topic of definition
+Classify each item in the Reference section using the definition
+given, then state the rule that follows.
+- Quote the definition.
+- Say which class each item belongs to and why.
+
+## Reference: definition and items
+[Give the definition, the rule for the class and the items to classify.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -82,17 +82,26 @@ The expanded version gives the editor a line of direct speech and an image (the 
 ## Machine rhetorics: expanding and condensing on request
 <!-- type: machine-rhetorics -->
 
+A writer asks a model to "make this paragraph shorter," then later to "make it longer." The shorter version drops the one fact that mattered; the longer one adds adjectives. The fable exercise trains the skill behind both requests: keep the moral and the plot's turning point in every version, and change only the detail around them.
+
 **Claim:** Expanding and condensing are among the edits writers most often ask an AI system to make, and the fable exercise trains the judgment both edits need.
 
 **Grounds:** Requests to lengthen, shorten, summarize or "flesh out" a passage are routine in AI-assisted drafting. The fable exercise gives a test for either direction: the moral has to survive, and nothing should be added that the moral does not need.
 
-**Qualifier:** A model given no stated point has nothing to protect, so the test only works if the writer names the point first.
+The block below applies fable inside a larger prompt that already states the task.
 
-> [!principle]
-> When you ask a model to expand or condense, state in the request the point that must survive, then check the result against that point before anything else.
+```markdown
+## Principle: fable
+Write two versions of the story in the Reference section: one bare,
+one expanded. Keep the same moral and turning point in both.
+- In the bare version, keep only the events that lead to the moral.
+- In the expanded version, add detail of place, character and speech,
+  not new events.
+- State the moral in the same words at the end of both.
 
-> [!task]
-> Prompt pattern: "This passage must make one point: [moral]. Expand it to about [length] by adding direct speech and concrete detail. Do not add new claims or a closing moral of your own."
+## Reference: story and moral
+[Give the story's events and its moral.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

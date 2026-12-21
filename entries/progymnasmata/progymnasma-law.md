@@ -81,15 +81,24 @@ It is consistent with the university's existing academic integrity code (legalit
 ## Machine rhetorics: headings for an AI policy
 <!-- type: machine-rhetorics -->
 
+A department asks a model to draft an AI-use policy for a course. The draft is a list of rules with no rationale. Run through the law exercise's six headings, it gains a case for each rule: whether it is clear, consistent with existing policy, possible to follow and enforce, just to students, and useful for learning. Two rules fail the "possible" test, since nobody can detect them, and are rewritten.
+
 **Claim:** The six headings make a ready framework for drafting and reviewing AI-use policies in courses and organizations.
 
 **Grounds:** AI-use policies are laws in the exercise's sense: specific rules for a community, argued for and against. Drafts often rest on one heading, usually legality or integrity, and leave practicability and consequences unexamined.
 
-> [!task]
-> Review pattern: test a draft AI policy against all six headings. For each, write one sentence for and one against. A heading with no answer on either side marks a gap in the draft.
+The block below applies law inside a larger prompt that already states the task.
 
-> [!note] For Lance
-> This entry ties most directly to your Pedagogy 2026 piece. If you want, the course-policy example could be replaced with one from your own syllabus.
+```markdown
+## Principle: law
+Defend or attack the policy in the Reference section under the six
+headings: clear, consistent, possible, just, legal and expedient.
+- Give one or two sentences for each heading.
+- Mark any rule that fails a heading and suggest a revision.
+
+## Reference: policy
+[Paste the policy text and the existing rules it must fit with.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

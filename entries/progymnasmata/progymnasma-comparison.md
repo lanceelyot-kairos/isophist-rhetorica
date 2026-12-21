@@ -78,15 +78,28 @@ Subjects: a long onboarding manual and a short checklist with links.
 
 The manual was written by a committee over several years; the checklist by one writer in a week (origins). The manual grew by adding a chapter for every new tool; the checklist by removing any step that new hires skipped (upbringing). New hires read the first chapter of the manual and then asked colleagues; they finished the checklist on day one and asked better questions (deeds). Keep the manual as reference, and hand people the checklist first (epilogue).
 
-## Machine rhetorics: tables and parallel treatment
+## Machine rhetorics: parallel treatment in a table
 <!-- type: machine-rhetorics -->
+
+Asked to compare two onboarding guides, a model produces a table with ten rows. The manual gets detailed entries; the checklist gets "N/A" in four rows, because the model filled the table from the manual's features. The exercise's rule, treat both subjects under the same headings with equal care, is the check that catches it.
 
 **Claim:** The comparison table, a common form in AI-assisted writing, is the synkrisis rule made visual, and it fails in the same way the exercise warned against when the rows do not share headings.
 
 **Grounds:** A table forces each subject to answer the same questions, which is the parallel treatment the handbooks required. Generated comparisons in prose, by contrast, often describe one option fully and then the other, leaving the reader to line them up.
 
-> [!task]
-> Prompt pattern: "Compare A and B on these headings, in this order, in a table with one row per heading. After the table, state in two sentences which one fits [situation] better and why."
+The block below applies comparison inside a larger prompt that already states the task.
+
+```markdown
+## Principle: comparison
+Compare the two subjects in the Reference section under the same
+headings, giving each the same depth.
+- Use the encomium headings: origins, upbringing, deeds, comparison.
+- Write one sentence for each subject under each heading.
+- Do not mark a heading "not applicable" for one subject only.
+
+## Reference: subjects
+[Describe both subjects with facts for each heading.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

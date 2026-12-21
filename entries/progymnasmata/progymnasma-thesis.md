@@ -85,14 +85,26 @@ The question stays general. Whether one writer should disclose one use in one ar
 ## Machine rhetorics: both sides, not the middle
 <!-- type: machine-rhetorics -->
 
+Asked whether writers should disclose AI assistance, a model gives a balanced overview: "There are good arguments on both sides, and the answer depends on context." The thesis exercise asks for something else: the strongest case for each side, argued fully, before any judgment.
+
 **Claim:** Asked about a disputed question, language models often give a balanced overview instead of a thesis, so the exercise is a useful corrective.
 
 **Grounds:** A survey of views reports that a question is disputed but argues neither side. The thesis demands a position, a full case for it and a direct answer to the other side.
 
-**Qualifier:** A balanced overview has its uses, as a starting point. It is not an argument.
+The block below applies thesis inside a larger prompt that already states the task.
 
-> [!task]
-> Prompt pattern: "Argue this general question from one side, using an introduction, proof, refutation of the strongest opposing argument, and a conclusion. Draw arguments from legality, justice, expediency, practicability, decency and consequences. Then do the same for the other side."
+```markdown
+## Principle: thesis
+Argue the question in the Reference section from both sides under the
+thesis headings: just, legal, expedient, possible, honorable and
+consequences.
+- Write the strongest case for each side.
+- Do not give a balanced middle position.
+- The writer will choose.
+
+## Reference: question
+[State the general question.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

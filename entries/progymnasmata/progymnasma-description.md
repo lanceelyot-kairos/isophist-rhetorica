@@ -78,15 +78,28 @@ Subject: a chart on a product page.
 
 The description moves in the order the chart is read, left to right, and ends on the result that matters.
 
-## Machine rhetorics: alt text and image descriptions
+## Machine rhetorics: alt text as working ekphrasis
 <!-- type: machine-rhetorics -->
+
+An image-description tool writes alt text for a product chart: "A line chart with blue and orange lines, x-axis labeled with months, y-axis labeled with numbers, and a legend in the top right." Every element is named and the chart's point is missing. Asked to describe the chart in natural order, starting with what it shows and ending with the single trend that matters, the tool produces alt text a screen reader user can act on.
 
 **Claim:** Alt text is a working form of ekphrasis, and the exercise's two rules, natural order and a complete picture, are good tests for machine-generated image descriptions.
 
 **Grounds:** Accessibility guidance asks image descriptions to convey what the image shows and why it is there. Generated descriptions often list objects without an order or miss the point of the image, as in describing a chart's colors but not its trend.
 
-> [!task]
-> Review pattern for generated alt text: does it move through the image in an order a listener can follow, and does it end on what the image is there to show? Revise if either answer is no.
+The block below applies description inside a larger prompt that already states the task.
+
+```markdown
+## Principle: description
+Describe the image in the Reference section in natural order, so a
+reader who cannot see it gets the complete picture.
+- Name the kind of image first.
+- Describe what it shows from start to finish, in order.
+- End with the point the surrounding text needs.
+
+## Reference: image and context
+[Describe the image and paste the paragraph it appears in.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

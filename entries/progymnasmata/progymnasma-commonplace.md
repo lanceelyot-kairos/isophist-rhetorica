@@ -78,17 +78,29 @@ Vice: replying to all when one person needed the answer.
 
 Brevity is a courtesy to people's time; the reply-all spends it freely (contrary). A direct reply reaches the one person who asked, quickly and without noise (comparison). The proverb "silence is golden" was never truer than in a forty-person thread (proverb). Ask whether any company policy encourages it (legality), whether it is fair to the thirty-nine people who did not ask (justice), whether it moves the work forward (expediency), whether a direct reply is easy (practicability), whether it respects colleagues (decency), and what follows when everyone does it (consequences).
 
-## Machine rhetorics: the pull toward the general
+## Machine rhetorics: pulling the general back to the case
 <!-- type: machine-rhetorics -->
+
+A team asks a model to write a short piece against reply-all emails. The draft is a commonplace in the ordinary sense: "In today's busy workplace, unnecessary emails waste everyone's time." Every sentence could apply to any office. Given the exercise's headings and one real case, a reply-all that reached 2,000 people about a parking change, the model produces a piece readers recognize as about their own company.
 
 **Claim:** Language model output tends to drift toward the commonplace in the ordinary sense: general statements that apply to any case.
 
 **Grounds:** Generated text often states broad truths about a subject instead of facts about the case at hand. The ancient exercise started general on purpose and then moved, in the next exercises, to one person and one occasion.
 
-**Warrant:** A general claim earns its place only when the writing then applies it to something specific.
+The block below applies commonplace inside a larger prompt that already states the task.
 
-> [!principle]
-> When a draft states a general truth, follow it with the specific case it explains, or cut it.
+```markdown
+## Principle: commonplace
+Amplify the fault in the Reference section using the commonplace's
+headings: contrary, exposition of the fault, comparison, intention,
+digression, rejection of pity, legality, justice, expediency,
+possibility, consequence.
+- Drop any heading that does not fit.
+- Tie at least two headings to the real case given.
+
+## Reference: fault and case
+[Name the fault and describe one real case of it in this workplace.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

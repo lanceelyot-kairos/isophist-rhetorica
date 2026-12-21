@@ -78,15 +78,26 @@ It began as a one-time request from a manager who has since left (origins). It g
 ## Machine rhetorics: softened critique
 <!-- type: machine-rhetorics -->
 
+A team asks a model for a frank case against a quarterly report it wants to retire. The draft hedges: "While the report has served the team in some ways, there may be opportunities to streamline." The vituperation headings give the critique a shape the model will follow: bad origins, poor development and deeds that show the fault.
+
 **Claim:** Language models tend to soften critique, which makes vituperation one of the harder exercises to complete with AI assistance.
 
 **Grounds:** Asked for criticism, models commonly add qualifications, balancing praise or suggestions for improvement that the request did not call for. That habit protects against cruelty but also blunts a case that should be made plainly.
 
-> [!task]
-> Prompt pattern: "Using these headings in order (origins, development, effects, comparison, conclusion), make the case against this practice. Base each point on a specific effect. Do not add balancing praise."
+The block below applies vituperation inside a larger prompt that already states the task.
 
-> [!note] For Lance
-> Worth deciding whether this collection should say anything about the ethics of invective in the classroom. I left that to you.
+```markdown
+## Principle: vituperation
+Make the case against the subject in the Reference section using the
+encomium's headings turned to blame: origins, development and deeds
+that show the fault.
+- Ground each heading in a fact given.
+- Do not soften the conclusion.
+- Aim the blame at the process or thing, not at any person.
+
+## Reference: subject
+[Give facts about the subject's origins, growth and effects.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

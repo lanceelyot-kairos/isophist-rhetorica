@@ -83,14 +83,27 @@ The speech is plain, short and a little rough, which fits the speaker and the ho
 ## Machine rhetorics: personas and system prompts
 <!-- type: machine-rhetorics -->
 
+A support team writes a system prompt: "You are a friendly, helpful support assistant." The replies sound like every other assistant. The team rewrites it as an impersonation exercise: who the speaker is, what situation they are in, what they feel and what they would never say. The new replies have a recognizable voice and stop promising things the team cannot deliver.
+
 **Claim:** Writing a persona or system prompt for a language model is a form of ethopoeia: the writer specifies a character so that generated speech fits it.
 
 **Grounds:** System prompts commonly describe who the model should speak as, its knowledge, its tone and its limits. The ancient exercise names the same variables: speaker, situation, emotion, style and time frame.
 
-**Warrant:** If the variables are the same, the exercise's test applies too: would these words come only from this speaker?
+The block below applies impersonation inside a larger prompt that already states the task.
 
-> [!task]
-> Persona checklist: name the speaker, the situation, what they want, the style qualities (plain or ornate, brief or full) and what they know of the past and expect of the future. Then test sample output by asking whether anyone else could have said it.
+```markdown
+## Principle: impersonation
+Write what the person in the Reference section would say in the
+situation given, in their voice.
+- Move through past, present and future: what happened, how it is now,
+  what comes next.
+- Use the speaker's own habits of speech.
+- Do not have the speaker say anything the Reference section rules
+  out.
+
+## Reference: speaker and situation
+[Describe the speaker, their situation, how they feel and what they would never say.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

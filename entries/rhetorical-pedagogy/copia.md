@@ -53,17 +53,35 @@ Copia was both a goal and a method of Renaissance rhetorical instruction, and it
 
 Copia is a means, not an end. Erasmus's famous chapter gives several hundred versions of "Your letter pleased me greatly," but the point of having many versions is choosing the one that fits. Abundance without [decorum](../encompassing-terms/decorum.md) produces the swollen style the tradition criticized.
 
-## Example: a subject line, many ways
+## Example: fifteen subject lines and a test
 <!-- type: example -->
 
-A writer drafting a product launch email writes fifteen subject lines in five minutes: a question, a number, a benefit, a deadline, a quotation from a customer. She sends two to a test audience. The fifteen are copia; the test is decorum.
+A marketing writer drafting a product launch email writes fifteen subject lines in ten minutes, each using a different move: a question ("Still exporting reports by hand?"), a number ("3 clicks instead of 12"), a benefit, a deadline, a customer's words, a contrast and so on. The writer then cuts to the two that fit the audience best and sends both to a test group of 500.
+
+The fifteen are copia, abundance of expression and of matter. The cut is decorum. The winning line, the customer's words, outperforms the writer's first instinct by a third. Erasmus taught copia so that students would have choices; the choosing was the skill.
 
 ## Machine rhetorics: copia on demand
 <!-- type: machine-rhetorics -->
 
+A model will produce a hundred subject lines in seconds. They cluster around a few patterns: questions, numbers, "Introducing..." The writer's work shifts to copia of things, new arguments and real customer quotes, and to selection. Asking the model for variations by move, not just by wording, widens the range.
+
 **Claim:** Language models supply copia of words almost for free, which shifts the writer's work toward copia of things and toward selection.
 
 **Grounds:** A model will produce hundreds of rephrasings, but its variations tend to cluster around common patterns. Writers still need copia of ideas (new arguments, examples and angles) and the judgment to choose, which are the parts Erasmus valued most.
+
+The block below applies copia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: copia
+Write variations of the line in the Reference section, one for each
+move listed. Then mark the two that best fit the audience.
+- Use each move once: question, number, benefit, deadline, quotation,
+  contrast.
+- Use only real quotations from the Reference section.
+
+## Reference: line, audience and quotations
+[Give the subject, the audience and any real customer quotes.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

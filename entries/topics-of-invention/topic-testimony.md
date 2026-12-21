@@ -60,17 +60,35 @@ The topic of testimony draws on sources outside the speaker's own reasoning. Sil
 
 Testimony persuades through the credibility of its source, so it is only as strong as the audience's trust in that source. A single strong witness or document often outweighs a chain of reasoning.
 
-## Example: a policy change
+## Example: three kinds of testimony behind one proposal
 <!-- type: example -->
 
-A writer proposing shorter release notes cites the company's support logs (documents), a quote from the head of support (authority) and three customer interviews (witnesses). Each kind of testimony reaches a different reader.
+A writer proposes shorter release notes. The proposal cites three kinds of testimony: the company's support logs, showing that 60 percent of tickets after a release ask questions the notes already answered (documents); a quote from the head of support, who says agents stopped linking to the notes because they are too long (authority); and three customer interviews in which customers say they read only the first paragraph (witnesses).
 
-## Machine rhetorics: testimony that doesn't exist
+The topic of testimony draws on sources outside the speaker's reasoning. Each kind supports the claim differently, and together they are hard to dismiss. The proposal is adopted for the next release.
+
+## Machine rhetorics: testimony that does not exist
 <!-- type: machine-rhetorics -->
+
+The topic of testimony is where models fail most dangerously, by inventing authorities, quotations and documents. A generated proposal may cite "a 2023 study" that never happened. Testimony has to come from the writer's own sources, and every citation should be checked.
 
 **Claim:** The topic of testimony is where models fail most dangerously, by inventing authorities, quotations and documents.
 
-**Grounds:** Fabricated citations are a known failure. Every piece of testimony in a generated draft needs checking against its source.
+**Grounds:** Fabricated citations and quotations are a known failure of language models.
+
+The block below applies topic of testimony inside a larger prompt that already states the task.
+
+```markdown
+## Principle: topic of testimony
+Support the claim in the Reference section with only the testimony
+given, naming each source and its kind.
+- Use documents, authorities and witnesses as given.
+- Add no other sources.
+- Quote exactly.
+
+## Reference: claim and sources
+[State the claim and paste each source with its citation.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

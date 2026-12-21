@@ -62,17 +62,35 @@ The topic of comparison has two parts. Similarity and difference asks how someth
 
 Comparison carries a judgment from a familiar case to an unfamiliar one, which is why King's analogies persuade. It fails when the differences matter more than the likeness, and audiences are quick to point them out.
 
-## Example: justifying accessibility work
+## Example: arguing from the lesser to the greater
 <!-- type: example -->
 
-"We wouldn't ship a page that broke for a tenth of our users on one browser. Screen reader users are a larger group than that, and the page breaks for all of them." The argument works by degree: if the smaller failure is unacceptable, the larger one is more so.
+An accessibility lead argues for fixing screen reader problems on the checkout page: "We wouldn't ship a page that broke for a tenth of our users on one browser. Screen reader users are a larger group than that, by our own analytics, and the checkout page breaks for all of them."
+
+The topic of comparison includes similarity and difference, and degree: the greater and the lesser. The argument goes from a case the team already accepts, fixing a browser bug that affects 10 percent, to one it has neglected, a bug affecting a larger group completely. The comparison is fair because both are groups of users who cannot complete checkout. The fix is scheduled for the next sprint.
 
 ## Machine rhetorics: analogies on demand
 <!-- type: machine-rhetorics -->
 
+Models generate analogies fluently and rarely test them for breaking differences. The topic of comparison includes difference as well as similarity. A prompt that asks for the analogy and then for the differences that might break it produces a sounder argument.
+
 **Claim:** Models generate analogies fluently and rarely test them for breaking differences.
 
-**Grounds:** The topic of comparison includes the difference check. A writer should ask the model for the weaknesses of its own analogy.
+**Grounds:** The topic of comparison includes difference, which a model asked only for an analogy will skip.
+
+The block below applies topic of comparison inside a larger prompt that already states the task.
+
+```markdown
+## Principle: topic of comparison
+Argue from the case the audience accepts to the case in the Reference
+section, then list any difference that could break the comparison.
+- State the accepted case and the new case.
+- Say why the new case is equal or greater.
+- Name the strongest difference and answer it.
+
+## Reference: cases
+[Describe the accepted case and the new case, with numbers.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

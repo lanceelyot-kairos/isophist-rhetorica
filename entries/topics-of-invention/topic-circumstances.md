@@ -59,17 +59,35 @@ The topic of circumstances has two parts. The possible and impossible examines t
 
 Feasibility settles many arguments before value enters: an impossible plan needs no further refutation. Arguments from the past persuade when the situation has not changed in a way that matters.
 
-## Example: a roadmap review
+## Example: past fact as a test of feasibility
 <!-- type: example -->
 
-"We have shipped two of our last six quarterly commitments on time. Committing to four launches this quarter is not a plan; it's a wish." The argument uses past fact to judge what is possible.
+A roadmap review considers a plan to ship four major features next quarter. A product director points to the record: "We have shipped two of our last six quarterly commitments on time. Committing to four launches this quarter is not a plan; it's a wish. Let's commit to two and list the other two as stretch."
 
-## Machine rhetorics: see the set page
+The topic of circumstances has two parts: the possible and impossible, and past fact and future fact. The director argues from past fact to judge what is possible. The argument works because the record is real and everyone in the room knows it. The team commits to two and ships both.
+
+## Machine rhetorics: patterns instead of the record
 <!-- type: machine-rhetorics -->
+
+Models answer feasibility questions from general patterns, not the team's actual record. Asked whether four launches in a quarter is realistic, a model will discuss typical team capacity. The past-fact topic needs the team's own history, which the writer has to supply.
 
 **Claim:** Models answer feasibility questions from general patterns, not the team's actual record.
 
-**Grounds:** The past-fact topic needs the writer's own history, which only the writer can supply.
+**Grounds:** The past-fact topic needs the team's own history, which a model does not have.
+
+The block below applies topic of circumstances inside a larger prompt that already states the task.
+
+```markdown
+## Principle: topic of circumstances
+Judge whether the plan in the Reference section is possible, using the
+team's past record.
+- State the record in numbers.
+- Compare the plan to the record.
+- Recommend a commitment the record supports.
+
+## Reference: plan and record
+[Describe the plan and the team's past delivery record.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
