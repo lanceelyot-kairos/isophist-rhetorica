@@ -68,8 +68,11 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 **Don't invent names, dates, sources or numbers.**
 (Added 2026-12-16.) Greek and Latin names come from Silva or a cited primary source. When a name or fact comes from somewhere else, say where. Open questions go in a `> [!note] For Lance` callout.
 
-**Mark the collection's own synthesis as "Our reading".**
-(Added 2026-12-16.) Readers must be able to tell what an ancient source says from what this collection proposes.
+**Cite Silva; don't label our own material.**
+(Changed 2026-12-21, Lance: "I want this to be a new thing … not just a regurgitation of Silva. We are just using it as a base.") This is a new work built on Silva Rhetoricae. Anything taken from Silva gets an inline citation at the end of the passage, such as (Silva Rhetoricae, "judicial oratory."), as well as the Sources list. Everything else is this collection's own and carries no label. Drop "Our reading" when you revise an entry; older entries still carry it until they are revised.
+
+**Put each term's examples on its own page.**
+(Added 2026-12-21, Lance.) A reader who opens only one entry should see its full example without clicking back. Each term carries its own developed workplace example, a worked AI example and a prompt block that applies the term, in the information-typed structure (`## Principle:` and `## Reference:` sections inside a fenced block). A set page keeps only what spans its members, such as a cross-member case, a comparison table and pointers. See `entries/branches-of-oratory/` for the sample.
 
 **Follow the content models. Propose a new model or field to Lance rather than inventing one.**
 (Added 2026-12-16.)
