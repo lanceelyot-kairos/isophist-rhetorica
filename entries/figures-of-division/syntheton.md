@@ -51,17 +51,34 @@ Syntheton, from the Greek *syn*, "together," and *tithenai*, "to place," joins t
 
 A conventional pair carries the weight of everything that pair has meant before. Using one draws on that history; breaking one draws attention.
 
-## Example: a team charter
+## Example: a conventional pair as a value
 <!-- type: example -->
 
-"We ship safely and often." The pair is close to a convention in software teams, so readers recognize it as a value, not a schedule.
+A software team's charter says: "We ship safely and often." The pair is close to a convention among software teams, which is why readers recognize it as a value rather than a schedule.
 
-## Machine rhetorics: see the set page
+Syntheton joins two words by convention for emphasis, as "bread and wine" or "safe and sound" do. The charter uses the familiarity on purpose: each word names a commitment the team will be measured on. "Safely" points to the rule that every release passes automated tests; "often" points to the target of at least one release a week. The pair is short because the commitments are written out below it.
+
+## Machine rhetorics: conventional pairs as filler
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated prose leans on conventional pairs ("clear and concise," "fast and reliable").
+Generated prose leans on conventional pairs: "clear and concise," "fast and reliable," "safe and secure." They become filler unless each word does its own work. A reviser can ask what each word commits the writer to.
+
+**Claim:** Generated prose leans on conventional pairs.
 
 **Grounds:** These become filler unless each word does its own work, as "bread and wine" does.
+
+The block below applies syntheton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: syntheton
+Use a conventional pair only if each word names a commitment the
+Reference section supports.
+- Follow the pair with what each word commits to.
+- Remove pairs where the second word adds nothing.
+
+## Reference: commitments
+[List what each word in the pair commits to.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

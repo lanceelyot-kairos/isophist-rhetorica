@@ -54,17 +54,35 @@ Pysma, Greek for "question," asks several questions in succession, which togethe
 
 A run of questions creates pressure: the audience feels how much is unanswered. It works against an opponent who has no good answers and fails when the questions are answerable, because then the opponent simply answers them.
 
-## Example: a postmortem
+## Example: questions that map a failure
 <!-- type: example -->
 
-"Who approved the release? When did we know the tests were failing? Why did no one escalate? What would have stopped it?" The questions map the failure before anyone answers one.
+A postmortem facilitator opens the meeting with pysma, several questions in succession: "Who approved the release? When did we know the tests were failing? Why did no one escalate? What would have stopped it?"
 
-## Machine rhetorics: see the set page
+The questions map the failure before anyone answers one. They set the agenda in order, from the decision to the signal to the response to the fix, and they tell the room that each will be answered with evidence. The facilitator writes them on the board, and the meeting works through them one at a time. The figure works because each question has a factual answer and the series covers the whole incident.
+
+## Machine rhetorics: the triple rhetorical question
 <!-- type: machine-rhetorics -->
+
+A string of rhetorical questions before the first sentence of substance is a recognized pattern of generated blog posts: "Have you ever wondered...? What if...? Isn't it time...?" These questions have no answers to work through. Pysma is useful when each question is real and the piece goes on to answer them in order.
 
 **Claim:** A string of questions is a common opener in generated blog posts.
 
-**Grounds:** Three rhetorical questions before the first sentence of substance is a recognized pattern of machine prose. One question, or none, usually serves better.
+**Grounds:** Three rhetorical questions before the first sentence of substance is a recognized pattern of machine prose. One question, or none, is usually better.
+
+The block below applies pysma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: pysma
+Open with the questions in the Reference section, then answer each in
+order.
+- Ask only questions that have factual answers.
+- Answer each question in its own section, in the order asked.
+- Do not open with rhetorical questions that will not be answered.
+
+## Reference: questions
+[List the real questions the piece will answer.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

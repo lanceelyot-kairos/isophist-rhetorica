@@ -51,17 +51,34 @@ Benedictio, from the Latin *bene*, "well," and *dico*, "to speak," is a blessing
 
 A blessing speaks a good future for its audience, which honors them and casts the speaker as one with standing to bless. It sits most naturally at endings and transitions.
 
-## Example: a farewell message
+## Example: a blessing that fits the person
 <!-- type: example -->
 
-"May your next team be as lucky to have you as we were, and may every deploy go green on the first try." The blessing closes the message warmly and with a touch of shared humor.
+A team writes a farewell message for a colleague leaving after six years. The message ends with benedictio: "May your next team be as lucky to have you as we were, and may every deploy go green on the first try."
 
-## Machine rhetorics: see the set page
+The blessing closes the message warmly, and the second half carries shared humor that only this team would recognize. A deploy that goes green on the first try is a small daily hope for everyone in the room. The specificity makes the blessing personal: it could only have been written for this person, by people who worked with them.
+
+## Machine rhetorics: formula blessings
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated sign-offs often fall into blessing formulas ("wishing you continued success").
+Generated sign-offs often fall into blessing formulas: "Wishing you continued success in all your future endeavors." A benediction that could close any message blesses no one. A specific good wished for this person carries the warmth.
 
-**Grounds:** A benediction that could close any message blesses no one. A specific good wished for this person carries the figure.
+**Claim:** Generated sign-offs often fall into blessing formulas.
+
+**Grounds:** A benediction that could close any message blesses no one. A specific good wished for this person carries the warmth.
+
+The block below applies benedictio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: benedictio
+Close with a blessing that wishes the person a specific good drawn
+from the Reference section.
+- Tie the blessing to something the person does or cares about.
+- Avoid formulas such as "continued success."
+
+## Reference: the person
+[Describe what the person does, cares about or jokes about with the team.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

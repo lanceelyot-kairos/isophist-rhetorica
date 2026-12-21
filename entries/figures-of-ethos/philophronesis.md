@@ -51,17 +51,35 @@ Philophronesis, from the Greek *philophroneomai*, "to show kindness," pacifies a
 
 Mild answers to anger make continued anger look unreasonable. Promises add substance to the mildness, and a promise that is not kept turns the figure into a stalling tactic.
 
-## Example: a support reply
+## Example: mild words and a concrete promise
 <!-- type: example -->
 
-"You're right to be frustrated, and I'd be too. I've moved your ticket to our senior team and I'll write again by noon tomorrow with an answer." The reply calms the customer with mild words and a concrete promise.
+A customer has written three angry emails about a billing error that charged them twice. The support agent replies with philophronesis: "You're right to be frustrated, and I would be too. I've refunded the duplicate charge, which will show on your card in three to five days, and I've moved your account to our senior team. I'll write again by noon tomorrow to confirm the refund has gone through."
 
-## Machine rhetorics: see the set page
+The reply calms the customer with mild words and a concrete promise. The acknowledgment lowers the temperature; the refund and the deadline give the customer something to hold the company to. The customer's next email is a thank-you.
+
+## Machine rhetorics: soothing without the promise
 <!-- type: machine-rhetorics -->
+
+Customer-service models are tuned toward philophronesis, often without the promise: "We completely understand your frustration and apologize for any inconvenience." Soothing language without a commitment calms for a moment and then reads as evasion.
 
 **Claim:** Customer-service models are tuned toward philophronesis, often without the promise.
 
 **Grounds:** Soothing language without a commitment calms for a moment and then reads as evasion.
+
+The block below applies philophronesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: philophronesis
+Acknowledge the reader's frustration in one sentence, then state the
+concrete actions and deadline in the Reference section.
+- Keep the acknowledgment brief and specific to the problem.
+- State what has been done, what will be done and by when.
+- Do not apologize for "any inconvenience."
+
+## Reference: actions
+[List what has been done and what will be done, with dates.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

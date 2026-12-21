@@ -51,17 +51,34 @@ Anacoluthon, Greek for "lacking sequence," begins a sentence in a way that impli
 
 Used on purpose, anacoluthon puts a topic up front and then asks about it, which mirrors how people talk. By accident, it is a sentence the writer lost track of. The reader can usually tell which.
 
-## Example: a slide title
+## Example: a slide title that breaks its pattern
 <!-- type: example -->
 
-"Onboarding drop-off in week two: what are we missing?" The topic comes first, and the question breaks the sentence's expected shape.
+A product manager titles a slide: "Onboarding drop-off in week two: what are we missing?" The sentence begins as a statement of topic and ends as a question, breaking its expected shape.
+
+The anacoluthon does two things at once. The first half names the data on the slide; the second invites the room to think before the presenter explains. It works because the break is deliberate and short. In body text, a sentence that starts one way and ends another would confuse readers; in a title, the break marks a turn from data to discussion.
 
 ## Machine rhetorics: clean syntax
 <!-- type: machine-rhetorics -->
 
+Generated prose almost never contains accidental anacoluthon, because models complete grammatical patterns reliably. A deliberate anacoluthon is one way a human writer can mark a turn, and it has to be added on purpose.
+
 **Claim:** Generated prose almost never contains accidental anacoluthon, because models complete grammatical patterns reliably.
 
-**Grounds:** A deliberate anacoluthon is one way a human editor can add the sound of thinking out loud to a generated draft.
+**Grounds:** A deliberate anacoluthon is one way a human writer marks a turn from statement to question.
+
+The block below applies anacoluthon inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anacoluthon
+Write a title that names the topic and then turns into a question
+about it.
+- Put the topic first, then a colon, then the question.
+- Keep the question short and open.
+
+## Reference: topic
+[State the data or topic and the question for the audience.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

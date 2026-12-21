@@ -53,19 +53,35 @@ Anamnesis, from the Greek for "to put in mind again," calls past matters to memo
 
 Recalling an authority lends the speaker some of that authority, and doing it from memory suggests the knowledge is the speaker's own. It misfires when the quotation is wrong or misattributed, because then the same move exposes the gap it was meant to cover.
 
-## Example: a style guide rationale
+## Example: recalling an authority for a rule
 <!-- type: example -->
 
-Explaining why the team writes task headings as verbs, a lead writer recalls John Carroll's research on minimalism: people open a manual to act, not to read. The recalled authority carries the argument further than "we prefer verbs" would.
+A lead writer explains to a new team why task headings in their docs start with verbs: "Install the agent," not "Agent installation." The lead recalls John Carroll's research on minimalism from the 1980s: people open a manual to act, not to read, and they skip anything that does not help them act. Headings that name actions let readers find their task.
+
+The recalled authority carries the argument further than "we prefer it." The new writers can look up Carroll's work, and the rule now has a reason they can apply to cases the style guide does not cover. Anamnesis works here because the source is real, accurately recalled and relevant.
 
 ## Machine rhetorics: remembered quotations
 <!-- type: machine-rhetorics -->
+
+Anamnesis is risky in generated text because a model can produce a fluent quotation that no one said, or attribute a real one to the wrong person. A writer who uses a recalled authority should check the source before publishing.
 
 **Claim:** Anamnesis is risky in generated text because a model can produce a fluent quotation that no one said.
 
 **Grounds:** Misattributed and invented quotations are a known failure of language models.
 
-**Warrant:** The figure depends on the remembered words being real, so any quotation in a generated draft needs checking against a source before it can build ethos.
+The block below applies anamnesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anamnesis
+Recall only the authorities and quotations in the Reference section,
+with their sources.
+- Quote exactly or paraphrase clearly, never mix the two.
+- Give the source for every recalled authority.
+- If no authority is given, make the argument without one.
+
+## Reference: sources
+[Paste the quotations or findings with full citations.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

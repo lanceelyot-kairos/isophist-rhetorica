@@ -56,17 +56,35 @@ Charientismus, Greek for "gracefulness of style," softens harsh words by answeri
 
 A light answer to a heavy remark refuses the fight and shows composure. It fails when the other person's anger is justified, because the joke then reads as dismissal.
 
-## Example: a tense standup
+## Example: lowering the heat with a mock
 <!-- type: example -->
 
-After a terse "Who broke the build again?", a developer answers, "Easy, it's a build, not a crime scene. It was me, and the fix is in." The mock lowers the heat, and the admission keeps it from being a dodge.
+In a tense morning standup, the team lead asks sharply, "Who broke the build again?" A developer answers, "Easy, it's a build, not a crime scene. It was me, and the fix is already merged."
 
-## Machine rhetorics: see the set page
+The mock lowers the heat, and the admission that follows keeps it from being a dodge. Charientismus softens harsh words with a smooth, appeasing reply. It works here because the developer knows the lead well enough to tease, because the answer takes responsibility, and because the fix is done. Without the admission, the joke would have read as evasion.
+
+## Machine rhetorics: a figure models avoid
 <!-- type: machine-rhetorics -->
+
+Models avoid charientismus because playful mockery of a speaker risks offense. The figure depends on knowing the relationship well enough to tease, which a model drafting for a stranger cannot judge. A writer who uses it in a drafted reply should be sure the relationship allows it.
 
 **Claim:** Models avoid charientismus because playful mockery of a speaker risks offense.
 
 **Grounds:** The figure depends on knowing the relationship well enough to tease, which a model drafting for a stranger cannot judge.
+
+The block below applies charientismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: charientismus
+If the Reference section says the relationship allows light teasing,
+answer the harsh remark with a gentle mock, then take responsibility.
+- Keep the mock to one short phrase.
+- Follow it with a direct admission and the fix.
+- If the relationship is not described, answer plainly.
+
+## Reference: relationship and remark
+[Describe the relationship and quote the harsh remark.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

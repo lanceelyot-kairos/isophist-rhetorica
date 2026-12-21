@@ -51,17 +51,36 @@ Epicrisis, from the Greek *epi*, "upon," and *krisis*, "decision, judgment," is 
 
 Comment on a quotation lets a speaker steer how the audience reads an authority. It persuades when the comment illuminates the passage and fails when the passage is bent to fit.
 
-## Example: a style guide
+## Example: quoting and then judging
 <!-- type: example -->
 
-Strunk wrote, "Omit needless words." The hard part is the adjective: a word is needless only relative to a reader, which is why this guide defines its readers first.
+A style guide's section on concision begins: "Strunk wrote, 'Omit needless words.' The hard part is the adjective. A word is needless only relative to a reader, which is why this guide defines its readers before it gives any rule about length."
 
-## Machine rhetorics: see the set page
+Epicrisis quotes a passage and comments on it, adding a judgment rather than restating. The comment turns a famous rule into a reason for the guide's own structure. Writers who know the quotation are reminded of it; writers who do not learn both the rule and its limit in two sentences.
+
+## Machine rhetorics: quote, then restate
 <!-- type: machine-rhetorics -->
+
+Generated text often quotes an authority and then restates it: "As Strunk said, 'Omit needless words.' In other words, we should remove unnecessary words." That is repetition, not epicrisis. The figure adds a judgment, and the quotation has to be real.
 
 **Claim:** Generated text quotes authorities and then restates them instead of commenting.
 
-**Grounds:** Epicrisis adds a judgment. A paraphrase after a quotation is repetition, and invented quotations are a known failure.
+**Grounds:** Epicrisis adds a judgment. A paraphrase after a quotation is repetition, and invented quotations are a known failure of language models.
+
+The block below applies epicrisis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epicrisis
+Quote the passage in the Reference section, then add a judgment that
+the passage does not state.
+- Quote exactly, with the source.
+- Make the comment say something new: a limit, an application or a
+  disagreement.
+- Do not paraphrase the quotation.
+
+## Reference: passage
+[Paste the exact quotation and its source.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

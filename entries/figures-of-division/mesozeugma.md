@@ -54,17 +54,34 @@ Mesozeugma, "yoking in the middle," places one verb shared by several subjects i
 
 The middle position lets the verb serve what comes before and after it. It often produces a turn, since the second element arrives after the reader already knows the action.
 
-## Example: a design critique
+## Example: one verb in the middle
 <!-- type: example -->
 
-"The header looks crowded, and the footer too." The verb sits between its two subjects.
+A design lead gives feedback on a landing page mockup: "The header looks crowded, and the footer too." The verb sits between its two subjects and serves both. The sentence is shorter than "The header looks crowded and the footer looks crowded," and the second subject arrives as an afterthought, which matches the lead's point: the footer is the lesser problem.
 
-## Machine rhetorics: see zeugma
+Mesozeugma is a small move. It saves a repeated verb and lets the order of the subjects carry emphasis. In a critique with ten comments, small savings like this keep the feedback quick to read.
+
+## Machine rhetorics: a human-scale revision
 <!-- type: machine-rhetorics -->
+
+Generated prose rarely uses mesozeugma, because repeating the verb is the safer pattern. It is a small revision a writer adds to tighten feedback or summaries, trading a repeated verb for a little speed.
 
 **Claim:** Mesozeugma is a small, human-scale revision, rare in generated prose.
 
 **Grounds:** Like the other zeugma figures, it trades a repeated verb for a little speed.
+
+The block below applies mesozeugma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: mesozeugma
+Where two clauses share a verb, state the verb once in the middle and
+let the second subject follow.
+- Put the more important subject first.
+- Apply only where the meaning stays clear.
+
+## Reference: draft
+[Paste the sentences to tighten.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

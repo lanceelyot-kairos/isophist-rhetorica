@@ -54,17 +54,34 @@ Hendiadys, Greek for "one through two," expresses one idea with two nouns joined
 
 Hendiadys gives weight to a quality by making it a thing. "Pomp and circumstance" is grander than "pompous circumstance." In plain prose it can also read as redundancy, so it needs a reason.
 
-## Example: a value statement
+## Example: two nouns where one would be a modifier
 <!-- type: example -->
 
-"We work with care and precision" gives each quality its own weight, where "with careful precision" makes care a mere modifier.
+A design studio writes its value statement. The first draft says "We work with careful precision." The revision uses hendiadys: "We work with care and precision."
 
-## Machine rhetorics: doublets
+Turning the modifier into a second noun gives each quality its own weight. "Careful precision" makes care a mere modifier of precision; "care and precision" says the studio values both: care for the client and precision in the work. The studio then gives each its own sentence of evidence. Hendiadys works here because the two nouns name two things the writer means to stand behind.
+
+## Machine rhetorics: doublets that name one thing
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated prose often pairs near-synonyms ("clear and concise," "fast and efficient") that read as hendiadys without its purpose.
+Generated prose often pairs near-synonyms, "clear and concise," "fast and efficient," that read as hendiadys without its purpose. A reviser can ask whether each pair names two things; if it names one, keep the better word.
 
-**Grounds:** A reviser can ask whether each pair names two things; if it names one, keep one word.
+**Claim:** Generated prose often pairs near-synonyms that read as hendiadys without its purpose.
+
+**Grounds:** A reviser can ask whether each pair names two things; if it names one, keep the better word.
+
+The block below applies hendiadys inside a larger prompt that already states the task.
+
+```markdown
+## Principle: hendiadys
+Use a pair of nouns joined by "and" only when each names a separate
+quality the text will support.
+- Follow the pair with evidence for each quality.
+- Replace near-synonym pairs with the single better word.
+
+## Reference: qualities
+[List the qualities and the evidence for each.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

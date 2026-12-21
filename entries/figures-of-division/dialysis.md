@@ -54,17 +54,35 @@ Dialysis, from the Greek for "loosening apart," spells out alternatives, often a
 
 Laying out the alternatives can show that every road leads to the same place, which is persuasive when the alternatives really are exhaustive. When they are not, dialysis becomes a false choice.
 
-## Example: a support reply
+## Example: two branches, one instruction
 <!-- type: example -->
 
-"If the update installed, restart and the issue should clear; if it didn't, the restart will trigger it again. Either way, restart." Both branches end at the same instruction.
+A support agent answers a customer who is unsure whether an update installed: "If the update installed, restart and the issue should clear. If it didn't, the restart will trigger the install again. Either way, restart, then check Settings > About for version 5.2."
 
-## Machine rhetorics: either way
+Dialysis spells out alternatives that both lead to the speaker's conclusion. The customer does not need to diagnose anything; both branches end at the same action. The reply is shorter and more useful than a troubleshooting tree, and it ends with a check that confirms which branch the customer was on.
+
+## Machine rhetorics: the missing third branch
 <!-- type: machine-rhetorics -->
+
+Models produce dialysis well when the branches are given. The risk is the unstated third option: in the example above, a customer whose restart fails. Checking generated either-or reasoning for what it leaves out is part of revising it.
 
 **Claim:** Dialysis is a compact structure for decision support that models can produce well when the branches are given.
 
 **Grounds:** The risk is the unstated third option, so check generated either-or reasoning for what it leaves out.
+
+The block below applies dialysis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: dialysis
+Lay out the branches in the Reference section and show that each leads
+to the same action.
+- State each branch as "If..., then..."
+- End with the shared action and a way to confirm it worked.
+- Name any case that does not fit the branches.
+
+## Reference: branches
+[List the possible situations and the action that applies to all.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

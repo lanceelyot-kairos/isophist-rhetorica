@@ -51,17 +51,35 @@ Eustathia, Greek for "stability, vigor," promises constancy of purpose and affec
 
 A promise of steadiness reassures an audience facing change. It is believed when the speaker has already shown that steadiness under strain.
 
-## Example: a note to an open-source community
+## Example: a promise of constancy
 <!-- type: example -->
 
-"Whoever owns the company next year, the maintainers will keep this project free and keep reviewing your pull requests." The promise is about constancy, not a single act.
+An open-source project is acquired by a larger company, and contributors worry it will close. The lead maintainer posts a note: "Whoever owns the company next year, the maintainers will keep this project under the MIT license, keep reviewing pull requests within a week, and keep the roadmap public." The promise is about constancy, not a single act.
 
-## Machine rhetorics: see the set page
+Eustathia promises a disposition that will last. Its force comes from naming what will stay the same in terms contributors can check: the license, the review time, the public roadmap. Six months later, contributors cite the note when the parent company proposes a license change, and the change is dropped.
+
+## Machine rhetorics: abstract constancy
 <!-- type: machine-rhetorics -->
+
+Corporate prose drafted with models tends to promise constancy in abstract terms: "We remain committed to our community." That promises nothing checkable. Eustathia gains force from naming what will stay the same.
 
 **Claim:** Corporate prose drafted with models tends to promise constancy in abstract terms.
 
-**Grounds:** "we remain committed to our community" promises nothing checkable. Eustathia gains force from naming what will stay the same.
+**Grounds:** "We remain committed to our community" promises nothing checkable. Eustathia gains force from naming what will stay the same.
+
+The block below applies eustathia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: eustathia
+Promise constancy by naming the specific things in the Reference
+section that will stay the same.
+- Name each thing concretely.
+- Say who is making the promise.
+- Use no abstract commitment language.
+
+## Reference: what will stay the same
+[List the practices, terms or policies that will not change.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

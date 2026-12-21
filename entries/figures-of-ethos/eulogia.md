@@ -51,17 +51,34 @@ Eulogia, Greek for "a blessing," pronounces a blessing on a person for the goodn
 
 Blessing a person for a named virtue praises and honors at once. It persuades onlookers as well, since it holds up that virtue as worthy of blessing.
 
-## Example: a retirement toast
+## Example: blessing a named goodness
 <!-- type: example -->
 
-"Bless you, Dana, for every junior writer you taught to cut their first paragraph." The blessing is grounded in a specific goodness everyone in the room recognizes.
+At a retirement party for a documentation manager, a colleague raises a glass: "Bless you, Dana, for every junior writer you taught to cut their first paragraph." The room laughs, because almost everyone there was one of those writers.
 
-## Machine rhetorics: see the set page
+Eulogia blesses a person for the goodness in them, and here the goodness is specific and recognized by everyone present. The line works because it names a habit, not a trait. "Bless you for your mentorship" would have been true and forgettable. "Every junior writer you taught to cut their first paragraph" makes each person in the room remember their own first draft.
+
+## Machine rhetorics: tributes in general terms
 <!-- type: machine-rhetorics -->
+
+Generated tributes praise in general terms: "Dana's mentorship and dedication touched countless lives." Eulogia works through the named goodness, which the writer has to supply from knowing the person.
 
 **Claim:** Generated tributes praise in general terms.
 
 **Grounds:** Eulogia works through the named goodness, which the writer has to supply from knowing the person.
+
+The block below applies eulogia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: eulogia
+Bless the person for one specific habit or act described in the
+Reference section.
+- Name the habit concretely.
+- Choose one the audience will recognize.
+
+## Reference: the person
+[Describe a habit or act the audience knows the person for.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

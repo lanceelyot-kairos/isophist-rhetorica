@@ -52,17 +52,34 @@ Antiptosis, Greek for "case in exchange," is a kind of [enallage](enallage.md) t
 
 In English, case swaps mostly signal voice: dialect, informality or character. "Me and her went" sounds casual; "It is I" sounds formal. Writers choose between them to match a register.
 
-## Example: dialogue in a training scenario
+## Example: dialogue that keeps its register
 <!-- type: example -->
 
-A customer in a support training script says, "Me and my manager both tried that." The case swap marks the speech as natural, which a corrected version would not.
+A company writes training scripts for new support agents. In one script a customer says, "Me and my manager both tried that already." An editor wants to correct it to "My manager and I." The training lead keeps it.
 
-## Machine rhetorics: register
+The case swap marks the speech as natural. New agents need to practice with customers who sound like real customers, and a corrected version would make the scenario feel staged. The agents' own replies in the script use standard grammar, so the contrast also teaches register: the customer can talk however they talk; the agent's reply should be clear and correct.
+
+## Machine rhetorics: correction by default
 <!-- type: machine-rhetorics -->
+
+Models correct case swaps by default, which flattens dialogue. When writing scripts or personas, the speaker's register has to be asked for explicitly, so the generated dialogue keeps its antiptosis.
 
 **Claim:** Models correct case swaps by default, which flattens dialogue.
 
 **Grounds:** When writing scripts or personas, ask for the speaker's register explicitly so the generated dialogue keeps its antiptosis.
+
+The block below applies antiptosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antiptosis
+Write the customer's lines in the register described in the Reference
+section, including nonstandard grammar where natural.
+- Keep the agent's lines in standard grammar.
+- Do not correct the customer's speech.
+
+## Reference: speakers
+[Describe each speaker's register and background.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

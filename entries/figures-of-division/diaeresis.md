@@ -58,17 +58,35 @@ Diaeresis, Greek for "division," has two senses in Silva. The first is logical: 
 
 Dividing a genus into species is the logic behind taxonomies, content models and navigation. A good diaeresis uses one principle of division at a time: sorting documents by audience, then by task, not by both at once.
 
-## Example: a content model
+## Example: dividing by one principle
 <!-- type: example -->
 
-"Our help content has three types: concepts explain what something is, tasks explain how to do it, and references list the facts." The genus, help content, is divided into species by one principle, what the reader needs.
+A help center has grown to 600 articles with no structure. A content strategist proposes a content model: "Our help content has three types. Concepts explain what something is. Tasks explain how to do something. References list facts a reader looks up." The genus, help content, is divided into species by one principle: what the reader needs at that moment.
 
-## Machine rhetorics: classification on request
+The division works because it is complete and the species do not overlap. Writers can classify any article by asking one question, and articles that fit two types are split. A competing proposal had divided content by "beginner, advanced, troubleshooting and API," which mixed principles: audience, topic and genre. That version produced endless arguments about where an article belonged.
+
+## Machine rhetorics: mixed principles
 <!-- type: machine-rhetorics -->
+
+A model asked to classify a help center's articles produces fluent categories, often mixing principles: "Getting Started, Advanced Features, Troubleshooting, Billing." Asking the model to state the single principle behind its classification exposes the mixed ones quickly.
 
 **Claim:** Models classify fluently, and their categories often mix principles of division.
 
 **Grounds:** Asking for the principle behind a generated classification exposes the mixed ones quickly.
+
+The block below applies diaeresis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: diaeresis
+Divide the items in the Reference section into types using one
+principle of division.
+- State the principle first.
+- Make every type follow from that principle.
+- Flag any item that fits more than one type.
+
+## Reference: items
+[List the items to classify and the reader's need they serve.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

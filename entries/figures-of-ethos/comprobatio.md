@@ -51,17 +51,34 @@ Comprobatio, Latin for "full approval," approves and commends a virtue, especial
 
 People act to stay consistent with the virtues they have been credited with. Commendation that is specific and earned binds the audience to that virtue; commendation that is generic reads as flattery.
 
-## Example: opening a review meeting
+## Example: praise that sets a standard
 <!-- type: example -->
 
-"This team has always told customers the truth about delays, even when it cost us. I want to keep doing that with the Q3 slip." The praise names a real habit and then asks the team to live up to it.
+A product lead opens a meeting about a delayed release: "This team has always told customers the truth about delays, even when it cost us. Last spring we posted the database migration slip before anyone asked. I want to keep doing that with the Q3 slip."
 
-## Machine rhetorics: see the set page
+The praise names a real habit with a real example, and then asks the team to live up to it. Comprobatio wins goodwill and sets a standard at once. The team drafts an honest delay notice that afternoon, partly because the lead has made honesty a matter of the team's own identity.
+
+## Machine rhetorics: praise for any audience
 <!-- type: machine-rhetorics -->
+
+Generated openings often praise the audience in terms that fit any audience: "Thank you all for your hard work and dedication." That commends nothing in particular. Comprobatio needs a virtue this audience has actually shown, with an example.
 
 **Claim:** Generated openings often praise the audience in terms that fit any audience.
 
 **Grounds:** Comprobatio needs a virtue this audience has actually shown. "Thank you all for your hard work" commends nothing in particular.
+
+The block below applies comprobatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: comprobatio
+Open by praising one specific virtue the audience in the Reference
+section has shown, with an example, then ask them to act on it.
+- Name the virtue and one past instance.
+- Connect it to what you are asking now.
+
+## Reference: audience and virtue
+[Describe the audience, the virtue and one example of it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

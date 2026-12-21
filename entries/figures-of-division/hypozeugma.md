@@ -54,17 +54,35 @@ Hypozeugma, "yoking beneath," puts last the word or words on which a series of e
 
 Holding the governing word until the end builds suspense, so hypozeugma suits a climax. In instructions it is a poor choice, because the reader cannot act until the verb arrives.
 
-## Example: a thank-you in a launch email
+## Example: a series that waits for its verb
 <!-- type: example -->
 
-"Support, who answered every early ticket; design, who redid the onboarding twice; and the beta users, who told us what was wrong: thank you." The series waits for its verb.
+A launch email ends with a thank-you that holds its verb until the end: "Support, who answered every early ticket; design, who redid the onboarding twice; and the beta users, who told us what was wrong: thank you."
+
+The series builds before it resolves, so each group gets a moment of recognition before the thanks arrive. It is a closing line meant to be read in full, at the end of an email the team will remember. The same construction in a status update or help article would make readers wait for the point, which is why it belongs at moments of ceremony.
 
 ## Machine rhetorics: suspense versus scanning
 <!-- type: machine-rhetorics -->
 
+Hypozeugma works against scanning, which is how most screen text is read. Models rarely produce it, which is fine. It is a figure for moments meant to be read in full, such as a closing line or a speech; elsewhere, keep verbs early.
+
 **Claim:** Hypozeugma works against scanning, which is how most screen text is read.
 
 **Grounds:** Keep it for moments meant to be read in full, such as a closing line, and keep verbs early elsewhere.
+
+The block below applies hypozeugma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: hypozeugma
+Write the closing line as a series of the people or things in the
+Reference section, with the shared verb last.
+- Give each item a short clause that says what it did.
+- Put the verb after the whole series.
+- Use this only in the closing line.
+
+## Reference: items
+[List who or what the closing line names, and what each did.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

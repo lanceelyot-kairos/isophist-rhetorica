@@ -55,17 +55,35 @@ Anacoenosis, from the Greek for "to communicate," asks the opinion or judgment o
 
 Asking an audience to judge flatters their fairness and commits them to an answer before they notice they have given one. It works when the answer the speaker wants is the one a fair person would give, and backfires when the audience feels cornered.
 
-## Example: a budget meeting
+## Example: asking the committee to take the speaker's seat
 <!-- type: example -->
 
-"We've cut the team twice and the backlog doubled. If you were in my seat, what would you ask for?" The director makes the committee reason from the director's position.
+A support director presents a staffing request to a budget committee that has denied it twice. Instead of repeating the argument, the director lays out the numbers: the team was cut from twelve to eight over two years, ticket volume rose 60 percent, and median response time went from four hours to two days. Then the director asks: "If you were in my seat with these numbers, what would you ask for?"
 
-## Machine rhetorics: see the set page
+The question invites the committee to reason from the director's position and implies a shared interest in customers getting answers. It works because the evidence came first. One committee member answers, "At least two people," and the request for two is approved. Asked before the numbers, the same question would have sounded like a trap.
+
+## Machine rhetorics: leading questions
 <!-- type: machine-rhetorics -->
+
+Generated persuasive text often uses anacoenosis in an obvious, leading way: "Wouldn't you agree that our customers deserve better?" The question signals the figure without earning it. It works only after the evidence has done the persuading, so the audience can answer honestly.
 
 **Claim:** Anacoenosis in generated persuasive text tends to be leading in an obvious way.
 
-**Grounds:** "Wouldn't you agree that...?" signals the figure without earning it. The question works when the evidence has already made the answer clear.
+**Grounds:** "Wouldn't you agree that...?" signals the figure without earning it. The question works when the evidence has already made the case.
+
+The block below applies anacoenosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anacoenosis
+After presenting the evidence in the Reference section, ask the
+audience one question that invites them to judge from the speaker's
+position.
+- Put the question after all the evidence.
+- Make it an open question, not "wouldn't you agree."
+
+## Reference: evidence and audience
+[Paste the evidence and describe who will judge it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

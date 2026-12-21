@@ -53,17 +53,35 @@ Enallage, Greek for "change," substitutes one grammatical construction for anoth
 
 Each construction puts weight in a different place. The passive voice moves the doer to the end or drops it; a noun phrase can replace a clause. Enallage is the exercise of choosing among them on purpose.
 
-## Example: an error message
+## Example: choosing the construction that does not blame
 <!-- type: example -->
 
-Active: "You entered an invalid date." Passive: "An invalid date was entered." The passive avoids blaming the user, which is why interface writers sometimes choose it.
+An interface writer revises error messages for a scheduling app. The original message says: "You entered an invalid date." User testing shows people feel scolded. The writer uses enallage, substituting one construction for another that means the same thing: "That date isn't available. Choose a date after today."
+
+The new construction moves the subject from the user to the date and adds what to do. Some interface writers use the passive ("An invalid date was entered") for the same reason: it avoids blaming the user. The choice of construction changes how the message feels without changing what it says.
 
 ## Machine rhetorics: variation on request
 <!-- type: machine-rhetorics -->
 
+Asking a model to rewrite a sentence several ways is an enallage exercise, and models do it well. It is one of the strongest classroom uses of generative tools, close to Erasmus's copia drills: the writer sees the options and chooses.
+
 **Claim:** Asking a model to rewrite a sentence several ways is an enallage exercise, and models do it well.
 
-**Grounds:** This is one of the strongest classroom uses of generative tools, close to Erasmus's copia drills, as long as the writer chooses among the versions.
+**Grounds:** This is one of the strongest classroom uses of generative tools, close to Erasmus's copia drills.
+
+The block below applies enallage inside a larger prompt that already states the task.
+
+```markdown
+## Principle: enallage
+Rewrite the sentence in the Reference section in five different
+constructions with the same meaning.
+- Vary voice, subject and sentence order.
+- Label each with what changed.
+- Say which one best fits the reader described.
+
+## Reference: sentence and reader
+[Paste the sentence and describe the reader.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

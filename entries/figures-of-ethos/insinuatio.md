@@ -52,17 +52,35 @@ Insinuatio, Latin for "winning sympathy," is a method for securing goodwill in t
 
 A hostile audience resists a speaker who states their case at once. An indirect opening earns a hearing first, and it fails if the audience feels manipulated when the real point arrives.
 
-## Example: pitching a tool the team already rejected
+## Example: an indirect opening for a hostile room
 <!-- type: example -->
 
-Instead of opening with the tool, the speaker opens with last month's three-day outage and asks what would have caught it sooner. Only after the team names the gap does the speaker show the tool they rejected last year.
+A platform engineer wants to propose an observability tool that the team rejected a year ago as "more dashboards nobody reads." Opening with the tool would end the conversation. The engineer uses insinuatio instead, the indirect opening for an unreceptive audience.
 
-## Machine rhetorics: see the set page
+The talk opens with last month's three-day outage and asks the team one question: what would have caught it sooner? The team names the gap themselves: nobody could see which service was slow. Only then does the engineer show the tool, configured to answer exactly that question, with no dashboards at all. The team agrees to a two-week trial.
+
+## Machine rhetorics: the thesis first
 <!-- type: machine-rhetorics -->
+
+Generated persuasive writing leads with the thesis by default. Direct openings suit most professional writing, but a hostile audience needs insinuatio. The writer has to tell the model the audience is against the idea.
 
 **Claim:** Generated persuasive writing leads with the thesis by default.
 
-**Grounds:** Direct openings suit most professional writing, but a hostile audience needs insinuatio. The writer has to tell the model the audience is hostile.
+**Grounds:** Direct openings suit most professional writing, but a hostile audience needs insinuatio. The writer has to tell the model the audience is against the idea.
+
+The block below applies insinuatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: insinuatio
+The audience in the Reference section is against this proposal. Open
+indirectly.
+- Begin with a problem the audience already feels.
+- Ask them to name what would solve it.
+- Introduce the proposal only after they have named the need.
+
+## Reference: audience and objection
+[Describe the audience, what they rejected before and why.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

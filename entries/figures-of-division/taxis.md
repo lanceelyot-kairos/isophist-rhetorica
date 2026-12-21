@@ -52,17 +52,34 @@ Taxis, Greek for "arrangement" or "order," divides a subject into its components
 
 Before a writer can arrange a subject, the subject has to be divided into parts that can be put in order. Taxis names that first move.
 
-## Example: a product page
+## Example: dividing a product by the reader's decision
 <!-- type: example -->
 
-A product page divides a laptop into its attributes (weight, battery life, screen, ports) and gives each its own row, so the reader can find the one they are deciding on.
+An electronics retailer's product page for a laptop once opened with a paragraph of marketing copy. The revision uses taxis, dividing the subject into its attributes: weight, battery life, screen, ports, price. Each gets its own row, with the number first and a one-line explanation after.
 
-## Machine rhetorics: attributes by default
+The order follows what buyers in this category decide on most, according to the retailer's search data: weight and battery life for this ultralight model. A reader comparing three laptops can find the one attribute they care about without reading anything else. Taxis here is both division and arrangement, which is why Silva connects it to the canon.
+
+## Machine rhetorics: the most-discussed attributes
 <!-- type: machine-rhetorics -->
+
+A model asked to describe a laptop divides it into the attributes most often discussed in reviews: processor, RAM, storage. For a buyer choosing an ultralight laptop, weight and battery life matter more. Naming the reader's decision in the prompt changes which attributes a model chooses.
 
 **Claim:** Models divide a subject into the attributes most often discussed, not the ones the reader needs.
 
 **Grounds:** Naming the reader's decision in the prompt changes which attributes a model chooses.
+
+The block below applies taxis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: taxis
+Divide the subject into the attributes that matter for the reader's
+decision in the Reference section.
+- Order attributes by importance to that decision.
+- Give each attribute its value first, then one line of explanation.
+
+## Reference: subject and decision
+[Describe the subject, the reader and what they are deciding.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

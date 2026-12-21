@@ -51,17 +51,35 @@ Eucharistia, Greek for "thanksgiving," gives thanks for a benefit received, some
 
 Specific thanks show that the speaker noticed what was given, which builds the relationship. Thanks that admit a debt that cannot be repaid create lasting goodwill.
 
-## Example: acknowledgments in a report
+## Example: thanks that name the benefit
 <!-- type: example -->
 
-"Priya rebuilt our test data three times without complaint; this report would not exist without her, and a line here does not repay it." The thanks are specific, and the admitted debt amplifies them.
+A research report ends with acknowledgments. Instead of a list of names, it uses eucharistia: "Priya rebuilt our test data three times without complaint, each time the schema changed under it. This report would not exist without that work, and a line here does not repay it."
 
-## Machine rhetorics: see the set page
+The thanks are specific, and the admitted debt amplifies them. Colleagues who read it learn what Priya did; Priya knows the work was seen. A list of fifteen names with "thanks for your support" would have thanked everyone and no one.
+
+## Machine rhetorics: lists of names
 <!-- type: machine-rhetorics -->
+
+Generated acknowledgments list names without saying what each person gave: "Special thanks to the team for their invaluable support." Eucharistia names the benefit, which only the writer knows.
 
 **Claim:** Generated acknowledgments list names without saying what each person gave.
 
 **Grounds:** Eucharistia names the benefit, which only the writer knows.
+
+The block below applies eucharistia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: eucharistia
+Thank each person in the Reference section for the specific thing they
+did.
+- Name the person and the benefit in one sentence.
+- Use no general praise words.
+- Thank the people whose work made the biggest difference first.
+
+## Reference: contributions
+[List each person and exactly what they contributed.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

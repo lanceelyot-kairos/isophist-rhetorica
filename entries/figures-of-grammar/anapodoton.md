@@ -51,17 +51,34 @@ Anapodoton, Greek for "without the apodosis" (the main clause), opens with a sub
 
 The reader supplies the missing consequence, and the one they supply is often stronger than any the speaker could state. That makes anapodoton a figure of threat and of restraint, close to [aposiopesis](../figures-of-pathos/aposiopesis.md).
 
-## Example: a pointed status note
+## Example: a conditional left unfinished
 <!-- type: example -->
 
-"If the vendor misses one more deadline..." The team knows what follows, and the note does not have to say it.
+A team lead posts in the project channel after a vendor misses its third deadline: "If the vendor misses one more deadline..." The team knows what follows: the contract review, the backup supplier, the escalation. The note does not have to say it.
+
+Anapodoton opens a conditional and withholds the main clause, letting the audience supply it. It works only among people who share enough context to finish the sentence the same way. Here the lead uses it to signal seriousness without making a threat in writing that the vendor might see. In a formal memo, the same sentence would need its main clause.
 
 ## Machine rhetorics: finished sentences
 <!-- type: machine-rhetorics -->
 
+Models nearly always complete their conditional clauses. Anapodoton is a human move; in generated drafts, an unfinished conditional more often signals a truncated output than a figure. A writer who wants the figure has to add it.
+
 **Claim:** Models nearly always complete their conditional clauses.
 
 **Grounds:** Anapodoton is a human move; in generated drafts, an unfinished conditional more often signals a truncated output than a figure.
+
+The block below applies anapodoton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anapodoton
+Use an unfinished conditional only if the Reference section confirms
+the audience will supply the same ending.
+- Leave out the main clause.
+- In formal or external writing, finish the sentence.
+
+## Reference: audience
+[Describe the audience and what they will understand.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

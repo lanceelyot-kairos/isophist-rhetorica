@@ -55,17 +55,35 @@ Parenthesis, Greek for "placing in beside," inserts a verbal unit that interrupt
 
 An aside can add a qualification, a confidence, or a voice, and it shows a mind at work. Too many make a sentence hard to follow, since the reader must hold the main clause open across each one. The test is whether the aside would be missed.
 
-## Example: a policy sentence, revised
+## Example: untangling a policy sentence
 <!-- type: example -->
 
-Before: "Employees (including contractors, though not interns, who have their own policy) must complete training by March." After: "Employees and contractors must complete training by March. Interns follow their own policy."
+A training policy reads: "Employees (including contractors, though not interns, who have their own policy) must complete training by March 31." The nested parentheses make a reader hold three groups in mind before reaching the verb.
+
+The revision moves the asides out: "Employees and contractors must complete training by March 31. Interns follow the intern training policy." Parenthesis is a legitimate figure, useful for a quick aside the reader can skip. It becomes a fault when the inserted material is something the reader must know, or when insertions nest. Here the parenthesis held the policy's scope, which is too important for an aside.
 
 ## Machine rhetorics: the aside habit
 <!-- type: machine-rhetorics -->
 
+Generated prose uses parenthesis heavily, usually set off with dashes. Style rules that allow occasional dashes and ask for revision when a paragraph has several respond to this habit. Each aside should be tested: can the reader skip it, or must they know it?
+
 **Claim:** Generated prose uses parenthesis heavily, usually set off with dashes.
 
-**Grounds:** Lance's style rules allow occasional dashes and ask for revision when a paragraph has several. Count the asides in a generated paragraph and move each one that carries real content into its own sentence.
+**Grounds:** Style guides that allow occasional dashes and ask for revision when a paragraph has several respond to this habit.
+
+The block below applies parenthesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: parenthesis
+Review each parenthetical aside in the draft.
+- If the reader must know it, make it part of the main sentence or its
+  own sentence.
+- If the reader can skip it, keep it short or cut it.
+- Do not nest asides.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,34 @@ Orcos, from the Greek *horkos*, "oath," is swearing that a statement is true. Si
 
 An oath adds the speaker's integrity to the claim's evidence. Frequent swearing cheapens it, and an audience may wonder why the claim needed an oath at all.
 
-## Example: a deposition summary
+## Example: an oath that adds consequence
 <!-- type: example -->
 
-"I state under penalty of perjury that the logs were not edited after the incident." The formal oath adds legal consequence to the claim.
+In a legal dispute over a data loss, an engineer signs a declaration: "I state under penalty of perjury that the logs were not edited after the incident." The formal oath adds legal consequence to the claim.
 
-## Machine rhetorics: see the set page
+Orcos stakes the speaker's standing on a present claim. In everyday professional writing, the oath is rarely formal, but the figure survives in signed attestations, compliance certifications and sworn statements. Its force comes from the consequence the speaker accepts. A signed attestation that a system passed its security audit carries more weight than an unsigned summary of the same audit, because someone can be held to it.
+
+## Machine rhetorics: assurance without consequence
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text sometimes adds emphatic assurance ("I can assure you") that works as a weak oath.
+Generated text sometimes adds emphatic assurance, "I can assure you," that works as a weak oath. Assurance from a source that bears no consequence adds nothing, and readers who notice it trust the text less.
+
+**Claim:** Generated text sometimes adds emphatic assurance that works as a weak oath.
 
 **Grounds:** Assurance from a source that bears no consequence adds nothing, and readers who notice it trust the text less.
+
+The block below applies orcos inside a larger prompt that already states the task.
+
+```markdown
+## Principle: orcos
+Include an attestation only as worded in the Reference section, with
+the name of the person attesting.
+- State exactly what is attested.
+- Add no other assurances such as "I can assure you."
+
+## Reference: attestation
+[Give the exact statement and who is attesting.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,35 @@ Martyria, from the Greek *marturion*, "testimony," confirms something by appeali
 
 Firsthand experience is hard to rebut, since only the speaker was there. It is also easy to discount if the audience suspects the experience is narrow or the speaker has a stake in the claim.
 
-## Example: a style guide rationale
+## Example: experience that carries a rule
 <!-- type: example -->
 
-"I've localized documentation into eleven languages, and every time we used idioms in source text, translators flagged them." The experience carries the rule.
+A localization lead explains a new style guide rule to a team of writers: no idioms in source text. The writers think it will make the docs stiff. The lead uses martyria: "I've localized documentation into eleven languages. Every time we used idioms in source text, translators flagged them, and each flag cost us a day. 'Out of the box' came back as a literal box in two languages."
+
+The testimony from experience carries the rule further than any argument would. The lead was there; the examples are specific; the writers can imagine the cost. Martyria works because the speaker's experience is real and relevant.
 
 ## Machine rhetorics: testimony without a witness
 <!-- type: machine-rhetorics -->
 
+Models cannot perform martyria honestly, since they have no experience to testify from. Generated "in my experience" claims are fabrications. The figure belongs to the human writer, and the writer's experience has to be supplied.
+
 **Claim:** Models cannot perform martyria honestly, since they have no experience to testify from.
 
-**Grounds:** Generated "in my experience" claims are fabrications. The figure belongs to the human writer, and a model can at most help phrase testimony the writer supplies.
+**Grounds:** Generated "in my experience" claims are fabrications. The figure belongs to the human writer, and the writer's experience has to be supplied.
+
+The block below applies martyria inside a larger prompt that already states the task.
+
+```markdown
+## Principle: martyria
+Support the point with the writer's own experience in the Reference
+section, told in the first person.
+- Use only the experiences described there.
+- Give specific numbers or examples from that experience.
+- Do not write "in my experience" unless the experience is given.
+
+## Reference: the writer's experience
+[Describe what the writer saw or did, with specifics.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

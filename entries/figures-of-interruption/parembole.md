@@ -51,17 +51,34 @@ Parembole, from the Greek for "throwing in beside," is an interruption closely r
 
 Because a parembole stays on topic, it reads as elaboration more than digression. That makes it the safer kind of aside in workplace prose.
 
-## Example: a help article
+## Example: an aside about the subject itself
 <!-- type: example -->
 
-"The export file, which uses the same column names as the import template, can be edited and uploaded again." The inserted clause is about the export file itself.
+A help article explains editing an export: "The export file, which uses the same column names as the import template, can be edited and uploaded again." The inserted clause is about the export file itself, and it gives the reader the fact that makes the instruction possible: since the columns match, the file can go straight back in.
 
-## Machine rhetorics: on-topic asides
+Parembole is an interruption whose content connects to the sentence's subject, which is what separates it from a parenthesis that wanders. Here the aside is the key information, placed exactly where the reader needs it. Moved to a separate sentence, it would read as trivia.
+
+## Machine rhetorics: sorting asides
 <!-- type: machine-rhetorics -->
+
+The distinction between parembole and parenthesis gives a reviser a way to sort the asides in generated prose. Keep the asides that say something about the subject; cut or move the ones that do not.
 
 **Claim:** The parembole and parenthesis distinction gives a reviser a way to sort generated asides.
 
-**Grounds:** Keep the asides that say something about the subject; cut or move the ones that wander.
+**Grounds:** Keep the asides that say something about the subject; cut or move those that do not.
+
+The block below applies parembole inside a larger prompt that already states the task.
+
+```markdown
+## Principle: parembole
+Review each inserted clause in the draft. Keep it only if it says
+something about the sentence's subject that the reader needs.
+- Move other asides to their own sentence or remove them.
+- Keep kept asides short.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

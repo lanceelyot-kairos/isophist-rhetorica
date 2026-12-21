@@ -51,17 +51,35 @@ Euche, Greek for "prayer, vow," is a vow to keep a promise. Its Latin names are 
 
 A public vow raises the cost of breaking a promise, which makes the promise more believable. Its value depends on the speaker's record of keeping vows.
 
-## Example: a project kickoff
+## Example: a vow specific enough to check
 <!-- type: example -->
 
-"I promise you this: no one on this team will be asked to work a weekend to hit this date." The vow is specific enough to be checked.
+A project lead kicks off a six-month project with a tight deadline. The team has been burned before. The lead makes a vow: "I promise you this: no one on this team will be asked to work a weekend to hit this date. If we fall behind, I will cut scope, and I will tell you which features first."
 
-## Machine rhetorics: see the set page
+The vow binds the lead to a future act, and it is specific enough to be checked. Four months in, the project falls behind, and the lead cuts two features in a team meeting, naming them first, as promised. Euche gains its force from accountability: the team can hold the lead to it.
+
+## Machine rhetorics: commitments that cost nothing
 <!-- type: machine-rhetorics -->
+
+Generated commitments are easy to write and cost the model nothing: "We promise to always put our customers first." A vow's force comes from the speaker's accountability, so a drafted vow should be one the sender intends to keep, stated specifically enough to check.
 
 **Claim:** Generated commitments are easy to write and cost the model nothing.
 
 **Grounds:** A vow's force comes from the speaker's accountability, so a drafted vow should be one the sender intends to keep.
+
+The block below applies euche inside a larger prompt that already states the task.
+
+```markdown
+## Principle: euche
+Include only the promise stated in the Reference section, worded
+specifically enough to be checked.
+- Say what will be done or not done, and when.
+- Say what the sender will do if the promise is at risk.
+- Add no other promises.
+
+## Reference: the promise
+[State the exact commitment the sender intends to keep.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

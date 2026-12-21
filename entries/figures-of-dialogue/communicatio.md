@@ -53,17 +53,34 @@ Communicatio, Latin for "sharing" or "deliberating with the audience," is the ge
 
 Speaking with an audience rather than at it changes their role from receivers to participants. It works when the speaker genuinely leaves room for their response, and reads as manipulation when the inclusion is a pose.
 
-## Example: a workshop opener
+## Example: including the room in the problem
 <!-- type: example -->
 
-"You've all written a style guide no one read. So let's start with what made you stop reading yours." The facilitator includes the room in the problem before offering a solution.
+A facilitator opens a workshop on style guides for thirty technical writers: "You've all written a style guide no one read. So let's start with what made you stop reading yours." The room laughs, and hands go up: too long, rules without reasons, no examples, last updated three years ago.
 
-## Machine rhetorics: see the set page
+Communicatio overtly includes the audience in the discourse. Here it does real work. The facilitator writes the audience's answers on a whiteboard, and those become the criteria for the rest of the workshop. The writers are now judging their own practice by standards they named, which makes them far more open to the facilitator's suggestions than a list of best practices would have.
+
+## Machine rhetorics: the question at the end of every reply
 <!-- type: machine-rhetorics -->
+
+Communicatio is built into chat interfaces, so a model tends to end every response with a question to the user: "Would you like me to elaborate?" That is communicatio by habit. It helps when the question narrows a real choice the user has to make.
 
 **Claim:** Communicatio is built into chat interfaces, which makes its overuse common.
 
 **Grounds:** Ending every response with a question to the user is communicatio by habit. It helps when the question narrows a real choice.
+
+The block below applies communicatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: communicatio
+Address the audience directly only where the Reference section names a
+real choice or question for them.
+- Ask the question that the next step depends on.
+- Do not end with a general offer to help further.
+
+## Reference: audience and choice
+[Describe the audience and the decision they need to make.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

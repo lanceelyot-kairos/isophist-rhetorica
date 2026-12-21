@@ -55,17 +55,34 @@ Distributio, Latin for "apportionment," assigns roles or duties to each member o
 
 Saying who does what is the core of process documentation. Distributio persuades because it makes a role violation visible: once each part has its duty, a step out of place stands out.
 
-## Example: an incident response plan
+## Example: duties that exclude each other
 <!-- type: example -->
 
-"The incident lead decides; the communications lead tells customers; the engineers fix; the scribe writes it all down. When engineers start posting customer updates, the plan has broken."
+A company's incident response plan uses distributio, assigning a duty to each role: "The incident lead decides. The communications lead tells customers. The engineers fix. The scribe writes everything down." The plan then draws a conclusion from the division: "When engineers start posting customer updates, the plan has broken."
 
-## Machine rhetorics: roles in generated plans
+Each duty excludes the others, which is what makes the division useful. During an outage, nobody wonders who updates the status page. The conclusion turns the list into a diagnostic: the team learns to spot when roles have collapsed, usually because the lead has started fixing things instead of deciding.
+
+## Machine rhetorics: roles without boundaries
 <!-- type: machine-rhetorics -->
+
+Generated project plans often list roles with overlapping duties: "The project manager coordinates communication; the team lead ensures stakeholder alignment." Distributio is a useful revision check on any plan a model drafts. Does each duty belong to exactly one role?
 
 **Claim:** Generated project plans often list roles without assigning duties that exclude each other.
 
-**Grounds:** Distributio is a useful revision check on any RACI-style document a model drafts: does each duty belong to exactly one role?
+**Grounds:** Distributio is a useful revision check on any plan a model drafts: does each duty belong to exactly one role?
+
+The block below applies distributio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: distributio
+Assign each duty in the Reference section to exactly one role.
+- Give each role one sentence: the role, then its duty.
+- Check that no duty appears under two roles.
+- End with one sign that the division has broken down.
+
+## Reference: roles and duties
+[List the roles and the duties to assign.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

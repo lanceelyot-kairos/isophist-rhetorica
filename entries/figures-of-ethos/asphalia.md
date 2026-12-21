@@ -51,17 +51,34 @@ Asphalia, Greek for "assurance, security," offers the speaker as a guarantee, us
 
 A personal guarantee transfers risk to the speaker, which makes the claim more credible in proportion to what is pledged. Brutus pledges everything, and the crowd is briefly won.
 
-## Example: recommending a new hire
+## Example: staking one's own standing
 <!-- type: example -->
 
-"If she doesn't work out, put the onboarding delay on my review, not hers." The manager stakes their own standing on the recommendation.
+A manager recommends hiring a writer with an unusual background: five years in journalism and none in technical writing. The hiring panel hesitates. The manager adds asphalia, offering personal standing as a guarantee: "If this hire doesn't work out, put the onboarding delay on my review, not on the team's."
 
-## Machine rhetorics: see the set page
+The guarantee changes the risk for the panel. The manager bears the cost of being wrong, which makes the recommendation more credible. Asphalia works only when the speaker has standing to stake and the stake is real. Here the manager's review is actually affected, and everyone in the room knows it.
+
+## Machine rhetorics: a guarantee with no guarantor
 <!-- type: machine-rhetorics -->
+
+Generated text cannot guarantee anything, so asphalia in machine prose is hollow. A drafted guarantee is only meaningful if the human sender will bear its cost, which the sender has to decide.
 
 **Claim:** Generated text cannot guarantee anything, so asphalia in machine prose is hollow.
 
 **Grounds:** A guarantee needs someone who bears the cost of being wrong. That has to be the human sender.
+
+The block below applies asphalia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: asphalia
+Include a guarantee only if the Reference section states what the
+sender will stake.
+- State the stake specifically.
+- Do not add assurances the sender has not approved.
+
+## Reference: the stake
+[State what the sender is willing to be accountable for.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

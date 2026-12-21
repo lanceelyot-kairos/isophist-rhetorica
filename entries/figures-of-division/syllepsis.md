@@ -55,17 +55,35 @@ Syllepsis, Greek for "taking together," uses one word to govern or modify two or
 
 Syllepsis surprises because the parallel grammar promises the same meaning and the second object delivers another. That makes it memorable in slogans and risky in instructions, where the reader expects one meaning.
 
-## Example: an internal motto
+## Example: a motto that turns on one verb
 <!-- type: example -->
 
-"Ship the feature, not the bugs." The verb shifts from "release" to "pass along" between its two objects.
+An engineering team adopts an internal motto: "Ship the feature, not the bugs." The verb "ship" governs both objects in a different sense: with "feature" it means release; with "bugs" it means pass along to customers. The shift is what makes the line stick.
 
-## Machine rhetorics: wit on demand
+The team puts it on the release checklist, and it works because it compresses a real rule, test before release, into a line people repeat. Syllepsis is a figure of wit, and wit is memorable when the double sense says something true about the work. A pun that only shows off cleverness would not have survived a month on the checklist.
+
+## Machine rhetorics: stock wordplay
 <!-- type: machine-rhetorics -->
 
-**Claim:** Models produce syllepsis when asked for wordplay, and many of the results are stock ("held her breath and the door").
+Models produce syllepsis when asked for wordplay, and many results are stock ("held her breath and the door"). The figure depends on a fresh pairing tied to the audience's world, so generated syllepsis needs a human test for whether it lands.
 
-**Grounds:** The figure depends on a fresh pairing, so generated syllepsis needs a human test for whether it surprises.
+**Claim:** Models produce syllepsis when asked for wordplay, and many of the results are stock.
+
+**Grounds:** The figure depends on a fresh pairing, so generated syllepsis needs a human test for whether it lands.
+
+The block below applies syllepsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: syllepsis
+Write a line where one verb governs two objects in different senses,
+using the rule in the Reference section.
+- Draw both senses from the audience's work.
+- Make the line state the rule.
+- Offer three versions for the writer to test.
+
+## Reference: the rule
+[State the rule or value the line should carry.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

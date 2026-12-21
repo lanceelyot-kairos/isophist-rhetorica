@@ -51,17 +51,34 @@ Protherapeia, from the Greek *pro*, "before," and *therapeia*, "service," prepar
 
 An audience that has just been treated fairly listens more charitably to what follows. Paul's opening works because it is true and because it becomes the bridge to his argument.
 
-## Example: presenting a redesign
+## Example: honoring the old work before replacing it
 <!-- type: example -->
 
-"The current navigation got us to a million users, and the people who built it made good calls with what they knew then." The conciliation honors the old work before the deck proposes replacing it.
+A designer presents a redesign of a product's navigation to a room that includes the people who built the original. The talk opens with protherapeia: "The current navigation got us to a million users, and the people who built it made good calls with what they knew then. We now know three things they couldn't: where users get lost, what they search for, and which menus nobody opens."
 
-## Machine rhetorics: see the set page
+The conciliation honors the old work before the deck proposes replacing it, and it sets up the argument. The three things the original team could not know become the three sections of the talk. The people in the room who built the old navigation ask the most useful questions in the discussion.
+
+## Machine rhetorics: pleasantries that lead nowhere
 <!-- type: machine-rhetorics -->
+
+Generated introductions often include conciliation that leads nowhere: "First, I want to acknowledge everyone's hard work." Protherapeia sets up the argument. Pleasantries that the argument never returns to are throat-clearing.
 
 **Claim:** Generated introductions often include conciliation that leads nowhere.
 
-**Grounds:** Paul's line is protherapeia because it sets up his argument. Pleasantries that the argument never returns to are throat-clearing.
+**Grounds:** Protherapeia sets up the argument. Pleasantries that the argument never returns to are throat-clearing.
+
+The block below applies protherapeia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: protherapeia
+Open by honoring the work or view in the Reference section, then turn
+the acknowledgment into the first step of the argument.
+- Name what the earlier work achieved.
+- State what has changed since, as the bridge to the proposal.
+
+## Reference: earlier work
+[Describe what is being replaced, who made it and what it achieved.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

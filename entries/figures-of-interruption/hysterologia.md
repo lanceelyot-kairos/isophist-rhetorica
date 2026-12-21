@@ -52,17 +52,34 @@ Hysterologia, from the Greek for "later speech," is a kind of [hyperbaton](../fi
 
 Splitting a preposition from its object is a strong disruption, so the figure reads as comic or mannered. Its use in professional writing is mostly as a warning: long insertions in the wrong place make sentences hard to parse.
 
-## Example: a sentence to fix
+## Example: an insertion that breaks the sentence
 <!-- type: example -->
 
-Before: "Upload, after you have checked the file size and renamed it, the report." After: "Check the file size, rename the report, and upload it."
+A policy writer reviews an instruction in an upload procedure: "Upload, after you have checked the file size and renamed it, the report." The insertion sits between the verb and its object, so a reader has to hold "upload" in mind through a whole clause before learning what to upload.
 
-## Machine rhetorics: a parsing test
+The writer rewrites it in order: "Check the file size, rename the report, then upload it." Hysterologia names the fault well enough to fix it: something has been placed where the sentence's structure makes the reader wait. In literary prose the figure can create suspense or comedy; in instructions it adds a step the reader has to undo.
+
+## Machine rhetorics: long insertions in policy prose
 <!-- type: machine-rhetorics -->
+
+Models rarely produce hysterologia in ordinary prose, but long insertions in odd places do appear in generated legal and policy text, where qualifications pile up. The figure gives a reviser a name for the problem and a fix: move the insertion out and put the steps in order.
 
 **Claim:** Models rarely produce hysterologia, but long insertions in odd places do appear in generated legal and policy prose.
 
-**Grounds:** The figure names the fault well enough to use it as a review check.
+**Grounds:** The figure names the fault well enough to fix it: move the insertion and restore the order.
+
+The block below applies hysterologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: hysterologia
+Find any phrase inserted between a verb or preposition and its object,
+and rewrite the sentence in order.
+- Put steps in the order the reader does them.
+- Move qualifications to their own sentence.
+
+## Reference: draft
+[Paste the sentences to check.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

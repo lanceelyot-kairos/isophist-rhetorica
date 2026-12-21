@@ -55,17 +55,34 @@ Appositio, Latin for "placing near," adds an adjacent element that explains or d
 
 An appositive identifies or characterizes without a new sentence. It is efficient for introducing people and terms, and it can carry a judgment past the reader in the guise of description.
 
-## Example: introducing a speaker
+## Example: an appositive that tells the audience why to listen
 <!-- type: example -->
 
-"Dana Ortiz, who led the migration to the new billing system, will walk through the timeline." The appositive tells the audience why to listen.
+A meeting host introduces a speaker: "Dana Ortiz, who led the migration to the new billing system, will walk us through the timeline." The appositive identifies the speaker and tells the audience why to listen.
 
-## Machine rhetorics: appositive judgments
+It is efficient: one clause, placed next to the name, does the work a separate introduction would do. The host chose the one fact that matters for this talk. A longer appositive listing every role Dana has held would have delayed the talk and buried the relevant fact among the others.
+
+## Machine rhetorics: appositive praise
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated bios and summaries often load appositives with praise ("a visionary leader").
+Generated bios and summaries often load appositives with praise: "Dana Ortiz, a visionary leader and passionate advocate for innovation." An appositive that identifies is useful; one that only praises costs credibility.
 
-**Grounds:** An appositive that identifies is useful; one that only praises can be cut or replaced with a fact.
+**Claim:** Generated bios and summaries often load appositives with praise.
+
+**Grounds:** An appositive that identifies is useful; one that only praises costs credibility.
+
+The block below applies appositio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: appositio
+After the person's name, add one appositive with the single fact in
+the Reference section that is most relevant to this occasion.
+- Use a fact, not a characterization.
+- Keep it to one clause.
+
+## Reference: person and occasion
+[List facts about the person and describe the occasion.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

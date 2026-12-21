@@ -54,17 +54,35 @@ Epizeugma, "yoking upon," places the verb that holds the whole sentence together
 
 Putting the verb at an extreme makes it the stressed word. English word order allows the end position more easily than the beginning, which tends to sound archaic.
 
-## Example: a headline
+## Example: a verb that governs from the front
 <!-- type: example -->
 
-"Gone: the monthly fee, the setup charge and the cancellation penalty." The verb-like word stands first, governing everything after it.
+A subscription service changes its pricing. The email headline puts the governing word first, with everything that depends on it after: "Gone: the monthly fee, the setup charge and the cancellation penalty." The first word holds the whole line together.
 
-## Machine rhetorics: see zeugma
+Epizeugma at the front creates a moment of suspense, gone what?, that the list resolves. For an email subject or headline, it puts the news in the first word and lets the reader scan the rest. The same content written as "We have removed the monthly fee, the setup charge and the cancellation penalty" says the same thing more slowly, which is fine in the body of the email and weaker in the headline.
+
+## Machine rhetorics: the colon headline
 <!-- type: machine-rhetorics -->
+
+Generated headlines sometimes use the colon form ("Introducing: our new dashboard"), which is a modern descendant of the figure. It works when the first word carries the news. "Introducing" carries nothing; "Gone" or "Free" does.
 
 **Claim:** Epizeugma at the start is a headline device more than a prose one.
 
 **Grounds:** Generated headlines sometimes use the colon form, which is a modern descendant of the figure.
+
+The block below applies epizeugma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epizeugma
+Write the headline with the word that carries the news first, followed
+by a colon and the items it governs.
+- Choose a first word that states the change (gone, free, new).
+- List the items after the colon.
+- Do not lead with "Introducing" or "Announcing."
+
+## Reference: the change
+[State what changed and the items affected.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

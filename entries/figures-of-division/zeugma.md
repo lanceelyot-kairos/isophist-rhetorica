@@ -53,17 +53,34 @@ Zeugma, Greek for "a yoking," is the general term for one part of speech, most o
 
 Zeugma compresses: it lets the reader supply the repeated word, which makes the sentence quicker and ties the parts together. It fails when the reader cannot tell what to supply.
 
-## Example: a release note
+## Example: one verb, two clauses
 <!-- type: example -->
 
-"Version 3 adds offline mode; version 4, shared folders." The verb "adds" governs both clauses.
+A software company's version history reads: "Version 3 adds offline mode; version 4, shared folders; version 5, the API." The verb "adds" governs every clause.
 
-## Machine rhetorics: compression
+Zeugma compresses the history into one line a reader takes in at a glance, and the pattern makes it easy to see what each version contributed. The figure works because the clauses are parallel and the verb is the same. If version 5 had removed something, the pattern would break, and so would the reader's expectation. The release notes page uses full sentences for each version below; the zeugma is the summary at the top.
+
+## Machine rhetorics: compression in revision
 <!-- type: machine-rhetorics -->
+
+Models seldom produce zeugma unprompted, because repeating the verb is the safer, more common pattern. Zeugma is a revision move a human writer adds to tighten generated prose, especially in summaries and changelogs.
 
 **Claim:** Models seldom produce zeugma unprompted, because repeating the verb is the safer, more common pattern.
 
 **Grounds:** Zeugma is a revision move a human writer adds to tighten generated prose.
+
+The block below applies zeugma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: zeugma
+Compress the parallel clauses in the Reference section so one verb
+governs them all.
+- State the verb once.
+- Check that the verb applies to every clause in the same sense.
+
+## Reference: clauses
+[Paste the parallel clauses to compress.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

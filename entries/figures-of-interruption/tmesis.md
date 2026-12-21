@@ -54,17 +54,34 @@ Tmesis, Greek for "a cutting," inserts a word or phrase inside a compound word o
 
 Cutting a word open stresses both the word and the insert. It reads as playful or archaic, so its uses in workplace prose are mostly in voice-driven marketing copy.
 
-## Example: a casual product email
+## Example: a playful split for a spoken voice
 <!-- type: example -->
 
-"It's a whole other level of fast," a playful split of "another," gives the line a spoken voice.
+A product marketing email for a faster app version says: "It's a whole other level of fast." The phrase splits "another" into "a whole other," a common spoken tmesis.
 
-## Machine rhetorics: voice markers
+The split gives the line a spoken voice, playful and informal, which suits an email to existing users who already like the product. The rest of the email is plain: the version number, the speed improvements in seconds, the download link. Tmesis works as a single voice marker; spread across a whole email, it would read as forced.
+
+## Machine rhetorics: a marker of human voice
 <!-- type: machine-rhetorics -->
+
+Tmesis is rare in generated prose because it breaks words that models handle as units. That makes it one of the few figures that reliably marks a human voice, and a writer can add one deliberately where a spoken tone fits.
 
 **Claim:** Tmesis is rare in generated prose because it breaks words that models handle as units.
 
-**Grounds:** It is one of the few figures that reliably marks a human voice, which is also why it can feel forced when added.
+**Grounds:** It is one of the few figures that reliably marks a human voice, which a writer can add in revision.
+
+The block below applies tmesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: tmesis
+Keep the draft in plain style, except for one spoken voice marker
+where the Reference section allows it.
+- Use at most one playful split or spoken phrase.
+- Keep facts and instructions plain.
+
+## Reference: tone
+[Describe the audience and how informal the message can be.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -55,17 +55,34 @@ A solecism is a grammatical error. The Greek name refers to the people of Soloi,
 
 The difference between a solecism and a figure of grammar is intent and effect. The same "me" for "I" is antiptosis in a character's mouth and a solecism in a cover letter.
 
-## Example: a job application
+## Example: the error a reader will notice
 <!-- type: example -->
 
-A cover letter that says "Me and the team delivered the project" will read as an error to many hiring managers, even though the same phrase sounds natural in speech.
+A job applicant's cover letter says: "Me and the team delivered the project two weeks early." The phrase sounds natural in speech. In a cover letter for a technical writing job, many hiring managers will read it as an error and stop reading charitably.
+
+A solecism is a grammatical error, and whether it costs the writer depends on the reader. In casual chat, "me and the team" passes without notice. In a document that is itself a writing sample, it signals carelessness. The applicant's mentor suggests "The team and I delivered the project two weeks early," which keeps the meaning and removes the distraction.
 
 ## Machine rhetorics: no errors, no voice
 <!-- type: machine-rhetorics -->
 
+Generated text almost never contains solecisms, which is one reason it can sound unlike any particular speaker. Correctness is not the same as voice. A writer revising for voice may restore conversational forms where the context allows, and should keep them out where readers will judge them.
+
 **Claim:** Generated text almost never contains solecisms, which is one reason it can sound unlike any particular speaker.
 
-**Grounds:** Correctness is not the same as voice; a writer revising for voice may restore constructions a grammar checker would call solecisms.
+**Grounds:** Correctness is not the same as voice; a writer revising for voice may restore conversational forms where the context allows.
+
+The block below applies solecism inside a larger prompt that already states the task.
+
+```markdown
+## Principle: solecism
+Check the draft for grammatical forms the reader in the Reference
+section would read as errors.
+- Fix those forms.
+- Keep conversational forms only where the context allows them.
+
+## Reference: reader and context
+[Describe the reader and how formal the document is.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -59,17 +59,35 @@ Aporia, from the Greek *aporos*, "without a passage," deliberates as though in d
 
 Feigned doubt makes a speaker look modest and careful while listing every point. It works in praise and in argument when the options are real; it reads as coy when the speaker plainly knows the answer.
 
-## Example: a nomination letter
+## Example: doubt that names the options
 <!-- type: example -->
 
-"I'm not sure which of Jordan's contributions to start with: the migration plan, the training program, or the style guide nearly everyone now uses." Each contribution is named while the writer claims to be choosing.
+A department head writes a nomination letter for an award. The letter opens with aporia: "I'm not sure which of Jordan's contributions to start with: the migration plan that moved 4,000 pages without a broken link, the training program forty new writers have now completed, or the style guide nearly everyone in the company now uses."
 
-## Machine rhetorics: see the set page
+The writer claims to be uncertain while naming every contribution, so the committee hears the whole case in the first sentence. The doubt is a device for abundance. The letter then picks one, the migration plan, and tells it in detail, with the other two returning briefly at the end.
+
+## Machine rhetorics: empty doubt
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text uses a weak form of aporia in openings ("Where to begin?").
+Generated openings use a weak form of aporia: "Where to begin?" The stock line announces doubt without using it to carry content. Aporia that lists real options in the asking does the work the figure is for.
 
-**Grounds:** The stock opening announces doubt without using it to carry content. Aporia that lists real options in the asking does the work; the stock form is filler.
+**Claim:** Generated text uses a weak form of aporia in openings.
+
+**Grounds:** The stock opening announces doubt without using it to carry content. Aporia that lists real options in the asking does the work the figure is for.
+
+The block below applies aporia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: aporia
+Open by expressing doubt about which of the items in the Reference
+section to discuss first, naming each item in the same sentence.
+- Name every item with one concrete fact.
+- Then choose one and develop it.
+- Do not use stock openers like "Where to begin?"
+
+## Reference: items
+[List the options or contributions, each with one fact.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

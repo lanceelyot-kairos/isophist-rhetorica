@@ -54,17 +54,34 @@ Prozeugma, "yoking before," states the verb in the first of a series of clauses 
 
 Stating the verb once and letting it carry through a series speeds the sentence up and emphasizes the objects, which are all that change.
 
-## Example: a status update
+## Example: one verb carried through a series
 <!-- type: example -->
 
-"Design finished the mockups, engineering the API, and QA the test plan." The verb appears once and carries through the series.
+A project manager writes the weekly status: "Design finished the mockups, engineering the API, and QA the test plan." The verb appears once, in the first clause, and carries through the rest.
 
-## Machine rhetorics: see zeugma
+Prozeugma shortens a list of parallel clauses without losing anything. The reader understands that engineering finished the API and QA finished the test plan. The status update fits in one line, which matters in a channel where stakeholders skim. It works because the clauses are truly parallel. If engineering had only started the API, the verb could not carry through, and the clause would need its own.
+
+## Machine rhetorics: easy to add in revision
 <!-- type: machine-rhetorics -->
+
+Prozeugma is rare in generated text and easy to add in revision. It is one of the quickest ways to shorten a list of parallel clauses, but only when the verb really applies to every clause.
 
 **Claim:** Like the other zeugma figures, prozeugma is rare in generated text and easy to add in revision.
 
 **Grounds:** It is one of the quickest ways to shorten a list of parallel clauses.
+
+The block below applies prozeugma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: prozeugma
+Where parallel clauses share a verb, state it in the first clause
+only.
+- Check that the verb applies to every clause.
+- If any clause needs a different verb, write it in full.
+
+## Reference: draft
+[Paste the parallel clauses.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

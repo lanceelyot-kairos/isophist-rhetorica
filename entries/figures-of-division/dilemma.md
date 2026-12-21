@@ -52,17 +52,35 @@ A dilemma, Greek for "double proposition," offers an opponent a choice between t
 
 A dilemma is answered by finding a third option ("going between the horns") or by showing that one horn is not as bad as claimed. In professional writing, a dilemma posed to a reader is fair only if the options really are the only two.
 
-## Example: a budget memo
+## Example: an honest dilemma and a false one
 <!-- type: example -->
 
-"We can delay the launch by a month or ship without the accessibility fixes." The memo is honest if those are the choices; if a smaller launch is possible, the dilemma is false.
+A product lead writes to the director: "We can delay the launch by a month, or ship on time without the accessibility fixes." Both options are unfavorable, so the memo is a dilemma.
 
-## Machine rhetorics: false dilemmas
+The director replies with one question: is there a third option? There is. The team can launch on time to existing customers, who use the current interface, and hold the public launch until the fixes are done. The memo was honest about the two options the lead had considered; it was false as a description of the choices available. A dilemma is a strong argument when the alternatives truly are exhaustive, and a manipulative one when they are not.
+
+## Machine rhetorics: two options by default
 <!-- type: machine-rhetorics -->
+
+Generated summaries of decisions often frame them as two options. Two is a common default, so asking "what is the third option?" is a cheap way to test a generated dilemma before anyone acts on it.
 
 **Claim:** Generated summaries of decisions often frame them as two options.
 
 **Grounds:** Two is a common default, so asking "what is the third option?" is a cheap way to test a generated dilemma.
+
+The block below applies dilemma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: dilemma
+Present the decision in the Reference section as a dilemma only if the
+two options are truly the only ones.
+- State both options and the cost of each.
+- List any other option the facts allow.
+- If other options exist, do not frame the choice as a dilemma.
+
+## Reference: decision
+[Describe the decision and the constraints.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
