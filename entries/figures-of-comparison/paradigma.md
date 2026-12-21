@@ -65,7 +65,7 @@ An example shows that something has happened, which makes it seem likely to happ
 
 **Claim:** Models can fabricate plausible examples, which turns paradigma into its most dangerous form.
 
-**Grounds:** Our reading: a "true or feigned" example was acceptable in the classroom; in professional writing a feigned example presented as real is a false claim. Examples should come from the writer's sources.
+**Grounds:** A "true or feigned" example was acceptable in the classroom; in professional writing a feigned example presented as real is a false claim. Examples should come from the writer's sources.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -65,7 +65,7 @@ As wordplay, metathesis makes anagrams and spoonerisms. In professional writing,
 
 **Claim:** Generated text mixes regional spellings when its sources do.
 
-**Grounds:** Our reading: naming the spelling convention in the prompt or style sheet prevents most of it.
+**Grounds:** Naming the spelling convention in the prompt or style sheet prevents most of it.
 
 ## Sources
 <!-- type: reference; part: sources -->

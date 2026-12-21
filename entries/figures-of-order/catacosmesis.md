@@ -61,7 +61,7 @@ Fixed pairs such as "sun and moon" and "president and vice president" follow cat
 
 **Claim:** Models follow catacosmesis in fixed pairs because the conventional order is the common one.
 
-**Grounds:** Our reading: the figure becomes a choice only when a writer reverses the order on purpose, which a model will not do unasked.
+**Grounds:** The figure becomes a choice only when a writer reverses the order on purpose, which a model will not do unasked.
 
 ## Sources
 <!-- type: reference; part: sources -->

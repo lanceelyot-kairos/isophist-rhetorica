@@ -37,7 +37,7 @@ reviewed_on:
 ## What antitheton is
 <!-- type: concept -->
 
-Antitheton, from the Greek *anti*, "against," and *tithenai*, "to set," is a proof or composition built from contraries. Silva notes that it is often confused with [antithesis](../figures-of-balance/antithesis.md), the figure of speech that sets opposing terms side by side, but that antitheton is better treated as a figure of thought, tied to the topic of contraries in [topics of invention](../topics-of-invention/topics-of-invention.md). Sherry's example: "Flattery hath pleasant beginnings, but the same hath very bitter endings." Our reading: antithesis is a pattern in the words; antitheton is an argument that something is good or bad because its opposite is the reverse.
+Antitheton, from the Greek *anti*, "against," and *tithenai*, "to set," is a proof or composition built from contraries. Silva notes that it is often confused with [antithesis](../figures-of-balance/antithesis.md), the figure of speech that sets opposing terms side by side, but that antitheton is better treated as a figure of thought, tied to the topic of contraries in [topics of invention](../topics-of-invention/topics-of-invention.md). Sherry's example: "Flattery hath pleasant beginnings, but the same hath very bitter endings." Antithesis is a pattern in the words; antitheton is an argument that something is good or bad because its opposite is the reverse.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -65,7 +65,7 @@ Contraries illuminate each other: showing the bitter end of flattery argues agai
 
 **Claim:** Models produce the shape of antithesis far more often than the argument of antitheton.
 
-**Grounds:** Our reading: "not X but Y" sentences balance words without proving anything. Antitheton needs a real opposition that carries the point.
+**Grounds:** "not X but Y" sentences balance words without proving anything. Antitheton needs a real opposition that carries the point.
 
 ## Sources
 <!-- type: reference; part: sources -->

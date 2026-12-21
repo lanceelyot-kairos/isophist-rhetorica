@@ -67,7 +67,7 @@ Order is meaning. The position of a word in a sentence, or a section in a docume
 
 **Claim:** Generated prose follows normal English word order almost without exception.
 
-**Grounds:** Models reproduce the most common patterns. Our reading: that makes the figures of order, inversion above all, a set of deliberate moves a human writer can add, and a check on whether a generated document's sections come in the order the reader needs.
+**Grounds:** Models reproduce the most common patterns. That makes the figures of order, inversion above all, a set of deliberate moves a human writer can add, and a check on whether a generated document's sections come in the order the reader needs.
 
 ## Sources
 <!-- type: reference; part: sources -->

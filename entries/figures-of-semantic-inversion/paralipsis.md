@@ -67,7 +67,7 @@ Paralipsis lets a speaker raise a point while seeming above raising it, which is
 
 **Claim:** Paralipsis is a common pattern in persuasive generated copy ("Not to mention...", "Needless to say...").
 
-**Grounds:** Our reading: those stock openers are weak paralipsis; if the point matters, say it, and if it is needless, cut it.
+**Grounds:** Those stock openers are weak paralipsis; if the point matters, say it, and if it is needless, cut it.
 
 ## Sources
 <!-- type: reference; part: sources -->

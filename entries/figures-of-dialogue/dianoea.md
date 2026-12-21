@@ -63,7 +63,7 @@ A well-made FAQ is dianoea in print: each question is one a reader actually has,
 
 **Claim:** Question-and-answer structure helps retrieval systems as well as readers.
 
-**Grounds:** Our reading: content written as real questions and direct answers matches how people query answer engines, which is one reason FAQ structure performs well in AI search.
+**Grounds:** Content written as real questions and direct answers matches how people query answer engines, which is one reason FAQ structure performs well in AI search.
 
 ## Sources
 <!-- type: reference; part: sources -->

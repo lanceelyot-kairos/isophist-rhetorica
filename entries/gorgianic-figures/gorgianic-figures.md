@@ -52,7 +52,7 @@ The Gorgianic style shows what happens when sound and symmetry carry an argument
 
 **Claim:** Generated prose overuses Gorgianic figures, especially antithesis and balanced clauses.
 
-**Grounds:** Our reading: "not X but Y" constructions and matched pairs are among the most recognized patterns in machine text. Gorgias is the ancestor of a pattern readers now associate with machines.
+**Grounds:** "not X but Y" constructions and matched pairs are among the most recognized patterns in machine text. Gorgias is the ancestor of a pattern readers now associate with machines.
 
 ## Sources
 <!-- type: reference; part: sources -->

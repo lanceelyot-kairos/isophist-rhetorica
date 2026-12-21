@@ -62,7 +62,7 @@ A slide shows the error-rate graph with one annotation: "the day we turned off t
 
 **Claim:** Generated text rarely uses syllogismus, because it tends to state every conclusion.
 
-**Grounds:** Explicitness is rewarded in assistant-style writing. Our reading: a writer who wants the effect has to cut the stated conclusion from the draft and check that the image still carries it.
+**Grounds:** Explicitness is rewarded in assistant-style writing. A writer who wants the effect has to cut the stated conclusion from the draft and check that the image still carries it.
 
 ## Sources
 <!-- type: reference; part: sources -->

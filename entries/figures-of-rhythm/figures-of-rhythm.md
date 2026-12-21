@@ -57,7 +57,7 @@ Rhythm tells the reader how fast to go. Long joined clauses slow the reader for 
 
 **Claim:** Generated prose often has a uniform rhythm: sentences of similar length, clauses joined the same way.
 
-**Grounds:** Our reading: sentence-length variance is one of the signals readers and detectors use for machine text. Deliberate shifts between membrum and articulus are a revision move with a name.
+**Grounds:** Sentence-length variance is one of the signals readers and detectors use for machine text. Deliberate shifts between membrum and articulus are a revision move with a name.
 
 ## Sources
 <!-- type: reference; part: sources -->

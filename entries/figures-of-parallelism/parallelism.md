@@ -61,7 +61,7 @@ Before: "1. Open the settings. 2. The user should select Privacy. 3. Toggling th
 
 **Claim:** Models produce parallel lists reliably, which makes parallelism one of the things they do well.
 
-**Grounds:** Our reading: the risk runs the other way. Generated text is so consistently parallel that varying it becomes part of making the prose sound like a person wrote it.
+**Grounds:** The risk runs the other way. Generated text is so consistently parallel that varying it becomes part of making the prose sound like a person wrote it.
 
 ## Sources
 <!-- type: reference; part: sources -->

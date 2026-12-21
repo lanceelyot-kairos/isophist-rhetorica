@@ -69,7 +69,7 @@ Feasibility settles many arguments before value enters: an impossible plan needs
 
 **Claim:** Models answer feasibility questions from general patterns, not the team's actual record.
 
-**Grounds:** Our reading: the past-fact topic needs the writer's own history, which only the writer can supply.
+**Grounds:** The past-fact topic needs the writer's own history, which only the writer can supply.
 
 ## Sources
 <!-- type: reference; part: sources -->

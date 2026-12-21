@@ -61,7 +61,7 @@ A clause buries a data-sharing permission in three nested conditions and two def
 
 **Claim:** Models will produce skotison on request, such as making text "sound more technical."
 
-**Grounds:** Our reading: that instruction often means more jargon and longer sentences, which is obscurity rather than precision. Ask for the precise term instead.
+**Grounds:** That instruction often means more jargon and longer sentences, which is obscurity rather than precision. Ask for the precise term instead.
 
 ## Sources
 <!-- type: reference; part: sources -->

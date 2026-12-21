@@ -64,7 +64,7 @@ Laying out the alternatives can show that every road leads to the same place, wh
 
 **Claim:** Dialysis is a compact structure for decision support that models can produce well when the branches are given.
 
-**Grounds:** Our reading: the risk is the unstated third option, so check generated either-or reasoning for what it leaves out.
+**Grounds:** The risk is the unstated third option, so check generated either-or reasoning for what it leaves out.
 
 ## Sources
 <!-- type: reference; part: sources -->

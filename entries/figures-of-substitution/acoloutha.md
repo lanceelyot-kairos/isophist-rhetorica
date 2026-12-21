@@ -60,7 +60,7 @@ A guide permits "start" and "begin" as reciprocal substitutes in narrative text,
 
 **Claim:** Models practice acoloutha constantly, varying terms for style.
 
-**Grounds:** Our reading: this "elegant variation" is a known tell, and in documentation it breaks term consistency. Fix one term per concept.
+**Grounds:** This "elegant variation" is a known tell, and in documentation it breaks term consistency. Fix one term per concept.
 
 ## Sources
 <!-- type: reference; part: sources -->

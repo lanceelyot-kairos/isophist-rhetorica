@@ -72,7 +72,7 @@ Naming a vice turns a vague sense that something reads badly into a diagnosis wi
 
 **Grounds:** Wordiness ([perissologia](perissologia.md), [macrologia](macrologia.md)), overworked figures ([periergia](periergia.md)), inflated claims ([bomphiologia](bomphiologia.md)) and padding with synonyms ([parelcon](parelcon.md)) are among the patterns readers flag in generated text.
 
-**Warrant:** Our reading: a named vice gives a reviewer or a prompt something specific to check, which is why this set pairs with the ai-slop-check and figure-swap practice.
+**Warrant:** A named vice gives a reviewer or a prompt something specific to check, which is why this set pairs with the ai-slop-check and figure-swap practice.
 
 ## Sources
 <!-- type: reference; part: sources -->

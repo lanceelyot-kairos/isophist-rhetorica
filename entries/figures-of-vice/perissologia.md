@@ -64,7 +64,7 @@ Amplification and wordiness use the same tools. The difference is whether each a
 
 **Claim:** Perissologia is one of the most frequently cited faults of generated prose.
 
-**Grounds:** Our reading: models expand to fill a requested length or a perceived formality. A word budget in the prompt, and cutting in revision, both address it.
+**Grounds:** Models expand to fill a requested length or a perceived formality. A word budget in the prompt, and cutting in revision, both address it.
 
 ## Sources
 <!-- type: reference; part: sources -->

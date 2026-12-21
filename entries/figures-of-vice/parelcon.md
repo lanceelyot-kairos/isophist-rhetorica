@@ -61,7 +61,7 @@ A doublet can clarify, add rhythm or mark a formal register. When neither word a
 
 **Claim:** Generated text often pairs near-synonyms ("clear and concise," "robust and reliable") for rhythm.
 
-**Grounds:** Our reading: these pairs are parelcon, and they are one of the patterns slop checks catch. Keep the more precise word.
+**Grounds:** These pairs are parelcon, and they are one of the patterns slop checks catch. Keep the more precise word.
 
 ## Sources
 <!-- type: reference; part: sources -->

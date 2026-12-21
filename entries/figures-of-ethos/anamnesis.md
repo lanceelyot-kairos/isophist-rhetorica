@@ -65,7 +65,7 @@ Explaining why the team writes task headings as verbs, a lead writer recalls Joh
 
 **Grounds:** Misattributed and invented quotations are a known failure of language models.
 
-**Warrant:** Our reading: the figure depends on the remembered words being real, so any quotation in a generated draft needs checking against a source before it can build ethos.
+**Warrant:** The figure depends on the remembered words being real, so any quotation in a generated draft needs checking against a source before it can build ethos.
 
 ## Sources
 <!-- type: reference; part: sources -->

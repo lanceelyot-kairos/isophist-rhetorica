@@ -64,7 +64,7 @@ A run of questions creates pressure: the audience feels how much is unanswered. 
 
 **Claim:** A string of questions is a common opener in generated blog posts.
 
-**Grounds:** Our reading: three rhetorical questions before the first sentence of substance is a recognized pattern of machine prose. One question, or none, usually serves better.
+**Grounds:** Three rhetorical questions before the first sentence of substance is a recognized pattern of machine prose. One question, or none, usually serves better.
 
 ## Sources
 <!-- type: reference; part: sources -->

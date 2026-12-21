@@ -33,7 +33,7 @@ reviewed_on:
 ## What episynaloephe is
 <!-- type: concept -->
 
-Episynaloephe, from the Greek *synaleiphein*, "to smear or melt together," blends two syllables into one, rather than simply omitting one of two neighboring vowels, which is [synaloepha](synaloepha.md). Silva calls it the opposite of diaeresis, the division of one syllable into two, and a kind of metaplasm. Its example is from Vergil's *Georgics*, where a word is pronounced with one fewer syllable to fit the meter. Our reading: in English verse it overlaps with [synaeresis](synaeresis.md).
+Episynaloephe, from the Greek *synaleiphein*, "to smear or melt together," blends two syllables into one, rather than simply omitting one of two neighboring vowels, which is [synaloepha](synaloepha.md). Silva calls it the opposite of diaeresis, the division of one syllable into two, and a kind of metaplasm. Its example is from Vergil's *Georgics*, where a word is pronounced with one fewer syllable to fit the meter. In English verse it overlaps with [synaeresis](synaeresis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ A script for a voice assistant writes "you're all set" rather than "you are all 
 
 **Claim:** Contraction choices in generated text track register settings more than rhythm.
 
-**Grounds:** Our reading: episynaloephe is a sound decision; checking text aloud shows where blending helps the line.
+**Grounds:** Episynaloephe is a sound decision; checking text aloud shows where blending helps the line.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -61,7 +61,7 @@ The three kinds share one move: saying one thing through another. Comparison bui
 
 **Claim:** Comparisons of the "you're no X" kind need a referent the audience knows, which generated text often gets wrong for a specific audience.
 
-**Grounds:** Our reading: a comparison to a public figure lands only when the audience shares the reference; checking that is the writer's job.
+**Grounds:** A comparison to a public figure lands only when the audience shares the reference; checking that is the writer's job.
 
 ## Sources
 <!-- type: reference; part: sources -->

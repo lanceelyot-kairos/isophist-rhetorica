@@ -34,7 +34,7 @@ reviewed_on:
 ## What mimesis is
 <!-- type: concept -->
 
-Mimesis, Greek for "imitation," has two senses in Silva. It is the Greek name for the pedagogy of [imitation](../rhetorical-pedagogy/imitation.md), and it is the figure of imitating another person's gestures, pronunciation or words. Silva's example is from Exodus 15:9, where the song mimics the enemy: "I will pursue, I will overtake, I will divide the spoil." Silva points to [delivery](../canons-of-rhetoric/delivery.md) and to the impersonation exercise ([impersonation](../progymnasmata/progymnasma-impersonation.md)). Our reading: [sermocinatio](../figures-of-amplification/sermocinatio.md) invents speech for a character, while mimesis imitates the manner of an actual speaker.
+Mimesis, Greek for "imitation," has two senses in Silva. It is the Greek name for the pedagogy of [imitation](../rhetorical-pedagogy/imitation.md), and it is the figure of imitating another person's gestures, pronunciation or words. Silva's example is from Exodus 15:9, where the song mimics the enemy: "I will pursue, I will overtake, I will divide the spoil." Silva points to [delivery](../canons-of-rhetoric/delivery.md) and to the impersonation exercise ([impersonation](../progymnasmata/progymnasma-impersonation.md)). [sermocinatio](../figures-of-amplification/sermocinatio.md) invents speech for a character, while mimesis imitates the manner of an actual speaker.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -62,7 +62,7 @@ A designer quotes, in the brisk tone stakeholders used, "Just make it pop," and 
 
 **Claim:** Models imitate voices and styles readily, which makes mimesis cheap to generate.
 
-**Grounds:** Our reading: the ethical line is the same as in speech. Imitation for analysis or fair critique is legitimate; imitation presented as the person's real words is not.
+**Grounds:** The ethical line is the same as in speech. Imitation for analysis or fair critique is legitimate; imitation presented as the person's real words is not.
 
 ## Sources
 <!-- type: reference; part: sources -->

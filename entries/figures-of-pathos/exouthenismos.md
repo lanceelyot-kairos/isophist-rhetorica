@@ -61,7 +61,7 @@ Contempt lowers its target's standing with the audience, but it also lowers the 
 
 **Claim:** Generated contempt tends toward the generic sneer.
 
-**Grounds:** Our reading: the Jeremiah example works because the scorn rests on a concrete reversal. Without that detail, contempt reads as tone without content.
+**Grounds:** The Jeremiah example works because the scorn rests on a concrete reversal. Without that detail, contempt reads as tone without content.
 
 ## Sources
 <!-- type: reference; part: sources -->

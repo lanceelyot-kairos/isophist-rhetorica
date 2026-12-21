@@ -61,7 +61,7 @@ Silence lets the audience fill in what was not said, which can say more than any
 
 **Claim:** Generated text almost never uses aposiopesis, because it is shaped to complete its sentences.
 
-**Grounds:** Our reading: where a writer wants the effect, it has to be added by hand, and used once.
+**Grounds:** Where a writer wants the effect, it has to be added by hand, and used once.
 
 ## Sources
 <!-- type: reference; part: sources -->

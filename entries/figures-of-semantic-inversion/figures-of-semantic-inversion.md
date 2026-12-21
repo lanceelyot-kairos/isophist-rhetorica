@@ -64,7 +64,7 @@ Inversion asks the reader to see past the literal words, which flatters readers 
 
 **Claim:** Models handle common irony and sarcasm better than they once did, but still misread inversion that depends on context the text does not state.
 
-**Grounds:** Our reading: for summaries of meetings or messages, irony is a known failure point, so check any summary that quotes a sarcastic remark as a plain claim.
+**Grounds:** For summaries of meetings or messages, irony is a known failure point, so check any summary that quotes a sarcastic remark as a plain claim.
 
 ## Sources
 <!-- type: reference; part: sources -->

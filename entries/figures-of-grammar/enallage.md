@@ -63,7 +63,7 @@ Active: "You entered an invalid date." Passive: "An invalid date was entered." T
 
 **Claim:** Asking a model to rewrite a sentence several ways is an enallage exercise, and models do it well.
 
-**Grounds:** Our reading: this is one of the strongest classroom uses of generative tools, close to Erasmus's copia drills, as long as the writer chooses among the versions.
+**Grounds:** This is one of the strongest classroom uses of generative tools, close to Erasmus's copia drills, as long as the writer chooses among the versions.
 
 ## Sources
 <!-- type: reference; part: sources -->

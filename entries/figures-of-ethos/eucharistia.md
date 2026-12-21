@@ -33,7 +33,7 @@ reviewed_on:
 ## What eucharistia is
 <!-- type: concept -->
 
-Eucharistia, Greek for "thanksgiving," gives thanks for a benefit received, sometimes adding that the speaker cannot repay it. Silva gives only the definition. Our reading: it is the counterpart to [onedismus](../figures-of-pathos/onedismus.md), which reproaches ingratitude. Naming one's inability to repay raises the gift and binds the speaker to the giver.
+Eucharistia, Greek for "thanksgiving," gives thanks for a benefit received, sometimes adding that the speaker cannot repay it. Silva gives only the definition. It is the counterpart to [onedismus](../figures-of-pathos/onedismus.md), which reproaches ingratitude. Naming one's inability to repay raises the gift and binds the speaker to the giver.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Specific thanks show that the speaker noticed what was given, which builds the r
 
 **Claim:** Generated acknowledgments list names without saying what each person gave.
 
-**Grounds:** Our reading: eucharistia names the benefit, which only the writer knows.
+**Grounds:** Eucharistia names the benefit, which only the writer knows.
 
 ## Sources
 <!-- type: reference; part: sources -->

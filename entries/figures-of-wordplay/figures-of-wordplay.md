@@ -51,7 +51,7 @@ Wordplay earns attention and goodwill when the audience gets it, and costs both 
 
 **Claim:** Models generate puns readily, and most are the familiar ones.
 
-**Grounds:** Our reading: wordplay depends on surprise and on shared context, so generated puns are a starting list for a human to judge, not a finished line.
+**Grounds:** Wordplay depends on surprise and on shared context, so generated puns are a starting list for a human to judge, not a finished line.
 
 ## Sources
 <!-- type: reference; part: sources -->

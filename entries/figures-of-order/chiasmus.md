@@ -61,7 +61,7 @@ The crossing pattern closes on itself, which makes a sentence feel complete and 
 
 **Claim:** Many people, and many models, use "chiasmus" for what Silva calls antimetabole.
 
-**Grounds:** Silva notes that antimetabole "is sometimes known as chiasmus." Our reading: the distinction matters for analysis, so this collection keeps both entries and links them.
+**Grounds:** Silva notes that antimetabole "is sometimes known as chiasmus." The distinction matters for analysis, so this collection keeps both entries and links them.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -67,7 +67,7 @@ A review board first establishes what happened, then which policy applies, and o
 
 **Claim:** Generated arguments about fairness often skip the facts and standards.
 
-**Grounds:** Our reading: the special topics depend on stasis, and a model asked "was this fair?" needs the facts and the rule first.
+**Grounds:** The special topics depend on stasis, and a model asked "was this fair?" needs the facts and the rule first.
 
 ## Sources
 <!-- type: reference; part: sources -->

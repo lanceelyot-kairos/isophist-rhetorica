@@ -63,7 +63,7 @@ Substitution is how language grows: nouns become verbs, names become words for q
 
 **Claim:** Generated business prose reproduces common substitutions ("leverage," "action," "impact" as verbs) because they are frequent in its sources.
 
-**Grounds:** Our reading: a reviser can keep the substitutions the audience uses and translate the rest.
+**Grounds:** A reviser can keep the substitutions the audience uses and translate the rest.
 
 ## Sources
 <!-- type: reference; part: sources -->

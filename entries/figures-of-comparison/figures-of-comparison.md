@@ -63,7 +63,7 @@ These tropes are not decoration: they shape how readers understand abstract thin
 
 **Claim:** Generated prose reaches for a small set of stock metaphors (journeys, landscapes, tapestries, toolkits) that steer meaning without being noticed.
 
-**Grounds:** Lance's style rules list several such words to avoid. Our reading: the fix is not to remove tropes but to choose them, so each comparison fits the claim it carries.
+**Grounds:** Lance's style rules list several such words to avoid. The fix is not to remove tropes but to choose them, so each comparison fits the claim it carries.
 
 ## Sources
 <!-- type: reference; part: sources -->

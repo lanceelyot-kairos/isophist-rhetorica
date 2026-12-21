@@ -73,7 +73,7 @@ A writer admires how a competitor's onboarding guide opens each chapter with the
 
 **Claim:** Imitation is the closest classical analogue to how language models produce text, and it is also the best way to direct them.
 
-**Grounds:** Models reproduce patterns found in the content that shaped them. Supplying a model text and asking for "this form with new content" or "this content in a new form" uses the two classic imitation moves. **Qualifier:** Our reading: the old warning about servile imitation applies; a single example invites close copying, so several varied models give better results.
+**Grounds:** Models reproduce patterns found in the content that shaped them. Supplying a model text and asking for "this form with new content" or "this content in a new form" uses the two classic imitation moves. **Qualifier:** The old warning about servile imitation applies; a single example invites close copying, so several varied models give better results.
 
 ## Sources
 <!-- type: reference; part: sources -->

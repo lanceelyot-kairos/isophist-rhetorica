@@ -62,7 +62,7 @@ In everyday speech the same move appears when people speak of an institution or 
 
 **Claim:** The figure's logic of accommodation applies to how people talk about AI systems.
 
-**Grounds:** Our reading: saying a model "knows" or "thinks" describes it in human terms for convenience. Like anthropopatheia, the language helps understanding and misleads if taken literally.
+**Grounds:** Saying a model "knows" or "thinks" describes it in human terms for convenience. Like anthropopatheia, the language helps understanding and misleads if taken literally.
 
 ## Sources
 <!-- type: reference; part: sources -->

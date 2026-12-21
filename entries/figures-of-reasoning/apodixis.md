@@ -33,7 +33,7 @@ reviewed_on:
 ## What apodixis is
 <!-- type: concept -->
 
-Apodixis, Greek for "a showing forth, exposition," proves a statement by appealing to common knowledge or general experience. Silva gives only the definition. Aristotle uses *apodeixis* for demonstration in the strict, logical sense; the rhetorical figure is looser. Our reading: apodixis points to what everyone knows, where [martyria](../figures-of-ethos/martyria.md) points to what the speaker alone has seen.
+Apodixis, Greek for "a showing forth, exposition," proves a statement by appealing to common knowledge or general experience. Silva gives only the definition. Aristotle uses *apodeixis* for demonstration in the strict, logical sense; the rhetorical figure is looser. Apodixis points to what everyone knows, where [martyria](../figures-of-ethos/martyria.md) points to what the speaker alone has seen.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Proof from shared experience needs no evidence beyond the audience's own lives, 
 
 **Claim:** Models overuse appeals to universal experience ("we've all been there").
 
-**Grounds:** Our reading: the phrase assumes a shared experience it never checks. Apodixis is strongest when the experience is concrete and the audience recognizes it at once.
+**Grounds:** The phrase assumes a shared experience it never checks. Apodixis is strongest when the experience is concrete and the audience recognizes it at once.
 
 ## Sources
 <!-- type: reference; part: sources -->

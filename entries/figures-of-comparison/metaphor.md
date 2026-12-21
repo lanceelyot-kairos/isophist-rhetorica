@@ -70,7 +70,7 @@ Calling documentation "the product's front door" argues that it deserves the sam
 
 **Claim:** Models favor a narrow band of metaphors that appear often in their sources ("navigate the landscape," "a rich tapestry," "unlock potential").
 
-**Grounds:** These phrases appear on lists of AI-associated words, including Lance's. Our reading: a reviser can ask of each metaphor what inferences it carries and whether the claim wants them.
+**Grounds:** These phrases appear on lists of AI-associated words, including Lance's. A reviser can ask of each metaphor what inferences it carries and whether the claim wants them.
 
 ## Sources
 <!-- type: reference; part: sources -->

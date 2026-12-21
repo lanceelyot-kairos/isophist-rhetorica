@@ -61,7 +61,7 @@ Explaining a term on the spot keeps a reader from stalling on it. In technical w
 
 **Claim:** Models gloss terms inconsistently: explaining the obvious and leaving specialist terms bare.
 
-**Grounds:** Our reading: naming the audience in the prompt is what lets a model decide where epexegesis is needed.
+**Grounds:** Naming the audience in the prompt is what lets a model decide where epexegesis is needed.
 
 ## Sources
 <!-- type: reference; part: sources -->

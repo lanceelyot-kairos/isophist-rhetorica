@@ -75,7 +75,7 @@ Amplification has a bad name in professional writing, where it is often mistaken
 
 **Claim:** Generated text is often long without being amplified: it repeats rather than enlarges.
 
-**Grounds:** Models are shaped to be thorough, and thoroughness without selection becomes restatement. Our reading: the figures of amplification give a reviser a test for each added sentence. Does it raise the force, order the parts, explain, or bring in new evidence? If none, it is padding.
+**Grounds:** Models are shaped to be thorough, and thoroughness without selection becomes restatement. The figures of amplification give a reviser a test for each added sentence. Does it raise the force, order the parts, explain, or bring in new evidence? If none, it is padding.
 
 ## Sources
 <!-- type: reference; part: sources -->

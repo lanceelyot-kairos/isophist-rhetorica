@@ -73,7 +73,7 @@ Amplification gives a point the space and weight it deserves. It becomes padding
 
 **Claim:** Language models amplify by default, which makes abbreviation the more valuable instruction.
 
-**Grounds:** Our reading: asked to "write about" a topic, models expand with examples, caveats and summary. Writers get more control by supplying the claim and asking for one specific kind of amplification (a cause, an example, a consequence).
+**Grounds:** Asked to "write about" a topic, models expand with examples, caveats and summary. Writers get more control by supplying the claim and asking for one specific kind of amplification (a cause, an example, a consequence).
 
 ## Sources
 <!-- type: reference; part: sources -->

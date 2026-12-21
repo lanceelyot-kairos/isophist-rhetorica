@@ -61,7 +61,7 @@ The pretense of restraint lets a speaker say everything while appearing to say n
 
 **Claim:** Models produce proslepsis when asked for veiled attacks, and the veil is thin.
 
-**Grounds:** Our reading: the figure's dishonesty is its mechanism, which makes it a poor fit for professional writing.
+**Grounds:** The figure's dishonesty is its mechanism, which makes it a poor fit for professional writing.
 
 ## Sources
 <!-- type: reference; part: sources -->

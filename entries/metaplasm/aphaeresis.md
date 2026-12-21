@@ -66,7 +66,7 @@ Clipping the front of a word makes it informal and fast. Once a clipped form bec
 
 **Claim:** Metaplasms matter to machine readers because they change the word a system sees.
 
-**Grounds:** Our reading: a aphaeresis turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Grounds:** A aphaeresis turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
 
 ## Sources
 <!-- type: reference; part: sources -->

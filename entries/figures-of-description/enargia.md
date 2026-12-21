@@ -78,7 +78,7 @@ Vivid description persuades by giving the audience the experience of witnessing.
 
 **Claim:** Asking a model to "make it vivid" tends to add adjectives rather than enargia.
 
-**Grounds:** Vividness in the classical sense comes from selected, concrete details. Our reading: a prompt that names the reader, the decision, and the subject's own details gets closer to enargia than a request for vivid language.
+**Grounds:** Vividness in the classical sense comes from selected, concrete details. A prompt that names the reader, the decision, and the subject's own details gets closer to enargia than a request for vivid language.
 
 ## Sources
 <!-- type: reference; part: sources -->

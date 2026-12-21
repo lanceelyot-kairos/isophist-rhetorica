@@ -30,7 +30,7 @@ reviewed_on:
 
 Silva treats division as general terms applied at many levels of rhetoric, each close to the topic of invention called division and each usable for amplification. Some divide a whole into parts ([merismus](merismus.md)) or a genus into species ([diaeresis](diaeresis.md)). Some put order into a speech, as [eutrepismus](../figures-of-amplification/eutrepismus.md) and [enumeratio](../figures-of-amplification/enumeratio.md) do. Some divide a choice into alternatives ([dialysis](dialysis.md), [dilemma](dilemma.md), [expeditio](../figures-of-refutation/expeditio.md)). The figure pages for [zeugma](zeugma.md) and its relatives also point to this group, because they divide one governing word across several parts of a sentence.
 
-Our reading: the set has two halves that share a principle. The first half divides ideas; the zeugma half divides grammar.
+The set has two halves that share a principle. The first half divides ideas; the zeugma half divides grammar.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -69,7 +69,7 @@ Division is the move behind most document structure: the outline, the breakdown,
 
 **Claim:** Asked to break a topic down, models produce tidy divisions whose parts often overlap or leave gaps.
 
-**Grounds:** Our reading: the classical tests for division (complete, non-overlapping, one principle of division at a time) are good review questions for any generated outline.
+**Grounds:** The classical tests for division (complete, non-overlapping, one principle of division at a time) are good review questions for any generated outline.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -46,7 +46,7 @@ Silva Rhetoricae places these at the top of its trees, before the appeals, the b
 ## Using the set today
 <!-- type: principle -->
 
-These terms are where analysis starts. Before naming a figure or a structure, ask what the moment calls for, who is listening and what would fit. Our reading: in professional writing they map closely to the questions of purpose, audience and context that style guides and content strategy already ask.
+These terms are where analysis starts. Before naming a figure or a structure, ask what the moment calls for, who is listening and what would fit. In professional writing they map closely to the questions of purpose, audience and context that style guides and content strategy already ask.
 
 ## Machine rhetorics: context the model cannot see
 <!-- type: machine-rhetorics -->

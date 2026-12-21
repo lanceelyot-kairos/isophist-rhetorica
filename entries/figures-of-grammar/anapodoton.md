@@ -61,7 +61,7 @@ The reader supplies the missing consequence, and the one they supply is often st
 
 **Claim:** Models nearly always complete their conditional clauses.
 
-**Grounds:** Our reading: anapodoton is a human move; in generated drafts, an unfinished conditional more often signals a truncated output than a figure.
+**Grounds:** Anapodoton is a human move; in generated drafts, an unfinished conditional more often signals a truncated output than a figure.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,7 +51,7 @@ Within invention: [stasis](stasis.md), the questions that locate the point at is
 ## Using the set today
 <!-- type: principle -->
 
-The canons map well onto a modern writing process: research, outline, draft, manage knowledge, publish. Our reading: memory, the most neglected canon, returns in knowledge management, where what a writer or organization has stored shapes what it can say.
+The canons map well onto a modern writing process: research, outline, draft, manage knowledge, publish. Memory, the most neglected canon, returns in knowledge management, where what a writer or organization has stored shapes what it can say.
 
 ## Machine rhetorics: the canons in an AI workflow
 <!-- type: machine-rhetorics -->

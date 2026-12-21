@@ -33,7 +33,7 @@ reviewed_on:
 ## What aphorismus is
 <!-- type: concept -->
 
-Aphorismus, Greek for "a distinction, definition," calls into question the proper use of a word. Silva's example is Richard II, who asks how anyone can call him a king when "I live with bread like you, feel want, taste grief, need friends." Silva relates it to the topic of notation and conjugates, which argues from names and their forms (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Our reading: aphorismus refutes by attacking the label rather than the claim.
+Aphorismus, Greek for "a distinction, definition," calls into question the proper use of a word. Silva's example is Richard II, who asks how anyone can call him a king when "I live with bread like you, feel want, taste grief, need friends." Silva relates it to the topic of notation and conjugates, which argues from names and their forms (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Aphorismus refutes by attacking the label rather than the claim.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Words carry claims inside them. Questioning whether a word fits can undo an argu
 
 **Claim:** Generated text rarely questions its own vocabulary.
 
-**Grounds:** Our reading: aphorismus is a useful editing move. Asking whether "seamless," "simple" or "quick" is accurate catches claims hidden in words.
+**Grounds:** Aphorismus is a useful editing move. Asking whether "seamless," "simple" or "quick" is accurate catches claims hidden in words.
 
 ## Sources
 <!-- type: reference; part: sources -->

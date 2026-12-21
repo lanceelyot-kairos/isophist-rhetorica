@@ -61,7 +61,7 @@ A blessing speaks a good future for its audience, which honors them and casts th
 
 **Claim:** Generated sign-offs often fall into blessing formulas ("wishing you continued success").
 
-**Grounds:** Our reading: a benediction that could close any message blesses no one. A specific good wished for this person carries the figure.
+**Grounds:** A benediction that could close any message blesses no one. A specific good wished for this person carries the figure.
 
 ## Sources
 <!-- type: reference; part: sources -->

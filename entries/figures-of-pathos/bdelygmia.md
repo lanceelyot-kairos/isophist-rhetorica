@@ -61,7 +61,7 @@ Disgust spreads. An audience that watches a credible speaker recoil from somethi
 
 **Claim:** Generated text expresses disgust in stock phrases that carry little force.
 
-**Grounds:** Our reading: bdelygmia works through a concrete, surprising comparison like Shakespeare's toads, which a model reaches only when the prompt asks for specificity.
+**Grounds:** Bdelygmia works through a concrete, surprising comparison like Shakespeare's toads, which a model reaches only when the prompt asks for specificity.
 
 ## Sources
 <!-- type: reference; part: sources -->

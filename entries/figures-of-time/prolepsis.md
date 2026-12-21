@@ -62,7 +62,7 @@ Speaking of the future as present makes an outcome feel certain, which can rally
 
 **Claim:** Models tend to describe intended features in the present tense when asked for marketing or announcement copy.
 
-**Grounds:** Our reading: that default produces prolepsis without the writer deciding on it. Ask which sentences describe what exists now.
+**Grounds:** That default produces prolepsis without the writer deciding on it. Ask which sentences describe what exists now.
 
 ## Sources
 <!-- type: reference; part: sources -->

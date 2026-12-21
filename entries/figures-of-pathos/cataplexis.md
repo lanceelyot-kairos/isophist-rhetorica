@@ -62,7 +62,7 @@ A threat of consequences can deter, but it hardens the person threatened. In pro
 
 **Claim:** Models tend to soften statements of consequence into suggestions.
 
-**Grounds:** Our reading: when a writer needs the consequence stated plainly, a model's draft may need its hedges removed, while keeping out the menace that would make it cataplexis.
+**Grounds:** When a writer needs the consequence stated plainly, a model's draft may need its hedges removed, while keeping out the menace that would make it cataplexis.
 
 ## Sources
 <!-- type: reference; part: sources -->

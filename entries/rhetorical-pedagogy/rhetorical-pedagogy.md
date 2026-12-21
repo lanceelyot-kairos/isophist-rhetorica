@@ -51,14 +51,14 @@ The [progymnasmata](../progymnasmata/progymnasmata.md) form their own set: the f
 ## Using the set today
 <!-- type: principle -->
 
-The sequence matters more than any single method. Analysis without composing produces critics who cannot write; composing without models produces writers who repeat their own habits. Our reading: the old order, from observing to imitating to composing on one's own, still describes how people learn a new genre at work.
+The sequence matters more than any single method. Analysis without composing produces critics who cannot write; composing without models produces writers who repeat their own habits. The old order, from observing to imitating to composing on one's own, still describes how people learn a new genre at work.
 
 ## Machine rhetorics: analysis and genesis with a model
 <!-- type: machine-rhetorics -->
 
 **Claim:** Ramus's pair of analysis and genesis describes a sound way to work with a language model.
 
-**Grounds:** Our reading: writers who first ask a model to analyze strong examples (name the moves, the structure, the figures) and then compose with those moves in view get better drafts than writers who ask for a finished text outright. The analysis step gives both writer and model shared terms for revision.
+**Grounds:** Writers who first ask a model to analyze strong examples (name the moves, the structure, the figures) and then compose with those moves in view get better drafts than writers who ask for a finished text outright. The analysis step gives both writer and model shared terms for revision.
 
 ## Sources
 <!-- type: reference; part: sources -->

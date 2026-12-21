@@ -62,7 +62,7 @@ A curse states the speaker's moral verdict at full intensity. It rallies an audi
 
 **Claim:** Models soften or refuse curses, so generated text rarely carries ara's force.
 
-**Grounds:** Our reading: safety tuning pushes outputs away from imprecation. A writer who wants the figure has to supply the heat and keep it aimed at a thing, not a person.
+**Grounds:** Safety tuning pushes outputs away from imprecation. A writer who wants the figure has to supply the heat and keep it aimed at a thing, not a person.
 
 ## Sources
 <!-- type: reference; part: sources -->

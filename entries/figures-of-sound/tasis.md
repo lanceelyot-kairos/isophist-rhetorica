@@ -61,7 +61,7 @@ The host stretches the product's name, "Lumen," across two beats each time it is
 
 **Claim:** Text-to-speech systems apply tasis only when the script marks it.
 
-**Grounds:** Our reading: a writer preparing audio should mark which words to sustain; written prose gives the voice no cue.
+**Grounds:** A writer preparing audio should mark which words to sustain; written prose gives the voice no cue.
 
 ## Sources
 <!-- type: reference; part: sources -->

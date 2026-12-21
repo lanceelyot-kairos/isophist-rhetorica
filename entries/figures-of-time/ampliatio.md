@@ -62,7 +62,7 @@ A company still calls its rewritten tool "the Legacy Importer" two years after r
 
 **Claim:** Generated text keeps old product and team names when its sources do.
 
-**Grounds:** Our reading: unintended ampliatio is a common error in AI-assisted documentation, because the model's sources predate the rename. A current glossary in the context reduces it.
+**Grounds:** Unintended ampliatio is a common error in AI-assisted documentation, because the model's sources predate the rename. A current glossary in the context reduces it.
 
 ## Sources
 <!-- type: reference; part: sources -->

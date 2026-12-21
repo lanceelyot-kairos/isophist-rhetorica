@@ -62,7 +62,7 @@ Concrete, almost administrative detail is what makes an imaginary place believab
 
 **Claim:** Models produce topothesia readily, which suits fiction and design fiction and needs labeling everywhere else.
 
-**Grounds:** The same fluency that builds an invented island can describe a real place that is not as described. Our reading: the line between topothesia and topographia is one a reader has to be told about.
+**Grounds:** The same fluency that builds an invented island can describe a real place that is not as described. The line between topothesia and topographia is one a reader has to be told about.
 
 ## Sources
 <!-- type: reference; part: sources -->

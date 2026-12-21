@@ -61,7 +61,7 @@ Laying out both outcomes makes the choice concrete and puts its weight on the au
 
 **Claim:** Generated persuasion tends to present benefits only.
 
-**Grounds:** Our reading: antisagoge's force comes from the paired cost, which models soften unless asked.
+**Grounds:** Antisagoge's force comes from the paired cost, which models soften unless asked.
 
 ## Sources
 <!-- type: reference; part: sources -->

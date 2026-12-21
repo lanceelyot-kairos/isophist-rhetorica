@@ -64,7 +64,7 @@ Physical description identifies; it rarely persuades on its own. In forensic use
 
 **Claim:** Effictio of real people is where generated description raises the most privacy and accuracy concerns.
 
-**Grounds:** A model can produce a confident physical description of a named person from scattered sources. Our reading: effictio of a real person belongs with someone who has seen them.
+**Grounds:** A model can produce a confident physical description of a named person from scattered sources. Effictio of a real person belongs with someone who has seen them.
 
 ## Sources
 <!-- type: reference; part: sources -->

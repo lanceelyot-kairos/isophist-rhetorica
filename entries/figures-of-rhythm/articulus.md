@@ -62,7 +62,7 @@ Short unjoined units hit one after another, which reads as urgency or force. Use
 
 **Claim:** Articulus is a useful revision move against generated prose that joins everything with conjunctions.
 
-**Grounds:** Our reading: dropping the "and" between three short items is a small change that shifts the rhythm readers associate with machine text.
+**Grounds:** Dropping the "and" between three short items is a small change that shifts the rhythm readers associate with machine text.
 
 ## Sources
 <!-- type: reference; part: sources -->

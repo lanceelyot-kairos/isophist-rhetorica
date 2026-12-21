@@ -61,7 +61,7 @@ A reason for each part keeps a list honest: every item has to justify itself. Th
 
 **Claim:** Generated recommendations often list options with features but no reasons tied to the reader's situation.
 
-**Grounds:** Our reading: asking for one reason per item, tied to the reader's stated need, turns a feature list into prosapodosis.
+**Grounds:** Asking for one reason per item, tied to the reader's stated need, turns a feature list into prosapodosis.
 
 ## Sources
 <!-- type: reference; part: sources -->

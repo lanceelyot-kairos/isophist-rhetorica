@@ -34,7 +34,7 @@ reviewed_on:
 ## What synthesis is
 <!-- type: concept -->
 
-Synthesis, Greek for "composition" (Latin *compositio*), is the apt arrangement of a composition, especially in how adjoining syllables and words sound together. Silva's page is brief. Our reading: it is the positive counterpart of [cacosyntheton](cacosyntheton.md), the vice of badly placed words.
+Synthesis, Greek for "composition" (Latin *compositio*), is the apt arrangement of a composition, especially in how adjoining syllables and words sound together. Silva's page is brief. It is the positive counterpart of [cacosyntheton](cacosyntheton.md), the vice of badly placed words.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -62,7 +62,7 @@ Before: "The results of the test of the system were positive." After: "The syste
 
 **Claim:** Generated prose is fluent at the sentence level, which can pass for synthesis.
 
-**Grounds:** Our reading: fluency is local; synthesis also covers how sentences and sections fit together, which is where generated documents tend to drift.
+**Grounds:** Fluency is local; synthesis also covers how sentences and sections fit together, which is where generated documents tend to drift.
 
 ## Sources
 <!-- type: reference; part: sources -->

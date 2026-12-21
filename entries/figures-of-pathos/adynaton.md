@@ -62,7 +62,7 @@ Adynaton is [hyperbole](../figures-of-amplification/hyperbole.md) aimed at possi
 
 **Claim:** "Words cannot express" is a common opener in generated speeches and tributes, which makes the second sense of adynaton a recognizable tell.
 
-**Grounds:** Our reading: the figure moves an audience when the speaker has tried to express something and failed, and reads as filler when it replaces the attempt.
+**Grounds:** The figure moves an audience when the speaker has tried to express something and failed, and reads as filler when it replaces the attempt.
 
 ## Sources
 <!-- type: reference; part: sources -->

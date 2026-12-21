@@ -72,7 +72,7 @@ Comparison carries a judgment from a familiar case to an unfamiliar one, which i
 
 **Claim:** Models generate analogies fluently and rarely test them for breaking differences.
 
-**Grounds:** Our reading: the topic of comparison includes the difference check. A writer should ask the model for the weaknesses of its own analogy.
+**Grounds:** The topic of comparison includes the difference check. A writer should ask the model for the weaknesses of its own analogy.
 
 ## Sources
 <!-- type: reference; part: sources -->

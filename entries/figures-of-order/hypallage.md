@@ -64,7 +64,7 @@ The modern "transferred epithet" ("a sleepless night," "a nervous cigarette") is
 
 **Claim:** Generated prose uses a stock set of transferred epithets ("a quiet confidence," "a restless energy").
 
-**Grounds:** Our reading: the familiar ones have stopped working as figures; a reviser can keep the fresh ones and replace the rest with plain statements.
+**Grounds:** The familiar ones have stopped working as figures; a reviser can keep the fresh ones and replace the rest with plain statements.
 
 ## Sources
 <!-- type: reference; part: sources -->

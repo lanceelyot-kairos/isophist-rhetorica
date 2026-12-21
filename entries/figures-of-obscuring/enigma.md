@@ -67,7 +67,7 @@ A riddle makes the audience a participant: solving it is a small win, and the an
 
 **Claim:** Generated riddles tend to be either too easy or unsolvable.
 
-**Grounds:** Our reading: calibrating difficulty to an audience is the skill in enigma, and it requires testing the riddle on real readers.
+**Grounds:** Calibrating difficulty to an audience is the skill in enigma, and it requires testing the riddle on real readers.
 
 ## Sources
 <!-- type: reference; part: sources -->

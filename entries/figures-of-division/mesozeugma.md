@@ -64,7 +64,7 @@ The middle position lets the verb serve what comes before and after it. It often
 
 **Claim:** Mesozeugma is a small, human-scale revision, rare in generated prose.
 
-**Grounds:** Our reading: like the other zeugma figures, it trades a repeated verb for a little speed.
+**Grounds:** Like the other zeugma figures, it trades a repeated verb for a little speed.
 
 ## Sources
 <!-- type: reference; part: sources -->

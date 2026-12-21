@@ -67,7 +67,7 @@ Arguing from a contrary persuades when the two cases really are opposed and the 
 
 **Claim:** Generated contrarium often pairs cases that only look opposed.
 
-**Grounds:** The pattern is easy to produce from surface features. Our reading: the reviewer's question is whether the settled case really is harder in the way that matters.
+**Grounds:** The pattern is easy to produce from surface features. The reviewer's question is whether the settled case really is harder in the way that matters.
 
 ## Sources
 <!-- type: reference; part: sources -->

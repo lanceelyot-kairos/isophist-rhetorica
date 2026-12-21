@@ -64,7 +64,7 @@ Stating the verb once and letting it carry through a series speeds the sentence 
 
 **Claim:** Like the other zeugma figures, prozeugma is rare in generated text and easy to add in revision.
 
-**Grounds:** Our reading: it is one of the quickest ways to shorten a list of parallel clauses.
+**Grounds:** It is one of the quickest ways to shorten a list of parallel clauses.
 
 ## Sources
 <!-- type: reference; part: sources -->

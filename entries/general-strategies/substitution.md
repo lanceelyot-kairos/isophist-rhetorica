@@ -61,7 +61,7 @@ Substitution can sharpen (a concrete word for an abstract one) or soften (a [eup
 
 **Claim:** Models perform substitution constantly when paraphrasing, and their substitutions drift toward familiar words.
 
-**Grounds:** Our reading: a model asked to vary a passage will replace precise terms with common synonyms. In technical writing, where terms are controlled, writers should name the terms that must not be substituted.
+**Grounds:** A model asked to vary a passage will replace precise terms with common synonyms. In technical writing, where terms are controlled, writers should name the terms that must not be substituted.
 
 ## Sources
 <!-- type: reference; part: sources -->

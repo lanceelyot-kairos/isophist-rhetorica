@@ -65,7 +65,7 @@ Correcting oneself mid-sentence dramatizes the search for the right word, and th
 
 **Claim:** The self-correcting pivot ("Actually, scratch that") appears in generated text as a conversational tic more than as epanorthosis.
 
-**Grounds:** Our reading: the figure earns its place when the second term is a real upgrade, backed by a fact, as in the example above.
+**Grounds:** The figure earns its place when the second term is a real upgrade, backed by a fact, as in the example above.
 
 ## Sources
 <!-- type: reference; part: sources -->

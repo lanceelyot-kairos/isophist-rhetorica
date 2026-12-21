@@ -64,7 +64,7 @@ Putting the verb at an extreme makes it the stressed word. English word order al
 
 **Claim:** Epizeugma at the start is a headline device more than a prose one.
 
-**Grounds:** Our reading: generated headlines sometimes use the colon form, which is a modern descendant of the figure.
+**Grounds:** Generated headlines sometimes use the colon form, which is a modern descendant of the figure.
 
 ## Sources
 <!-- type: reference; part: sources -->

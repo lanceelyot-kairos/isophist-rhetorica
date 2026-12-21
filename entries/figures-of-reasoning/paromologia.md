@@ -66,7 +66,7 @@ Paromologia, from the Greek for "partial agreement," admits a weaker point to ma
 
 **Claim:** Generated text overuses the concession frame ("While X has merits, Y..."), which drains paromologia of its force.
 
-**Grounds:** Balanced-sounding openings are common in assistant-style writing. Our reading: a concession persuades when it costs the writer something; a reflexive one costs nothing and gains nothing.
+**Grounds:** Balanced-sounding openings are common in assistant-style writing. A concession persuades when it costs the writer something; a reflexive one costs nothing and gains nothing.
 
 ## Sources
 <!-- type: reference; part: sources -->

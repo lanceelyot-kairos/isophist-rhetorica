@@ -62,7 +62,7 @@ Numbering tells the reader how many parts to expect and where they are, which lo
 
 **Claim:** Generated answers number and bullet by default, which turns eutrepismus from a choice into a habit.
 
-**Grounds:** List formatting is common in assistant-style responses. Our reading: the figure helps when the parts are truly parallel and countable, and hurts when it breaks connected reasoning into fragments.
+**Grounds:** List formatting is common in assistant-style responses. The figure helps when the parts are truly parallel and countable, and hurts when it breaks connected reasoning into fragments.
 
 ## Sources
 <!-- type: reference; part: sources -->

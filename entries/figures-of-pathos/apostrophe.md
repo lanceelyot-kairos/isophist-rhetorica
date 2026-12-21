@@ -68,7 +68,7 @@ Near the end, the speaker turns to the empty office chair: "Thirty years, and yo
 
 **Claim:** Models handle apostrophe well in ceremonial genres and can misplace it in practical ones.
 
-**Grounds:** Our reading: apostrophe is strongly tied to genre, so a model that drifts into addressing "the future" or "technology" in a report has carried a ceremonial move into the wrong place.
+**Grounds:** Apostrophe is strongly tied to genre, so a model that drifts into addressing "the future" or "technology" in a report has carried a ceremonial move into the wrong place.
 
 ## Sources
 <!-- type: reference; part: sources -->

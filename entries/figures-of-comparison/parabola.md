@@ -63,7 +63,7 @@ A speaker tells of a farmer who skipped rotating fields because the harvest dead
 
 **Claim:** Generated parables tend to state their moral too early or too plainly.
 
-**Grounds:** Our reading: parabola works through the audience's delayed recognition. Spelling out the parallel at once removes the step that persuades.
+**Grounds:** Parabola works through the audience's delayed recognition. Spelling out the parallel at once removes the step that persuades.
 
 ## Sources
 <!-- type: reference; part: sources -->

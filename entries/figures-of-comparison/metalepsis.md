@@ -62,7 +62,7 @@ Metalepsis makes the audience walk the chain, and the walk is the pleasure. When
 
 **Claim:** Models handle conventional metalepsis ("lead foot") well and invent new ones poorly.
 
-**Grounds:** Our reading: a new metalepsis needs a chain the audience can reconstruct, which depends on shared context.
+**Grounds:** A new metalepsis needs a chain the audience can reconstruct, which depends on shared context.
 
 ## Sources
 <!-- type: reference; part: sources -->

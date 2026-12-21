@@ -64,7 +64,7 @@ Cutting a word open stresses both the word and the insert. It reads as playful o
 
 **Claim:** Tmesis is rare in generated prose because it breaks words that models handle as units.
 
-**Grounds:** Our reading: it is one of the few figures that reliably marks a human voice, which is also why it can feel forced when added.
+**Grounds:** It is one of the few figures that reliably marks a human voice, which is also why it can feel forced when added.
 
 ## Sources
 <!-- type: reference; part: sources -->

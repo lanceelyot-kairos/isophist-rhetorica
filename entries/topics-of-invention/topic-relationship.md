@@ -70,7 +70,7 @@ Causal and conditional arguments are the backbone of persuasion about the future
 
 **Claim:** Generated text states causal claims more confidently than the evidence warrants.
 
-**Grounds:** Our reading: "X leads to Y" is easy to write. The topic asks what else could cause Y, which the writer must check.
+**Grounds:** "X leads to Y" is easy to write. The topic asks what else could cause Y, which the writer must check.
 
 ## Sources
 <!-- type: reference; part: sources -->

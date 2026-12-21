@@ -66,7 +66,7 @@ A wrong word that sounds right slips past the writer and stops the reader, who n
 
 **Claim:** Models make fewer sound-alike errors than human typists but can produce plausible wrong terms in technical fields.
 
-**Grounds:** Our reading: a term that is close in meaning and form (a related API name, a near-synonym with a different legal sense) is the machine version of acyrologia, and it needs a subject expert to catch.
+**Grounds:** A term that is close in meaning and form (a related API name, a near-synonym with a different legal sense) is the machine version of acyrologia, and it needs a subject expert to catch.
 
 ## Sources
 <!-- type: reference; part: sources -->

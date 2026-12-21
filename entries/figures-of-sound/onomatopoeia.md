@@ -67,7 +67,7 @@ A design spec calls the notification tone "the ping" and the error tone "the thu
 
 **Claim:** Models can coin imitative names quickly, which is useful in naming brainstorms.
 
-**Grounds:** Our reading: whether the name sounds right is still a judgment made by saying it aloud.
+**Grounds:** Whether the name sounds right is still a judgment made by saying it aloud.
 
 ## Sources
 <!-- type: reference; part: sources -->

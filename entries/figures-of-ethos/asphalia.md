@@ -61,7 +61,7 @@ A personal guarantee transfers risk to the speaker, which makes the claim more c
 
 **Claim:** Generated text cannot guarantee anything, so asphalia in machine prose is hollow.
 
-**Grounds:** Our reading: a guarantee needs someone who bears the cost of being wrong. That has to be the human sender.
+**Grounds:** A guarantee needs someone who bears the cost of being wrong. That has to be the human sender.
 
 ## Sources
 <!-- type: reference; part: sources -->

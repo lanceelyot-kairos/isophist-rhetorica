@@ -62,7 +62,7 @@ Parallel clauses make a comparison easy to read, which helps a fair comparison a
 
 **Claim:** Models handle syncrisis well when the comparison criteria are given and poorly when they are left to the model.
 
-**Grounds:** Our reading: a model will compare on the most common features, which may not be the ones the reader is deciding on.
+**Grounds:** A model will compare on the most common features, which may not be the ones the reader is deciding on.
 
 ## Sources
 <!-- type: reference; part: sources -->

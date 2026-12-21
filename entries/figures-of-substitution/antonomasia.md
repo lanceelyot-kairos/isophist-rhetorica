@@ -74,7 +74,7 @@ Using a famous name for a quality ("a Picasso," "a Judas") borrows everything th
 
 **Claim:** Models use widely known antonomasia and miss local references a team would recognize.
 
-**Grounds:** Our reading: the strongest antonomasia uses a name the specific audience knows, which a writer has to supply.
+**Grounds:** The strongest antonomasia uses a name the specific audience knows, which a writer has to supply.
 
 ## Sources
 <!-- type: reference; part: sources -->

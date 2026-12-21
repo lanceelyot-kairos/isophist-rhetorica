@@ -33,7 +33,7 @@ reviewed_on:
 ## What proclees is
 <!-- type: concept -->
 
-Proclees, from the Greek *prokaleisthai*, "to call forth, challenge," is challenging one's adversary. Silva gives only that definition. Our reading: the challenge invites the opponent to prove a claim, answer a question or meet a standard in public, so that failure to respond becomes evidence against them.
+Proclees, from the Greek *prokaleisthai*, "to call forth, challenge," is challenging one's adversary. Silva gives only that definition. The challenge invites the opponent to prove a claim, answer a question or meet a standard in public, so that failure to respond becomes evidence against them.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ A public challenge shifts the burden: once it is issued, silence looks like conc
 
 **Claim:** Generated debate text issues challenges without checking whether they can be met.
 
-**Grounds:** Our reading: a good challenge is chosen because the speaker knows the answer, which requires evidence the model may not have.
+**Grounds:** A good challenge is chosen because the speaker knows the answer, which requires evidence the model may not have.
 
 ## Sources
 <!-- type: reference; part: sources -->

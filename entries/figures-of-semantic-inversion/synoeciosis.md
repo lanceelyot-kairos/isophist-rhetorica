@@ -62,7 +62,7 @@ Antithesis says "this, not that"; synoeciosis says "both, at once." It suits hon
 
 **Claim:** Synoeciosis gives a reviser a way to turn a generated either-or into an honest both-and.
 
-**Grounds:** Our reading: trade-offs are often presented as dilemmas; naming the simultaneous gain and loss is more accurate.
+**Grounds:** Trade-offs are often presented as dilemmas; naming the simultaneous gain and loss is more accurate.
 
 ## Sources
 <!-- type: reference; part: sources -->

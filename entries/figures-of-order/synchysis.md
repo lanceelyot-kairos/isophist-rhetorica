@@ -62,7 +62,7 @@ Before: "Approved by the committee, which met Tuesday, the budget, revised, goes
 
 **Claim:** Synchysis shows up in generated legal and policy text that stacks qualifying phrases.
 
-**Grounds:** Our reading: splitting such sentences is the fix, and a model will do it well when asked.
+**Grounds:** Splitting such sentences is the fix, and a model will do it well when asked.
 
 ## Sources
 <!-- type: reference; part: sources -->

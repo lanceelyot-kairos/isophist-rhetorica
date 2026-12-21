@@ -63,7 +63,7 @@ A saying borrows the authority of common wisdom, which is why it amplifies: it s
 
 **Claim:** Generated text draws on a small set of overused sayings and quotes.
 
-**Grounds:** Frequent sayings are frequent in training data. Our reading: a gnome works best drawn from the audience's own field or culture, which the writer knows better than the model.
+**Grounds:** Frequent sayings are frequent in training data. A gnome works best drawn from the audience's own field or culture, which the writer knows better than the model.
 
 ## Sources
 <!-- type: reference; part: sources -->

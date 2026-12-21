@@ -55,7 +55,7 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-Refutation persuades onlookers more than opponents. Our reading: in professional writing the most useful of these figures are procatalepsis and anthypophora, which deal with objections calmly; the ridiculing and counter-accusing figures carry more risk to the writer's ethos.
+Refutation persuades onlookers more than opponents. In professional writing the most useful of these figures are procatalepsis and anthypophora, which deal with objections calmly; the ridiculing and counter-accusing figures carry more risk to the writer's ethos.
 
 ## Machine rhetorics: refuting without an opponent
 <!-- type: machine-rhetorics -->

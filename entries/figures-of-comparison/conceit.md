@@ -60,7 +60,7 @@ The guide treats the codebase as a city: the old core is the historic district, 
 
 **Claim:** Asked for a metaphor, models often extend it well past usefulness.
 
-**Grounds:** Our reading: extending a comparison is easy to generate. Deciding which qualities of the vehicle actually teach something about the subject is the writer's job.
+**Grounds:** Extending a comparison is easy to generate. Deciding which qualities of the vehicle actually teach something about the subject is the writer's job.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -61,7 +61,7 @@ Indignation persuades when the audience already shares the value that was violat
 
 **Claim:** Models tend to soften indignation in drafts, even when the writer asks for it.
 
-**Grounds:** Assistant-style text is shaped toward a calm register. Our reading: when aganactesis is warranted, the writer may need to restore it in revision.
+**Grounds:** Assistant-style text is shaped toward a calm register. When aganactesis is warranted, the writer may need to restore it in revision.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -33,7 +33,7 @@ reviewed_on:
 ## What paradiegesis is
 <!-- type: concept -->
 
-Paradiegesis, from the Greek *paradiegeomai*, "to relate by the way," is an introductory narrative, often a digression, used to open a speech. Silva calls it "a bye-leading" and points to the [exordium](../parts-of-an-oration/exordium.md), the [narratio](../parts-of-an-oration/narratio.md) and [parecbasis](../figures-of-order/parecbasis.md). Our reading: it is the story told on the way to the point, which earns attention before the argument begins, close to the indirect opening of [insinuatio](../figures-of-ethos/insinuatio.md).
+Paradiegesis, from the Greek *paradiegeomai*, "to relate by the way," is an introductory narrative, often a digression, used to open a speech. Silva calls it "a bye-leading" and points to the [exordium](../parts-of-an-oration/exordium.md), the [narratio](../parts-of-an-oration/narratio.md) and [parecbasis](../figures-of-order/parecbasis.md). It is the story told on the way to the point, which earns attention before the argument begins, close to the indirect opening of [insinuatio](../figures-of-ethos/insinuatio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ A speaker opens a talk on content reuse with a story about finding the same para
 
 **Claim:** Generated talks and posts often open with invented anecdotes.
 
-**Grounds:** Our reading: paradiegesis needs a story that really happened to the speaker or is clearly framed as hypothetical. A fabricated anecdote presented as true damages ethos.
+**Grounds:** Paradiegesis needs a story that really happened to the speaker or is clearly framed as hypothetical. A fabricated anecdote presented as true damages ethos.
 
 ## Sources
 <!-- type: reference; part: sources -->

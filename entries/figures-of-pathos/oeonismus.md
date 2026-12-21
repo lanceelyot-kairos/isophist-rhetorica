@@ -62,7 +62,7 @@ A wish shows what the speaker values without arguing for it, and a wish about th
 
 **Claim:** "If only" and "I wish" are common openings in generated reflection, often without a concrete object.
 
-**Grounds:** Our reading: the Isaiah example earns its force by naming the consequence of the unheeded command. A wish with no stated cost is decoration.
+**Grounds:** The Isaiah example earns its force by naming the consequence of the unheeded command. A wish with no stated cost is decoration.
 
 ## Sources
 <!-- type: reference; part: sources -->

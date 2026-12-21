@@ -64,7 +64,7 @@ A paradox stops the reader, who has to work out how both halves can be true, and
 
 **Claim:** Models produce paradox-shaped aphorisms easily, and many resolve to nothing.
 
-**Grounds:** Our reading: a paradox in a generated draft should be resolvable in one sentence; if the writer cannot do it, the reader will not either.
+**Grounds:** A paradox in a generated draft should be resolvable in one sentence; if the writer cannot do it, the reader will not either.
 
 ## Sources
 <!-- type: reference; part: sources -->

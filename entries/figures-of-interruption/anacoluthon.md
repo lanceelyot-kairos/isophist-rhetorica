@@ -61,7 +61,7 @@ Used on purpose, anacoluthon puts a topic up front and then asks about it, which
 
 **Claim:** Generated prose almost never contains accidental anacoluthon, because models complete grammatical patterns reliably.
 
-**Grounds:** Our reading: a deliberate anacoluthon is one way a human editor can add the sound of thinking out loud to a generated draft.
+**Grounds:** A deliberate anacoluthon is one way a human editor can add the sound of thinking out loud to a generated draft.
 
 ## Sources
 <!-- type: reference; part: sources -->

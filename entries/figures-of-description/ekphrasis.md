@@ -65,7 +65,7 @@ In its narrow sense, ekphrasis has to do two things at once: describe the work a
 
 **Claim:** Image-description models produce ekphrasis in the narrow sense, and their weakness is the same one the handbooks warned about: listing contents without saying what matters.
 
-**Grounds:** Generated alt text often names every object in an image. Our reading: asking for the one point the image makes, then the details that support it, matches the older advice.
+**Grounds:** Generated alt text often names every object in an image. Asking for the one point the image makes, then the details that support it, matches the older advice.
 
 ## Sources
 <!-- type: reference; part: sources -->

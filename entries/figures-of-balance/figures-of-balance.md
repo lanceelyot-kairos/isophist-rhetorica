@@ -56,7 +56,7 @@ Balance reads as fairness and control. In workplace writing it shows up in compa
 
 **Claim:** Generated text defaults to balance, presenting "both sides" even where the evidence is lopsided.
 
-**Grounds:** Models are shaped toward even-handedness. Our reading: balance is a figure to choose, and the choice should follow the evidence.
+**Grounds:** Models are shaped toward even-handedness. Balance is a figure to choose, and the choice should follow the evidence.
 
 ## Sources
 <!-- type: reference; part: sources -->

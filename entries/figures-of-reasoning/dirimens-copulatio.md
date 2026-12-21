@@ -64,7 +64,7 @@ Qualifying a claim with its counterweight shows the writer has looked at both si
 
 **Claim:** "Not only X, but also Y" is one of the most recognizable patterns in generated prose.
 
-**Grounds:** Style guides for AI-assisted writing, including the ones Lance uses in revision, flag it as a tell. Our reading: dirimens copulatio is a real figure with a real use, and the fault is frequency, not form.
+**Grounds:** Style guides for AI-assisted writing, including the ones Lance uses in revision, flag it as a tell. Dirimens copulatio is a real figure with a real use, and the fault is frequency, not form.
 
 ## Sources
 <!-- type: reference; part: sources -->

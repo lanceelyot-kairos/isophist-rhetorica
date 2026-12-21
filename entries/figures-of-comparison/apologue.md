@@ -33,7 +33,7 @@ reviewed_on:
 ## What apologue is
 <!-- type: concept -->
 
-Apologue, Greek for "story, tale, fable," persuades through a comparison made in the form of a fable. Silva's definition, from the older sources, speaks of "appeasing and persuading the rude and ignorant," and points to the fable exercise in the progymnasmata ([fable](../progymnasmata/progymnasma-fable.md)). Our reading: the condescension in that definition is dated; fables persuade educated audiences too, because they let a hard point arrive in a form no one feels attacked by.
+Apologue, Greek for "story, tale, fable," persuades through a comparison made in the form of a fable. Silva's definition, from the older sources, speaks of "appeasing and persuading the rude and ignorant," and points to the fable exercise in the progymnasmata ([fable](../progymnasmata/progymnasma-fable.md)). The condescension in that definition is dated; fables persuade educated audiences too, because they let a hard point arrive in a form no one feels attacked by.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ A facilitator opens with the fable of the ant and the grasshopper, then asks whi
 
 **Claim:** Generated fables tend to reuse Aesop's best-known plots.
 
-**Grounds:** Our reading: a familiar fable is quick to recognize, but a fable built from the audience's own domain makes the comparison sharper.
+**Grounds:** A familiar fable is quick to recognize, but a fable built from the audience's own domain makes the comparison sharper.
 
 ## Sources
 <!-- type: reference; part: sources -->

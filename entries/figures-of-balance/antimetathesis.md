@@ -33,7 +33,7 @@ reviewed_on:
 ## What antimetathesis is
 <!-- type: concept -->
 
-Antimetathesis, from the Greek *anti*, "against," and *metatithenai*, "to transpose," inverts the members of an [antithesis](antithesis.md). Silva gives only the definition. Our reading: after stating a contrast, the speaker reverses its terms, which brings it close to [antimetabole](../figures-of-order/antimetabole.md), the repetition of words in reverse order; the difference is that antimetathesis works on the opposed members of a contrast.
+Antimetathesis, from the Greek *anti*, "against," and *metatithenai*, "to transpose," inverts the members of an [antithesis](antithesis.md). Silva gives only the definition. After stating a contrast, the speaker reverses its terms, which brings it close to [antimetabole](../figures-of-order/antimetabole.md), the repetition of words in reverse order; the difference is that antimetathesis works on the opposed members of a contrast.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Reversing a contrast tests it from the other side and often reveals that both ha
 
 **Claim:** Inverted antitheses are a favorite shape for generated aphorisms.
 
-**Grounds:** Our reading: the form signals insight whether or not the content has any, so each inversion needs checking for a real claim.
+**Grounds:** The form signals insight whether or not the content has any, so each inversion needs checking for a real claim.
 
 ## Sources
 <!-- type: reference; part: sources -->

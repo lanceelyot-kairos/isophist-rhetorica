@@ -68,7 +68,7 @@ Dividing a genus into species is the logic behind taxonomies, content models and
 
 **Claim:** Models classify fluently, and their categories often mix principles of division.
 
-**Grounds:** Our reading: asking for the principle behind a generated classification exposes the mixed ones quickly.
+**Grounds:** Asking for the principle behind a generated classification exposes the mixed ones quickly.
 
 ## Sources
 <!-- type: reference; part: sources -->

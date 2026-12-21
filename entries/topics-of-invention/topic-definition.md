@@ -71,7 +71,7 @@ Whoever sets the definition often wins the argument, since the conclusion follow
 
 **Claim:** Definitions supplied in a prompt shape a model's output more than almost any other instruction.
 
-**Grounds:** Our reading: if the prompt defines "a good release note," the model argues from that class. Writing the definition deliberately is applying this topic to the model itself.
+**Grounds:** If the prompt defines "a good release note," the model argues from that class. Writing the definition deliberately is applying this topic to the model itself.
 
 ## Sources
 <!-- type: reference; part: sources -->

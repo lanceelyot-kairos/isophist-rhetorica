@@ -61,7 +61,7 @@ Declaring something unthinkable puts it outside the range of acceptable conduct 
 
 **Claim:** "It's unthinkable that" and similar disbelief formulas are cheap for models to produce.
 
-**Grounds:** Our reading: the figure only works when the audience recognizes the norm being violated, which the writer has to establish.
+**Grounds:** The figure only works when the audience recognizes the norm being violated, which the writer has to establish.
 
 ## Sources
 <!-- type: reference; part: sources -->

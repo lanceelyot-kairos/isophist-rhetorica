@@ -61,7 +61,7 @@ A membrum sets up an expectation that the next clause will answer, so a run of t
 
 **Claim:** Models build long chains of membra joined by "and" when asked for formal prose.
 
-**Grounds:** Our reading: the chain reads as weighty in the first sentence and as padding by the third. Cutting a chain to two membra, or breaking it with an [articulus](articulus.md), restores the pace.
+**Grounds:** The chain reads as weighty in the first sentence and as padding by the third. Cutting a chain to two membra, or breaking it with an [articulus](articulus.md), restores the pace.
 
 ## Sources
 <!-- type: reference; part: sources -->

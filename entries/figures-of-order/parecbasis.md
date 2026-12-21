@@ -66,7 +66,7 @@ After the timeline of an outage, a short section titled "Why this service is fra
 
 **Claim:** Placed digressions are a structural choice that models make only when asked.
 
-**Grounds:** Our reading: naming the background section and its place in the outline is how a writer gets a generated report to include one.
+**Grounds:** Naming the background section and its place in the outline is how a writer gets a generated report to include one.
 
 ## Sources
 <!-- type: reference; part: sources -->

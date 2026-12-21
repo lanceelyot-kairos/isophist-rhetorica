@@ -65,7 +65,7 @@ Saying who does what is the core of process documentation. Distributio persuades
 
 **Claim:** Generated project plans often list roles without assigning duties that exclude each other.
 
-**Grounds:** Our reading: distributio is a useful revision check on any RACI-style document a model drafts: does each duty belong to exactly one role?
+**Grounds:** Distributio is a useful revision check on any RACI-style document a model drafts: does each duty belong to exactly one role?
 
 ## Sources
 <!-- type: reference; part: sources -->

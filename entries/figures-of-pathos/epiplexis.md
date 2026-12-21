@@ -61,7 +61,7 @@ A reproachful question makes the listener supply the answer, and the answer conv
 
 **Claim:** Epiplexis is useful to recognize in review: a model can flag rebuking questions in a draft so the writer can decide whether the edge is intended.
 
-**Grounds:** Our reading: tone checks are a practical use of figure recognition, since a writer often does not hear the reproach in their own questions.
+**Grounds:** Tone checks are a practical use of figure recognition, since a writer often does not hear the reproach in their own questions.
 
 ## Sources
 <!-- type: reference; part: sources -->

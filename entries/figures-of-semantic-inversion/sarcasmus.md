@@ -70,7 +70,7 @@ Sarcasm can bond a group against an outsider, which is part of its pull. In writ
 
 **Claim:** Models flag obvious sarcasm in text but miss it when it depends on shared history.
 
-**Grounds:** Our reading: tone-checking tools are a useful first pass for sarcasm in professional messages, not a final one.
+**Grounds:** Tone-checking tools are a useful first pass for sarcasm in professional messages, not a final one.
 
 ## Sources
 <!-- type: reference; part: sources -->

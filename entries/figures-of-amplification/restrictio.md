@@ -61,7 +61,7 @@ An exception added after the fact can rescue a claim that was too broad, or, as 
 
 **Claim:** Generated text either omits exceptions or hedges every claim in advance.
 
-**Grounds:** Our reading: restrictio states the claim and then names the specific exception, which is clearer than blanket hedging.
+**Grounds:** Restrictio states the claim and then names the specific exception, which is clearer than blanket hedging.
 
 ## Sources
 <!-- type: reference; part: sources -->

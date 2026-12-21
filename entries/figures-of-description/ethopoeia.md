@@ -65,7 +65,7 @@ Ethopoeia persuades when the portrayed character behaves consistently. A single 
 
 **Claim:** A system prompt that describes a persona is a form of ethopoeia, and a model's output reflects how well that description was written.
 
-**Grounds:** Models adopt the manners described to them. Our reading: vague persona descriptions ("friendly and helpful") produce the default voice, while specific habits and limits produce a recognizable character.
+**Grounds:** Models adopt the manners described to them. Vague persona descriptions ("friendly and helpful") produce the default voice, while specific habits and limits produce a recognizable character.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -62,7 +62,7 @@ Figures work by contrast with plain statement. When every sentence carries one, 
 
 **Claim:** Periergia is a signature of generated prose asked to be "engaging."
 
-**Grounds:** Our reading: models stack metaphors and triads when told to add interest. The figure-swap practice keeps one deliberate figure per passage and cuts the rest.
+**Grounds:** Models stack metaphors and triads when told to add interest. The figure-swap practice keeps one deliberate figure per passage and cuts the rest.
 
 ## Sources
 <!-- type: reference; part: sources -->

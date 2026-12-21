@@ -62,7 +62,7 @@ Stating the consequence saves the audience the work of inferring it and steers w
 
 **Claim:** Generated summaries often stop at the data and leave the inference unstated, or state it as certain.
 
-**Grounds:** Our reading: epilogus says what is likely, with the qualifier intact.
+**Grounds:** Epilogus says what is likely, with the qualifier intact.
 
 ## Sources
 <!-- type: reference; part: sources -->

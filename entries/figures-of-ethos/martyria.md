@@ -33,7 +33,7 @@ reviewed_on:
 ## What martyria is
 <!-- type: concept -->
 
-Martyria, from the Greek *marturion*, "testimony," confirms something by appealing to the speaker's own experience. Silva's example: "During my 30 years experience in the company we have consistently maintained this policy." Silva relates it to the topic of testimony in [topics of invention](../topics-of-invention/topics-of-invention.md). Our reading: the speaker becomes their own witness, so the figure borrows its strength entirely from the speaker's credibility.
+Martyria, from the Greek *marturion*, "testimony," confirms something by appealing to the speaker's own experience. Silva's example: "During my 30 years experience in the company we have consistently maintained this policy." Silva relates it to the topic of testimony in [topics of invention](../topics-of-invention/topics-of-invention.md). The speaker becomes their own witness, so the figure borrows its strength entirely from the speaker's credibility.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Firsthand experience is hard to rebut, since only the speaker was there. It is a
 
 **Claim:** Models cannot perform martyria honestly, since they have no experience to testify from.
 
-**Grounds:** Our reading: generated "in my experience" claims are fabrications. The figure belongs to the human writer, and a model can at most help phrase testimony the writer supplies.
+**Grounds:** Generated "in my experience" claims are fabrications. The figure belongs to the human writer, and a model can at most help phrase testimony the writer supplies.
 
 ## Sources
 <!-- type: reference; part: sources -->

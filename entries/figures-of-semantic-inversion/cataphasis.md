@@ -33,7 +33,7 @@ reviewed_on:
 ## What cataphasis is
 <!-- type: concept -->
 
-Cataphasis, Greek for "an affirmation," is a kind of [paralipsis](paralipsis.md) in which the speaker explicitly names the negative qualities they then pass over. Silva's example: "I will say nothing here of his fraudulent practices." Our reading: where [proslepsis](proslepsis.md) gives full details, cataphasis names the fault in a single stroke and leaves it there.
+Cataphasis, Greek for "an affirmation," is a kind of [paralipsis](paralipsis.md) in which the speaker explicitly names the negative qualities they then pass over. Silva's example: "I will say nothing here of his fraudulent practices." Where [proslepsis](proslepsis.md) gives full details, cataphasis names the fault in a single stroke and leaves it there.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Naming a charge while declining to argue it plants the charge without the burden
 
 **Claim:** "Setting aside" and "not to mention" constructions in generated text often perform cataphasis unintentionally.
 
-**Grounds:** Our reading: if a point matters, argue it; if it does not, cut it.
+**Grounds:** If a point matters, argue it; if it does not, cut it.
 
 ## Sources
 <!-- type: reference; part: sources -->

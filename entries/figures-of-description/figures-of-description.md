@@ -75,7 +75,7 @@ Description persuades when its details are chosen for the reader's decision. A l
 
 **Claim:** Generated descriptions tend to reach for the same sensory details whatever the subject, which reads as vivid on the surface and empty underneath.
 
-**Grounds:** Models reproduce the most common descriptive phrasing for a kind of subject ("bustling streets," "crisp morning air"). Our reading: the set's narrow categories help here, because asking for one kind of description (the place, the time, the action) and for details only this subject has gives a model less room to fall back on stock phrases.
+**Grounds:** Models reproduce the most common descriptive phrasing for a kind of subject ("bustling streets," "crisp morning air"). The set's narrow categories help here, because asking for one kind of description (the place, the time, the action) and for details only this subject has gives a model less room to fall back on stock phrases.
 
 ## Sources
 <!-- type: reference; part: sources -->

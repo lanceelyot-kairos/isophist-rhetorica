@@ -61,7 +61,7 @@ Ending on the reason leaves the reader with the justification, which is often wh
 
 **Claim:** Generated paragraphs often end on a summary rather than a reason.
 
-**Grounds:** Summary closers are common in the writing that shapes these models. Our reading: replacing the summary with the justifying reason turns a restatement into proecthesis.
+**Grounds:** Summary closers are common in the writing that shapes these models. Replacing the summary with the justifying reason turns a restatement into proecthesis.
 
 ## Sources
 <!-- type: reference; part: sources -->

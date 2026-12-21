@@ -33,7 +33,7 @@ reviewed_on:
 ## What anangeon is
 <!-- type: concept -->
 
-Anangeon, Greek for "necessary," argues that something had to happen, or has to be done, because there was no real alternative. Silva's example is a defendant's plea: "Yes, I killed him, but it was in self-defense." Silva points to [stasis](../canons-of-rhetoric/stasis.md) theory and [judicial oratory](../branches-of-oratory/judicial.md). Our reading: in stasis terms, anangeon concedes the fact and disputes its quality, claiming that necessity changes what the act was.
+Anangeon, Greek for "necessary," argues that something had to happen, or has to be done, because there was no real alternative. Silva's example is a defendant's plea: "Yes, I killed him, but it was in self-defense." Silva points to [stasis](../canons-of-rhetoric/stasis.md) theory and [judicial oratory](../branches-of-oratory/judicial.md). In stasis terms, anangeon concedes the fact and disputes its quality, claiming that necessity changes what the act was.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Necessity shifts responsibility from choice to circumstance. The argument stands
 
 **Claim:** Generated explanations often claim necessity loosely ("we had no choice but to").
 
-**Grounds:** Our reading: anangeon persuades only when the closed alternatives are named. The writer should list them or drop the claim.
+**Grounds:** Anangeon persuades only when the closed alternatives are named. The writer should list them or drop the claim.
 
 ## Sources
 <!-- type: reference; part: sources -->

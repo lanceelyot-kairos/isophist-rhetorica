@@ -61,7 +61,7 @@ Shared relief or gratitude builds goodwill. It persuades when the blessing is re
 
 **Claim:** Generated thank-you messages tend toward general gratitude rather than paenismus for a specific blessing.
 
-**Grounds:** Our reading: naming the specific thing avoided or gained is what the figure requires, and only the writer knows it.
+**Grounds:** Naming the specific thing avoided or gained is what the figure requires, and only the writer knows it.
 
 ## Sources
 <!-- type: reference; part: sources -->

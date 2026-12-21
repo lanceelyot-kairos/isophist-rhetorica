@@ -33,7 +33,7 @@ reviewed_on:
 ## What anacoloutha is
 <!-- type: concept -->
 
-Anacoloutha replaces one word with another of close meaning, in a way that does not reverse. Silva's example is from the Benedictbeuern manuscript: "When Diana lighteth late her crystal lamp, her pale glory kindleth from her brother's fire." "Glory" stands for "light," but "light" would not stand for "glory." It is the opposite of [acoloutha](acoloutha.md). Our reading: anacoloutha is closer to [metaphor](../figures-of-comparison/metaphor.md), since the substitute adds meaning the original did not have. It should not be confused with anacoluthon, the broken sentence.
+Anacoloutha replaces one word with another of close meaning, in a way that does not reverse. Silva's example is from the Benedictbeuern manuscript: "When Diana lighteth late her crystal lamp, her pale glory kindleth from her brother's fire." "Glory" stands for "light," but "light" would not stand for "glory." It is the opposite of [acoloutha](acoloutha.md). Anacoloutha is closer to [metaphor](../figures-of-comparison/metaphor.md), since the substitute adds meaning the original did not have. It should not be confused with anacoluthon, the broken sentence.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ A one-way substitution elevates or colors the original word; "glory" makes the m
 
 **Claim:** Marketing copy drafted with models relies on anacoloutha to warm up plain nouns.
 
-**Grounds:** Our reading: "home," "journey" and "story" for ordinary objects and processes are common substitutions in generated copy and wear out quickly.
+**Grounds:** "home," "journey" and "story" for ordinary objects and processes are common substitutions in generated copy and wear out quickly.
 
 ## Sources
 <!-- type: reference; part: sources -->

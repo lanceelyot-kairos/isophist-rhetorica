@@ -63,7 +63,7 @@ Speaking with an audience rather than at it changes their role from receivers to
 
 **Claim:** Communicatio is built into chat interfaces, which makes its overuse common.
 
-**Grounds:** Our reading: ending every response with a question to the user is communicatio by habit. It helps when the question narrows a real choice.
+**Grounds:** Ending every response with a question to the user is communicatio by habit. It helps when the question narrows a real choice.
 
 ## Sources
 <!-- type: reference; part: sources -->

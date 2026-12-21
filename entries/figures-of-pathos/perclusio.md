@@ -64,7 +64,7 @@ A threat can stop an action in the moment and costs trust afterward. It has litt
 
 **Claim:** Models are shaped to avoid producing threats, so perclusio appears mainly as something to recognize and analyze rather than generate.
 
-**Grounds:** Our reading: as a figure it is mostly useful for spotting threats in drafts and threads, and for describing conflict in analysis.
+**Grounds:** As a figure it is mostly useful for spotting threats in drafts and threads, and for describing conflict in analysis.
 
 ## Sources
 <!-- type: reference; part: sources -->

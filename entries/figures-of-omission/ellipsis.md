@@ -69,7 +69,7 @@ A slide title, "Revenue up, costs down," drops the verbs and reads instantly. A 
 
 **Claim:** Models rarely use ellipsis in prose but use it heavily in headings and bullet fragments.
 
-**Grounds:** Our reading: generated bullets often read as telegraphic because of ellipsis, while the prose around them restates everything; a reviser can balance the two.
+**Grounds:** Generated bullets often read as telegraphic because of ellipsis, while the prose around them restates everything; a reviser can balance the two.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -61,7 +61,7 @@ Turning a person into a thing can express how they are treated or how they behav
 
 **Claim:** Generated workplace prose often reduces people to resources ("bandwidth," "headcount") without noticing.
 
-**Grounds:** Our reading: that is antiprosopopoeia as habit. Used deliberately, the figure criticizes; used by default, it dehumanizes.
+**Grounds:** That is antiprosopopoeia as habit. Used deliberately, the figure criticizes; used by default, it dehumanizes.
 
 ## Sources
 <!-- type: reference; part: sources -->

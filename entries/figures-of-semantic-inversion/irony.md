@@ -73,7 +73,7 @@ Irony depends on a shared understanding of what the speaker really means. With a
 
 **Claim:** Generated summaries of conversations sometimes report ironic remarks as sincere claims.
 
-**Grounds:** Our reading: when a summary will be acted on, flag remarks that may have been ironic and check them against the source.
+**Grounds:** When a summary will be acted on, flag remarks that may have been ironic and check them against the source.
 
 ## Sources
 <!-- type: reference; part: sources -->

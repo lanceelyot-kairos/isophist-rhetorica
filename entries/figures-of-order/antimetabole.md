@@ -65,7 +65,7 @@ Reversing the same words makes a point and its counterpoint in one sentence, and
 
 **Claim:** Models produce antimetabole readily when asked for a memorable line, and the results often reverse words without reversing meaning.
 
-**Grounds:** Our reading: test a generated reversal by asking whether each half makes a claim you would defend on its own.
+**Grounds:** Test a generated reversal by asking whether each half makes a claim you would defend on its own.
 
 ## Sources
 <!-- type: reference; part: sources -->

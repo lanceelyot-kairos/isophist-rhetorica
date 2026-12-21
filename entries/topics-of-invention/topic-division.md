@@ -70,7 +70,7 @@ Division makes a large claim manageable by showing its parts, and it persuades t
 
 **Claim:** Models divide subjects readily, often into tidy groups of three whether or not the subject has three parts.
 
-**Grounds:** Our reading: a division should follow the subject. Checking for missing or overlapping parts is the writer's job.
+**Grounds:** A division should follow the subject. Checking for missing or overlapping parts is the writer's job.
 
 ## Sources
 <!-- type: reference; part: sources -->

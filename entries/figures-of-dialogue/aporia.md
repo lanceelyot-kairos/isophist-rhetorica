@@ -69,7 +69,7 @@ Feigned doubt makes a speaker look modest and careful while listing every point.
 
 **Claim:** Generated text uses a weak form of aporia in openings ("Where to begin?").
 
-**Grounds:** Our reading: the stock opening announces doubt without using it to carry content. Aporia that lists real options in the asking does the work; the stock form is filler.
+**Grounds:** The stock opening announces doubt without using it to carry content. Aporia that lists real options in the asking does the work; the stock form is filler.
 
 ## Sources
 <!-- type: reference; part: sources -->

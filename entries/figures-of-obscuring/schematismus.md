@@ -61,7 +61,7 @@ A manager writes: "Let's make sure the next estimate has room for the things we 
 
 **Claim:** Models can be asked to veil a message, and the result is usually too transparent or too vague.
 
-**Grounds:** Our reading: schematismus depends on a shared key between particular people, which the writer knows and the model does not.
+**Grounds:** Schematismus depends on a shared key between particular people, which the writer knows and the model does not.
 
 ## Sources
 <!-- type: reference; part: sources -->

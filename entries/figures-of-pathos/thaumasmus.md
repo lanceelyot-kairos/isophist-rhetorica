@@ -33,7 +33,7 @@ reviewed_on:
 ## What thaumasmus is
 <!-- type: concept -->
 
-Thaumasmus, Greek for "a marvelling," presents a fact as something to wonder at rather than stating it plainly. Silva's example is Galatians 1:6: "I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel." Paul's marvelling is a rebuke in disguise. Our reading: the wonder can be genuine admiration or, as here, a way to register surprise that a reasonable audience would not have done what it did.
+Thaumasmus, Greek for "a marvelling," presents a fact as something to wonder at rather than stating it plainly. Silva's example is Galatians 1:6: "I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel." Paul's marvelling is a rebuke in disguise. The wonder can be genuine admiration or, as here, a way to register surprise that a reasonable audience would not have done what it did.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Wonder frames a fact as exceptional and invites the audience to share the reacti
 
 **Claim:** Generated text overuses manufactured wonder ("It's remarkable that...").
 
-**Grounds:** Our reading: thaumasmus works when the fact really is surprising to the audience. Applied to ordinary facts it becomes filler that readers associate with machine prose.
+**Grounds:** Thaumasmus works when the fact really is surprising to the audience. Applied to ordinary facts it becomes filler that readers associate with machine prose.
 
 ## Sources
 <!-- type: reference; part: sources -->

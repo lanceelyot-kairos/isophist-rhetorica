@@ -61,7 +61,7 @@ A short emphatic tag closes off excuses and signals that the writer means it. Us
 
 **Claim:** The short emphatic closer ("And that matters.") is a recognized pattern in generated prose, and often adds no information.
 
-**Grounds:** Our reading: epitasis earns its place when the tag closes a real loophole, as in the example above, and is padding when it only restates.
+**Grounds:** Epitasis earns its place when the tag closes a real loophole, as in the example above, and is padding when it only restates.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -62,7 +62,7 @@ Describing a whole country invites generalization, and generalization about a pe
 
 **Claim:** Generated country descriptions lean on the most repeated generalizations about a nation.
 
-**Grounds:** Frequency in source text, not accuracy, shapes what a model says first. Our reading: chorographia from a model needs the same source check as any travel brief.
+**Grounds:** Frequency in source text, not accuracy, shapes what a model says first. Chorographia from a model needs the same source check as any travel brief.
 
 ## Sources
 <!-- type: reference; part: sources -->

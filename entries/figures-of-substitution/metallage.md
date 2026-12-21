@@ -61,7 +61,7 @@ Quoting someone's phrase back as an object puts that phrase on trial. It is a co
 
 **Claim:** Models use quoted phrases as objects mostly in ironic or scare-quote form.
 
-**Grounds:** Our reading: metallage is stronger when the quoted phrase is one the audience actually says, which the writer knows and the model may not.
+**Grounds:** Metallage is stronger when the quoted phrase is one the audience actually says, which the writer knows and the model may not.
 
 ## Sources
 <!-- type: reference; part: sources -->

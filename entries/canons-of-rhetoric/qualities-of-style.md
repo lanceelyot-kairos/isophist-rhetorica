@@ -65,7 +65,7 @@ A reviewer's comments on a policy draft: "The overview has good brevitas. The ra
 
 **Claim:** Precise style-quality terms give writers finer control over generated prose than broad adjectives do.
 
-**Grounds:** Our reading: asking for "brevity without losing the conditions" or "gravity, no ornament" describes a target a model can approximate, while "make it better" or "more professional" leaves the model to its defaults. The classical list supplies more precise targets than most style guides.
+**Grounds:** Asking for "brevity without losing the conditions" or "gravity, no ornament" describes a target a model can approximate, while "make it better" or "more professional" leaves the model to its defaults. The classical list supplies more precise targets than most style guides.
 
 ## Sources
 <!-- type: reference; part: sources -->

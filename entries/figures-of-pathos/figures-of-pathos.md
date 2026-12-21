@@ -94,7 +94,7 @@ Emotion in professional writing is not a lapse in professionalism. A safety noti
 
 **Claim:** Generated text tends toward two failures with pathos: flat neutrality where feeling is called for, and stock intensity ("truly heartbreaking," "incredibly exciting") where it is not.
 
-**Grounds:** Models are shaped toward an even, agreeable register, and the emotional phrases they do use are the most common ones. Our reading: naming the specific figure wanted (a warning, a plea, a lament) gives a model a structure for feeling rather than a set of intensifiers.
+**Grounds:** Models are shaped toward an even, agreeable register, and the emotional phrases they do use are the most common ones. Naming the specific figure wanted (a warning, a plea, a lament) gives a model a structure for feeling rather than a set of intensifiers.
 
 ## Sources
 <!-- type: reference; part: sources -->

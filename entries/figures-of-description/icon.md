@@ -67,7 +67,7 @@ An icon persuades when the image it compares to is one the audience knows well a
 
 **Claim:** Generated comparisons often borrow the most familiar images ("like a Swiss Army knife"), which makes the icon recognizable and flat.
 
-**Grounds:** Common comparisons are the most frequent in training data. Our reading: an icon drawn from the reader's own field lands better than a stock one.
+**Grounds:** Common comparisons are the most frequent in training data. An icon drawn from the reader's own field lands better than a stock one.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -62,7 +62,7 @@ Before: "There was a decision made to postpone the rollout due to the identifica
 
 **Claim:** Generated professional prose often lacks energia because it favors nouns over verbs ("the implementation of," "the optimization of").
 
-**Grounds:** Nominalized phrasing is common in the corporate and academic text that shapes these models. Our reading: a revision pass that finds the hidden verbs restores energia.
+**Grounds:** Nominalized phrasing is common in the corporate and academic text that shapes these models. A revision pass that finds the hidden verbs restores energia.
 
 ## Sources
 <!-- type: reference; part: sources -->

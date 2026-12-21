@@ -62,7 +62,7 @@ Antanagoge persuades by admitting the cost first, which makes the compensating g
 
 **Claim:** Corporate text drafted with models leans hard on antanagoge.
 
-**Grounds:** Our reading: tuning toward a positive tone produces compensating clauses for every negative. Readers notice when the admission is minimized and the spin is maximized.
+**Grounds:** Tuning toward a positive tone produces compensating clauses for every negative. Readers notice when the admission is minimized and the spin is maximized.
 
 ## Sources
 <!-- type: reference; part: sources -->

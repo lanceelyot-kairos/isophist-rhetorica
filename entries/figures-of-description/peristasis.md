@@ -63,7 +63,7 @@ Circumstances change how an act is judged. A mistake made on the first day diffe
 
 **Claim:** Asking a model to add context to a claim produces peristasis, and the added circumstances may not be true.
 
-**Grounds:** Our reading: circumstances are facts, so generated peristasis needs the same checking as any other factual addition.
+**Grounds:** Circumstances are facts, so generated peristasis needs the same checking as any other factual addition.
 
 ## Sources
 <!-- type: reference; part: sources -->

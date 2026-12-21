@@ -65,7 +65,7 @@ An exclamation signals that the speaker can no longer state the matter calmly. U
 
 **Claim:** Generated marketing and social copy overuses exclamation, which lowers its value.
 
-**Grounds:** Exclamation points and "What a day!" openers are common in the promotional text that shapes these models. Our reading: limiting ecphonesis to one place per piece restores its force.
+**Grounds:** Exclamation points and "What a day!" openers are common in the promotional text that shapes these models. Limiting ecphonesis to one place per piece restores its force.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -54,7 +54,7 @@ The progymnasmata ("exercises before the exercises") were a fixed series of shor
 
 The sequence took shape in Greek schools of the Hellenistic and Roman periods. Theon's handbook is the oldest that survives; the version by Aphthonius became the standard and was taught, translated and adapted for more than a thousand years. Richard Rainolde's English adaptation of 1563 brought it into Tudor grammar schools.
 
-Our reading: the progymnasmata work like a library of composition patterns. Each exercise has a name, a purpose, a fixed set of headings and a model example, which is close to what a content strategist would call a content model.
+The progymnasmata work like a library of composition patterns. Each exercise has a name, a purpose, a fixed set of headings and a model example, which is close to what a content strategist would call a content model.
 
 ## The fourteen exercises
 <!-- type: reference; part: members -->
@@ -102,7 +102,7 @@ Keep the order, at least loosely. Later exercises assume the earlier ones: the c
 
 Practise one move at a time. Each exercise isolates a skill so it can be repeated until it becomes habit; combining several in one assignment hides which one went wrong.
 
-Treat the headings as a checklist, not a script. Our reading: a heading that adds nothing for this audience can be dropped or moved.
+Treat the headings as a checklist, not a script. A heading that adds nothing for this audience can be dropped or moved.
 
 ## Machine rhetorics: patterns for writing with AI
 <!-- type: machine-rhetorics -->

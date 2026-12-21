@@ -62,7 +62,7 @@ A new hire writes clear sentences (talent), learns the team's style guide and in
 
 **Claim:** Generative AI reopens Cicero's question: if a model supplies fluent prose, which of the three sources is the writer still developing?
 
-**Grounds:** Our reading: the model covers some surface fluency, so theory (knowing what a genre needs) and practice in judging and revising carry more of the load. **Qualifier:** this holds for writers who still compose and revise; writers who only accept outputs develop little of any of the three.
+**Grounds:** The model covers some surface fluency, so theory (knowing what a genre needs) and practice in judging and revising carry more of the load. **Qualifier:** this holds for writers who still compose and revise; writers who only accept outputs develop little of any of the three.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -62,7 +62,7 @@ Landscape description earns its place when the land matters to what happens: whe
 
 **Claim:** Models often add landscape description where none is needed, as atmosphere.
 
-**Grounds:** Scenic openings are common in the narrative writing that shapes these models. Our reading: geographia should be asked for when the land matters, and cut when it does not.
+**Grounds:** Scenic openings are common in the narrative writing that shapes these models. Geographia should be asked for when the land matters, and cut when it does not.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -65,7 +65,7 @@ Before: "Click Save after entering your changes." After: "Enter your changes. Cl
 
 **Claim:** Generated instructions sometimes describe outcomes before the steps that produce them.
 
-**Grounds:** Our reading: reading a generated procedure for hysteron proteron, steps out of time order, is a quick check worth running every time.
+**Grounds:** Reading a generated procedure for hysteron proteron, steps out of time order, is a quick check worth running every time.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -63,7 +63,7 @@ A team proposes "Analytics Suite Service" for a new tool, until someone says the
 
 **Claim:** Models generating names and acronyms do not reliably check how they sound or what they spell.
 
-**Grounds:** Our reading: reading generated names aloud, and checking initialisms, is a simple review step that catches cacemphaton.
+**Grounds:** Reading generated names aloud, and checking initialisms, is a simple review step that catches cacemphaton.
 
 ## Sources
 <!-- type: reference; part: sources -->

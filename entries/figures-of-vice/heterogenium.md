@@ -61,7 +61,7 @@ Asked why the last two updates broke the integration, a vendor representative ta
 
 **Claim:** Models sometimes answer a nearby, easier question than the one asked.
 
-**Grounds:** Our reading: this is heterogenium without intent, and it is easy to miss because the answer is fluent. Checking that the response answers the question as asked is part of review.
+**Grounds:** This is heterogenium without intent, and it is easy to miss because the answer is fluent. Checking that the response answers the question as asked is part of review.
 
 ## Sources
 <!-- type: reference; part: sources -->

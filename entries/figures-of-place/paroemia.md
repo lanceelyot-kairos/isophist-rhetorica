@@ -69,7 +69,7 @@ A manager opens a content migration: "Measure twice, cut once. We'll spend the f
 
 **Claim:** Proverbs in generated text tend to arrive at the ends of paragraphs, as summary.
 
-**Grounds:** Our reading: a proverb placed where the argument starts does more work than one placed where it stops, and that placement is a decision for the writer.
+**Grounds:** A proverb placed where the argument starts does more work than one placed where it stops, and that placement is a decision for the writer.
 
 ## Sources
 <!-- type: reference; part: sources -->

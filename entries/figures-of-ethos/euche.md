@@ -33,7 +33,7 @@ reviewed_on:
 ## What euche is
 <!-- type: concept -->
 
-Euche, Greek for "prayer, vow," is a vow to keep a promise. Its Latin names are precatio, promissio and votum. Silva relates it to [adhortatio](../figures-of-pathos/adhortatio.md) and [eustathia](eustathia.md), and to oaths as a topic of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Our reading: euche binds the speaker to a future act; [orcos](orcos.md) swears to a present truth.
+Euche, Greek for "prayer, vow," is a vow to keep a promise. Its Latin names are precatio, promissio and votum. Silva relates it to [adhortatio](../figures-of-pathos/adhortatio.md) and [eustathia](eustathia.md), and to oaths as a topic of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Euche binds the speaker to a future act; [orcos](orcos.md) swears to a present truth.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ A public vow raises the cost of breaking a promise, which makes the promise more
 
 **Claim:** Generated commitments are easy to write and cost the model nothing.
 
-**Grounds:** Our reading: a vow's force comes from the speaker's accountability, so a drafted vow should be one the sender intends to keep.
+**Grounds:** A vow's force comes from the speaker's accountability, so a drafted vow should be one the sender intends to keep.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -55,7 +55,7 @@ Sound matters even in silent reading; readers hear prose. In professional writin
 
 **Claim:** Models do not hear their output, so sound effects in generated text are side effects of common phrasing rather than choices.
 
-**Grounds:** Our reading: reading a draft aloud remains a human step in revision.
+**Grounds:** Reading a draft aloud remains a human step in revision.
 
 ## Sources
 <!-- type: reference; part: sources -->

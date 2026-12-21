@@ -67,7 +67,7 @@ Dropping "and" makes a series feel fast and complete, as if the list could go on
 
 **Claim:** Asyndetic triples ("Fast. Simple. Secure.") are a familiar pattern in generated marketing copy.
 
-**Grounds:** Our reading: asyndeton works when each clause carries a fact; strung together from adjectives, it is a slogan template.
+**Grounds:** Asyndeton works when each clause carries a fact; strung together from adjectives, it is a slogan template.
 
 ## Sources
 <!-- type: reference; part: sources -->

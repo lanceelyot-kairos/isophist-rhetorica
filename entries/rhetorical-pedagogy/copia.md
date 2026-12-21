@@ -63,7 +63,7 @@ A writer drafting a product launch email writes fifteen subject lines in five mi
 
 **Claim:** Language models supply copia of words almost for free, which shifts the writer's work toward copia of things and toward selection.
 
-**Grounds:** A model will produce hundreds of rephrasings, but its variations tend to cluster around common patterns. Our reading: writers still need copia of ideas (new arguments, examples and angles) and the judgment to choose, which are the parts Erasmus valued most.
+**Grounds:** A model will produce hundreds of rephrasings, but its variations tend to cluster around common patterns. Writers still need copia of ideas (new arguments, examples and angles) and the judgment to choose, which are the parts Erasmus valued most.
 
 ## Sources
 <!-- type: reference; part: sources -->

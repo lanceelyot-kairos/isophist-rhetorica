@@ -65,7 +65,7 @@ A speaker on documentation pauses for two minutes on how medieval scribes annota
 
 **Claim:** Generated text rarely digresses on purpose, and when it wanders, it does not return.
 
-**Grounds:** Our reading: a digression that returns is a deliberate structure, which a writer usually has to plan rather than ask for.
+**Grounds:** A digression that returns is a deliberate structure, which a writer usually has to plan rather than ask for.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -73,7 +73,7 @@ A product team names the space where content waits for review a "parking lot," t
 
 **Grounds:** Each term filled a gap when the processes were new.
 
-**Warrant:** Our reading: the stretched word carries assumptions from its original context, so a writer should decide whether the borrowed sense helps or misleads the reader. This collection avoids saying models "think" for that reason.
+**Warrant:** The stretched word carries assumptions from its original context, so a writer should decide whether the borrowed sense helps or misleads the reader. This collection avoids saying models "think" for that reason.
 
 ## Sources
 <!-- type: reference; part: sources -->

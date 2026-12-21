@@ -69,7 +69,7 @@ A product page headline reads "Where your data finally feels at home." It is orn
 
 **Claim:** The five virtues of style make a sturdier rubric for evaluating generated prose than generic ratings of "quality."
 
-**Grounds:** Model output usually scores well on correctness and acceptably on clarity, while propriety (fit to audience and subject) and vividness vary most. Our reading: rating each virtue separately shows where a draft needs work, and the tradition's warning about ornament threatening clarity names a common failure of polished-sounding model text.
+**Grounds:** Model output usually scores well on correctness and acceptably on clarity, while propriety (fit to audience and subject) and vividness vary most. Rating each virtue separately shows where a draft needs work, and the tradition's warning about ornament threatening clarity names a common failure of polished-sounding model text.
 
 ## Sources
 <!-- type: reference; part: sources -->

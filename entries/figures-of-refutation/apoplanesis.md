@@ -33,7 +33,7 @@ reviewed_on:
 ## What apoplanesis is
 <!-- type: concept -->
 
-Apoplanesis, Greek for "a leading astray," promises to address an issue and then evades it through a digression. Silva relates it to [parecbasis](../figures-of-order/parecbasis.md), the digression. Our reading: the evasion is the point. The speaker appears responsive while steering the audience somewhere safer.
+Apoplanesis, Greek for "a leading astray," promises to address an issue and then evades it through a digression. Silva relates it to [parecbasis](../figures-of-order/parecbasis.md), the digression. The evasion is the point. The speaker appears responsive while steering the audience somewhere safer.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Asked when the data breach was discovered, a spokesperson says, "That's an impor
 
 **Claim:** Generated answers sometimes perform apoplanesis by accident, drifting to adjacent material when the direct answer is unknown.
 
-**Grounds:** Our reading: the fix is to state that the answer is unknown, which is honest where apoplanesis is evasive.
+**Grounds:** The fix is to state that the answer is unknown, which is honest where apoplanesis is evasive.
 
 ## Sources
 <!-- type: reference; part: sources -->

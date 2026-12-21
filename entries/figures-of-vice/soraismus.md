@@ -62,7 +62,7 @@ A borrowed phrase can be the most precise term available. Several in a row signa
 
 **Claim:** Soraismus is uncommon in generated prose unless the prompt invites a literary voice.
 
-**Grounds:** Our reading: when it appears, it tends to be the familiar Latin and French tags, which makes it easy to search for in review.
+**Grounds:** When it appears, it tends to be the familiar Latin and French tags, which makes it easy to search for in review.
 
 ## Sources
 <!-- type: reference; part: sources -->

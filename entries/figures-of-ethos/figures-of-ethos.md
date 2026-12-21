@@ -69,7 +69,7 @@ A figure builds credibility when it shows the audience something true about the 
 
 **Claim:** Generated text often borrows the surface signals of ethos (citations, hedges, modest asides) without the knowledge behind them.
 
-**Grounds:** Our reading: readers increasingly treat these signals as a pattern rather than as evidence, so a figure of ethos in a generated draft works only when a human can stand behind it.
+**Grounds:** Readers increasingly treat these signals as a pattern rather than as evidence, so a figure of ethos in a generated draft works only when a human can stand behind it.
 
 ## Sources
 <!-- type: reference; part: sources -->

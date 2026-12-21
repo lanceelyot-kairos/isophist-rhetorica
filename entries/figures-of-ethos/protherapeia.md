@@ -61,7 +61,7 @@ An audience that has just been treated fairly listens more charitably to what fo
 
 **Claim:** Generated introductions often include conciliation that leads nowhere.
 
-**Grounds:** Our reading: Paul's line is protherapeia because it sets up his argument. Pleasantries that the argument never returns to are throat-clearing.
+**Grounds:** Paul's line is protherapeia because it sets up his argument. Pleasantries that the argument never returns to are throat-clearing.
 
 ## Sources
 <!-- type: reference; part: sources -->

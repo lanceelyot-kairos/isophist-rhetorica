@@ -61,7 +61,7 @@ Because a parembole stays on topic, it reads as elaboration more than digression
 
 **Claim:** The parembole and parenthesis distinction gives a reviser a way to sort generated asides.
 
-**Grounds:** Our reading: keep the asides that say something about the subject; cut or move the ones that wander.
+**Grounds:** Keep the asides that say something about the subject; cut or move the ones that wander.
 
 ## Sources
 <!-- type: reference; part: sources -->

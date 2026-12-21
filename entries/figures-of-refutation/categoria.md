@@ -61,7 +61,7 @@ Public exposure works through surprise and the target's reaction; a visible flin
 
 **Claim:** Models resist drafting direct accusations, and rightly hedge unsupported ones.
 
-**Grounds:** Our reading: categoria is only defensible with evidence in hand, which the writer must have before using it.
+**Grounds:** Categoria is only defensible with evidence in hand, which the writer must have before using it.
 
 ## Sources
 <!-- type: reference; part: sources -->

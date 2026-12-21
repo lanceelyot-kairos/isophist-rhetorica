@@ -34,7 +34,7 @@ reviewed_on:
 ## What parisosis is
 <!-- type: concept -->
 
-Parisosis, from the Greek *parisos*, "almost equal," is the use of clauses of nearly equal length. Silva pairs it with [isocolon](../figures-of-repetition/isocolon.md) among the Gorgianic figures but gives it no page. Aristotle names parisosis alongside [paromoiosis](../figures-of-repetition/paromoiosis.md), the matching of sounds at the starts or ends of such clauses. Our reading: isocolon asks for clauses equal in length and structure, while parisosis is the looser, approximate version, which is how it most often appears in real prose.
+Parisosis, from the Greek *parisos*, "almost equal," is the use of clauses of nearly equal length. Silva pairs it with [isocolon](../figures-of-repetition/isocolon.md) among the Gorgianic figures but gives it no page. Aristotle names parisosis alongside [paromoiosis](../figures-of-repetition/paromoiosis.md), the matching of sounds at the starts or ends of such clauses. Isocolon asks for clauses equal in length and structure, while parisosis is the looser, approximate version, which is how it most often appears in real prose.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -62,7 +62,7 @@ Near-equal clauses set up a rhythm the listener expects to continue, so the last
 
 **Claim:** Machine prose produces matched clauses at a rate readers notice.
 
-**Grounds:** Our reading: triplets and paired clauses of similar length are a familiar tell, and the fix is to vary length where the content does not call for balance.
+**Grounds:** Triplets and paired clauses of similar length are a familiar tell, and the fix is to vary length where the content does not call for balance.
 
 ## Sources
 <!-- type: reference; part: sources -->

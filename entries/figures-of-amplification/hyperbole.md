@@ -70,7 +70,7 @@ Hyperbole, from the Greek for "throwing over," is rhetorical exaggeration, often
 
 **Claim:** Generated marketing copy leans on superlatives ("the most powerful," "unparalleled") that function as hyperbole without the wink.
 
-**Grounds:** Our reading: hyperbole with no audience awareness becomes a claim, and an unsupported one, which is why revision tools flag inflated superlatives.
+**Grounds:** Hyperbole with no audience awareness becomes a claim, and an unsupported one, which is why revision tools flag inflated superlatives.
 
 ## Sources
 <!-- type: reference; part: sources -->

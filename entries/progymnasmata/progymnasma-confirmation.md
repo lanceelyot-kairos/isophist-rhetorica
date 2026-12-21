@@ -37,7 +37,7 @@ reviewed_on:
 
 Confirmation defends a story or claim. It uses the same structure as refutation with every criterion reversed: where refutation calls an account obscure, confirmation shows it is clear; where refutation calls it impossible, confirmation shows it could happen.
 
-Our reading: because the two exercises share one structure, a student can confirm the same story they have just refuted. Doing so shows that a claim's strength depends on the case made for it, and it prepares the student to anticipate the other side. Silva reserves full two-sided argument for the [thesis](progymnasma-thesis.md).
+Because the two exercises share one structure, a student can confirm the same story they have just refuted. Doing so shows that a claim's strength depends on the case made for it, and it prepares the student to anticipate the other side. Silva reserves full two-sided argument for the [thesis](progymnasma-thesis.md).
 
 ## Names and place in the sequence
 <!-- type: reference; part: names -->

@@ -63,7 +63,7 @@ A form field reads "Name, email, phone (optional)." An outage banner reads "Logi
 
 **Claim:** Brachylogia is the natural form of keyword and tag lists, which models produce constantly.
 
-**Grounds:** Our reading: the figure is useful to name because it marks where list syntax has crept into prose that needed sentences.
+**Grounds:** The figure is useful to name because it marks where list syntax has crept into prose that needed sentences.
 
 ## Sources
 <!-- type: reference; part: sources -->

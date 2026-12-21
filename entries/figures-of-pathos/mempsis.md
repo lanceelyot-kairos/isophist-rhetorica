@@ -61,7 +61,7 @@ A complaint that asks for help gives the listener something to do, which makes i
 
 **Claim:** Models are good at turning a vented complaint into mempsis by adding a concrete request.
 
-**Grounds:** Our reading: this is one of the more useful revision moves a model can make on a frustrated draft, as long as the writer checks the request is the one they want.
+**Grounds:** This is one of the more useful revision moves a model can make on a frustrated draft, as long as the writer checks the request is the one they want.
 
 ## Sources
 <!-- type: reference; part: sources -->

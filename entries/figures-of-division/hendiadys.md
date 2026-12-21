@@ -64,7 +64,7 @@ Hendiadys gives weight to a quality by making it a thing. "Pomp and circumstance
 
 **Claim:** Generated prose often pairs near-synonyms ("clear and concise," "fast and efficient") that read as hendiadys without its purpose.
 
-**Grounds:** Our reading: a reviser can ask whether each pair names two things; if it names one, keep one word.
+**Grounds:** A reviser can ask whether each pair names two things; if it names one, keep one word.
 
 ## Sources
 <!-- type: reference; part: sources -->

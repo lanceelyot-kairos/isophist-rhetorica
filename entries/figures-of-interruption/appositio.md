@@ -65,7 +65,7 @@ An appositive identifies or characterizes without a new sentence. It is efficien
 
 **Claim:** Generated bios and summaries often load appositives with praise ("a visionary leader").
 
-**Grounds:** Our reading: an appositive that identifies is useful; one that only praises can be cut or replaced with a fact.
+**Grounds:** An appositive that identifies is useful; one that only praises can be cut or replaced with a fact.
 
 ## Sources
 <!-- type: reference; part: sources -->

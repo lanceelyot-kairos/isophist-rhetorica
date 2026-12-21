@@ -63,7 +63,7 @@ Subtraction sharpens and speeds a passage. It fails when it cuts what the reader
 
 **Claim:** Subtraction is the single most useful operation in revising AI-generated drafts.
 
-**Grounds:** Our reading: model drafts often carry openers, restated summaries and hedges that can go without changing the meaning. A pass that only subtracts, before any rewriting, keeps the writer's control over what remains.
+**Grounds:** Model drafts often carry openers, restated summaries and hedges that can go without changing the meaning. A pass that only subtracts, before any rewriting, keeps the writer's control over what remains.
 
 ## Sources
 <!-- type: reference; part: sources -->

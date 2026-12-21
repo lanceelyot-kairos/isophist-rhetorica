@@ -62,7 +62,7 @@ A good oxymoron names something that ordinary words cannot: a state that really 
 
 **Claim:** Generated taglines often reach for oxymoron to sound insightful ("effortless rigor," "quiet power").
 
-**Grounds:** Our reading: an oxymoron earns its place when the reader can say what the combination means; otherwise it is decoration.
+**Grounds:** An oxymoron earns its place when the reader can say what the combination means; otherwise it is decoration.
 
 ## Sources
 <!-- type: reference; part: sources -->

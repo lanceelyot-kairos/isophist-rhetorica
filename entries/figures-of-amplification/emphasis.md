@@ -34,7 +34,7 @@ reviewed_on:
 ## What emphasis is
 <!-- type: concept -->
 
-Emphasis, from the Greek *phainein*, "to show," gives a quality prominence by treating it as the very substance of the thing that has it. Puttenham calls it "the renforcer." Quintilian's sense is close to implication: the words suggest more than they say, as when a person is called "a man" to mean "a real man." Silva relates it to [hyperbole](hyperbole.md) and [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md). Our reading: "she is kindness itself" is emphasis, since the quality stands in for the person.
+Emphasis, from the Greek *phainein*, "to show," gives a quality prominence by treating it as the very substance of the thing that has it. Puttenham calls it "the renforcer." Quintilian's sense is close to implication: the words suggest more than they say, as when a person is called "a man" to mean "a real man." Silva relates it to [hyperbole](hyperbole.md) and [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md). "she is kindness itself" is emphasis, since the quality stands in for the person.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -62,7 +62,7 @@ Making a quality into the whole of a person or thing fixes it in the audience's 
 
 **Claim:** Generated praise piles up qualities instead of making one stand for the whole.
 
-**Grounds:** Our reading: emphasis picks one quality and commits to it, which a list of five adjectives does not.
+**Grounds:** Emphasis picks one quality and commits to it, which a list of five adjectives does not.
 
 ## Sources
 <!-- type: reference; part: sources -->

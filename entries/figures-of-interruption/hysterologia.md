@@ -62,7 +62,7 @@ Before: "Upload, after you have checked the file size and renamed it, the report
 
 **Claim:** Models rarely produce hysterologia, but long insertions in odd places do appear in generated legal and policy prose.
 
-**Grounds:** Our reading: the figure names the fault well enough to use it as a review check.
+**Grounds:** The figure names the fault well enough to use it as a review check.
 
 ## Sources
 <!-- type: reference; part: sources -->

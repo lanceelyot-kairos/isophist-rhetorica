@@ -61,7 +61,7 @@ Before: "We build tools that are fast, reliable, and secure." After: "We build t
 
 **Claim:** The three-item series is one of the most recognizable patterns in generated prose.
 
-**Grounds:** Revision guides for AI-assisted writing, including Lance's style rules, flag reflexive groups of three. Our reading: tricolon is a real figure with a long history, and the tell is frequency, so a reviser keeps the threes that earn their rhythm and varies the rest.
+**Grounds:** Revision guides for AI-assisted writing, including Lance's style rules, flag reflexive groups of three. Tricolon is a real figure with a long history, and the tell is frequency, so a reviser keeps the threes that earn their rhythm and varies the rest.
 
 ## Sources
 <!-- type: reference; part: sources -->

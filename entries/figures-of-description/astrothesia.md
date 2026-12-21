@@ -61,7 +61,7 @@ Describing something as large as the night sky usually works by comparison to sm
 
 **Claim:** Models shift into an elevated, awed register when asked to describe the sky.
 
-**Grounds:** Writing about stars in the source text is often reverent. Our reading: the shift is fine in a poem and out of place in instructions.
+**Grounds:** Writing about stars in the source text is often reverent. The shift is fine in a poem and out of place in instructions.
 
 ## Sources
 <!-- type: reference; part: sources -->

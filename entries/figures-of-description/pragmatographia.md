@@ -62,7 +62,7 @@ Describing an action persuades when it gives the sequence clearly and includes t
 
 **Claim:** A model asked to describe an event it did not witness will produce a plausible sequence that may not match what happened.
 
-**Grounds:** Our reading: pragmatographia from a model is reconstruction, so for incident reports and meeting notes, the source of each step should be traceable.
+**Grounds:** Pragmatographia from a model is reconstruction, so for incident reports and meeting notes, the source of each step should be traceable.
 
 ## Sources
 <!-- type: reference; part: sources -->

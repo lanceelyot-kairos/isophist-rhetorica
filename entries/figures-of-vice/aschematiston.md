@@ -62,7 +62,7 @@ A manager reads a list of the retiree's projects and dates, then sits down. Ever
 
 **Claim:** Generated text tends toward the second sense of aschematiston: figures used by habit rather than for effect.
 
-**Grounds:** Our reading: stock metaphors and reflexive triads are clumsy figures. The figure-swap practice replaces them with figures chosen for the passage.
+**Grounds:** Stock metaphors and reflexive triads are clumsy figures. The figure-swap practice replaces them with figures chosen for the passage.
 
 ## Sources
 <!-- type: reference; part: sources -->

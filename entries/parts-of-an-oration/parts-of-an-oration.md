@@ -47,7 +47,7 @@ The classical oration had six parts, the core of the canon of [arrangement](../c
 ## Using the set today
 <!-- type: principle -->
 
-Many professional genres still follow this order: a proposal's background, scope, justification, risks and call to action map closely onto it. Our reading: the order is a default, not a rule, and documents for busy readers often move the conclusion to the top.
+Many professional genres still follow this order: a proposal's background, scope, justification, risks and call to action map closely onto it. The order is a default, not a rule, and documents for busy readers often move the conclusion to the top.
 
 ## Machine rhetorics: a skeleton for generation
 <!-- type: machine-rhetorics -->

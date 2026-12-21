@@ -66,7 +66,7 @@ Moderator: "So documentation is the boring part?" Panelist: "It's the part that 
 
 **Claim:** Asteismus is hard to generate because it depends on the other speaker's exact words in the moment.
 
-**Grounds:** Our reading: models can suggest comebacks to a quoted line, but timing, which makes repartee work, is out of their reach.
+**Grounds:** Models can suggest comebacks to a quoted line, but timing, which makes repartee work, is out of their reach.
 
 ## Sources
 <!-- type: reference; part: sources -->

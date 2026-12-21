@@ -73,7 +73,7 @@ Before recommending a move to a new platform, a team writes one page for moving 
 
 **Claim:** Asking a model to argue the side you disagree with is one of its most useful applications in drafting.
 
-**Grounds:** Our reading: models argue either side fluently, which makes them good sparring partners for in utramque partem, as long as the writer still decides.
+**Grounds:** Models argue either side fluently, which makes them good sparring partners for in utramque partem, as long as the writer still decides.
 
 ## Sources
 <!-- type: reference; part: sources -->

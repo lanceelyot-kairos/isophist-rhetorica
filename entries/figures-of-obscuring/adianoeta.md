@@ -61,7 +61,7 @@ A double meaning lets a speaker address two audiences at once. It works when eac
 
 **Claim:** Detecting adianoeta in text is harder for models than detecting plain irony.
 
-**Grounds:** Our reading: the second meaning depends on what a particular group knows, so it rarely shows in the words alone. Content moderation and sentiment tools miss it for the same reason.
+**Grounds:** The second meaning depends on what a particular group knows, so it rarely shows in the words alone. Content moderation and sentiment tools miss it for the same reason.
 
 ## Sources
 <!-- type: reference; part: sources -->

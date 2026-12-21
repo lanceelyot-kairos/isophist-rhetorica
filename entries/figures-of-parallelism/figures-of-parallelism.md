@@ -51,7 +51,7 @@ Parallel structure is one of the few stylistic rules that technical writing guid
 
 **Claim:** Generated text is often highly parallel, which makes it easy to read and easy to recognize.
 
-**Grounds:** Our reading: the problem is less parallelism than parallelism everywhere, especially in threes. Varying the length and form of lists is part of revising generated prose.
+**Grounds:** The problem is less parallelism than parallelism everywhere, especially in threes. Varying the length and form of lists is part of revising generated prose.
 
 ## Sources
 <!-- type: reference; part: sources -->

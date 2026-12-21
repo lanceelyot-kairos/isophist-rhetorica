@@ -66,7 +66,7 @@ Alongside the speeches ran exercises in imitation, [amplification](../general-st
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Each exercise isolates one kind of control. Paraphrase trains saying the same thing differently; epitome trains finding what matters; metaphrasis trains genre awareness. Our reading: double translation is the oldest form of the round trip that tests whether meaning survives a change of form.
+Each exercise isolates one kind of control. Paraphrase trains saying the same thing differently; epitome trains finding what matters; metaphrasis trains genre awareness. Double translation is the oldest form of the round trip that tests whether meaning survives a change of form.
 
 ## Example: metaphrasis at work
 <!-- type: example -->
@@ -78,7 +78,7 @@ A writer turns a dense policy memo into an FAQ, then into a two-sentence banner.
 
 **Claim:** The classical exercises translate directly into prompt patterns: paraphrase, epitome, metaphrasis and sentence variation are all one-line requests.
 
-**Grounds:** Our reading: the exercises remain useful for the writer, not only the model. Asking for twenty variations of a sentence and choosing among them is Erasmus's exercise with the drafting outsourced and the judging kept.
+**Grounds:** The exercises remain useful for the writer, not only the model. Asking for twenty variations of a sentence and choosing among them is Erasmus's exercise with the drafting outsourced and the judging kept.
 
 ## Sources
 <!-- type: reference; part: sources -->

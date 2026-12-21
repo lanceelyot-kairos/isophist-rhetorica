@@ -55,7 +55,7 @@ Obscurity has uses: it protects a speaker who cannot speak openly, rewards an au
 
 **Claim:** Models decode familiar allegory and riddles well and encode new ones poorly.
 
-**Grounds:** Our reading: a fresh riddle depends on knowing what this audience will and will not see, which is a judgment about people the model does not have. Generated allegory tends toward the stock vehicles: journeys, ships, gardens.
+**Grounds:** A fresh riddle depends on knowing what this audience will and will not see, which is a judgment about people the model does not have. Generated allegory tends toward the stock vehicles: journeys, ships, gardens.
 
 ## Sources
 <!-- type: reference; part: sources -->

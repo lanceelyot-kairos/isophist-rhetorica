@@ -24,3 +24,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-21 | Claude | Sample revision of branches-of-oratory: developed workplace examples, worked AI example and prompt block (proposed pattern, not rolled out); linter skips fenced code blocks.
 2026-12-21 | Claude | Branches of oratory: examples, AI examples and prompt blocks moved to each branch page; Silva cited inline; Our reading labels dropped there; AGENTS.md rules updated.
 2026-12-21 | Claude | Removed inline Silva citations from the branches of oratory pages (all general knowledge); AGENTS.md citation rule updated per Lance.
+2026-12-21 | Claude | Removed 360 "Our reading" labels from 314 entries.

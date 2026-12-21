@@ -62,7 +62,7 @@ Like the other narrow figures of description, hydrographia matters when the wate
 
 **Claim:** Generated water description tends toward a small set of stock images (glistening, shimmering, lapping).
 
-**Grounds:** Those phrases dominate descriptive writing about water. Our reading: asking what the water is doing, and why it matters to the reader, gets past them.
+**Grounds:** Those phrases dominate descriptive writing about water. Asking what the water is doing, and why it matters to the reader, gets past them.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -33,7 +33,7 @@ reviewed_on:
 ## What affirmatio is
 <!-- type: concept -->
 
-Affirmatio, Latin for "assertion," is a general figure of emphasis: stating something as though it had been disputed or as an answer to a question, when it has not been. Silva also lists the English "affirmation" for [cataphasis](../figures-of-semantic-inversion/cataphasis.md), a different figure. Our reading: affirmatio supplies an imagined challenge so that the statement lands as a rebuttal.
+Affirmatio, Latin for "assertion," is a general figure of emphasis: stating something as though it had been disputed or as an answer to a question, when it has not been. Silva also lists the English "affirmation" for [cataphasis](../figures-of-semantic-inversion/cataphasis.md), a different figure. Affirmatio supplies an imagined challenge so that the statement lands as a rebuttal.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Answering an unasked question gives a claim the force of a reply. It works when 
 
 **Claim:** Generated text often answers objections no one raised.
 
-**Grounds:** Our reading: affirmatio helps when the doubt is real for the audience; otherwise it plants a doubt the reader did not have.
+**Grounds:** Affirmatio helps when the doubt is real for the audience; otherwise it plants a doubt the reader did not have.
 
 ## Sources
 <!-- type: reference; part: sources -->

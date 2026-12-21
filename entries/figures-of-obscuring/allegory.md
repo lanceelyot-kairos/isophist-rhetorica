@@ -68,7 +68,7 @@ A speaker frames a content migration as moving house: deciding what to pack, wha
 
 **Claim:** Models keep an assigned metaphor going consistently but tend to choose the most familiar vehicles.
 
-**Grounds:** Our reading: asked for an allegory of a project, models reach for journeys and buildings. The writer's job is picking a frame that fits this audience and this subject, then checking where the mapping breaks.
+**Grounds:** Asked for an allegory of a project, models reach for journeys and buildings. The writer's job is picking a frame that fits this audience and this subject, then checking where the mapping breaks.
 
 ## Sources
 <!-- type: reference; part: sources -->

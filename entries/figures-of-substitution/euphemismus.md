@@ -61,7 +61,7 @@ In a condolence note, "since Maria passed" is kind. In a status report, "the dat
 
 **Claim:** Generated corporate text is heavily euphemistic.
 
-**Grounds:** Our reading: models tuned toward a positive tone reach for euphemism even where plain words are owed. Checking each soft term against the fact it replaces is a basic revision step.
+**Grounds:** Models tuned toward a positive tone reach for euphemism even where plain words are owed. Checking each soft term against the fact it replaces is a basic revision step.
 
 ## Sources
 <!-- type: reference; part: sources -->

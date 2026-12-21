@@ -62,7 +62,7 @@ A plea in someone's name borrows that person's weight. It moves an audience that
 
 **Claim:** Models avoid deesis in professional drafts, and that is usually the right default.
 
-**Grounds:** Our reading: the figure fits personal and high-stakes appeals, where a writer would add it deliberately.
+**Grounds:** The figure fits personal and high-stakes appeals, where a writer would add it deliberately.
 
 ## Sources
 <!-- type: reference; part: sources -->

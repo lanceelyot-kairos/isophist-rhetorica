@@ -66,7 +66,7 @@ The ladder works because the reader can feel each rung. The last item must be th
 
 **Claim:** Generated lists are often ordered by the sequence in which ideas occurred, not by force, which wastes the climax a list could have.
 
-**Grounds:** Our reading: reordering a list so the strongest item comes last is one of the simplest revisions to ask a model for, and one of the easiest to check.
+**Grounds:** Reordering a list so the strongest item comes last is one of the simplest revisions to ask a model for, and one of the easiest to check.
 
 ## Sources
 <!-- type: reference; part: sources -->

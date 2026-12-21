@@ -33,7 +33,7 @@ reviewed_on:
 ## What apocarteresis is
 <!-- type: concept -->
 
-Apocarteresis, from the Greek *apo*, "away from," and *karteresis*, "patient endurance," is casting all hope away from one thing and placing it on another source altogether. Silva gives only the definition. Our reading: the figure has two movements, giving up on one source of help and turning to another, and the force comes from the first; the audience hears how complete the despair is before it hears where hope now lies.
+Apocarteresis, from the Greek *apo*, "away from," and *karteresis*, "patient endurance," is casting all hope away from one thing and placing it on another source altogether. Silva gives only the definition. The figure has two movements, giving up on one source of help and turning to another, and the force comes from the first; the audience hears how complete the despair is before it hears where hope now lies.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Giving up publicly on one option makes the remaining option look necessary. Spea
 
 **Claim:** Generated persuasion rarely abandons an option outright.
 
-**Grounds:** Our reading: models hedge toward keeping every option open, which removes apocarteresis's force. The writer has to decide that one path is closed.
+**Grounds:** Models hedge toward keeping every option open, which removes apocarteresis's force. The writer has to decide that one path is closed.
 
 ## Sources
 <!-- type: reference; part: sources -->

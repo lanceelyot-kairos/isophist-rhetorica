@@ -64,7 +64,7 @@ Antithesis is memorable because the parallel form makes the contrast easy to hol
 
 **Claim:** Generated prose overuses a specific antithesis: "It's not X, it's Y."
 
-**Grounds:** The construction appears so often in AI-assisted writing that revision guides, including Lance's, limit it to once per document. Our reading: antithesis is a real figure, and the fault is the reflexive version that sets up a claim no one made.
+**Grounds:** The construction appears so often in AI-assisted writing that revision guides, including Lance's, limit it to once per document. Antithesis is a real figure, and the fault is the reflexive version that sets up a claim no one made.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -62,7 +62,7 @@ Addition emphasizes, clarifies and slows a reader down. It misfires when it adds
 
 **Claim:** Generated text tends toward addition: extra qualifiers, extra examples, extra summary.
 
-**Grounds:** Our reading: much of revising model output is subtraction. Asking for addition should be specific (add the missing prerequisite, add one example) or the model adds everywhere.
+**Grounds:** Much of revising model output is subtraction. Asking for addition should be specific (add the missing prerequisite, add one example) or the model adds everywhere.
 
 ## Sources
 <!-- type: reference; part: sources -->

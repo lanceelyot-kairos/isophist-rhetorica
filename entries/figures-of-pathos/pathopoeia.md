@@ -64,7 +64,7 @@ Feeling spreads from speaker to audience when it seems earned by the situation. 
 
 **Claim:** Generated appeals tend to announce emotion ("this heartbreaking situation") rather than build it from circumstances.
 
-**Grounds:** Our reading: Melanchthon's advice works as a prompt. Ask for the moving circumstance (the time, the person, the place) and leave the adjectives out.
+**Grounds:** Melanchthon's advice works as a prompt. Ask for the moving circumstance (the time, the person, the place) and leave the adjectives out.
 
 ## Sources
 <!-- type: reference; part: sources -->

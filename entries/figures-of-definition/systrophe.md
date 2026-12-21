@@ -61,7 +61,7 @@ Before: "We want someone driven, curious, collaborative and detail-oriented." Af
 
 **Claim:** Generated descriptions often stop at systrophe: a list of positive qualities with no defining fact.
 
-**Grounds:** Our reading: asking "what would show this?" for each quality turns the list into evidence.
+**Grounds:** Asking "what would show this?" for each quality turns the list into evidence.
 
 ## Sources
 <!-- type: reference; part: sources -->

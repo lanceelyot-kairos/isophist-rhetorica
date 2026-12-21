@@ -33,7 +33,7 @@ reviewed_on:
 ## What antilogy is
 <!-- type: concept -->
 
-Antilogy, from the Greek *anti*, "against," and *logia*, "speaking," is a contradiction in terms or ideas. Silva also gives the wider sense: the theory, attributed to Protagoras, that two contrary arguments can be made about everything. That theory underlies the practice of arguing [in utramque partem](../figures-of-balance/in-utramque-partem.md), on both sides of a question. Our reading: antilogy is less a figure than a stance, the sophistic premise that makes rhetoric necessary.
+Antilogy, from the Greek *anti*, "against," and *logia*, "speaking," is a contradiction in terms or ideas. Silva also gives the wider sense: the theory, attributed to Protagoras, that two contrary arguments can be made about everything. That theory underlies the practice of arguing [in utramque partem](../figures-of-balance/in-utramque-partem.md), on both sides of a question. Antilogy is less a figure than a stance, the sophistic premise that makes rhetoric necessary.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ The record states the strongest case for server-side rendering, then the stronge
 
 **Claim:** Models can argue either side of almost any question when asked, which makes them antilogy machines.
 
-**Grounds:** Our reading: that is useful for testing an argument and risky as a default, since balanced output can hide the fact that the evidence is not balanced.
+**Grounds:** That is useful for testing an argument and risky as a default, since balanced output can hide the fact that the evidence is not balanced.
 
 ## Sources
 <!-- type: reference; part: sources -->

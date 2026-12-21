@@ -62,7 +62,7 @@ A word that pulls against the meaning makes the reader stop and reconcile two si
 
 **Claim:** Acyron appears in generated and templated messages when a fixed upbeat frame meets bad news.
 
-**Grounds:** Our reading: models trained toward a positive tone can wrap unwelcome content in welcoming verbs. Tone instructions need an exception for bad news.
+**Grounds:** Models trained toward a positive tone can wrap unwelcome content in welcoming verbs. Tone instructions need an exception for bad news.
 
 ## Sources
 <!-- type: reference; part: sources -->

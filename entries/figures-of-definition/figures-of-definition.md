@@ -54,7 +54,7 @@ Definitions are where arguments are often won: whoever sets the definition sets 
 
 **Claim:** Generated documents often use a key term in slightly different senses across sections.
 
-**Grounds:** Our reading: stating a horismus early, and asking a model to hold to it, keeps a long generated document consistent.
+**Grounds:** Stating a horismus early, and asking a model to hold to it, keeps a long generated document consistent.
 
 ## Sources
 <!-- type: reference; part: sources -->

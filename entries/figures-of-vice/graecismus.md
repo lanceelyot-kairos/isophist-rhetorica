@@ -61,7 +61,7 @@ A facilitator tells a room of marketers to "attend to the kairos of your epideic
 
 **Claim:** This collection is itself at risk of graecismus, since it prefers Greek headwords.
 
-**Grounds:** Our reading: the Greek-first rule serves lookup and the tradition; each entry's concept section opens in plain English so the reader is not left with the term alone.
+**Grounds:** The Greek-first rule serves lookup and the tradition; each entry's concept section opens in plain English so the reader is not left with the term alone.
 
 ## Sources
 <!-- type: reference; part: sources -->

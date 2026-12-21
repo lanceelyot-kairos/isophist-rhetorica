@@ -33,7 +33,7 @@ reviewed_on:
 ## What pareuresis is
 <!-- type: concept -->
 
-Pareuresis, Greek for "pretense," puts forward a convincing excuse. Its Latin names are adinventio and excusatio. Silva relates it to [dicaeologia](../figures-of-refutation/dicaeologia.md), which defends an act as just, and to [anangeon](anangeon.md), the plea of necessity. Our reading: the Greek name's sense of pretense is a reminder that an excuse can be convincing without being true; what makes it a figure is its plausibility.
+Pareuresis, Greek for "pretense," puts forward a convincing excuse. Its Latin names are adinventio and excusatio. Silva relates it to [dicaeologia](../figures-of-refutation/dicaeologia.md), which defends an act as just, and to [anangeon](anangeon.md), the plea of necessity. The Greek name's sense of pretense is a reminder that an excuse can be convincing without being true; what makes it a figure is its plausibility.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ An excuse persuades when it fits what the audience already believes about the ci
 
 **Claim:** Models will draft excuses that sound convincing whether or not they are true.
 
-**Grounds:** Our reading: pareuresis is where the gap between plausible and accurate matters most, and the writer has to supply the facts.
+**Grounds:** Pareuresis is where the gap between plausible and accurate matters most, and the writer has to supply the facts.
 
 ## Sources
 <!-- type: reference; part: sources -->

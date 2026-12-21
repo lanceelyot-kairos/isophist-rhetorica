@@ -66,7 +66,7 @@ A team shortens "documentation" to "docs" in the navigation and keeps the full w
 
 **Claim:** Metaplasms matter to machine readers because they change the word a system sees.
 
-**Grounds:** Our reading: a apocope turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Grounds:** A apocope turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
 
 ## Sources
 <!-- type: reference; part: sources -->

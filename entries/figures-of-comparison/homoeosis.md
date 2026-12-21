@@ -35,7 +35,7 @@ reviewed_on:
 ## What homoeosis is
 <!-- type: concept -->
 
-Homoeosis, Greek for "a becoming like," beautifies, strengthens and enlarges language through comparison. Bede names three figures that do this: [icon](../figures-of-description/icon.md), the comparison of persons by image; [parabola](parabola.md), the parallel between unlike things; and [paradigma](paradigma.md), the argument from example. Puttenham calls it "resemblance." Our reading: homoeosis is a family name, and its three kinds differ by what is compared and for what purpose.
+Homoeosis, Greek for "a becoming like," beautifies, strengthens and enlarges language through comparison. Bede names three figures that do this: [icon](../figures-of-description/icon.md), the comparison of persons by image; [parabola](parabola.md), the parallel between unlike things; and [paradigma](paradigma.md), the argument from example. Puttenham calls it "resemblance." Homoeosis is a family name, and its three kinds differ by what is compared and for what purpose.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -63,7 +63,7 @@ A trainer explains structured content three ways in one session: a recipe card (
 
 **Claim:** Models default to simile among comparison figures.
 
-**Grounds:** Our reading: Bede's three kinds give a writer more options, especially the argument from a real example, which models can only supply if it exists in what they were given.
+**Grounds:** Bede's three kinds give a writer more options, especially the argument from a real example, which models can only supply if it exists in what they were given.
 
 ## Sources
 <!-- type: reference; part: sources -->

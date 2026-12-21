@@ -65,7 +65,7 @@ A description of a person persuades when its details point toward a judgment the
 
 **Claim:** Generated personas read like prosopographia but are often built from stereotypes rather than research.
 
-**Grounds:** A model fills in a persona with typical traits for a demographic. Our reading: a persona is only as good as the interviews behind it.
+**Grounds:** A model fills in a persona with typical traits for a demographic. A persona is only as good as the interviews behind it.
 
 ## Sources
 <!-- type: reference; part: sources -->

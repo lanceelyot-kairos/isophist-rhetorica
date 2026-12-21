@@ -66,7 +66,7 @@ Putting words in someone's mouth makes a scene vivid and lets the audience hear 
 
 **Claim:** Models are fluent at sermocinatio, which is useful for drafting dialogue and user stories and risky when the voice belongs to a real person.
 
-**Grounds:** Our reading: imagined speech attributed to a real person or group can be taken as quotation, so it should be labeled as imagined.
+**Grounds:** Imagined speech attributed to a real person or group can be taken as quotation, so it should be labeled as imagined.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -65,7 +65,7 @@ Asking an audience to judge flatters their fairness and commits them to an answe
 
 **Claim:** Anacoenosis in generated persuasive text tends to be leading in an obvious way.
 
-**Grounds:** Our reading: "Wouldn't you agree that...?" signals the figure without earning it. The question works when the evidence has already made the answer clear.
+**Grounds:** "Wouldn't you agree that...?" signals the figure without earning it. The question works when the evidence has already made the answer clear.
 
 ## Sources
 <!-- type: reference; part: sources -->

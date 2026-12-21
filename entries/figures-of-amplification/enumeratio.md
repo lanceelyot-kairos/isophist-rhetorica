@@ -67,7 +67,7 @@ Listing the parts of a thing makes it feel fully examined and lets the reader ch
 
 **Claim:** Models enumerate readily, but the lists they produce are typical rather than complete for the case at hand.
 
-**Grounds:** Our reading: a generated list of consequences needs the writer's check for the one that only this situation has.
+**Grounds:** A generated list of consequences needs the writer's check for the one that only this situation has.
 
 ## Sources
 <!-- type: reference; part: sources -->

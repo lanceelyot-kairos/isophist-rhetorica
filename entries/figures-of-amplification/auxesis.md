@@ -65,7 +65,7 @@ Rising force persuades when each step really is stronger than the last; the read
 
 **Claim:** Generated prose tends toward auxesis in its second sense, naming ordinary things in inflated terms ("a game-changing update").
 
-**Grounds:** Promotional language is common in the text that shapes these models. Our reading: the first sense, ordering by real force, is the one worth asking for.
+**Grounds:** Promotional language is common in the text that shapes these models. The first sense, ordering by real force, is the one worth asking for.
 
 ## Sources
 <!-- type: reference; part: sources -->

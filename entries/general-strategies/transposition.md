@@ -64,7 +64,7 @@ Order carries emphasis: the beginning and end of a sentence are the strong posit
 
 **Claim:** Transposition is the revision models handle least predictably when it is requested vaguely, and most reliably when it is named.
 
-**Grounds:** Our reading: "move the warning before the step" produces a clean transposition; "improve the order" often triggers a full rewrite that changes wording the writer wanted to keep.
+**Grounds:** "move the warning before the step" produces a clean transposition; "improve the order" often triggers a full rewrite that changes wording the writer wanted to keep.
 
 ## Sources
 <!-- type: reference; part: sources -->

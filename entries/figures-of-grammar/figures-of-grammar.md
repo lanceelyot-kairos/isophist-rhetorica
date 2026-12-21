@@ -52,7 +52,7 @@ The same move can be a figure or an error. Whether readers take a grammatical od
 
 **Claim:** Generated text is grammatically conventional almost all the time, so figures of grammar in it are rare.
 
-**Grounds:** Our reading: when a writer wants a grammatical figure, they will usually add it in revision, and they will need the reader to see it as a choice.
+**Grounds:** When a writer wants a grammatical figure, they will usually add it in revision, and they will need the reader to see it as a choice.
 
 ## Sources
 <!-- type: reference; part: sources -->

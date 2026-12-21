@@ -63,7 +63,7 @@ Suspension holds attention, since the reader cannot rest until the sense complet
 
 **Claim:** Plain-language guidance and model defaults both favor loose sentences, so periodic sentences are rare in generated prose.
 
-**Grounds:** Our reading: that is usually right for instructions. A period is a deliberate choice for emphasis, used once, where the ending deserves the wait.
+**Grounds:** That is usually right for instructions. A period is a deliberate choice for emphasis, used once, where the ending deserves the wait.
 
 ## Sources
 <!-- type: reference; part: sources -->

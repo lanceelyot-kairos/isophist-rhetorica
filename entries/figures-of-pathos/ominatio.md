@@ -64,7 +64,7 @@ Predictions of disaster draw attention, and attention is their only certain effe
 
 **Claim:** Generated commentary on technology often defaults to ominatio ("this could fundamentally reshape everything").
 
-**Grounds:** Dramatic forecasts are common in the commentary that shapes these models. Our reading: a forecast should name the mechanism that would produce the harm, or be cut.
+**Grounds:** Dramatic forecasts are common in the commentary that shapes these models. A forecast should name the mechanism that would produce the harm, or be cut.
 
 ## Sources
 <!-- type: reference; part: sources -->

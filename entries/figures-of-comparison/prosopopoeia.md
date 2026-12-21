@@ -68,7 +68,7 @@ Giving a thing a voice makes it easier to care about and easier to blame. Interf
 
 **Claim:** Prosopopoeia is the central figure in how people talk about AI systems: they "think," "understand," "want" and "decide."
 
-**Grounds:** Lance's terminology rules avoid saying AI "thinks." Our reading: personifying a model is a rhetorical choice with consequences for trust and responsibility, and writing about AI should make it on purpose.
+**Grounds:** Lance's terminology rules avoid saying AI "thinks." Personifying a model is a rhetorical choice with consequences for trust and responsibility, and writing about AI should make it on purpose.
 
 ## Sources
 <!-- type: reference; part: sources -->

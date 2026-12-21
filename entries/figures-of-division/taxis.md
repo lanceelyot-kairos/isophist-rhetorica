@@ -62,7 +62,7 @@ A product page divides a laptop into its attributes (weight, battery life, scree
 
 **Claim:** Models divide a subject into the attributes most often discussed, not the ones the reader needs.
 
-**Grounds:** Our reading: naming the reader's decision in the prompt changes which attributes a model chooses.
+**Grounds:** Naming the reader's decision in the prompt changes which attributes a model chooses.
 
 ## Sources
 <!-- type: reference; part: sources -->

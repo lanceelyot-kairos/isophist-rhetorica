@@ -67,7 +67,7 @@ The award citation praises an engineer's patience with new hires and honesty abo
 
 **Claim:** Generated praise draws on generic virtues ("dedicated," "passionate").
 
-**Grounds:** Our reading: the epideictic topics work through virtues the particular audience values, shown in specific acts.
+**Grounds:** The epideictic topics work through virtues the particular audience values, shown in specific acts.
 
 ## Sources
 <!-- type: reference; part: sources -->

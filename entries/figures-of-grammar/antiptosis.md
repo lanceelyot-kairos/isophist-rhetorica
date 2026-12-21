@@ -62,7 +62,7 @@ A customer in a support training script says, "Me and my manager both tried that
 
 **Claim:** Models correct case swaps by default, which flattens dialogue.
 
-**Grounds:** Our reading: when writing scripts or personas, ask for the speaker's register explicitly so the generated dialogue keeps its antiptosis.
+**Grounds:** When writing scripts or personas, ask for the speaker's register explicitly so the generated dialogue keeps its antiptosis.
 
 ## Sources
 <!-- type: reference; part: sources -->

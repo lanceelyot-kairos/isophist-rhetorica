@@ -67,7 +67,7 @@ Deliberative audiences decide between futures, so arguments from advantage persu
 
 **Claim:** Generated pro-and-con lists cover advantage and disadvantage and often omit the good and the unworthy.
 
-**Grounds:** Our reading: asking explicitly about what would be honorable or shameful brings in the ethical pair.
+**Grounds:** Asking explicitly about what would be honorable or shameful brings in the ethical pair.
 
 ## Sources
 <!-- type: reference; part: sources -->

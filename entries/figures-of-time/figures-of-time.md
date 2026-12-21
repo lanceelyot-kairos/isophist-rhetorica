@@ -50,7 +50,7 @@ Figures of time move the audience's sense of when they are. Bringing the future 
 
 **Claim:** Tense choices in generated announcements often state planned work as done.
 
-**Grounds:** Our reading: "The new portal gives users..." for a feature still in development is prolepsis by default rather than by choice. Readers act on tense, so it needs checking.
+**Grounds:** "The new portal gives users..." for a feature still in development is prolepsis by default rather than by choice. Readers act on tense, so it needs checking.
 
 ## Sources
 <!-- type: reference; part: sources -->

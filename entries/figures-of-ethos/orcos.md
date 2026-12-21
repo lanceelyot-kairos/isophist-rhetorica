@@ -33,7 +33,7 @@ reviewed_on:
 ## What orcos is
 <!-- type: concept -->
 
-Orcos, from the Greek *horkos*, "oath," is swearing that a statement is true. Silva points to oaths as a topic of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Our reading: the oath stakes the speaker's honor, or in religious settings their standing before God, on a present claim.
+Orcos, from the Greek *horkos*, "oath," is swearing that a statement is true. Silva points to oaths as a topic of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). The oath stakes the speaker's honor, or in religious settings their standing before God, on a present claim.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ An oath adds the speaker's integrity to the claim's evidence. Frequent swearing 
 
 **Claim:** Generated text sometimes adds emphatic assurance ("I can assure you") that works as a weak oath.
 
-**Grounds:** Our reading: assurance from a source that bears no consequence adds nothing, and readers who notice it trust the text less.
+**Grounds:** Assurance from a source that bears no consequence adds nothing, and readers who notice it trust the text less.
 
 ## Sources
 <!-- type: reference; part: sources -->

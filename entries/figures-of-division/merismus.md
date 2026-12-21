@@ -63,7 +63,7 @@ Instead of "your data may have been exposed," a notice lists the parts: "your na
 
 **Claim:** Models expand a summary into parts readily, which can add detail or invent it.
 
-**Grounds:** Our reading: every part a model supplies in merismus is a claim, and each one needs a source.
+**Grounds:** Every part a model supplies in merismus is a claim, and each one needs a source.
 
 ## Sources
 <!-- type: reference; part: sources -->

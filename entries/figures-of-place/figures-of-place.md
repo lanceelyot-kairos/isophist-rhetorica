@@ -54,7 +54,7 @@ Silva gives seven names for the short saying and says they are close to synonyms
 
 **Claim:** A proverb is a commonplace compressed into one line, which makes it attractive to generated text.
 
-**Grounds:** Our reading: models reach for familiar sayings to close paragraphs, and a closing proverb is now a recognizable pattern of machine prose. A saying works when it carries the argument, not when it decorates the end of one.
+**Grounds:** Models reach for familiar sayings to close paragraphs, and a closing proverb is now a recognizable pattern of machine prose. A saying works when it carries the argument, not when it decorates the end of one.
 
 ## Sources
 <!-- type: reference; part: sources -->

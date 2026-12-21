@@ -62,7 +62,7 @@ Structural ambiguity hides from the writer, who knows the intended reading, and 
 
 **Claim:** Amphibologia in a prompt produces inconsistent output, since a model may take either reading.
 
-**Grounds:** Our reading: prompts written as structured steps, one condition per line, avoid the ambiguities that long sentences invite. The same fix that helps human readers helps machine readers.
+**Grounds:** Prompts written as structured steps, one condition per line, avoid the ambiguities that long sentences invite. The same fix that helps human readers helps machine readers.
 
 ## Sources
 <!-- type: reference; part: sources -->

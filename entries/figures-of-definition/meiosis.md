@@ -70,7 +70,7 @@ Understatement can persuade by showing restraint, which reads as confidence, or 
 
 **Claim:** Generated status updates and apologies often minimize ("a minor issue," "a brief disruption").
 
-**Grounds:** Softening language is common in corporate communication. Our reading: meiosis in an incident report should be checked against the facts it describes.
+**Grounds:** Softening language is common in corporate communication. Meiosis in an incident report should be checked against the facts it describes.
 
 ## Sources
 <!-- type: reference; part: sources -->

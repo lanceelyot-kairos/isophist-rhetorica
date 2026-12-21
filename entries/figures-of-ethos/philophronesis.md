@@ -33,7 +33,7 @@ reviewed_on:
 ## What philophronesis is
 <!-- type: concept -->
 
-Philophronesis, from the Greek *philophroneomai*, "to show kindness," pacifies an adversary with mild speech or promises. Silva gives only the definition. Our reading: it is the ethos figure of de-escalation. The speaker answers hostility with gentleness, which lowers the temperature and shows the audience who is behaving reasonably.
+Philophronesis, from the Greek *philophroneomai*, "to show kindness," pacifies an adversary with mild speech or promises. Silva gives only the definition. It is the ethos figure of de-escalation. The speaker answers hostility with gentleness, which lowers the temperature and shows the audience who is behaving reasonably.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Mild answers to anger make continued anger look unreasonable. Promises add subst
 
 **Claim:** Customer-service models are tuned toward philophronesis, often without the promise.
 
-**Grounds:** Our reading: soothing language without a commitment calms for a moment and then reads as evasion.
+**Grounds:** Soothing language without a commitment calms for a moment and then reads as evasion.
 
 ## Sources
 <!-- type: reference; part: sources -->

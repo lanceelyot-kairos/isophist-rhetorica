@@ -68,7 +68,7 @@ Arguments from words persuade through apparent naturalness: the name seems to co
 
 **Claim:** Models are sensitive to word choice in prompts in ways that resemble this topic.
 
-**Grounds:** Our reading: naming a task "summary" or "brief" changes the output, since the label carries associations. Choosing the label is an argument about the thing.
+**Grounds:** Naming a task "summary" or "brief" changes the output, since the label carries associations. Choosing the label is an argument about the thing.
 
 ## Sources
 <!-- type: reference; part: sources -->

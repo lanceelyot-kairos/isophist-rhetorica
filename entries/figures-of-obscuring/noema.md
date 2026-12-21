@@ -62,7 +62,7 @@ A departing team lead writes: "I'm leaving the style guide in better hands than 
 
 **Claim:** Subtle second meanings are rare in generated prose unless requested.
 
-**Grounds:** Our reading: models favor explicit statement, which is usually right for professional writing and wrong where a light touch was wanted.
+**Grounds:** Models favor explicit statement, which is usually right for professional writing and wrong where a light touch was wanted.
 
 ## Sources
 <!-- type: reference; part: sources -->

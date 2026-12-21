@@ -61,7 +61,7 @@ Asked about a former employee's reliability, a manager says, "You'll want to che
 
 **Claim:** Generated text rarely uses ennoia unprompted, and readers sometimes find hints in it that were never intended.
 
-**Grounds:** Our reading: a hedge or an odd omission in generated text can read as a hint. Review for what the text implies as well as what it states.
+**Grounds:** A hedge or an odd omission in generated text can read as a hint. Review for what the text implies as well as what it states.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,7 +51,7 @@ What is left out speeds a sentence up and trusts the reader. Headlines, slide ti
 
 **Claim:** Generated prose tends to supply every conjunction and every implied word.
 
-**Grounds:** Our reading: cutting conjunctions and implied repetitions is one of the fastest ways to tighten a generated draft, and the schemes of omission name the moves.
+**Grounds:** Cutting conjunctions and implied repetitions is one of the fastest ways to tighten a generated draft, and the schemes of omission name the moves.
 
 ## Sources
 <!-- type: reference; part: sources -->

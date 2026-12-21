@@ -63,7 +63,7 @@ Asked whether the release is ready, a lead spends two minutes on the history of 
 
 **Claim:** Asking a model to sound "more professional" often produces macrologia.
 
-**Grounds:** Our reading: the model equates professional with longer and more elaborate. "Shorter and more precise" is usually the instruction that was meant.
+**Grounds:** The model equates professional with longer and more elaborate. "Shorter and more precise" is usually the instruction that was meant.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -36,7 +36,7 @@ reviewed_on:
 
 Homiologia is a vice: repetition that is tedious and empty. The name joins Greek words for "like" and "speech," and Sherry's Latin gloss, *sermo ubique sui similis*, means speech that is everywhere like itself. Silva lists it among the vices.
 
-Our reading: the gloss points to monotony as much as to repeated words. A text can commit homiologia by repeating the same sentence shape, the same move or the same tone from start to finish.
+The gloss points to monotony as much as to repeated words. A text can commit homiologia by repeating the same sentence shape, the same move or the same tone from start to finish.
 
 ## Names and related figures
 <!-- type: reference; part: names -->

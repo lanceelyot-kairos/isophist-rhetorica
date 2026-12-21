@@ -80,7 +80,7 @@ Silva records a second, narrower sense: a figure that draws a conclusion from th
 
 **Claim:** Enthymemes in generated text often rest on premises no one checked, because the model was never asked to state them.
 
-**Grounds:** "Because" clauses are easy to produce. Our reading: asking a model to list the unstated premise behind each of its conclusions is a useful review step, and an instance of the task above.
+**Grounds:** "Because" clauses are easy to produce. Asking a model to list the unstated premise behind each of its conclusions is a useful review step, and an instance of the task above.
 
 ## Sources
 <!-- type: reference; part: sources -->

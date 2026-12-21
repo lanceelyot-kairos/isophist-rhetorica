@@ -66,7 +66,7 @@ Instead of "two-factor authentication," a help page says "the code we text you a
 
 **Claim:** Generated corporate prose leans on periphrasis to soften bad news, sometimes to the point of hiding it.
 
-**Grounds:** Our reading: a reviser can ask of each periphrasis whether the plain name would be clearer, and use it unless there is a reason not to.
+**Grounds:** A reviser can ask of each periphrasis whether the plain name would be clearer, and use it unless there is a reason not to.
 
 ## Sources
 <!-- type: reference; part: sources -->

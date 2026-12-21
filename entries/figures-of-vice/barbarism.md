@@ -63,7 +63,7 @@ A team guide flags "irregardless" and "utilize" for revision. The first is a bar
 
 **Claim:** Generated text rarely contains barbarisms in the classical sense.
 
-**Grounds:** Our reading: models default to the most common standard form, which can erase dialect or community usage a writer intended. The fault runs the other way: correctness where variety was wanted.
+**Grounds:** Models default to the most common standard form, which can erase dialect or community usage a writer intended. The fault runs the other way: correctness where variety was wanted.
 
 ## Sources
 <!-- type: reference; part: sources -->

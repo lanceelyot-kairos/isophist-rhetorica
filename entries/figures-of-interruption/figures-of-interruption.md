@@ -30,7 +30,7 @@ reviewed_on:
 
 Silva describes the figures of interruption as mostly grammatical: they disrupt normal arrangement for effect, which ties them to the figures of order. Some also disrupt the emotional flow, as [aposiopesis](../figures-of-pathos/aposiopesis.md) does. Silva adds that the Latin figure *interruptio* is a synonym for aposiopesis alone and does not cover the others.
 
-Our reading: the set divides by what interrupts. Most insert something ([parenthesis](parenthesis.md), [parembole](parembole.md), [appositio](appositio.md), [hysterologia](hysterologia.md), [tmesis](tmesis.md)); one, [anacoluthon](anacoluthon.md), abandons the sentence's plan instead.
+The set divides by what interrupts. Most insert something ([parenthesis](parenthesis.md), [parembole](parembole.md), [appositio](appositio.md), [hysterologia](hysterologia.md), [tmesis](tmesis.md)); one, [anacoluthon](anacoluthon.md), abandons the sentence's plan instead.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -56,7 +56,7 @@ Interruptions imitate speech and thought, which rarely run in straight lines. In
 
 **Claim:** The dash-set aside is one of the most recognized marks of generated prose.
 
-**Grounds:** Revision guides for AI-assisted writing, including Lance's, flag heavy dash use. Our reading: the figure is parenthesis, and the fix is deciding whether each aside belongs in the sentence, in its own sentence, or nowhere.
+**Grounds:** Revision guides for AI-assisted writing, including Lance's, flag heavy dash use. The figure is parenthesis, and the fix is deciding whether each aside belongs in the sentence, in its own sentence, or nowhere.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -66,7 +66,7 @@ A heap of words builds pressure. It persuades when each word adds a new aspect o
 
 **Claim:** Generated text produces a degraded congeries: three near-synonymous adjectives in a row.
 
-**Grounds:** The triple-adjective pattern is a recognized AI tell. Our reading: real congeries piles up distinct facts or aspects, which is the test a reviser can apply.
+**Grounds:** The triple-adjective pattern is a recognized AI tell. Real congeries piles up distinct facts or aspects, which is the test a reviser can apply.
 
 ## Sources
 <!-- type: reference; part: sources -->

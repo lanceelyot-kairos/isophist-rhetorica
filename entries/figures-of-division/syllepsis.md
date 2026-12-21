@@ -65,7 +65,7 @@ Syllepsis surprises because the parallel grammar promises the same meaning and t
 
 **Claim:** Models produce syllepsis when asked for wordplay, and many of the results are stock ("held her breath and the door").
 
-**Grounds:** Our reading: the figure depends on a fresh pairing, so generated syllepsis needs a human test for whether it surprises.
+**Grounds:** The figure depends on a fresh pairing, so generated syllepsis needs a human test for whether it surprises.
 
 ## Sources
 <!-- type: reference; part: sources -->

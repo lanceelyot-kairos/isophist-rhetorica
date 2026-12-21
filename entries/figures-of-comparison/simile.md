@@ -67,7 +67,7 @@ Stating the comparison makes it easier to follow and easier to qualify, which su
 
 **Claim:** Models produce explanatory similes well, and they default to the most common analogy for a concept.
 
-**Grounds:** Our reading: asking for an analogy drawn from the reader's own field gives a simile that fits that reader.
+**Grounds:** Asking for an analogy drawn from the reader's own field gives a simile that fits that reader.
 
 ## Sources
 <!-- type: reference; part: sources -->

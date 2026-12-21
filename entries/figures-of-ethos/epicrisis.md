@@ -33,7 +33,7 @@ reviewed_on:
 ## What epicrisis is
 <!-- type: concept -->
 
-Epicrisis, from the Greek *epi*, "upon," and *krisis*, "decision, judgment," is quoting a passage and commenting on it. The Latin name is adjudicatio. Silva relates it to [anamnesis](anamnesis.md), recalling past matters, and to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise that expands on a saying. Our reading: the quotation borrows authority and the comment claims it, so the figure shows the speaker as a judge of the source.
+Epicrisis, from the Greek *epi*, "upon," and *krisis*, "decision, judgment," is quoting a passage and commenting on it. The Latin name is adjudicatio. Silva relates it to [anamnesis](anamnesis.md), recalling past matters, and to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise that expands on a saying. The quotation borrows authority and the comment claims it, so the figure shows the speaker as a judge of the source.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Strunk wrote, "Omit needless words." The hard part is the adjective: a word is n
 
 **Claim:** Generated text quotes authorities and then restates them instead of commenting.
 
-**Grounds:** Our reading: epicrisis adds a judgment. A paraphrase after a quotation is repetition, and invented quotations are a known failure.
+**Grounds:** Epicrisis adds a judgment. A paraphrase after a quotation is repetition, and invented quotations are a known failure.
 
 ## Sources
 <!-- type: reference; part: sources -->

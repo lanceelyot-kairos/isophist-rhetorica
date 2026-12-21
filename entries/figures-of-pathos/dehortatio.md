@@ -33,7 +33,7 @@ reviewed_on:
 ## What dehortatio is
 <!-- type: concept -->
 
-Dehortatio, Latin for "dissuasion," urges an audience not to do something. Silva gives only the one-word definition, relates it to [adhortatio](adhortatio.md) (exhortation) and points to [deliberative oratory](../branches-of-oratory/deliberative.md), the branch that argues for or against a future course of action. Our reading: dehortatio is half of the deliberative pair, and it usually works by showing the harm, the dishonor or the impossibility of what is proposed.
+Dehortatio, Latin for "dissuasion," urges an audience not to do something. Silva gives only the one-word definition, relates it to [adhortatio](adhortatio.md) (exhortation) and points to [deliberative oratory](../branches-of-oratory/deliberative.md), the branch that argues for or against a future course of action. Dehortatio is half of the deliberative pair, and it usually works by showing the harm, the dishonor or the impossibility of what is proposed.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Dissuasion has an easier job than exhortation, since doing nothing is usually th
 
 **Claim:** Asked to argue against a plan, models tend to list risks without weighing them.
 
-**Grounds:** Our reading: dehortatio persuades through the one harm that matters most to this audience, which requires knowing the audience.
+**Grounds:** Dehortatio persuades through the one harm that matters most to this audience, which requires knowing the audience.
 
 ## Sources
 <!-- type: reference; part: sources -->

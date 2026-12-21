@@ -48,14 +48,14 @@ Silva groups two further strategies with them. [Amplification](amplification.md)
 ## Using the set today
 <!-- type: principle -->
 
-The four changes are a complete toolkit for revision: any edit to a sentence is some mix of adding, cutting, moving and swapping. Our reading: naming the operation makes revision deliberate. "This sentence needs a transposition" is a more useful note than "this sentence feels off."
+The four changes are a complete toolkit for revision: any edit to a sentence is some mix of adding, cutting, moving and swapping. Naming the operation makes revision deliberate. "This sentence needs a transposition" is a more useful note than "this sentence feels off."
 
 ## Machine rhetorics: the four changes as edit operations
 <!-- type: machine-rhetorics -->
 
 **Claim:** The four categories of change match the basic operations of text editing and of model-assisted revision.
 
-**Grounds:** Insert, delete, move and replace are the primitive edits in any text system, and they are also the clearest instructions to give a model. Our reading: "keep everything, but transpose the second and third paragraphs" gets a controlled revision, where "make it flow better" invites the model to rewrite everything.
+**Grounds:** Insert, delete, move and replace are the primitive edits in any text system, and they are also the clearest instructions to give a model. "keep everything, but transpose the second and third paragraphs" gets a controlled revision, where "make it flow better" invites the model to rewrite everything.
 
 ## Sources
 <!-- type: reference; part: sources -->

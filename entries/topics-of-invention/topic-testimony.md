@@ -70,7 +70,7 @@ A writer proposing shorter release notes cites the company's support logs (docum
 
 **Claim:** The topic of testimony is where models fail most dangerously, by inventing authorities, quotations and documents.
 
-**Grounds:** Our reading: fabricated citations are a known failure. Every piece of testimony in a generated draft needs checking against its source.
+**Grounds:** Fabricated citations are a known failure. Every piece of testimony in a generated draft needs checking against its source.
 
 ## Sources
 <!-- type: reference; part: sources -->

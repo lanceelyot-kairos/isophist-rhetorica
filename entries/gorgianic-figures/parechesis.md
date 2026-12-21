@@ -34,7 +34,7 @@ reviewed_on:
 ## What parechesis is
 <!-- type: concept -->
 
-Parechesis, from the Greek *para*, "beside," and *echein*, "to sound," is the repetition of the same or similar sounds in words placed near each other. Silva names it among the Gorgianic figures, "including alliteration," but gives it no page of its own. Greek grammarians used the term for sound likeness across words of different meaning, which places it between [alliteration](../figures-of-repetition/alliteration.md) (repeated initial sounds) and [paronomasia](../figures-of-wordplay/paronomasia.md) (a play on near-identical words). Our reading: treat parechesis as the wider family, with alliteration as its most common case.
+Parechesis, from the Greek *para*, "beside," and *echein*, "to sound," is the repetition of the same or similar sounds in words placed near each other. Silva names it among the Gorgianic figures, "including alliteration," but gives it no page of its own. Greek grammarians used the term for sound likeness across words of different meaning, which places it between [alliteration](../figures-of-repetition/alliteration.md) (repeated initial sounds) and [paronomasia](../figures-of-wordplay/paronomasia.md) (a play on near-identical words). Treat parechesis as the wider family, with alliteration as its most common case.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -62,7 +62,7 @@ Echoed sounds tie words together in the ear, and listeners tend to read a sound 
 
 **Claim:** Generated slogans lean on sound echo whether or not the paired words belong together.
 
-**Grounds:** Our reading: sound patterns are easy to produce on request, while the judgment that two ideas deserve a sound link is not.
+**Grounds:** Sound patterns are easy to produce on request, while the judgment that two ideas deserve a sound link is not.
 
 ## Sources
 <!-- type: reference; part: sources -->

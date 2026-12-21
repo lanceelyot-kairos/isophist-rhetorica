@@ -68,7 +68,7 @@ A pun makes the reader hold two meanings at once, which can make a line memorabl
 
 **Claim:** Generated puns tend toward the most common sound-alikes.
 
-**Grounds:** Our reading: a pun that fits a specific audience's vocabulary is usually one a human writer has to find.
+**Grounds:** A pun that fits a specific audience's vocabulary is usually one a human writer has to find.
 
 ## Sources
 <!-- type: reference; part: sources -->

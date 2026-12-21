@@ -64,7 +64,7 @@ Asking "why?" in the text slows the reader at the point where the reasoning matt
 
 **Claim:** Generated explanations overuse the self-asked question ("So why does this matter?").
 
-**Grounds:** The pattern is common in blog and marketing writing. Our reading: ratiocinatio earns its place when the question is one the reader would actually ask at that point.
+**Grounds:** The pattern is common in blog and marketing writing. Ratiocinatio earns its place when the question is one the reader would actually ask at that point.
 
 ## Sources
 <!-- type: reference; part: sources -->

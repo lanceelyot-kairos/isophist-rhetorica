@@ -62,7 +62,7 @@ Warnings work when the consequence is credible and close. Exaggeration raises th
 
 **Claim:** Generated text often attaches warnings to everything, which teaches readers to ignore apagoresis.
 
-**Grounds:** Assistant-style text adds cautions by default. Our reading: a warning persuades when it is rare and specific, so cutting the routine ones strengthens the one that matters.
+**Grounds:** Assistant-style text adds cautions by default. A warning persuades when it is rare and specific, so cutting the routine ones strengthens the one that matters.
 
 ## Sources
 <!-- type: reference; part: sources -->

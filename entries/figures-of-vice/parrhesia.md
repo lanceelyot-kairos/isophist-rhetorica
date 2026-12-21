@@ -66,7 +66,7 @@ Frank speech builds credibility when it costs the speaker something and serves t
 
 **Claim:** Models asked for "brutal honesty" tend to produce the tone of parrhesia without the risk that gives it weight.
 
-**Grounds:** Our reading: classical parrhesia depends on the speaker having something to lose. Generated candor is useful feedback, but it is not the same act, and calling it courageous misdescribes it.
+**Grounds:** Classical parrhesia depends on the speaker having something to lose. Generated candor is useful feedback, but it is not the same act, and calling it courageous misdescribes it.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -33,7 +33,7 @@ reviewed_on:
 ## What elenchus is
 <!-- type: concept -->
 
-Elenchus, Greek for "cross-examination," is a logical refutation. Silva gives only that brief definition. Our reading: the term is best known from Plato's dialogues, where Socrates refutes a claim by drawing out its contradictions through questions.
+Elenchus, Greek for "cross-examination," is a logical refutation. Silva gives only that brief definition. The term is best known from Plato's dialogues, where Socrates refutes a claim by drawing out its contradictions through questions.
 
 ## Names and related figures
 <!-- type: reference; part: names -->

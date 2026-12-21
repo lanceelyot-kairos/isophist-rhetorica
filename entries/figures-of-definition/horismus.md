@@ -64,7 +64,7 @@ Defining by difference is efficient: it tells the reader what category the term 
 
 **Claim:** Generated definitions often place a term in its category and stop.
 
-**Grounds:** Our reading: asking for the difference from the nearest related term is a simple prompt that turns a generic definition into horismus.
+**Grounds:** Asking for the difference from the nearest related term is a simple prompt that turns a generic definition into horismus.
 
 ## Sources
 <!-- type: reference; part: sources -->

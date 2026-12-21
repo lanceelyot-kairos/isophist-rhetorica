@@ -62,7 +62,7 @@ Self-praise invites the audience to discount it. A specific result stated plainl
 
 **Claim:** Generated bios, cover letters and product copy default to bomphiologia.
 
-**Grounds:** Our reading: "visionary," "world-class" and "revolutionary" come cheap to a model and cost the writer credibility. Replacing each with a specific, checkable fact is the revision.
+**Grounds:** "visionary," "world-class" and "revolutionary" come cheap to a model and cost the writer credibility. Replacing each with a specific, checkable fact is the revision.
 
 ## Sources
 <!-- type: reference; part: sources -->

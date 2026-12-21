@@ -61,7 +61,7 @@ Affected diction draws attention to the speaker's wish to impress, and audiences
 
 **Claim:** Models drift toward an elevated business register, which produces cacozelia without intent.
 
-**Grounds:** Our reading: the AI-tell word lists that writers now keep are partly lists of cacozelia. Asking for the plainest accurate word is a direct counter.
+**Grounds:** The AI-tell word lists that writers now keep are partly lists of cacozelia. Asking for the plainest accurate word is a direct counter.
 
 ## Sources
 <!-- type: reference; part: sources -->

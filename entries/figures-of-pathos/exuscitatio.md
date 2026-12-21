@@ -65,7 +65,7 @@ Shared feeling builds solidarity, and anger is the easiest feeling to share. Tha
 
 **Claim:** Models can produce exuscitatio on demand, which makes outrage cheap to manufacture.
 
-**Grounds:** Rousing questions are a common pattern in persuasive writing. Our reading: the ethical question is not whether the figure works but whether the anger is warranted, which only the writer can judge.
+**Grounds:** Rousing questions are a common pattern in persuasive writing. The ethical question is not whether the figure works but whether the anger is warranted, which only the writer can judge.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -41,7 +41,7 @@ reviewed_on:
 
 Pleonasm uses more words than the meaning needs, as in "I saw it with my own eyes," where "saw" already implies the eyes. The Greek word means "superfluous" or "redundant." Silva lists pleonasm among the vices but also calls it rhetorical repetition, which leaves room for deliberate use.
 
-Our reading: pleonasm is a vice by default and a figure by choice. Writers keep redundant words when they add emphasis or certainty, and cut them everywhere else.
+Pleonasm is a vice by default and a figure by choice. Writers keep redundant words when they add emphasis or certainty, and cut them everywhere else.
 
 ## Names and related figures
 <!-- type: reference; part: names -->

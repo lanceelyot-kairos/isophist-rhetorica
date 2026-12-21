@@ -33,7 +33,7 @@ reviewed_on:
 ## What diaskeue is
 <!-- type: concept -->
 
-Diaskeue, from the Greek *diaskeuazesthai*, "to arm, equip, prepare," is graphic [peristasis](../figures-of-description/peristasis.md), a description of circumstances, aimed at the emotions. Silva's example: "Look at my children, their malnourished cheeks, their bare feet, their hunger to know something more than hunger." Our reading: peristasis describes circumstances to inform; diaskeue selects the circumstances that move.
+Diaskeue, from the Greek *diaskeuazesthai*, "to arm, equip, prepare," is graphic [peristasis](../figures-of-description/peristasis.md), a description of circumstances, aimed at the emotions. Silva's example: "Look at my children, their malnourished cheeks, their bare feet, their hunger to know something more than hunger." Peristasis describes circumstances to inform; diaskeue selects the circumstances that move.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ Concrete detail makes suffering or danger present to an audience that would othe
 
 **Claim:** Generated emotional appeals use stock details (tears, empty plates) that readers discount.
 
-**Grounds:** Our reading: diaskeue's force comes from details specific to the case, which the writer has to gather.
+**Grounds:** Diaskeue's force comes from details specific to the case, which the writer has to gather.
 
 ## Sources
 <!-- type: reference; part: sources -->

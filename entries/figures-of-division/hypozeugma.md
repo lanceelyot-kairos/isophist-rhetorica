@@ -64,7 +64,7 @@ Holding the governing word until the end builds suspense, so hypozeugma suits a 
 
 **Claim:** Hypozeugma works against scanning, which is how most screen text is read.
 
-**Grounds:** Our reading: keep it for moments meant to be read in full, such as a closing line, and keep verbs early elsewhere.
+**Grounds:** Keep it for moments meant to be read in full, such as a closing line, and keep verbs early elsewhere.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -33,7 +33,7 @@ reviewed_on:
 ## What eustathia is
 <!-- type: concept -->
 
-Eustathia, Greek for "stability, vigor," promises constancy of purpose and affection. Silva relates it to [euche](euche.md) and [adhortatio](../figures-of-pathos/adhortatio.md), and to oaths among the topics of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Our reading: where euche vows one act, eustathia promises a disposition that will last.
+Eustathia, Greek for "stability, vigor," promises constancy of purpose and affection. Silva relates it to [euche](euche.md) and [adhortatio](../figures-of-pathos/adhortatio.md), and to oaths among the topics of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Where euche vows one act, eustathia promises a disposition that will last.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +61,7 @@ A promise of steadiness reassures an audience facing change. It is believed when
 
 **Claim:** Corporate prose drafted with models tends to promise constancy in abstract terms.
 
-**Grounds:** Our reading: "we remain committed to our community" promises nothing checkable. Eustathia gains force from naming what will stay the same.
+**Grounds:** "we remain committed to our community" promises nothing checkable. Eustathia gains force from naming what will stay the same.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -67,7 +67,7 @@ A claim with a reason is more persuasive than a bare claim, even when the reason
 
 **Claim:** Generated text often attaches reasons that restate the claim ("this is important because it matters").
 
-**Grounds:** The form of aetiologia is easy to imitate. Our reading: a reviewer can check whether the reason adds information the claim did not already contain.
+**Grounds:** The form of aetiologia is easy to imitate. A reviewer can check whether the reason adds information the claim did not already contain.
 
 ## Sources
 <!-- type: reference; part: sources -->

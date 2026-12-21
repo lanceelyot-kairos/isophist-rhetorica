@@ -64,7 +64,7 @@ A place description works when it is organized the way someone would move throug
 
 **Claim:** A model can describe a real place fluently without any knowledge of it, inventing plausible features.
 
-**Grounds:** Generated place descriptions draw on typical features of that kind of place. Our reading: for real places, topographia from a model needs checking against a map or a visit.
+**Grounds:** Generated place descriptions draw on typical features of that kind of place. For real places, topographia from a model needs checking against a map or a visit.
 
 ## Sources
 <!-- type: reference; part: sources -->

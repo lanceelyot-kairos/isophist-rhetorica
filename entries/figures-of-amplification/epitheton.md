@@ -64,7 +64,7 @@ A well-chosen epithet adds an argument to a noun: "unfettered joy" claims someth
 
 **Claim:** Generated prose overuses epithets, especially stock ones ("robust," "powerful," "intuitive").
 
-**Grounds:** Our reading: unearned epithets are among the most recognized marks of machine copy. An epithet should make a claim the text can back.
+**Grounds:** Unearned epithets are among the most recognized marks of machine copy. An epithet should make a claim the text can back.
 
 ## Sources
 <!-- type: reference; part: sources -->

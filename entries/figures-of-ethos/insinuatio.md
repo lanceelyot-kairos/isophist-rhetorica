@@ -62,7 +62,7 @@ Instead of opening with the tool, the speaker opens with last month's three-day 
 
 **Claim:** Generated persuasive writing leads with the thesis by default.
 
-**Grounds:** Our reading: direct openings suit most professional writing, but a hostile audience needs insinuatio. The writer has to tell the model the audience is hostile.
+**Grounds:** Direct openings suit most professional writing, but a hostile audience needs insinuatio. The writer has to tell the model the audience is hostile.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -64,7 +64,7 @@ Exhortation persuades when it attaches the action to something the audience alre
 
 **Claim:** Generated calls to action tend to exhort without promising anything specific ("Join the conversation!").
 
-**Grounds:** Our reading: adhortatio in its classical sense couples the command with a promise or reason, which is the part a writer has to supply.
+**Grounds:** Adhortatio in its classical sense couples the command with a promise or reason, which is the part a writer has to supply.
 
 ## Sources
 <!-- type: reference; part: sources -->

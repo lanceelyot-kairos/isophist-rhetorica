@@ -54,7 +54,7 @@ An audience that is asked to judge has a stake in the answer. These figures turn
 
 **Claim:** Chat interfaces made these figures the default form of machine text, since every exchange is a dialogue.
 
-**Grounds:** Our reading: a model's question back to the user ("Would you like me to...?") is communicatio. The figure is useful when it asks for a real decision and is filler when it asks nothing.
+**Grounds:** A model's question back to the user ("Would you like me to...?") is communicatio. The figure is useful when it asks for a real decision and is filler when it asks nothing.
 
 ## Sources
 <!-- type: reference; part: sources -->

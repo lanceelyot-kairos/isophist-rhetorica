@@ -64,7 +64,7 @@ A character description is an argument about a person. It persuades when the tra
 
 **Claim:** Generated reference letters describe character in general terms ("hardworking," "passionate") that carry little weight.
 
-**Grounds:** Reviewers discount generic praise. Our reading: characterismus works through specific conduct, which only the writer can supply.
+**Grounds:** Reviewers discount generic praise. Characterismus works through specific conduct, which only the writer can supply.
 
 ## Sources
 <!-- type: reference; part: sources -->

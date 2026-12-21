@@ -34,7 +34,7 @@ reviewed_on:
 ## What paramythia is
 <!-- type: concept -->
 
-Paramythia, Greek for "encouragement, exhortation," is an expression of consolation and encouragement. The Latin name is consolatio, which was also a full classical genre: the letter or speech that comforts someone after a loss. Silva gives only the definition, citing Cicero's *De Oratore*. Our reading: paramythia pairs comfort about what has happened with encouragement about what comes next.
+Paramythia, Greek for "encouragement, exhortation," is an expression of consolation and encouragement. The Latin name is consolatio, which was also a full classical genre: the letter or speech that comforts someone after a loss. Silva gives only the definition, citing Cicero's *De Oratore*. Paramythia pairs comfort about what has happened with encouragement about what comes next.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -62,7 +62,7 @@ Consolation works when it acknowledges the loss before offering perspective. Enc
 
 **Claim:** Generated condolence and encouragement converge on the same few phrases.
 
-**Grounds:** Our reading: paramythia depends on naming the particular loss and the particular strength, details a model has only if the writer supplies them.
+**Grounds:** Paramythia depends on naming the particular loss and the particular strength, details a model has only if the writer supplies them.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -63,7 +63,7 @@ A plea for removal admits that the evil is real and outside the speaker's contro
 
 **Claim:** Generated apologies often perform deprecatio without its admission.
 
-**Grounds:** Our reading: "we apologize for any inconvenience" pleads for patience while refusing to name the evil, which is the part that earns sympathy.
+**Grounds:** "we apologize for any inconvenience" pleads for patience while refusing to name the evil, which is the part that earns sympathy.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -65,7 +65,7 @@ Before: "Employees (including contractors, though not interns, who have their ow
 
 **Claim:** Generated prose uses parenthesis heavily, usually set off with dashes.
 
-**Grounds:** Lance's style rules allow occasional dashes and ask for revision when a paragraph has several. Our reading: count the asides in a generated paragraph and move each one that carries real content into its own sentence.
+**Grounds:** Lance's style rules allow occasional dashes and ask for revision when a paragraph has several. Count the asides in a generated paragraph and move each one that carries real content into its own sentence.
 
 ## Sources
 <!-- type: reference; part: sources -->

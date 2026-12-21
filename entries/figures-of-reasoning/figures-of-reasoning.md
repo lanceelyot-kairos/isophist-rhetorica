@@ -73,7 +73,7 @@ In professional writing, these figures are the difference between an assertion a
 
 **Claim:** Generated text reproduces the surface shapes of reasoning ("because," "therefore," "this means") more reliably than it supplies sound premises.
 
-**Grounds:** Models learn the syntax of argument from the text that shapes them. Our reading: the figures of reasoning give a reviewer named shapes to test. For each enthymeme, ask what the missing premise is and whether it holds.
+**Grounds:** Models learn the syntax of argument from the text that shapes them. The figures of reasoning give a reviewer named shapes to test. For each enthymeme, ask what the missing premise is and whether it holds.
 
 ## Sources
 <!-- type: reference; part: sources -->

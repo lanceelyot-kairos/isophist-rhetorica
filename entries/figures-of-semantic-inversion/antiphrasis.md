@@ -68,7 +68,7 @@ A team calls its sprawling migration project "the quick fix." The antiphrasis ke
 
 **Claim:** One-word irony is easy for a model to take literally when it appears in names or labels.
 
-**Grounds:** Our reading: ironic project names and nicknames should be explained when they enter documents a model will summarize.
+**Grounds:** Ironic project names and nicknames should be explained when they enter documents a model will summarize.
 
 ## Sources
 <!-- type: reference; part: sources -->

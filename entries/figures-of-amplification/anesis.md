@@ -61,7 +61,7 @@ A deflating ending can be humorous, honest or poignant, depending on what it und
 
 **Claim:** Generated status updates bury anesis, leading with the good and softening the limiting fact.
 
-**Grounds:** Our reading: when the deflating fact is the one that matters, it should come first; anesis at the end is a choice for effect, not a way to hide news.
+**Grounds:** When the deflating fact is the one that matters, it should come first; anesis at the end is a choice for effect, not a way to hide news.
 
 ## Sources
 <!-- type: reference; part: sources -->

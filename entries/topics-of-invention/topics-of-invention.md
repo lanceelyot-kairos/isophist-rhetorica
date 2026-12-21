@@ -59,7 +59,7 @@ The topics turn "I have nothing to say" into a checklist of questions. They are 
 
 **Claim:** The topics of invention map directly onto prompting: each topic is a question a writer can put to a model to generate material.
 
-**Grounds:** Our reading: asking a model for "definitions, comparisons and consequences of X" works better than asking for "ideas about X," because the topics give the request structure. The writer still has to judge which generated arguments are true and fit the audience.
+**Grounds:** Asking a model for "definitions, comparisons and consequences of X" works better than asking for "ideas about X," because the topics give the request structure. The writer still has to judge which generated arguments are true and fit the audience.
 
 ## Sources
 <!-- type: reference; part: sources -->

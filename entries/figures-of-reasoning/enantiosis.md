@@ -61,7 +61,7 @@ Holding contraries together captures something that a single description cannot,
 
 **Claim:** Paired contraries are a common shape in generated aphorisms, often without a resolving insight.
 
-**Grounds:** Our reading: the money example works because both halves are true in different situations. A contrary pair that is only clever reads as filler.
+**Grounds:** The money example works because both halves are true in different situations. A contrary pair that is only clever reads as filler.
 
 ## Sources
 <!-- type: reference; part: sources -->

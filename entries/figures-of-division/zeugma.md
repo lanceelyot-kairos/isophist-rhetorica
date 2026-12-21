@@ -63,7 +63,7 @@ Zeugma compresses: it lets the reader supply the repeated word, which makes the 
 
 **Claim:** Models seldom produce zeugma unprompted, because repeating the verb is the safer, more common pattern.
 
-**Grounds:** Our reading: zeugma is a revision move a human writer adds to tighten generated prose.
+**Grounds:** Zeugma is a revision move a human writer adds to tighten generated prose.
 
 ## Sources
 <!-- type: reference; part: sources -->

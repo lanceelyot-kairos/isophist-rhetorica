@@ -63,7 +63,7 @@ Before: "The report final will be sent Friday." After: "The final report will go
 
 **Claim:** Cacosyntheton appears in machine-translated text more than in generated English.
 
-**Grounds:** Our reading: when a generated passage has odd word order, check whether it was translated or patterned on another language.
+**Grounds:** When a generated passage has odd word order, check whether it was translated or patterned on another language.
 
 ## Sources
 <!-- type: reference; part: sources -->

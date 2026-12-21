@@ -66,7 +66,7 @@ Exposing a contradiction is persuasive because the audience does not need to acc
 
 **Claim:** Models can find apparent contradictions in a person's record quickly, and some will be false.
 
-**Grounds:** Statements taken out of context or misattributed produce contradictions that do not exist. Our reading: inter se pugnantia is only as strong as the sources behind both halves.
+**Grounds:** Statements taken out of context or misattributed produce contradictions that do not exist. Inter se pugnantia is only as strong as the sources behind both halves.
 
 ## Sources
 <!-- type: reference; part: sources -->

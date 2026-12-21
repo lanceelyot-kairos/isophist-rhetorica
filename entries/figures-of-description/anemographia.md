@@ -62,7 +62,7 @@ Wind is invisible, so it is described through what it does to other things: tree
 
 **Claim:** Asking a model to describe wind through its effects produces better anemographia than asking for a vivid description of wind.
 
-**Grounds:** Our reading: the narrower request directs the model toward concrete consequences rather than the usual adjectives ("howling," "biting").
+**Grounds:** The narrower request directs the model toward concrete consequences rather than the usual adjectives ("howling," "biting").
 
 ## Sources
 <!-- type: reference; part: sources -->

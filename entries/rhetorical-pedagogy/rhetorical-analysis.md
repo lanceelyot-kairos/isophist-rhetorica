@@ -75,7 +75,7 @@ A team lead hands a junior writer three release notes the support team praised. 
 
 **Claim:** Language models are useful rhetorical analysts as long as the writer supplies the vocabulary.
 
-**Grounds:** Asking a model to "analyze this text" yields generic praise; asking it to identify the figures, the topics of invention and the arrangement, using the names in this collection, yields an analysis the writer can check and reuse. Our reading: the named terms work like the old copybook headings, giving the output a structure.
+**Grounds:** Asking a model to "analyze this text" yields generic praise; asking it to identify the figures, the topics of invention and the arrangement, using the names in this collection, yields an analysis the writer can check and reuse. The named terms work like the old copybook headings, giving the output a structure.
 
 ## Sources
 <!-- type: reference; part: sources -->

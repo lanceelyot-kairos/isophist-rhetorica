@@ -62,7 +62,7 @@ The figure is a reminder that a single object, closely described, can carry the 
 
 **Claim:** Generated descriptions of objects slide quickly into metaphor.
 
-**Grounds:** Figurative description is common in literary text. Our reading: technical writing that needs dendrographia without metaphor has to ask for literal, measurable details.
+**Grounds:** Figurative description is common in literary text. Technical writing that needs dendrographia without metaphor has to ask for literal, measurable details.
 
 ## Sources
 <!-- type: reference; part: sources -->

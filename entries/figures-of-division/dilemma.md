@@ -62,7 +62,7 @@ A dilemma is answered by finding a third option ("going between the horns") or b
 
 **Claim:** Generated summaries of decisions often frame them as two options.
 
-**Grounds:** Our reading: two is a common default, so asking "what is the third option?" is a cheap way to test a generated dilemma.
+**Grounds:** Two is a common default, so asking "what is the third option?" is a cheap way to test a generated dilemma.
 
 ## Sources
 <!-- type: reference; part: sources -->

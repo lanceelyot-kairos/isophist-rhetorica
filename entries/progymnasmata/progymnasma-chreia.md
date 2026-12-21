@@ -68,7 +68,7 @@ The chreia is the first exercise in which the student argues rather than retells
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A chreia works when the anecdote is short and sharp enough to carry eight headings without strain. Our reading: treat the headings as available moves, not a form to fill, and drop the ones that add nothing for this audience.
+A chreia works when the anecdote is short and sharp enough to carry eight headings without strain. Treat the headings as available moves, not a form to fill, and drop the ones that add nothing for this audience.
 
 Two steps misfire most often. Praise of the person slides into flattery that has nothing to do with the saying. And the testimony step tempts writers to borrow authority they have not checked. A quotation attributed to the wrong person undoes everything else in the piece.
 

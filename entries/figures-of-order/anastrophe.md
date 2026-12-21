@@ -61,7 +61,7 @@ Each kind of anastrophe stresses the word that moved. Fronting the object ("Trou
 
 **Claim:** Anastrophe is a one-word revision that changes a sentence's voice.
 
-**Grounds:** Our reading: use it sparingly in generated drafts, where one inverted sentence stands out and three sound mannered.
+**Grounds:** Use it sparingly in generated drafts, where one inverted sentence stands out and three sound mannered.
 
 ## Sources
 <!-- type: reference; part: sources -->

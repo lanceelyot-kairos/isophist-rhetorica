@@ -61,7 +61,7 @@ In a team channel: "Can you calendar the review?" In a customer email: "Can you 
 
 **Claim:** Generated business text uses established anthimeria ("leverage," "impact," "action") at high rates.
 
-**Grounds:** Our reading: these are worn substitutions; a reviser can replace each with the plain verb the reader would use.
+**Grounds:** These are worn substitutions; a reviser can replace each with the plain verb the reader would use.
 
 ## Sources
 <!-- type: reference; part: sources -->

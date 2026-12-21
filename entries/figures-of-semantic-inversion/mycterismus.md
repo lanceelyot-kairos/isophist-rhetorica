@@ -64,7 +64,7 @@ In a chat: "Sure, I'm 'sure' the deadline is realistic." The scare quotes stand 
 
 **Claim:** Transcripts and summaries of meetings strip out mycterismus, so a sneered "sounds great" becomes agreement.
 
-**Grounds:** Our reading: automated meeting notes can record a sarcastic assent as a decision, which is worth checking when the notes assign work.
+**Grounds:** Automated meeting notes can record a sarcastic assent as a decision, which is worth checking when the notes assign work.
 
 ## Sources
 <!-- type: reference; part: sources -->

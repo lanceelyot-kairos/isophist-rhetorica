@@ -65,7 +65,7 @@ A manager writes that an employee "holds high standards for others' work" when c
 
 **Claim:** Asked to describe flaws diplomatically, models perform paradiastole fluently.
 
-**Grounds:** Our reading: "detail-oriented" for slow and "passionate" for combative are standard generated redescriptions. Useful for tact, misleading as a record.
+**Grounds:** "detail-oriented" for slow and "passionate" for combative are standard generated redescriptions. Useful for tact, misleading as a record.
 
 ## Sources
 <!-- type: reference; part: sources -->

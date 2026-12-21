@@ -61,7 +61,7 @@ A safety checklist runs from Access badge to Zone lock, one item per letter. Tra
 
 **Claim:** Models produce abecedarian lists easily and pad the hard letters.
 
-**Grounds:** Our reading: the constraint should serve the content. Dropping letters that have nothing real to say is better than inventing items.
+**Grounds:** The constraint should serve the content. Dropping letters that have nothing real to say is better than inventing items.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -69,7 +69,7 @@ Metonymy compresses: "the White House said" is shorter than naming the press sec
 
 **Claim:** Generated corporate prose uses institutional metonymy heavily ("the team believes," "the platform enables").
 
-**Grounds:** Our reading: when accountability matters, replace the metonymy with the people or the action it stands for.
+**Grounds:** When accountability matters, replace the metonymy with the people or the action it stands for.
 
 ## Sources
 <!-- type: reference; part: sources -->

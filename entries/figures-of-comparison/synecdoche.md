@@ -72,7 +72,7 @@ Synecdoche chooses which part stands for the whole, and that choice directs atte
 
 **Claim:** Generated business prose reproduces workplace synecdoches ("headcount," "talent," "seats") without noticing what they stress.
 
-**Grounds:** Our reading: when people are the subject, it is worth checking which part of them the language has chosen to name.
+**Grounds:** When people are the subject, it is worth checking which part of them the language has chosen to name.
 
 ## Sources
 <!-- type: reference; part: sources -->

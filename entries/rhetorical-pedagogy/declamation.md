@@ -67,7 +67,7 @@ In a product strategy course, each student writes a one-page memo advising a nam
 
 **Claim:** A language model can play the opposing side or the audience in a declamation exercise.
 
-**Grounds:** Our reading: assigning the model the role of the figure being advised, or of opposing counsel in a controversia, gives students a responsive audience. **Qualifier:** the model's objections tend to be predictable, so the exercise works best when students are also asked to anticipate objections it did not raise.
+**Grounds:** Assigning the model the role of the figure being advised, or of opposing counsel in a controversia, gives students a responsive audience. **Qualifier:** the model's objections tend to be predictable, so the exercise works best when students are also asked to anticipate objections it did not raise.
 
 ## Sources
 <!-- type: reference; part: sources -->

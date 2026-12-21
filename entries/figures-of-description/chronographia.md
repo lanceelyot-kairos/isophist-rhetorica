@@ -64,7 +64,7 @@ Setting the time early orients the reader and tells them what kind of account fo
 
 **Claim:** Generated text often gestures at time ("in today's fast-paced world") without fixing it.
 
-**Grounds:** Vague temporal openers are common in content writing. Our reading: chronographia asks for a particular time, which a model can only supply if the writer does.
+**Grounds:** Vague temporal openers are common in content writing. Chronographia asks for a particular time, which a model can only supply if the writer does.
 
 ## Sources
 <!-- type: reference; part: sources -->

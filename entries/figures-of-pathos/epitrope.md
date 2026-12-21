@@ -64,7 +64,7 @@ Handing the decision to the audience flatters their judgment, or, ironically, ex
 
 **Claim:** Assistant-style text uses a mild epitrope constantly ("Ultimately, the choice is yours").
 
-**Grounds:** Models are shaped to defer to the user. Our reading: the reflexive version adds nothing; epitrope is useful when it names what the reader knows that the writer does not.
+**Grounds:** Models are shaped to defer to the user. The reflexive version adds nothing; epitrope is useful when it names what the reader knows that the writer does not.
 
 ## Sources
 <!-- type: reference; part: sources -->

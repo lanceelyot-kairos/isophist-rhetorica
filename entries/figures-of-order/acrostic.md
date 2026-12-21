@@ -61,7 +61,7 @@ A support team's escalation steps (Stop, Assess, Fix, Escalate) spell SAFE down 
 
 **Claim:** Models generate acrostic acronyms easily, and many are forced to fit the word.
 
-**Grounds:** Our reading: an acronym is worth keeping only if each step would have been named that way anyway.
+**Grounds:** An acronym is worth keeping only if each step would have been named that way anyway.
 
 ## Sources
 <!-- type: reference; part: sources -->

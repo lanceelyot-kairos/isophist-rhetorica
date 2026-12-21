@@ -61,7 +61,7 @@ An update says the migration is "on track" in its first, third and last paragrap
 
 **Claim:** Generated summaries often restate their main point at the start, middle and end.
 
-**Grounds:** Our reading: the habit comes from essay conventions and reads as battologia in short professional text. Cutting the restatements is usually safe.
+**Grounds:** The habit comes from essay conventions and reads as battologia in short professional text. Cutting the restatements is usually safe.
 
 ## Sources
 <!-- type: reference; part: sources -->

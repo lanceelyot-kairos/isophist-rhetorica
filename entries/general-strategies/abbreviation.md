@@ -70,7 +70,7 @@ A four-paragraph incident report becomes one line for the status page: "Logins f
 
 **Claim:** Summarization is the most common request made of language models, and it is abbreviation in the classical sense.
 
-**Grounds:** Our reading: model summaries tend to keep the most frequent points rather than the most important ones, and they drop qualifiers. Telling the model what the summary is for (who acts on it, and how) brings it closer to a true epitome.
+**Grounds:** Model summaries tend to keep the most frequent points rather than the most important ones, and they drop qualifiers. Telling the model what the summary is for (who acts on it, and how) brings it closer to a true epitome.
 
 ## Sources
 <!-- type: reference; part: sources -->

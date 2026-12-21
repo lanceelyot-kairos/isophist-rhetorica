@@ -38,7 +38,7 @@ reviewed_on:
 ## What charientismus is
 <!-- type: concept -->
 
-Charientismus, Greek for "gracefulness of style," softens harsh words by answering them with a smooth, appeasing mock. Silva's examples are "Bite not my nose off I pray you" and "Don't have a cow." Puttenham calls it "the privy nippe." Silva relates it to [irony](../figures-of-semantic-inversion/irony.md), [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md), [meiosis](../figures-of-definition/meiosis.md) and [asteismus](../figures-of-wordplay/asteismus.md), and files it under the general strategy of subtraction. Our reading: the mock takes the sting out of the other person's harshness without returning it.
+Charientismus, Greek for "gracefulness of style," softens harsh words by answering them with a smooth, appeasing mock. Silva's examples are "Bite not my nose off I pray you" and "Don't have a cow." Puttenham calls it "the privy nippe." Silva relates it to [irony](../figures-of-semantic-inversion/irony.md), [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md), [meiosis](../figures-of-definition/meiosis.md) and [asteismus](../figures-of-wordplay/asteismus.md), and files it under the general strategy of subtraction. The mock takes the sting out of the other person's harshness without returning it.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -66,7 +66,7 @@ After a terse "Who broke the build again?", a developer answers, "Easy, it's a b
 
 **Claim:** Models avoid charientismus because playful mockery of a speaker risks offense.
 
-**Grounds:** Our reading: the figure depends on knowing the relationship well enough to tease, which a model drafting for a stranger cannot judge.
+**Grounds:** The figure depends on knowing the relationship well enough to tease, which a model drafting for a stranger cannot judge.
 
 ## Sources
 <!-- type: reference; part: sources -->

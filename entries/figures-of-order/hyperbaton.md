@@ -67,7 +67,7 @@ Inversion moves a word into a stressed position, usually the start or end of a s
 
 **Claim:** Models rarely invert word order unless asked to sound poetic.
 
-**Grounds:** Our reading: a single deliberate inversion can break the even rhythm of generated prose, which is why it shows up in Lance's figure-swap revisions.
+**Grounds:** A single deliberate inversion can break the even rhythm of generated prose, which is why it shows up in Lance's figure-swap revisions.
 
 ## Sources
 <!-- type: reference; part: sources -->

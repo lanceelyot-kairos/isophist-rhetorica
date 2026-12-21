@@ -62,7 +62,7 @@ A rapid survey shows range without stopping to prove each point, which can overw
 
 **Claim:** Generated summaries use epitrochasmus as a default structure.
 
-**Grounds:** Our reading: fast lists look comprehensive, but readers need the writer to stop on what matters.
+**Grounds:** Fast lists look comprehensive, but readers need the writer to stop on what matters.
 
 ## Sources
 <!-- type: reference; part: sources -->

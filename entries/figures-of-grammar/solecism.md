@@ -65,7 +65,7 @@ A cover letter that says "Me and the team delivered the project" will read as an
 
 **Claim:** Generated text almost never contains solecisms, which is one reason it can sound unlike any particular speaker.
 
-**Grounds:** Our reading: correctness is not the same as voice; a writer revising for voice may restore constructions a grammar checker would call solecisms.
+**Grounds:** Correctness is not the same as voice; a writer revising for voice may restore constructions a grammar checker would call solecisms.
 
 ## Sources
 <!-- type: reference; part: sources -->

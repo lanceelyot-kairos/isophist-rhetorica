@@ -61,7 +61,7 @@ A chain persuades by momentum, and momentum is its risk. Each link may be plausi
 
 **Claim:** Models produce sorites fluently, and the fluency hides weak links.
 
-**Grounds:** Each step in a generated chain is locally plausible. Our reading: asking for a probability or a source at each link exposes where the chain is stretched.
+**Grounds:** Each step in a generated chain is locally plausible. Asking for a probability or a source at each link exposes where the chain is stretched.
 
 ## Sources
 <!-- type: reference; part: sources -->

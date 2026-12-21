@@ -65,7 +65,7 @@ Transitions are where readers get lost or stay oriented. A metabasis that names 
 
 **Claim:** Generated transitions are often content-free ("Now, let's dive into...").
 
-**Grounds:** Our reading: Smith's kinds of metabasis are a useful prompt. Ask for a transition that names how the next part relates to the last.
+**Grounds:** Smith's kinds of metabasis are a useful prompt. Ask for a transition that names how the next part relates to the last.
 
 ## Sources
 <!-- type: reference; part: sources -->

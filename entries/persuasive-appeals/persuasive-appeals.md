@@ -44,7 +44,7 @@ Aristotle called these "artistic" proofs, found through the art of rhetoric, in 
 ## Using the set today
 <!-- type: principle -->
 
-The appeals are a checklist for both analysis and drafting: what reasons does this text give, what feelings does it engage, and why should readers trust its author? Our reading: most weak professional writing fails on one appeal, often ethos, while the writer assumes the logos will carry it.
+The appeals are a checklist for both analysis and drafting: what reasons does this text give, what feelings does it engage, and why should readers trust its author? Most weak professional writing fails on one appeal, often ethos, while the writer assumes the logos will carry it.
 
 ## Machine rhetorics: three appeals, unevenly supplied
 <!-- type: machine-rhetorics -->
