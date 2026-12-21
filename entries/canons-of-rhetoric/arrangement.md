@@ -55,17 +55,37 @@ Cicero matched appeals to parts: ethos in the introduction, logos through the mi
 
 Good arrangement serves the reader's path: what they need first, what they need to accept before the next point, where they will act. Silva notes that sound ordering also supports the virtue of clarity.
 
-## Example: ordering a help article
+## Example: reordering a help article
 <!-- type: example -->
 
-A help article leads with what the reader is trying to do, gives the steps, then covers exceptions and troubleshooting. Putting background first would bury the steps most readers came for.
+A support writer inherits a help article on exporting reports. It opens with three paragraphs on the history of the export feature, then the steps, then a note that exports over 50,000 rows fail. Support tickets show what readers actually do: they skim for the steps, miss the size limit and file a ticket when the export breaks.
 
-## Machine rhetorics: structure over length
+The writer rearranges the same content by the reader's path. The title becomes "Export a report." The first line states the limit, because it decides whether the reader can proceed at all. The numbered steps follow, then a troubleshooting section for the two errors support sees most. The history moves to a single linked sentence at the bottom. No sentence was rewritten, yet tickets about failed exports drop, because the order now matches the order of the reader's questions.
+
+## Machine rhetorics: an outline before the draft
 <!-- type: machine-rhetorics -->
+
+Ask a model for a 3,000-word onboarding guide in one pass and the sections tend to repeat each other: security comes up in the introduction, again under accounts and again in the closing checklist. Ask first for an outline that names each section's single job and the order the reader needs them, approve that outline, then generate each section against it, and the repetition mostly disappears.
 
 **Claim:** Arrangement is where long generated documents most often fail: sections repeat, drift or arrive out of order.
 
 **Grounds:** Generating an outline first and then each section against it is a widely used workaround, which treats arrangement as a separate step.
+
+**Qualifier:** Outlining first reduces drift; it does not choose the right order for the reader, which still has to come from the writer.
+
+The block below applies arrangement inside a larger prompt that already states the task.
+
+```markdown
+## Principle: arrangement
+Arrange this document by the reader's path, not by the order the
+material was found.
+- Before drafting, list the sections in order and give each one job.
+- Put first what the reader must know to decide whether to go on.
+- Mention each topic in one section only; elsewhere, point to it.
+
+## Reference: the reader's path
+[Describe who reads this, what they are trying to do and the questions they will ask, in order.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

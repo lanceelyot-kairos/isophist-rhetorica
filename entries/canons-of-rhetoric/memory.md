@@ -55,17 +55,38 @@ Silva adds that memory invites attention to the audience's memory too, served by
 
 A speaker or writer can only use what they have stored and can find. Memory is the canon of preparation over time, not just before one speech.
 
-## Example: a team's knowledge base
+## Example: a support team's answer library
 <!-- type: example -->
 
-A support team keeps a library of tested answers, examples and phrasings. When a new kind of question arrives, writers assemble a reply from stored material instead of starting cold. That library is the team's canon of memory.
+A support team handles 200 tickets a day about a billing product. Early on, each agent wrote every reply from scratch, and customers got five different explanations of the same proration rule. The team lead starts a shared library: tested answers to the twenty most common questions, a few paragraphs explaining proration with a worked example, approved phrasings for refunds and a list of what never to promise.
+
+Six months later a new kind of question arrives when the company changes tax rules in one region. An agent assembles a reply in minutes from stored pieces: the proration example, the refund phrasing and a new paragraph that then goes back into the library. The library is the team's canon of memory. It does not just help agents recite; it lets them improvise well when something new comes in.
 
 ## Machine rhetorics: memory outside the writer
 <!-- type: machine-rhetorics -->
 
+A company connects its support assistant to the answer library. A customer asks about the regional tax change, and the assistant answers well, because the agent added the new paragraph last week. A customer asks about a discount program that ended in March, and the assistant describes it as current, because nobody removed the old entry. What the store holds sets what the system can say.
+
 **Claim:** Retrieval-based AI systems externalize the canon of memory: what the system has stored and can retrieve sets what it can say.
 
 **Grounds:** Retrieval-augmented generation pulls stored documents into a prompt at the moment of writing, much as an orator drew on stored commonplaces; the quality of the store limits the output.
+
+**Qualifier:** A good store limits errors only if someone keeps it current.
+
+The block below applies memory inside a larger prompt that already states the task.
+
+```markdown
+## Principle: memory
+Answer only from the stored material in the Reference section, as an
+orator draws on stored commonplaces.
+- Use the stored phrasing where it fits; adapt it to this question.
+- If the stored material does not cover the question, say so instead
+  of inventing an answer.
+- Flag any stored item that looks out of date.
+
+## Reference: stored material
+[Paste the approved answers, examples and phrasings for this subject.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

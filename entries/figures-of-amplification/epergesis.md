@@ -51,17 +51,35 @@ Epergesis interposes an apposition, often to clarify what has just been stated. 
 
 A clarifying apposition heads off a misreading at the point where it would happen. Overused, it suggests the writer did not trust the first phrasing.
 
-## Example: a help article
+## Example: an apposition at first use
 <!-- type: example -->
 
-"Open the workspace, that is, the shared folder your admin set up, and choose Import." The apposition defines the term where the reader meets it.
+A help article for a team collaboration tool has a problem: new users do not know what a "workspace" is, and the term appears in the first step. Support tickets show people looking for a menu called Workspace that does not exist.
 
-## Machine rhetorics: see the set page
+The writer adds one apposition at the point of first use: "Open the workspace, that is, the shared folder your admin set up for your team, and choose Import." Every later mention just says "workspace." The apposition narrows and explains the term exactly where the reader meets it, without a glossary detour or a definition paragraph above the steps. Tickets asking where the Workspace menu is drop to nearly none, and readers who already know the term lose one clause, not a paragraph.
+
+## Machine rhetorics: glossing every mention
 <!-- type: machine-rhetorics -->
+
+A model drafting the same article defines workspace in an apposition at first use, then again in step four and again in the troubleshooting section. Each apposition is correct; together they add length and suggest the reader has forgotten. One apposition at first use is the practice to ask for.
 
 **Claim:** Generated instructions often define terms in appositions, sometimes repeatedly.
 
 **Grounds:** A single apposition at first use is good practice; repeating it on every mention adds length without clarity.
+
+The block below applies epergesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epergesis
+Explain each term in the Reference section with one apposition at its
+first use only.
+- Keep the apposition to one short phrase.
+- Use the bare term everywhere after.
+- Do not explain terms the reader already knows.
+
+## Reference: terms and reader
+[List the terms that need explaining and describe what the reader already knows.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

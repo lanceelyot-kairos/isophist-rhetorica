@@ -54,17 +54,36 @@ Epitheton, from the Greek *epithetos*, "placed upon, added," attributes a qualit
 
 A well-chosen epithet adds an argument to a noun: "unfettered joy" claims something "joy" does not. Too many epithets dilute each other, and fixed epithets become invisible through repetition.
 
-## Example: a product description
+## Example: an epithet the text can back
 <!-- type: example -->
 
-"Our battle-tested import tool" makes a claim about reliability in one adjective, and invites the reader to ask what battles it has seen.
+A software company's landing page calls its data import feature "our battle-tested import tool." The adjective makes a claim about reliability in two words, and it invites the reader to ask what battles the tool has seen.
 
-## Machine rhetorics: adjectives by default
+The page answers in the next line: "It has moved 4 billion records for 2,000 companies, including migrations off three retired platforms." The epithet works because the text backs it. A competitor's page calls its tool "powerful, intuitive and robust," three epithets that make no checkable claim. The difference is not the number of adjectives but whether each one is earned and then supported.
+
+## Machine rhetorics: stock adjectives
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated prose overuses epithets, especially stock ones ("robust," "powerful," "intuitive").
+Generated product copy tends to stack epithets: powerful, intuitive, seamless. These are among the most recognized marks of machine copy, and readers skip them. Asking for one epithet that makes a specific claim, and the fact that backs it, produces copy that reads as deliberate.
+
+**Claim:** Generated prose overuses epithets, especially stock ones.
 
 **Grounds:** Unearned epithets are among the most recognized marks of machine copy. An epithet should make a claim the text can back.
+
+The block below applies epitheton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epitheton
+Use at most one epithet for the subject, and back it with a fact in
+the next sentence.
+- Choose an epithet that makes a specific, checkable claim.
+- Take the backing fact from the Reference section.
+- Use no stock adjectives such as "powerful," "intuitive" or
+  "seamless."
+
+## Reference: facts
+[List the facts available about the subject (numbers, customers, history).]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

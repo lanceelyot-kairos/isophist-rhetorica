@@ -55,17 +55,39 @@ The tradition organizes style in four groupings: the virtues of style, the three
 
 Style serves purpose and audience; the same idea needs different language for a specialist and a newcomer. Style fails when it calls attention to itself at the expense of the reader, or when one register is used for everything.
 
-## Example: two styles, one fact
+## Example: one fact in two styles
 <!-- type: example -->
 
-For engineers: "Requests over 10 MB now time out after 30 seconds." For customers: "Very large uploads may stop partway; try a smaller file or a faster connection." Both are accurate; each fits its reader.
+A storage service changes how it handles large uploads: requests over 10 MB now time out after 30 seconds. Two documents have to report the same fact.
 
-## Machine rhetorics: a default style
+For the engineering changelog: "Requests over 10 MB now time out after 30 seconds (previously 120). Clients should use the chunked upload endpoint for large files." For the customer status page: "Very large uploads may stop partway. If that happens, try a smaller file or a faster connection; our app now splits large files automatically." Both are accurate and both are complete for their readers. The engineering version keeps the numbers and the endpoint, because developers will act on them. The customer version keeps the symptom and the remedy, because that is what a customer will see and do. Style here is the shape the fact takes to fit each reader.
+
+## Machine rhetorics: moving away from the default
 <!-- type: machine-rhetorics -->
+
+A writer asks a model for the customer notice and gets: "We're excited to share an important update to enhance your upload experience!" The announcement buries the symptom and promises an enhancement the reader will experience as a failure. Telling the model what the reader will see and do, and what tone the moment calls for, moves the draft toward the second version above.
 
 **Claim:** Generated prose has a recognizable default style, and much AI-assisted editing is the work of moving away from it.
 
 **Grounds:** Lists of AI-writing tells (stock vocabulary, balanced triads, negative parallelisms) describe a style, and style-based revision, such as swapping in deliberate figures, is one response.
+
+**Qualifier:** A style instruction works best with an example of the target style, not only adjectives.
+
+The block below applies style inside a larger prompt that already states the task.
+
+```markdown
+## Principle: style
+Write this for the reader named in the Reference section, in the style
+that reader needs.
+- Lead with what the reader will notice, then what to do.
+- Keep the terms and numbers this reader will act on; leave out the
+  rest.
+- Match the tone to the news. No promotional language for a
+  limitation.
+
+## Reference: the reader and the fact
+[Describe the reader, then state the fact exactly as engineering would.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

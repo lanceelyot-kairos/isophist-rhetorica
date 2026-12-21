@@ -51,17 +51,37 @@ Anesis, Greek for "a loosening, relaxing, abating," adds a concluding sentence t
 
 A deflating ending can be humorous, honest or poignant, depending on what it undercuts. It persuades by showing the speaker will not let the buildup stand unqualified.
 
-## Example: a project status
+## Example: the sentence that lets the air out
 <!-- type: example -->
 
-"The redesign is finished, tested and approved by legal. It cannot ship until the payment provider updates its SDK." The last sentence lets the air out, and it is the sentence the reader needs.
+A project manager writes the weekly status for a website redesign: "The redesign is finished, tested on every major browser and approved by legal. It cannot launch until the payment provider updates its SDK, which they now expect on March 30."
 
-## Machine rhetorics: see the set page
+The first sentence builds the case that the project is done. The second deflates it, and it is the sentence the steering committee needs, because it moves the launch date and names who controls it. Anesis can be used for effect, as in a story that builds a runner's records before revealing the broken leg. In a status report it carries the news. Some managers would lead with the deflating fact; this one chose the build-up because the team had earned the credit and the committee needed to see that the delay was not theirs.
+
+## Machine rhetorics: burying the limiting fact
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated status updates bury anesis, leading with the good and softening the limiting fact.
+Asked for a status update from project notes, a model tends to lead with progress and soften the blocker: "We've made great strides, with just a few external dependencies remaining." The deflating fact is still there, but the reader cannot act on "a few dependencies." Anesis is a choice to end on the limiting fact, stated plainly.
 
-**Grounds:** When the deflating fact is the one that matters, it should come first; anesis at the end is a choice for effect, not a way to hide news.
+**Claim:** Generated status updates lead with the good and soften the limiting fact.
+
+**Grounds:** When the deflating fact is the one that matters, it should be stated plainly, first or last; anesis at the end is a choice for effect, not a way to hide news.
+
+**Qualifier:** Check that the final sentence names the blocker, its owner and its date.
+
+The block below applies anesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anesis
+End this update with the limiting fact, stated plainly.
+- Report progress in one or two sentences first.
+- Make the last sentence the blocker: what it is, who controls it and
+  the expected date.
+- Do not soften the blocker with words like "just" or "a few."
+
+## Reference: progress and blocker
+[List what is done, then the one fact that limits it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -52,17 +52,37 @@ Later theorists added multiple audiences: the secondary readers of a printed spe
 
 Writers serve readers best when they name the primary audience and notice the secondary ones. A text that tries to suit everyone equally tends to suit no one.
 
-## Example: one email, three readers
+## Example: one incident summary, three readers
 <!-- type: example -->
 
-An incident summary goes to engineers who need the cause, managers who need the impact and a customer success lead who needs words to reuse with clients. A strong summary orders its content for the primary reader and labels the parts the others need.
+After a payment outage, a site reliability engineer writes the incident summary. It goes to three readers at once: the engineers who will fix the cause, the managers who need the impact, and a customer success lead who has to explain the outage to twelve affected clients tomorrow morning.
+
+The first draft follows the order of the investigation, so the impact appears in paragraph five and the client-ready explanation nowhere. The revision orders the content for the primary reader, the managers who will decide on follow-up work: impact first (41 minutes, 3,200 failed payments, all retried successfully). Then labeled sections: "Cause (for engineering)" with the log details, and "What to tell clients" with three sentences the success lead can reuse as written. Each reader finds their part without reading the others.
 
 ## Machine rhetorics: the model as audience
 <!-- type: machine-rhetorics -->
 
+A writer prompts a model with "summarize incident log, impact, cause, next steps." The output is terse and full of internal terms, fitted to the prompt's style rather than to any human reader. A second prompt describes the three human readers and what each must do next, and the draft comes back with the labeled sections above.
+
 **Claim:** In AI-assisted writing there are at least two audiences: the model that reads the prompt and the people who read the output.
 
 **Grounds:** Prompts written only for the model (terse, keyword-heavy) often produce output poorly fitted to the human reader, while prompts that describe the human reader yield better-fitted text.
+
+**Qualifier:** Describing the reader helps more than describing the format; give both when the format matters.
+
+The block below applies audience inside a larger prompt that already states the task.
+
+```markdown
+## Principle: audience
+Write for the human readers named in the Reference section, not for
+the prompt.
+- Order the content for the primary reader.
+- Give each secondary reader a labeled section with what they need.
+- Use terms each reader already uses.
+
+## Reference: the readers
+[Name each reader, what they already know and what they must do after reading.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

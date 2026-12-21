@@ -55,17 +55,35 @@ Auxesis, Greek for "increase," has three senses in Silva. It arranges words or c
 
 Rising force persuades when each step really is stronger than the last; the reader feels the build. Inflated naming persuades only when the audience already feels the thing is large. Otherwise it reads as alarm or as a joke.
 
-## Example: an escalation email
+## Example: an escalation that climbs
 <!-- type: example -->
 
-"The bug delayed one report, then blocked the monthly close, and now it is holding up the audit." Each clause raises the stakes over the one before.
+A finance analyst emails the engineering lead about a reporting bug that has been sitting in the queue for two weeks: "The bug first delayed one regional report. Last week it blocked the monthly close. Today it is holding up the external audit, which has a filing deadline of April 15."
+
+Each clause raises the stakes over the one before, so the reader feels the problem growing while learning its history. The order matters. Lead with the audit and the earlier effects look trivial; mention them in random order and the escalation is lost. This is auxesis in its first sense, ordering by increasing force. The email gets the bug moved to the top of the queue the same afternoon, because the last clause names a date nobody can move.
 
 ## Machine rhetorics: inflation by default
 <!-- type: machine-rhetorics -->
 
+Asked to "write an email escalating this bug," a model describes it as "a critical issue severely impacting our operations." That is auxesis in its second sense, naming the thing in inflated terms. The first sense, ordering real consequences by force, has to be asked for, and it persuades better because each step can be checked.
+
 **Claim:** Generated prose tends toward auxesis in its second sense, naming ordinary things in inflated terms ("a game-changing update").
 
 **Grounds:** Promotional language is common in the text that shapes these models. The first sense, ordering by real force, is the one worth asking for.
+
+The block below applies auxesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: auxesis
+Order the consequences in the Reference section from least to most
+serious.
+- Give each consequence its own clause, with a specific fact.
+- End on the consequence with a fixed date or cost.
+- Use no intensifying adjectives such as "critical" or "severe."
+
+## Reference: consequences
+[List each consequence with its fact, in any order.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

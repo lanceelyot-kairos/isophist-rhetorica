@@ -52,17 +52,34 @@ Epitrochasmus, from the Greek *epitrochazein*, "to run swiftly over," touches ra
 
 A rapid survey shows range without stopping to prove each point, which can overwhelm or impress. It suits matters the audience already accepts, and it fails when any single point needed support.
 
-## Example: a year-in-review opener
+## Example: a quick run before slowing down
 <!-- type: example -->
 
-"New search, new editor, two languages, one outage, zero lost data." The rapid run gives the shape of the year before the talk slows down on any one part.
+A product director opens the annual review for 300 employees: "New search, a new editor, two new languages, one outage and zero lost data." Then the talk slows down and spends ten minutes on the outage: what happened, what the team learned and why the last item in that list matters most.
 
-## Machine rhetorics: see the set page
+The opening runs swiftly over the year's points without conjunctions, giving the audience the shape of the whole before any one part. It works as an overture: everything is named, nothing is explained yet, and the speaker has signaled where the time will go. An annual review that spent equal time on each item would have buried the one story the audience needed to hear.
+
+## Machine rhetorics: the fast list as a habit
 <!-- type: machine-rhetorics -->
+
+Generated summaries often use epitrochasmus as their default structure: a quick run of points, each given a clause, none given weight. A fast list looks comprehensive, but the reader still needs the writer to stop on what matters. The figure works when the run is followed by a slow, deliberate stop.
 
 **Claim:** Generated summaries use epitrochasmus as a default structure.
 
 **Grounds:** Fast lists look comprehensive, but readers need the writer to stop on what matters.
+
+The block below applies epitrochasmus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epitrochasmus
+Open with a quick run of the points in the Reference section, then
+slow down on the one marked as most important.
+- Run the points in one sentence, without conjunctions.
+- Spend the rest of the piece on the marked point.
+
+## Reference: points
+[List the points and mark the one that matters most.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

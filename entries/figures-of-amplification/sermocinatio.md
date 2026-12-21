@@ -56,17 +56,35 @@ Sermocinatio, Latin for "conversation," speaks in the first person for someone e
 
 Putting words in someone's mouth makes a scene vivid and lets the audience hear a position as its holder would say it. It persuades when the words are plausible for that person, and it damages ethos when it caricatures an opponent.
 
-## Example: a user story
+## Example: a requirement in the user's voice
 <!-- type: example -->
 
-"As a night-shift nurse, I need to see tomorrow's schedule in one tap, because I check it between patients with gloves on." The user story is a small sermocinatio: the requirement spoken in the user's voice.
+A product team designing a hospital scheduling app writes its user stories in sermocinatio: "As a night-shift nurse, I need to see tomorrow's schedule in one tap, because I check it between patients with gloves on." The requirement is spoken in the user's voice, with words that fit that person's situation.
 
-## Machine rhetorics: voices on request
+The voice does work a feature spec would not. "One tap" and "gloves on" carry constraints, large targets and no typing, that a line like "schedule view should be accessible" would lose. The team builds the stories from interviews with twelve nurses, so the voices are grounded in what real people said. When a developer proposes a swipe gesture, someone reads the story aloud, and the gesture is dropped.
+
+## Machine rhetorics: imagined voices
 <!-- type: machine-rhetorics -->
+
+Models are fluent at writing in imagined voices, which is useful for drafting user stories and dialogue. The risk comes when the voice belongs to a real person or group: imagined speech can be taken as a quotation. Sermocinatio should be grounded in what people actually said, or clearly labeled as imagined.
 
 **Claim:** Models are fluent at sermocinatio, which is useful for drafting dialogue and user stories and risky when the voice belongs to a real person.
 
 **Grounds:** Imagined speech attributed to a real person or group can be taken as quotation, so it should be labeled as imagined.
+
+The block below applies sermocinatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: sermocinatio
+Write the requirement in the first-person voice of the user described
+in the Reference section.
+- Use only needs and constraints that appear in the research notes.
+- Keep the user's own words where possible.
+- Do not attribute the words to a named real person.
+
+## Reference: research notes
+[Paste interview notes or observations about the user.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

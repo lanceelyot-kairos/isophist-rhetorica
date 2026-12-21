@@ -51,17 +51,36 @@ Paradiegesis, from the Greek *paradiegeomai*, "to relate by the way," is an intr
 
 An opening story gives the audience something concrete before anything abstract. It works when the story connects to the point and costs attention when the connection never comes.
 
-## Example: a conference talk
+## Example: a story on the way to the point
 <!-- type: example -->
 
-A speaker opens a talk on content reuse with a story about finding the same paragraph, with three different errors, in three manuals from one company. The story leads into the argument.
+A content strategist opens a talk on content reuse with a story. Three years ago, while auditing a company's manuals, the strategist found the same paragraph about battery safety in three manuals, with three different charging times, one of them dangerous. The company had copied and edited the paragraph by hand for each product line.
 
-## Machine rhetorics: see the set page
+Then the talk turns: "That is the problem reuse solves. Not efficiency first, but consistency." The story earns attention before the argument begins and gives the audience a concrete stake. It works because it happened and because the speaker can describe it precisely. It leads into the exordium proper rather than replacing it.
+
+## Machine rhetorics: invented anecdotes
 <!-- type: machine-rhetorics -->
+
+Generated talks and posts often open with anecdotes that never happened: "I'll never forget the day a client called me in a panic." When an audience learns the story was invented, the speaker's ethos suffers. Paradiegesis needs a real story the writer supplies, or one clearly framed as hypothetical.
 
 **Claim:** Generated talks and posts often open with invented anecdotes.
 
 **Grounds:** Paradiegesis needs a story that really happened to the speaker or is clearly framed as hypothetical. A fabricated anecdote presented as true damages ethos.
+
+The block below applies paradiegesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paradiegesis
+Open with the story in the Reference section, told briefly, then turn
+to the main point.
+- Tell only what the Reference section records. Invent no details.
+- If no real story is given, frame any opening story as hypothetical
+  ("Imagine...").
+- End the story with one sentence that names the point it leads to.
+
+## Reference: the story
+[Describe what actually happened, with names, dates or places you are willing to share.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

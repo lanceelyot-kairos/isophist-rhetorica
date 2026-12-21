@@ -52,19 +52,38 @@ Silva Rhetoricae stresses that the split is artificial: content and form never f
 
 Separating content from form helps writers see what each part of a text is doing. Treating them as truly separate misleads: changing the form of a sentence often changes what it claims.
 
-## Example: the same content, a new form
+## Example: one fact, several forms
 <!-- type: example -->
 
-A release note says, "Fixed an issue where exports failed for large files." A support article restates the same content for customers: "If your export stopped partway, try again now; large files export normally." Same facts, different form, different audience.
+A release note for engineers says: "Fixed an issue where CSV exports over 100 MB failed silently." Support needs the same content for customers, and the documentation team stores it once in a structured entry: the symptom (large exports stopped without an error), the cause (a timeout), the fix (exports now complete), the date (version 4.2, May 6) and who is affected (customers with reports over 100 MB).
+
+From that single entry come three forms. The changelog line for developers. A support article for customers: "If your export stopped partway, try again now; large files export normally." A sentence in the monthly newsletter. When legal asks a month later whether any data was lost, the answer comes from the stored entry, not from comparing three documents. The content stayed put while the form changed.
 
 ## Machine rhetorics: separating content from rendering
 <!-- type: machine-rhetorics -->
+
+A team asks a model to write the customer article from the engineering release note alone. The draft repeats "fixed an issue" and adds a reassurance the engineers never made: "No data was affected." Given the structured entry instead, with fields for symptom, cause and fix, the model renders the customer form without inventing a fact, because the content was separated from the wording before generation began.
 
 **Claim:** Structured content puts the res/verba split into practice: facts are stored once and rendered in many forms, and that is the condition for reusing them with AI.
 
 **Grounds:** Content models in technical communication separate stored content from presentation so that one source can feed many outputs, including generated ones.
 
-**Qualifier:** As the classical sources warn, the split is never total; a rendering can still shift meaning.
+**Qualifier:** As the classical sources warn, the split is never complete: rendering changes emphasis, so check each form against the source entry.
+
+The block below applies content and form inside a larger prompt that already states the task.
+
+```markdown
+## Principle: content and form
+Render the stored content in the Reference section as the form
+requested. Do not add facts.
+- Use only the fields in the Reference section.
+- Choose wording and order for the named reader and channel.
+- If the form seems to need a fact that is not stored, list it as a
+  question instead.
+
+## Reference: stored content
+[Paste the structured entry (for example: symptom, cause, fix, date, who is affected) and name the target form and reader.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

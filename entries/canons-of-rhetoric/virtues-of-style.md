@@ -59,17 +59,38 @@ The virtues of style go back to Theophrastus and Demetrius, students of Aristotl
 
 The virtues pull against each other. A departure from correctness in a single word is a grammatical vice (barbarism) or a rhetorical virtue ([metaplasm](../metaplasm/metaplasm.md)); in a group of words it is a solecism or a figure. Clarity and ornateness are in natural tension: old, coined or metaphorical words can improve ornament while threatening clarity, and Quintilian lists figures that, pushed too far, produce obscurity ([adianoeta](../figures-of-obscuring/adianoeta.md), [amphibologia](../figures-of-vice/amphibologia.md), [skotison](../figures-of-vice/skotison.md)). Clarity is often a golden mean, neither too brief (obscure) nor too long (tedious).
 
-## Example: clarity against ornament in a product page
+## Example: trading ornament for clarity
 <!-- type: example -->
 
-A product page headline reads "Where your data finally feels at home." It is ornate and vague. The revision, "Store, search and share every file in one place," gives up ornament for clarity, which is the right trade for a page whose readers are deciding whether to buy.
+A cloud storage startup's product page headline reads "Where your data finally feels at home." The marketing team likes it. Analytics show visitors leave the page in under ten seconds.
 
-## Machine rhetorics: virtues as an evaluation rubric
+A writer reviews the page against the virtues. Correctness: fine. Clarity: weak, since nothing says what the product does. Propriety: off, because the page's readers are comparing tools and want facts. Vividness: present, but spent on the wrong thing. Ornament: heavy. The revision reads "Store, search and share every file in one place," with the price and storage limit directly beneath. It gives up ornament for clarity and propriety, which is the right trade for readers who are deciding whether to buy. Time on the page doubles in two weeks.
+
+## Machine rhetorics: virtues as a rubric
 <!-- type: machine-rhetorics -->
+
+A team uses a model to review fifty generated product descriptions. Asked whether each is "good," the model approves nearly all of them. Asked to rate each on correctness, clarity, propriety for the stated reader, vividness and restraint in ornament, separately, it flags a dozen whose clarity and propriety are low even though their grammar is perfect.
 
 **Claim:** The five virtues of style make a sturdier rubric for evaluating generated prose than generic ratings of "quality."
 
-**Grounds:** Model output usually scores well on correctness and acceptably on clarity, while propriety (fit to audience and subject) and vividness vary most. Rating each virtue separately shows where a draft needs work, and the tradition's warning about ornament threatening clarity names a common failure of polished-sounding model text.
+**Grounds:** Model output usually scores well on correctness and acceptably on clarity, while propriety (fit to audience and subject) and vividness vary most. Rating each virtue separately shows where a draft needs work.
+
+**Qualifier:** A model's ratings are a first pass; spot-check the ones it approves.
+
+The block below applies virtues of style inside a larger prompt that already states the task.
+
+```markdown
+## Principle: virtues of style
+Evaluate this draft against the five virtues of style, one at a time.
+- Rate correctness, clarity, propriety, vividness and ornament
+  separately, from 1 to 5.
+- For any rating below 4, quote the sentence that earned it and
+  suggest one fix.
+- Judge propriety against the reader in the Reference section.
+
+## Reference: the reader
+[Describe who will read this and what they are deciding.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

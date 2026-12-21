@@ -56,17 +56,37 @@ Climax, Greek for "ladder," arranges words, phrases or clauses in order of incre
 
 The ladder works because the reader can feel each rung. The last item must be the strongest, or the figure collapses into anticlimax, which is sometimes the joke and usually the mistake.
 
-## Example: a funding pitch
+## Example: a pitch that climbs a ladder
 <!-- type: example -->
 
-"The tool saves each writer an hour a week, each team a day a month, and the company a full position a year." The scale climbs with each clause.
+A documentation lead asks for funding for a content reuse tool. The pitch could list benefits in any order. It climbs instead: "The tool saves each writer an hour a week. Across the team, that is a full day each month. Across the company's four documentation teams, it is the equivalent of a full position every year, for a license that costs a third of one salary."
+
+Each clause takes the figure from the one before and scales it up, in parallel form, and the last rung is the one the budget committee cares about. The climb does two jobs: it lets the listener check the arithmetic step by step, and it lands the strongest point last, where it stays. The same facts in a bullet list, ordered as they occurred to the writer, would have put the full position in the middle.
 
 ## Machine rhetorics: the misordered list
 <!-- type: machine-rhetorics -->
 
+A model asked for "the benefits of a content reuse tool" returns five bullets: consistency, faster updates, cost savings, better translation, happier writers. The strongest point for this audience sits third. Asking the model to order benefits by their weight for the budget committee, strongest last, and to connect each to the one before, turns the list into a climax.
+
 **Claim:** Generated lists are often ordered by the sequence in which ideas occurred, not by force, which wastes the climax a list could have.
 
 **Grounds:** Reordering a list so the strongest item comes last is one of the simplest revisions to ask a model for, and one of the easiest to check.
+
+The block below applies climax inside a larger prompt that already states the task.
+
+```markdown
+## Principle: climax
+Arrange the points in the Reference section as a climax: weakest
+first, strongest last.
+- Judge strength by what matters to the reader named in the Reference
+  section.
+- Connect each point to the one before, scaling up where the facts
+  allow.
+- Keep the points parallel in form.
+
+## Reference: points and reader
+[List the points and say who will read them and what they care about most.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

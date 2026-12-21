@@ -57,17 +57,34 @@ Enumeratio, Latin for "a counting out," has three senses in Silva. It can be a s
 
 Listing the parts of a thing makes it feel fully examined and lets the reader check that nothing is missing. The list persuades when its parts are distinct and complete.
 
-## Example: an impact statement
+## Example: dividing a consequence by who bears it
 <!-- type: example -->
 
-"Closing the branch affects three groups: the staff, who must relocate or leave; the customers, who lose the nearest location; and the landlord, who loses a twenty-year tenant." The consequence is divided by who bears it.
+A bank decides to close a branch that has served a small town for twenty years. The internal impact statement could say "the closure will affect the community." Instead it enumerates: "Closing the branch affects three groups. Six staff must relocate to the county office or take severance. About 1,400 customers, a third of them over 70, lose the nearest location; the next is 23 miles away. The landlord loses a tenant that has paid rent since 2004."
 
-## Machine rhetorics: enumeration without completeness
+Dividing the consequence by who bears it turns a vague effect into three things the decision-makers can address one at a time. The enumeration also exposes what a general sentence hid: the older customers. That line leads the board to fund a weekly mobile branch, which would not have come up if the statement had stayed general.
+
+## Machine rhetorics: typical rather than complete
 <!-- type: machine-rhetorics -->
+
+Asked to list the consequences of closing a rural branch, a model gives a plausible list: job losses, customer inconvenience, community impact. It misses the age of the customers and the 23-mile distance, because those facts belong to this case. The writer has to supply them and check the list for what only this situation has.
 
 **Claim:** Models enumerate readily, but the lists they produce are typical rather than complete for the case at hand.
 
 **Grounds:** A generated list of consequences needs the writer's check for the one that only this situation has.
+
+The block below applies enumeratio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: enumeratio
+Divide the consequence in the Reference section by who bears it.
+- Name each affected group and give one specific fact for each.
+- Use only facts from the Reference section.
+- After the list, name any group the facts suggest but do not cover.
+
+## Reference: the case
+[Describe the decision and paste the facts about who is affected.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

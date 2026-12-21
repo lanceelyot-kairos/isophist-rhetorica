@@ -55,20 +55,37 @@ It is closely tied to [audience](audience.md), the largest variable in any situa
 
 The same message can succeed or fail on timing alone. Kairos asks writers to judge not only what is true and well put but whether now is the moment, and what this moment allows.
 
-## Example: an outage message
+## Example: the right message at the right moment
 <!-- type: example -->
 
-During an outage, a two-line status update posted within minutes does more than a polished explanation posted the next day. The detailed post-incident report has its own moment, after service is restored.
+A payment service goes down at 2:10 p.m. on a Friday. At 2:14 the status page shows: "Card payments are failing. We are investigating and will update by 2:45." At 2:45: "We have found the cause and are rolling out a fix. Payments queued since 2:10 will process automatically." At 3:20: "Resolved."
+
+None of these messages explains the cause, and none should. Customers in those minutes need to know whether to retry and when to check back. The full post-incident report, with the cause and the prevention plan, goes out on Tuesday, when customers can read it and the team knows enough to write it accurately. Posting the detailed report at 2:14 would have been impossible; posting a two-line update on Tuesday would have looked evasive. Each message fits the moment it meets.
 
 ## Machine rhetorics: no sense of now
 <!-- type: machine-rhetorics -->
+
+A writer asks a model for "a status update about our payment outage." The draft apologizes at length, explains possible causes and promises improvements, which is a Tuesday document written for a Friday afternoon. Telling the model what time it is in the event, what customers are seeing and what they need to do now produces the short 2:14 message.
 
 **Claim:** Models generate without an inherent sense of the present moment, so kairos has to come from the writer.
 
 **Grounds:** A model's knowledge stops at a cutoff date, and it knows nothing of the reader's situation unless the prompt states it.
 
-> [!task]
-> Prompt pattern: state what has just happened, what the reader is feeling and what this message must accomplish now.
+**Qualifier:** The writer has to supply the moment each time; a template prompt carries yesterday's moment.
+
+The block below applies kairos inside a larger prompt that already states the task.
+
+```markdown
+## Principle: kairos
+Write for this moment, which is described in the Reference section.
+- Say what the reader is experiencing right now and what to do about
+  it.
+- Leave out explanation the reader cannot use yet.
+- Give the time of the next update, if there will be one.
+
+## Reference: the moment
+[State what has just happened, what the reader is seeing, what is known and what is not.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

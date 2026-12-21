@@ -51,17 +51,37 @@ Diaskeue, from the Greek *diaskeuazesthai*, "to arm, equip, prepare," is graphic
 
 Concrete detail makes suffering or danger present to an audience that would otherwise judge it in the abstract. The figure fails when the detail feels staged or when the audience senses it is being worked on.
 
-## Example: a grant proposal
+## Example: circumstances that move
 <!-- type: example -->
 
-"The clinic's interpreters work from a hallway bench, translating discharge instructions on paper towels because the forms come only in English." The circumstances carry the need.
+A community health clinic applies for a grant to fund medical interpreters. The first draft states the need: "Many patients face language barriers that affect their care." Reviewers have read that sentence in a hundred proposals.
 
-## Machine rhetorics: see the set page
+The revision uses diaskeue, choosing circumstances that move: "Our two interpreters work from a hallway bench between exam rooms. Last month one translated discharge instructions for a diabetic patient on the back of a paper towel, because the forms come only in English and the printer was out of the Spanish version." The facts are drawn from the clinic's own records and selected for their force. Peristasis would describe the clinic's layout and staffing neutrally; diaskeue picks the bench and the paper towel because they make a reviewer see what the grant would change.
+
+## Machine rhetorics: stock details
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated emotional appeals use stock details (tears, empty plates) that readers discount.
+Asked to make the proposal "more emotional," a model adds "families in tears" and "struggling patients who deserve better." Readers discount details like these because they could come from any proposal. Diaskeue needs circumstances specific to this case, which the writer has to gather and the model can only arrange.
+
+**Claim:** Generated emotional appeals use stock details that readers discount.
 
 **Grounds:** Diaskeue's force comes from details specific to the case, which the writer has to gather.
+
+**Qualifier:** A model can help choose among real details; it should not supply them.
+
+The block below applies diaskeue inside a larger prompt that already states the task.
+
+```markdown
+## Principle: diaskeue
+Describe the situation using only the specific circumstances in the
+Reference section, chosen for their emotional force.
+- Pick the two or three circumstances a reader would remember.
+- State each one concretely: place, object, number.
+- Add no details that are not in the Reference section.
+
+## Reference: circumstances
+[List real, specific details from the case, with their source.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

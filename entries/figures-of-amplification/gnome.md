@@ -53,17 +53,35 @@ Gnome, from the Greek for "to know," is one of several terms for a short, pithy 
 
 A saying borrows the authority of common wisdom, which is why it amplifies: it suggests the point is not the writer's alone. It persuades when the saying fits exactly and the audience shares it; a forced proverb sounds like filler.
 
-## Example: a project kickoff
+## Example: a saying that frames a policy
 <!-- type: example -->
 
-"Measure twice, cut once. Before we migrate anything, we run the full test copy." The saying frames the policy as common sense.
+A data engineering lead opens the kickoff for a database migration: "Measure twice, cut once. Before we migrate anything, we run the full migration against a test copy and compare every table." The saying frames a time-consuming policy as common sense, and the team accepts a week of rehearsal it might otherwise have resisted.
+
+The gnome works because it is familiar to this audience and directly applicable: migration is a cut that cannot be undone. A saying chosen for its ring rather than its fit would have sounded like decoration. The lead could have drawn on the team's own lore just as well, such as the outage two years ago that everyone remembers, which acts as a local proverb.
 
 ## Machine rhetorics: stock aphorisms
 <!-- type: machine-rhetorics -->
 
+Generated text draws on a small set of overused sayings and quotes, often misattributed. Asked for "an inspiring opener," a model reaches for the same few. A gnome works best drawn from the audience's own field, history or culture, which the writer knows better than the model.
+
 **Claim:** Generated text draws on a small set of overused sayings and quotes.
 
 **Grounds:** Frequent sayings are frequent in training data. A gnome works best drawn from the audience's own field or culture, which the writer knows better than the model.
+
+The block below applies gnome inside a larger prompt that already states the task.
+
+```markdown
+## Principle: gnome
+Use one short saying only if it comes from the Reference section and
+applies directly to the action proposed.
+- Follow the saying at once with the concrete policy it frames.
+- Do not attribute a saying to a person unless the Reference section
+  does.
+
+## Reference: sayings
+[List sayings, proverbs or team lore familiar to this audience.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

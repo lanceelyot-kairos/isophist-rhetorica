@@ -55,17 +55,35 @@ Metabasis, from the Greek for "to pass over," is a transition that states what h
 
 Transitions are where readers get lost or stay oriented. A metabasis that names the relation between sections (more of the same, a contrast, a step up) does more than one that only says "next." Too many make a short piece feel like a lecture.
 
-## Example: a long report
+## Example: a transition that names the relation
 <!-- type: example -->
 
-"That covers what the outage cost. The next section explains why the alerts did not fire, which matters more for preventing the next one." The transition names the relation: a step up in importance.
+An outage report runs to twelve pages. Between its two main sections, the writer places a transition: "That covers what the outage cost: 41 minutes and $86,000 in refunds. The next section explains why the alerts did not fire, which matters more for preventing the next one."
+
+The metabasis states what has been said and what will be said, and it names the relationship between them, a step up in importance, so the reader knows to slow down. Readers who skimmed the cost section can pick up the thread here. Readers who only want the prevention lesson know where it starts. A transition like "Next, let's look at alerting" would have done neither.
 
 ## Machine rhetorics: empty transitions
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated transitions are often content-free ("Now, let's dive into...").
+Generated transitions are often content-free: "Now, let's dive into the next topic." They connect sections in form but say nothing about how the sections relate. Smith's kinds of metabasis make a useful prompt: ask for a transition that names whether the next part is equal, greater, opposed or consequent to the last.
+
+**Claim:** Generated transitions are often content-free.
 
 **Grounds:** Smith's kinds of metabasis are a useful prompt. Ask for a transition that names how the next part relates to the last.
+
+The block below applies metabasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: metabasis
+Write a transition between the two sections in the Reference section
+that states what was covered, what comes next and how they relate.
+- Name the relation: equal, more important, opposed or a consequence.
+- Include one key fact from the section just finished.
+- Do not use stock phrases like "let's dive into."
+
+## Reference: sections
+[Summarize the section just finished and the one coming next.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

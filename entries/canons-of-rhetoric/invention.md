@@ -53,20 +53,39 @@ Invention is tied to [logos](../persuasive-appeals/logos.md) and concerns what i
 
 Invention works best as a systematic search rather than waiting for inspiration: run the topics, ask the stasis questions, list what the audience already believes. It fails when writers stop at the first idea.
 
-## Example: brainstorming a proposal
+## Example: finding material for a proposal
 <!-- type: example -->
 
-Before drafting a proposal for a new onboarding course, a writer runs through causes (why do new hires struggle?), comparisons (what do peer companies do?) and consequences (what happens if nothing changes?). Each question turns up material.
+A training coordinator has to propose a new onboarding course and has one idea: new hires feel lost. Instead of drafting from that alone, the coordinator works through the topics of invention one at a time.
 
-## Machine rhetorics: generated invention
+Cause: why do new hires struggle? Exit interviews point to tools nobody explains. Comparison: what do peer companies do? Two run a week of supervised practice; one assigns a buddy. Consequence: what happens if nothing changes? Turnover in the first 90 days costs about $12,000 per hire. Definition: what counts as "onboarded"? The managers disagree, which is itself a finding. Testimony: three recent hires agree to be quoted. In an hour the coordinator has five lines of argument, and the proposal now leads with the cost figure instead of the feeling.
+
+## Machine rhetorics: a structured brainstorm
 <!-- type: machine-rhetorics -->
+
+Ask a model for "ideas for an onboarding proposal" and the list comes back generic: mentorship, clear documentation, regular check-ins. Ask it to work through cause, comparison, consequence and definition, using the exit interview notes pasted in, and the ideas come back tied to the case. The human still has to check each idea against the record and choose.
 
 **Claim:** Models are strong at producing many candidate ideas quickly, which makes them useful for invention when a human selects and checks.
 
 **Grounds:** Brainstorming is one of the most common uses of generative AI in writing, and running prompts through classical topics gives the brainstorm structure.
 
-> [!task]
-> Prompt pattern: "Generate ideas about [subject] using these topics: definition, comparison, cause and effect, consequence, testimony."
+**Qualifier:** The topics shape the search; the writer still checks every idea against the facts.
+
+The block below applies invention inside a larger prompt that already states the task.
+
+```markdown
+## Principle: invention
+Generate material for this piece by working through the topics of
+invention, one at a time.
+- For each topic (cause, comparison, consequence, definition,
+  testimony), give two or three ideas drawn from the Reference
+  material.
+- Mark any idea that is not supported by the Reference material.
+- Do not draft prose yet.
+
+## Reference: the case
+[Paste notes, data or interviews about the subject.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

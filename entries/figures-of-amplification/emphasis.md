@@ -52,17 +52,36 @@ Emphasis, from the Greek *phainein*, "to show," gives a quality prominence by tr
 
 Making a quality into the whole of a person or thing fixes it in the audience's mind. It overstates, and the overstatement is accepted only when the quality is the one that matters here.
 
-## Example: a recommendation letter
+## Example: one quality standing for the person
 <!-- type: example -->
 
-"In our lab, Sam was reliability itself: if Sam said a dataset was clean, no one checked it twice." The quality becomes the person.
+A lab manager writes a recommendation letter for a research assistant applying to graduate school. The first draft lists qualities: "Sam is reliable, careful, hardworking, intelligent and collaborative." Every letter the committee reads says something like this.
 
-## Machine rhetorics: see the set page
+The revision uses emphasis, letting one quality stand for the whole person: "In our lab, Sam was reliability itself. If Sam said a dataset was clean, nobody checked it twice, and in two years nobody had reason to." The quality becomes the substance of the person, and the second sentence gives the evidence that earns the claim. A reader remembers one strong quality with a story more readily than five adjectives, and the committee can picture Sam in its own lab.
+
+## Machine rhetorics: piling up qualities
 <!-- type: machine-rhetorics -->
+
+Asked for a strong recommendation, a model produces a list of virtues: dedicated, brilliant, passionate, detail-oriented. Emphasis picks one quality and commits to it, which a model will do when told which quality and given the evidence for it.
 
 **Claim:** Generated praise piles up qualities instead of making one stand for the whole.
 
 **Grounds:** Emphasis picks one quality and commits to it, which a list of five adjectives does not.
+
+The block below applies emphasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: emphasis
+Make one quality stand for the person or thing, and back it with
+evidence.
+- Use the single quality named in the Reference section.
+- State it as the substance of the subject, then give one concrete
+  case.
+- Leave out other adjectives of praise.
+
+## Reference: quality and evidence
+[Name the one quality and give a specific incident that shows it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

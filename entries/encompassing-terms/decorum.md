@@ -57,17 +57,34 @@ Decorum balances social, linguistic, aesthetic and ethical proprieties against o
 ## Example: a register mismatch
 <!-- type: example -->
 
-A cheerful, emoji-filled message announcing layoffs breaks decorum even if every fact in it is accurate. The same tone in a product launch post might fit perfectly.
+A company announces a reorganization that eliminates 40 positions. The draft announcement, written from the template the internal communications team uses for product launches, opens "Big news, team! 🎉 We're reshaping how we work so we can move faster than ever." Every fact in it is accurate.
+
+The draft fails on decorum before anyone reaches the facts. The occasion is a loss for the people affected and an anxiety for everyone else. The revision opens with the news itself and its human cost: "Today we are eliminating 40 positions, most of them in the regional sales offices. Everyone affected has been told in person." It states what support is offered and when the next all-hands meeting is. The same upbeat tone that broke decorum here would fit the launch post it was copied from.
 
 ## Machine rhetorics: register on autopilot
 <!-- type: machine-rhetorics -->
+
+Asked to "write an announcement about our reorganization," a model produces an upbeat message that frames job losses as an exciting opportunity. Asked to write for employees, some of whom have just lost their jobs, and told the tone the occasion requires, it produces a plain, direct message close to the revision above.
 
 **Claim:** Generated text tends toward one register, upbeat and helpful, regardless of occasion, which is a decorum failure in serious contexts.
 
 **Grounds:** Assistant-style output is shaped toward a friendly, positive tone, and that tone carries into contexts such as condolences or bad news unless the prompt specifies otherwise.
 
-> [!task]
-> Review pattern: before using a generated draft, ask whether its tone fits the occasion as well as the content.
+**Qualifier:** Even with the occasion named, check the opening and closing lines, where stock cheerfulness tends to return.
+
+The block below applies decorum inside a larger prompt that already states the task.
+
+```markdown
+## Principle: decorum
+Match the register to the occasion in the Reference section.
+- Name the news in the first sentence, without spin.
+- Use no exclamation marks, emoji or promotional phrasing for bad
+  news, loss or apology.
+- Close with what happens next for the reader, not with enthusiasm.
+
+## Reference: the occasion
+[Describe what happened, who is affected and how they are likely to feel.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

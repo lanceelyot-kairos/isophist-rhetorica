@@ -60,17 +60,36 @@ Hyperbole, from the Greek for "throwing over," is rhetorical exaggeration, often
 
 **Qualifier:** In writing a reader may act on, such as a report, a contract or a safety notice, hyperbole is read literally or read as unreliable, and either costs the writer.
 
-## Example: a team retrospective, done carefully
+## Example: hyperbole in speech, numbers in writing
 <!-- type: example -->
 
-"Onboarding felt like it took forever" is hyperbole a team can hear. In the written report, it becomes "Onboarding took six weeks against a planned two."
+At a team retrospective, a new hire says, "Onboarding felt like it took forever." Everyone laughs and nods. The exaggeration is heard as exaggeration; it tells the room how the experience felt, and nobody takes it as a measurement.
 
-## Machine rhetorics: superlatives
+When the retrospective becomes a written report for the department head, the facilitator converts the hyperbole: "Onboarding took six weeks against a planned two. New hires waited an average of nine days for system access." In speech among people who share the context, hyperbole carries feeling efficiently. In writing that goes to someone who was not there, the same words become a claim, and an unsupported one. The facilitator kept the feeling in a quoted line and gave the head the numbers.
+
+## Machine rhetorics: superlatives without the wink
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated marketing copy leans on superlatives ("the most powerful," "unparalleled") that function as hyperbole without the wink.
+Generated marketing copy leans on superlatives ("the most powerful," "unparalleled") that function as hyperbole without the wink. In a sales context these read as claims, and a careful buyer asks for proof. Asking a model to replace each superlative with the fact behind it produces copy that persuades by measurement.
+
+**Claim:** Generated marketing copy leans on superlatives that function as hyperbole without the wink.
 
 **Grounds:** Hyperbole with no audience awareness becomes a claim, and an unsupported one, which is why revision tools flag inflated superlatives.
+
+The block below applies hyperbole inside a larger prompt that already states the task.
+
+```markdown
+## Principle: hyperbole
+Replace each exaggeration or superlative in the draft with the
+specific fact behind it.
+- Use facts from the Reference section.
+- If no fact supports a superlative, remove it.
+- Keep at most one deliberate exaggeration, and only where the reader
+  will hear it as one.
+
+## Reference: facts
+[Paste the measurements, comparisons or figures available.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

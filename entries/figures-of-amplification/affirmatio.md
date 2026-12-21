@@ -51,17 +51,37 @@ Affirmatio, Latin for "assertion," is a general figure of emphasis: stating some
 
 Answering an unasked question gives a claim the force of a reply. It works when the audience half-held the doubt, and seems defensive when no one did.
 
-## Example: an incident report
+## Example: an incident report that clears the ground
 <!-- type: example -->
 
-"Yes, the backups ran every night. The failure was in restoring them." The "yes" treats the backups as disputed and clears them before the real finding.
+After a failed database restore, the operations team's incident report begins: "Yes, the backups ran every night. Every one of the last 30 completed and passed its checksum. The failure was in restoring them: the restore script pointed to a storage bucket that was retired in January."
 
-## Machine rhetorics: see the set page
+The opening "yes" treats a question no one has formally raised as if it had been asked, because everyone reading has it in mind. Executives heard "backup failure" and assumed the backups were missing. The affirmatio clears that assumption in the first sentence, with evidence, so the real finding arrives without competition. Without it, the report would spend two paragraphs before the reader stopped wondering about the wrong thing.
+
+## Machine rhetorics: answering a doubt no one has
 <!-- type: machine-rhetorics -->
+
+A model drafting the same report opens with "Contrary to some concerns, our team remains committed to data safety." The sentence answers a doubt nobody raised and, worse, plants one. Affirmatio works only when the doubt is real for this audience and the answer comes with evidence.
 
 **Claim:** Generated text often answers objections no one raised.
 
 **Grounds:** Affirmatio helps when the doubt is real for the audience; otherwise it plants a doubt the reader did not have.
+
+**Qualifier:** Ask the writer, not the model, which doubts the audience actually holds.
+
+The block below applies affirmatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: affirmatio
+Open by answering the one doubt named in the Reference section, with
+evidence, then move to the main finding.
+- Answer only that doubt. Do not raise others.
+- Give the evidence in the same sentence or the next.
+- Keep the answer to two sentences.
+
+## Reference: the doubt
+[State the doubt this audience already holds and the evidence that answers it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

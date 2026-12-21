@@ -51,17 +51,34 @@ Restrictio, from the Latin *restringere*, "to restrain," makes an exception to a
 
 An exception added after the fact can rescue a claim that was too broad, or, as in Silva's example, rescue the speaker. Placed after a sweeping statement, it shows the speaker knows the limits of their claim.
 
-## Example: a migration notice
+## Example: an exception that keeps the claim true
 <!-- type: example -->
 
-"Every page moves to the new site on Monday, except the archived release notes, which stay where they are until June." The exception keeps the broad claim true.
+A web team announces a site migration: "Every page moves to the new site on Monday, except the archived release notes, which stay where they are until June." The broad claim is simple and memorable; the exception keeps it true.
 
-## Machine rhetorics: see the set page
+Without the restrictio, customers who bookmarked old release notes would find broken links and conclude the migration failed. With a hedge in place of the exception ("most pages will likely move"), readers would not know what to expect. Restrictio states the claim with full confidence and then names exactly where it does not hold, which is clearer than either overclaiming or blanket hedging.
+
+## Machine rhetorics: omitting or hedging
 <!-- type: machine-rhetorics -->
+
+Generated announcements tend to fail in one of two directions. Either the exception is omitted ("All pages move Monday") or every claim is hedged ("Most content should be migrated"). Restrictio states the claim and then the specific exception, which a model will do when the exception is given.
 
 **Claim:** Generated text either omits exceptions or hedges every claim in advance.
 
 **Grounds:** Restrictio states the claim and then names the specific exception, which is clearer than blanket hedging.
+
+The block below applies restrictio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: restrictio
+State the main claim plainly, then name each exception in the
+Reference section.
+- Do not hedge the main claim.
+- Give each exception its scope and, if known, its date.
+
+## Reference: claim and exceptions
+[State the general claim and list the exceptions.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

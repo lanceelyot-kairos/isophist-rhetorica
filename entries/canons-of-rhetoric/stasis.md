@@ -66,20 +66,39 @@ Which stasis a case turns on decides the arguments to develop and how to arrange
 
 Stasis saves effort by showing where disagreement actually lies. Teams often argue about quality (should we?) when they still disagree about facts (what happened?).
 
-## Example: a product dispute
+## Example: finding the real disagreement
 <!-- type: example -->
 
-Two teams argue about a feature. Stasis questions show they agree it shipped late (fact) and that it was late (definition), but disagree on whether lateness was justified by quality (quality). The meeting can skip the first two questions.
+Two teams have argued for three meetings about the March release. Engineering says it shipped late because of quality work; product says the delay cost a customer renewal. A facilitator walks the stasis questions in order before anyone argues again.
+
+Fact: did the release ship late? Both agree it shipped on April 9, two weeks after the March 26 target. Definition: was that "late"? Both agree; the target date was committed to the customer in writing. Quality: was the delay justified? Here they split. Engineering points to four critical bugs fixed in those two weeks; product points to the lost renewal worth $180,000. Jurisdiction: is this the right group to decide? Yes, but the release policy itself belongs to the steering committee. The fourth meeting takes twenty minutes, because it starts at the quality question and ends by sending a policy question to the right group.
 
 ## Machine rhetorics: finding the issue in a thread
 <!-- type: machine-rhetorics -->
+
+A manager pastes a 60-message thread into a model and asks for a summary. The summary goes speaker by speaker and reports that "the teams have differing views on the release." Asked instead to locate the stasis, the model reports that the parties agree on the dates and the commitment and disagree only on whether the quality fixes justified the delay.
 
 **Claim:** The stasis questions make a usable prompt for summarizing long disputes, because they ask where the disagreement sits rather than what everyone said.
 
 **Grounds:** Summaries organized by speaker or chronology often miss the point at issue; a stasis frame forces the summary to locate it.
 
-> [!task]
-> Prompt pattern: "For this thread, state what the parties agree on and where they disagree: on facts, definitions, the rightness of the action, or who should decide."
+**Qualifier:** The model can misplace the stasis if a thread argues several issues at once; check its quotations.
+
+The block below applies stasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: stasis
+Summarize this dispute by its stasis, not by speaker or chronology.
+- Work through fact, definition, quality and jurisdiction in that
+  order.
+- For each, state what the parties agree on and quote one message that
+  shows it.
+- Name the first point where they disagree. That is the point at
+  issue.
+
+## Reference: the dispute
+[Paste the thread, meeting notes or messages.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

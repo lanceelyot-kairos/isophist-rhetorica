@@ -51,17 +51,34 @@ Epitasis, Greek for "a stretching," adds a concluding sentence that does nothing
 
 A short emphatic tag closes off excuses and signals that the writer means it. Used often, it becomes nagging.
 
-## Example: a deadline reminder
+## Example: a tag that closes a loophole
 <!-- type: example -->
 
-"Submit your timesheets by Friday at noon. Not Friday evening." The tag forecloses the likely misreading.
+A payroll coordinator sends the reminder every two weeks: "Submit your timesheets by Friday at noon." Every cycle, a dozen people submit Friday evening, and payroll runs late. The next reminder adds epitasis: "Submit your timesheets by Friday at noon. Not Friday evening."
 
-## Machine rhetorics: emphatic one-liners
+The added sentence repeats the deadline in a sharper form, and it is aimed at the exact misreading the coordinator has seen. Late submissions drop to two. An emphatic tag works here because it is short, because it addresses a known behavior and because it adds a contrast the first sentence did not state. The same tag added to every reminder about everything would soon stop working.
+
+## Machine rhetorics: emphatic closers
 <!-- type: machine-rhetorics -->
 
-**Claim:** The short emphatic closer ("And that matters.") is a recognized pattern in generated prose, and often adds no information.
+Generated prose often ends paragraphs with a short emphatic line: "And that matters." "This changes everything." These are epitasis without a loophole to close. Asking for a tag only where there is a likely misreading, and naming that misreading, keeps the figure useful.
+
+**Claim:** The short emphatic closer is a recognized pattern in generated prose, and often adds no information.
 
 **Grounds:** Epitasis earns its place when the tag closes a real loophole, as in the example above, and is padding when it only restates.
+
+The block below applies epitasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epitasis
+Add one emphatic closing tag only if the Reference section names a
+likely misreading.
+- Make the tag short and aimed at that misreading.
+- Do not end other sentences or paragraphs with emphatic one-liners.
+
+## Reference: likely misreading
+[Describe what readers have gotten wrong before.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
