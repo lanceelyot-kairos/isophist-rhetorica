@@ -74,8 +74,12 @@ def main():
             errors.append(f"{rel}: silva_url set but attribution line missing or changed")
         found = set()
         lines = body.split("\n")
+        in_fence = False
         for i, line in enumerate(lines):
-            if not line.startswith("## "):
+            if line.startswith("```"):
+                in_fence = not in_fence  # skip headings inside code blocks, such as prompt blocks
+                continue
+            if in_fence or not line.startswith("## "):
                 continue
             heading = line[3:]
             if any(heading.startswith(label + ":") for label in SCHEMA["old_labels"]):

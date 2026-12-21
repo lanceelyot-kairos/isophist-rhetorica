@@ -41,6 +41,7 @@ Current state, for whoever picks up the work next.
 - Silva Rhetoricae is a credited source, rewritten, never copied (Lance, 2026-12-16).
 
 ## Waiting on Lance
+- Proposed pattern, sample only (2026-12-21, from Lance's review feedback): `entries/branches-of-oratory/branches-of-oratory.md` now has (1) one developed workplace scenario with a short worked passage for each member, marked "Our reading", and (2) a machine-rhetorics part with a worked AI example, a qualified claim and a fenced, information-typed prompt block (`## Principle:` and `## Reference:` sections) that applies the term. Lance leans toward a prompt block over a full prompt. Not rolled out; rollout to all entries needs his go with a size estimate. The linter now skips headings inside fenced code blocks.
 - Review of the content model and the pilot entries.
 - Field names, and the `progymnasma-` id prefix used to avoid clashes with future figure entries (encomium, proverb, ekphrasis).
 - The relation set in `ontology/relations.yaml`.
