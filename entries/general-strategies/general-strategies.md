@@ -50,12 +50,23 @@ Silva groups two further strategies with them. [Amplification](amplification.md)
 
 The four changes are a complete toolkit for revision: any edit to a sentence is some mix of adding, cutting, moving and swapping. Naming the operation makes revision deliberate. "This sentence needs a transposition" is a more useful note than "this sentence feels off."
 
+## Example: four operations on one paragraph
+<!-- type: example -->
+
+An editor revises an installation paragraph. [Subtraction](subtraction.md) cuts "In order to begin the process of." [Addition](addition.md) adds the missing step: confirm the backup restores. [Transposition](transposition.md) moves the warning's consequence to the end. [Substitution](substitution.md) replaces "performance degradation" with "eight-second load times."
+
+Every edit is one of the four operations. Naming them lets an editor explain each change and lets a writer apply them deliberately.
+
 ## Machine rhetorics: the four changes as edit operations
 <!-- type: machine-rhetorics -->
+
+Asked to "improve this paragraph," a model applies all four operations at once and the writer cannot tell what changed or why. Asking for one operation at a time, subtract, then add, then reorder, then substitute, makes each change visible and reversible.
 
 **Claim:** The four categories of change match the basic operations of text editing and of model-assisted revision.
 
 **Grounds:** Insert, delete, move and replace are the primitive edits in any text system, and they are also the clearest instructions to give a model. "keep everything, but transpose the second and third paragraphs" gets a controlled revision, where "make it flow better" invites the model to rewrite everything.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

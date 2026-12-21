@@ -51,12 +51,23 @@ Silva does not group these figures; this collection files them here by function:
 
 Balance reads as fairness and control. In workplace writing it shows up in comparisons, pros and cons, and options papers. It turns into false balance when two sides are weighed as equal that are not.
 
+## Example: balance where the evidence is balanced
+<!-- type: example -->
+
+A team writes a decision record on whether to rewrite a legacy service. The evidence really is balanced: the rewrite would cut maintenance time but delay two features. The writer uses [in utramque partem](in-utramque-partem.md) to argue both sides fully, then states the trade-off as an [antithesis](antithesis.md): "Rewrite now and lose a quarter; wait and lose a day a week." The recommendation follows.
+
+A month later, the same writer drafts a security review where the evidence is not balanced: the old encryption library has a known flaw. The writer does not balance it. Balance is a figure for balanced cases, and using it on a lopsided one misleads the reader.
+
 ## Machine rhetorics: false balance
 <!-- type: machine-rhetorics -->
+
+Asked to evaluate whether to keep a library with a known security flaw, a model presents "considerations on both sides." The balance suggests a close call where there is none. A prompt that says when the evidence favors one side, and asks for the case to be stated that way, prevents false balance.
 
 **Claim:** Generated text defaults to balance, presenting "both sides" even where the evidence is lopsided.
 
 **Grounds:** Models are shaped toward even-handedness. Balance is a figure to choose, and the choice should follow the evidence.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

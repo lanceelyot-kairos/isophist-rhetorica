@@ -49,12 +49,23 @@ The classical oration had six parts, the core of the canon of [arrangement](../c
 
 Many professional genres still follow this order: a proposal's background, scope, justification, risks and call to action map closely onto it. The order is a default, not a rule, and documents for busy readers often move the conclusion to the top.
 
+## Example: a proposal in six parts
+<!-- type: example -->
+
+A proposal for a new documentation platform follows the classical parts. The [exordium](exordium.md) states the purpose and the writer's credibility in two sentences. The [narratio](narratio.md) describes the current process and its cost. The [partitio](partitio.md) lists three findings. The [confirmatio](confirmatio.md) gives the evidence. The [refutatio](refutatio.md) answers the cost and disruption objections. The [peroratio](peroratio.md) names the decision and its deadline.
+
+The parts give a persuasive document its skeleton. Each has its own job, and a proposal that skips one leaves a question unanswered.
+
 ## Machine rhetorics: a skeleton for generation
 <!-- type: machine-rhetorics -->
+
+A model asked for a proposal in one pass tends to overbuild the background, skip the refutation and end with a restating summary. Generating the proposal part by part, with each part's job named, produces a draft the writer can check section by section.
 
 **Claim:** The six parts make a reliable skeleton for generating persuasive documents section by section.
 
 **Grounds:** Asking a model for each part separately, with its job stated, avoids the drift and repetition common in single-pass long drafts.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

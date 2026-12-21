@@ -58,8 +58,17 @@ Know where the repetition falls. Many of these figures differ only by position: 
 
 Keep one word for one thing. In technical and professional writing, repeating a key term exactly is a form of precision, and varying it for style is a source of confusion. See [ploce](ploce.md).
 
+## Example: repetition that helps and repetition that hurts
+<!-- type: example -->
+
+A policy uses [ploce](ploce.md), "contractor" every time, and questions drop. A security reminder uses [symploce](symploce.md): "Lock your screen at your desk. Lock your screen in meetings. Lock your screen at home." A weekly update falls into [homiologia](homiologia.md), every paragraph opening the same way, and stops being read.
+
+Repetition is the largest set in the collection because it does so many jobs: clarity, emphasis, memory and, when it goes wrong, tedium. The test is whether the repeated element carries meaning.
+
 ## Machine rhetorics: repetition, penalized and overused
 <!-- type: machine-rhetorics -->
+
+Generated text has an uneven relationship with repetition. It avoids repeating key words, which works against ploce and traductio, and overuses a few repetitive structures, which produces anaphora and tricolon by habit. Asking for the key term to stay fixed and the structures to vary addresses both.
 
 **Claim:** AI-generated text has an uneven relationship with repetition. It avoids repeating words but overuses a few repetitive structures.
 
@@ -69,6 +78,8 @@ Keep one word for one thing. In technical and professional writing, repeating a 
 
 > [!principle]
 > Use this set as a vocabulary for revising AI drafts: name the repetition you see, decide whether it was chosen, and keep it only if it does work for the reader.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

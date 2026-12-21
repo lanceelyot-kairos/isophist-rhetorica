@@ -89,12 +89,23 @@ Emotion in professional writing is not a lapse in professionalism. A safety noti
 
 **Qualifier:** When the feeling outruns the facts, the audience notices and discounts both the feeling and the writer.
 
+## Example: feeling grounded in a fact
+<!-- type: example -->
+
+A fundraising letter uses [pathopoeia](pathopoeia.md): one volunteer's eleven van trips in an ice storm. A security advisory uses [paraenesis](paraenesis.md): the harm, the date and the ten-minute fix. A director's note after a cancelled project uses [paramythia](paramythia.md): the loss named and the surviving work credited.
+
+Each figure in this set moves feeling, and each works because the feeling rests on something specific and true. The same figures with stock language ("heartbreaking," "may potentially cause issues," "every setback is an opportunity") move nobody.
+
 ## Machine rhetorics: manufactured feeling
 <!-- type: machine-rhetorics -->
+
+Generated text tends toward two failures with pathos: flat neutrality where feeling is called for, and stock intensity where it is not. Supplying the specific scene, harm or loss, and naming the figure, gives the model something real to shape.
 
 **Claim:** Generated text tends toward two failures with pathos: flat neutrality where feeling is called for, and stock intensity ("truly heartbreaking," "incredibly exciting") where it is not.
 
 **Grounds:** Models are shaped toward an even, agreeable register, and the emotional phrases they do use are the most common ones. Naming the specific figure wanted (a warning, a plea, a lament) gives a model a structure for feeling rather than a set of intensifiers.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

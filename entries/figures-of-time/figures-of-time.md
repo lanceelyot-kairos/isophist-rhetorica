@@ -45,12 +45,23 @@ Silva also lists these, filed in other sets here: [chronographia](../figures-of-
 
 Figures of time move the audience's sense of when they are. Bringing the future into the present makes an outcome feel settled; keeping an old name keeps an old identity alive. Both work by changing what feels already true.
 
+## Example: tense in a launch memo
+<!-- type: example -->
+
+A launch memo uses [prolepsis](prolepsis.md): it states the goal in the future tense with a date, then describes the finished state in the present tense to make it vivid. A product page uses [ampliatio](ampliatio.md), keeping an old tool name for compatibility and saying why.
+
+Both figures play with time in naming and tense. Both need a marker that tells readers what is now and what is planned.
+
 ## Machine rhetorics: tense as framing
 <!-- type: machine-rhetorics -->
+
+Tense choices in generated announcements often state planned work as done: "The new portal gives users..." for a feature still in development. Asking for the date first and for clear markers of what exists now prevents the confusion.
 
 **Claim:** Tense choices in generated announcements often state planned work as done.
 
 **Grounds:** "The new portal gives users..." for a feature still in development is prolepsis by default rather than by choice. Readers act on tense, so it needs checking.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -47,12 +47,23 @@ Gorgias of Leontini (fifth century BCE) was among the earliest Greek orators and
 
 The Gorgianic style shows what happens when sound and symmetry carry an argument: it dazzles and it invites suspicion. Plato's attacks on the sophists are partly attacks on this style. Used sparingly, the same figures give a line weight; stacked, they read as performance.
 
+## Example: sound and balance in one line
+<!-- type: example -->
+
+A product team's principle, "Ship the fix, not the fuss," uses [parechesis](parechesis.md), matching sounds. Its release notes use [parisosis](parisosis.md), clauses close in length with the most important item last and slightly longer.
+
+The Gorgianic figures make prose sound crafted through sound echo and balance. Used once, they make a line memorable. Used throughout, they make text sound mechanical.
+
 ## Machine rhetorics: symmetry by default
 <!-- type: machine-rhetorics -->
+
+Generated prose overuses Gorgianic figures, especially antithesis and balanced clauses. A reviser can keep one deliberate instance and vary the rest.
 
 **Claim:** Generated prose overuses Gorgianic figures, especially antithesis and balanced clauses.
 
 **Grounds:** "not X but Y" constructions and matched pairs are among the most recognized patterns in machine text. Gorgias is the ancestor of a pattern readers now associate with machines.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

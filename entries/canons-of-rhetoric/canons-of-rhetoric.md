@@ -53,12 +53,23 @@ Within invention: [stasis](stasis.md), the questions that locate the point at is
 
 The canons map well onto a modern writing process: research, outline, draft, manage knowledge, publish. Memory, the most neglected canon, returns in knowledge management, where what a writer or organization has stored shapes what it can say.
 
+## Example: one proposal through five canons
+<!-- type: example -->
+
+A documentation lead has a week to write a proposal for a new authoring tool. Invention comes first: support logs, writer time sheets and a pilot team's results supply the arguments. Arrangement puts the strongest number first and the cost second. Style keeps the sentences plain, because the readers are finance staff. Memory is the team's library of past proposals, where the lead finds last year's approved format. Delivery is a two-page PDF sent before the budget meeting, with a one-slide summary for the meeting itself.
+
+Each canon is a separate decision, and the proposal fails if any one is skipped. The [invention](invention.md), [arrangement](arrangement.md) and [style](style.md) pages each work through their part in more detail.
+
 ## Machine rhetorics: the canons in an AI workflow
 <!-- type: machine-rhetorics -->
+
+A writer asks a model to "write a proposal for a new authoring tool" in one request. The draft invents plausible numbers (invention), buries the cost (arrangement) and opens with marketing language (style). Splitting the request by canon, first the arguments from supplied data, then an outline, then the prose, then the format, lets the writer check each step.
 
 **Claim:** AI-assisted writing workflows can be analyzed canon by canon, and each canon fails differently.
 
 **Grounds:** Models are often used for invention (brainstorming) and style (drafting and revising), while arrangement suffers in long outputs, memory depends on what the model is given and delivery depends on where the text is published.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

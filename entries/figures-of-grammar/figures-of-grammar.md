@@ -47,12 +47,23 @@ Silva also lists these figures of grammar, filed in other sets here: [anacolutho
 
 The same move can be a figure or an error. Whether readers take a grammatical oddity as deliberate depends on context and on the writer's credibility, which is why bending grammar is riskier in workplace prose than in a speech.
 
+## Example: grammar bent on purpose and by accident
+<!-- type: example -->
+
+An interface writer uses [enallage](enallage.md), changing "You entered an invalid date" to "That date isn't available," to avoid blaming the user. The same team's training script keeps a customer's "Me and my manager tried that" ([antiptosis](antiptosis.md)) so the scenario sounds real. The cover letter of a job applicant on the same team contains an accidental [solecism](solecism.md) that costs credibility.
+
+The figures of grammar depart from standard grammar, and the difference between figure and fault is intent and context.
+
 ## Machine rhetorics: correct by default
 <!-- type: machine-rhetorics -->
+
+Generated text is grammatically conventional almost all the time. A writer who wants a deliberate departure, natural dialogue or a softer construction, has to ask for it, and should keep it where it fits.
 
 **Claim:** Generated text is grammatically conventional almost all the time, so figures of grammar in it are rare.
 
 **Grounds:** When a writer wants a grammatical figure, they will usually add it in revision, and they will need the reader to see it as a choice.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

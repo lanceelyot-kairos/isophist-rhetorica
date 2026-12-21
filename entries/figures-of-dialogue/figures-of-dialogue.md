@@ -49,12 +49,23 @@ Silva relates these, filed in other sets here: [anthypophora](../figures-of-refu
 
 An audience that is asked to judge has a stake in the answer. These figures turn listeners into participants, which raises attention and agreement when the questions are fair and raises suspicion when the answer is obviously rigged.
 
+## Example: an FAQ and a workshop opener
+<!-- type: example -->
+
+A help center rewrites its billing FAQ as [dianoea](dianoea.md): real questions from support logs, answered in order, building toward the decision to upgrade. The same team runs a workshop for customers and opens with [communicatio](communicatio.md): "You've all been surprised by a bill. What surprised you?" The answers become the agenda.
+
+Both figures bring the audience's voice into the text. The FAQ borrows their questions; the workshop asks for their answers in the room. Each works because the questions are real, not invented to sound engaging.
+
 ## Machine rhetorics: simulated dialogue
 <!-- type: machine-rhetorics -->
+
+Chat interfaces made dialogue the default form of machine text, and a model ends replies with a question by habit. An FAQ prompt that supplies real questions from logs, rather than asking the model to invent likely ones, keeps the dialogue honest.
 
 **Claim:** Chat interfaces made these figures the default form of machine text, since every exchange is a dialogue.
 
 **Grounds:** A model's question back to the user ("Would you like me to...?") is communicatio. The figure is useful when it asks for a real decision and is filler when it asks nothing.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

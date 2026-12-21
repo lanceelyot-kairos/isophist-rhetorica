@@ -53,12 +53,23 @@ The [progymnasmata](../progymnasmata/progymnasmata.md) form their own set: the f
 
 The sequence matters more than any single method. Analysis without composing produces critics who cannot write; composing without models produces writers who repeat their own habits. The old order, from observing to imitating to composing on one's own, still describes how people learn a new genre at work.
 
+## Example: a new writer's first quarter
+<!-- type: example -->
+
+A documentation team trains a new writer. [Rhetorical analysis](rhetorical-analysis.md): the writer marks up three praised release notes. [Imitation](imitation.md): the writer drafts new notes in the same form. [Copia](copia.md): the writer writes ten versions of a difficult sentence. [Rhetorical exercises](rhetorical-exercises.md): the writer turns a policy memo into an FAQ and a banner.
+
+The pedagogy moves from studying models to producing work. Each method builds on the one before, and together they develop the [rhetorical ability](rhetorical-ability.md) that a style guide alone cannot.
+
 ## Machine rhetorics: analysis and genesis with a model
 <!-- type: machine-rhetorics -->
+
+A model can support every step: analyzing models with supplied terms, producing variations for copia, changing forms in exercises. The writer still has to choose, judge and revise, which is the part the pedagogy was designed to train.
 
 **Claim:** Ramus's pair of analysis and genesis describes a sound way to work with a language model.
 
 **Grounds:** Writers who first ask a model to analyze strong examples (name the moves, the structure, the figures) and then compose with those moves in view get better drafts than writers who ask for a finished text outright. The analysis step gives both writer and model shared terms for revision.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

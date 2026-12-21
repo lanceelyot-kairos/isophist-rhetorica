@@ -46,12 +46,23 @@ Aristotle called these "artistic" proofs, found through the art of rhetoric, in 
 
 The appeals are a checklist for both analysis and drafting: what reasons does this text give, what feelings does it engage, and why should readers trust its author? Most weak professional writing fails on one appeal, often ethos, while the writer assumes the logos will carry it.
 
+## Example: three appeals in one fundraising page
+<!-- type: example -->
+
+A library's fundraising page uses all three appeals. [Pathos](pathos.md): one student's account of finishing a degree on borrowed laptops. [Logos](logos.md): 300 laptops lent last year, 80 percent to students. [Ethos](ethos.md): the page names the program director and links to last year's spending report.
+
+Each appeal does a different job, and the page needs all three. Without the story, the numbers are cold; without the numbers, the story is an anecdote; without the director and the report, donors cannot trust either.
+
 ## Machine rhetorics: three appeals, unevenly supplied
 <!-- type: machine-rhetorics -->
+
+A model drafting the page supplies logos and stock pathos readily, "life-changing support for students in need," and has no ethos to offer, because ethos depends on a real person's record. The writer supplies the account, the numbers and the accountable name.
 
 **Claim:** Generated persuasive text supplies logos and generic pathos readily but struggles with ethos, which depends on a real speaker's record.
 
 **Grounds:** A model can produce reasons and emotional language, but credibility rests on who is speaking and what they have done, which the model does not know unless told.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

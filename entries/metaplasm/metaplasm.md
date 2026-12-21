@@ -63,14 +63,25 @@ Silva does not group these figures; this collection files them here by function:
 
 The metaplasms come in pairs of opposites by position: [prothesis](prothesis.md) and [aphaeresis](aphaeresis.md) at the beginning, [epenthesis](epenthesis.md) and [syncope](syncope.md) in the middle, [paragoge](paragoge.md) and [apocope](apocope.md) at the end, [diastole](diastole.md) and [systole](systole.md) for length. Seeing them as a grid makes them easy to learn and shows that the same tool serves verse, dialect, wordplay and, by accident, error.
 
+## Example: changed words and the reader who searches
+<!-- type: example -->
+
+A team shortens "documentation" to "docs" ([apocope](apocope.md)) in navigation and keeps the full word in titles. A tourism campaign uses "Nawlins" ([synaeresis](synaeresis.md)) in a headline for locals and "New Orleans" in the guide. A voice script writes "you're all set" ([episynaloephe](episynaloephe.md)) so it sounds natural.
+
+Each metaplasm changes a word's form. The change carries tone, but it also changes what a search system sees, so the standard form usually needs to appear somewhere nearby.
+
 ## Machine rhetorics: string changes
 <!-- type: machine-rhetorics -->
+
+A metaplasm turns a word into a different string, which search and retrieval systems may not connect to the original. Keeping the standard form in titles and metadata serves people and systems.
 
 **Claim:** Metaplasms matter to machine readers because they change the word a system sees.
 
 **Grounds:** A metaplasm turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
 
 **Qualifier:** Brand names and informal registers use metaplasm on purpose ("Flickr," "gonna"), and models reproduce those forms well when they appear in their sources.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

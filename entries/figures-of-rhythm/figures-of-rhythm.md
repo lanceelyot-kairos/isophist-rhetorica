@@ -52,12 +52,23 @@ Silva does not group these figures; this collection files them here by function:
 
 Rhythm tells the reader how fast to go. Long joined clauses slow the reader for weighing; short unjoined phrases speed the reader toward a conclusion. Matching the pace to the content is part of clarity, not decoration.
 
+## Example: rhythm in one incident summary
+<!-- type: example -->
+
+An incident summary uses [articulus](articulus.md) for the response, "Rollback, restart, verify: twelve minutes," to match its speed. The quality policy uses [membrum](membrum.md), three clauses each completing the last. The keynote retelling the incident uses a [period](period.md) that holds its point until the final clause.
+
+The figures of rhythm shape how text moves. Each fits a different setting: the summary is read quickly, the policy is quoted and the keynote is heard.
+
 ## Machine rhetorics: uniform rhythm
 <!-- type: machine-rhetorics -->
+
+Generated prose often has a uniform rhythm: sentences of similar length, clauses joined the same way. Varying sentence length and choosing one rhythmic figure for the key moment are revisions a writer adds.
 
 **Claim:** Generated prose often has a uniform rhythm: sentences of similar length, clauses joined the same way.
 
 **Grounds:** Sentence-length variance is one of the signals readers and detectors use for machine text. Deliberate shifts between membrum and articulus are a revision move with a name.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

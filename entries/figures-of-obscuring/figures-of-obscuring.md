@@ -50,12 +50,23 @@ Silva also lists [skotison](../figures-of-vice/skotison.md), purposeful obscurit
 
 Obscurity has uses: it protects a speaker who cannot speak openly, rewards an audience that decodes it, and makes a point stick through the effort of understanding. It fails whenever the audience needed the plain meaning, which in professional writing is most of the time.
 
+## Example: veiling a message for a known audience
+<!-- type: example -->
+
+A manager uses [schematismus](schematismus.md) to tell a team that the last estimate was too optimistic without naming the person who made it. A departing lead uses [noema](noema.md) in a farewell note that insiders read one way and outsiders another. A conference teaser uses [enigma](enigma.md) to invite the audience to solve a riddle.
+
+Each figure in this set hides meaning on purpose, and each depends on an audience that knows enough to find it. The same lines sent to strangers would either confuse or say nothing.
+
 ## Machine rhetorics: decoding and encoding
 <!-- type: machine-rhetorics -->
+
+Models decode familiar allegory and riddles well and encode new ones poorly, because a fresh veil depends on what this audience already knows. A writer has to supply the shared knowledge; the model can only arrange it.
 
 **Claim:** Models decode familiar allegory and riddles well and encode new ones poorly.
 
 **Grounds:** A fresh riddle depends on knowing what this audience will and will not see, which is a judgment about people the model does not have. Generated allegory tends toward the stock vehicles: journeys, ships, gardens.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

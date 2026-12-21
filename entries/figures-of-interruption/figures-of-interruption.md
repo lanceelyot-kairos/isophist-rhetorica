@@ -51,12 +51,23 @@ Silva also lists these figures of interruption, filed in other sets here: [aposi
 
 Interruptions imitate speech and thought, which rarely run in straight lines. In professional writing, they are also a cost: each one asks the reader to hold the main sentence open. Plain-language guides limit them for that reason.
 
+## Example: sorting the asides in a policy
+<!-- type: example -->
+
+An editor reviews a training policy with five asides in one paragraph. One is [parembole](parembole.md), an insertion about the subject that the reader needs: who counts as an employee. Two are [parenthesis](parenthesis.md), side comments the reader can skip. Two nest inside each other, and the editor pulls them out into their own sentences.
+
+The figures of interruption break the flow of a sentence. Some breaks carry information at the point of need; others delay it. The editor keeps the parembole, shortens one parenthesis, cuts the other and untangles the nest.
+
 ## Machine rhetorics: dashes and asides
 <!-- type: machine-rhetorics -->
+
+Generated prose uses dash-set asides heavily, which is one of its most recognized marks. A model can sort asides by whether they speak to the subject when asked, which gives a reviser a quick first pass.
 
 **Claim:** The dash-set aside is one of the most recognized marks of generated prose.
 
 **Grounds:** Revision guides for AI-assisted writing, including Lance's, flag heavy dash use. The figure is parenthesis, and the fix is deciding whether each aside belongs in the sentence, in its own sentence, or nowhere.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

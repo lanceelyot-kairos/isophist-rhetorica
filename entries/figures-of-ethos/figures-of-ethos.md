@@ -64,12 +64,23 @@ Silva does not group these figures; this collection files them here by function:
 
 A figure builds credibility when it shows the audience something true about the speaker: knowledge, modesty, judgment. It damages credibility when the audience notices the figure before the point, because then the speaker seems to be performing.
 
+## Example: building credibility in a hard email
+<!-- type: example -->
+
+A team lead writes to a client after a missed deadline. [Martyria](martyria.md): "I've run eleven migrations like this one, and this is the first that slipped." [Paromologia](../figures-of-reasoning/paromologia.md) admits the delay plainly. [Euche](euche.md) makes one checkable promise: the new date, with a daily update until then. The client renews.
+
+The figures of ethos build the speaker's credibility in the text. They work only when the experience is real, the admission is honest and the promise can be kept.
+
 ## Machine rhetorics: credibility signals in generated text
 <!-- type: machine-rhetorics -->
+
+A model drafting the same email produces assurances ("We remain fully committed to your success") and borrowed credibility ("Industry experience shows...") without a real record behind them. The writer has to supply the experience and the promise; the model can arrange them.
 
 **Claim:** Generated text often borrows the surface signals of ethos (citations, hedges, modest asides) without the knowledge behind them.
 
 **Grounds:** Readers increasingly treat these signals as a pattern rather than as evidence, so a figure of ethos in a generated draft works only when a human can stand behind it.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

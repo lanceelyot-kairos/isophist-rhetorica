@@ -50,12 +50,23 @@ Silva does not group these figures; this collection files them here by function:
 
 Sound matters even in silent reading; readers hear prose. In professional writing, sound figures appear mostly in names, slogans and headlines, where memorability counts.
 
+## Example: sound for listeners
+<!-- type: example -->
+
+A design spec names interface sounds by [onomatopoeia](onomatopoeia.md): "the ping," "the thunk." A podcast host uses [tasis](tasis.md), stretching a product name so listeners remember it. Both figures serve readers and listeners who hear the words, not just see them.
+
+Sound figures matter most where text is spoken or where sound is the subject. In silent reading, they are a small pleasure; in audio, they carry meaning.
+
 ## Machine rhetorics: reading aloud
 <!-- type: machine-rhetorics -->
+
+Models do not hear their output, so sound effects in generated text are side effects of common phrasing rather than choices. Scripts for audio should be read aloud and marked for any intended sound effect.
 
 **Claim:** Models do not hear their output, so sound effects in generated text are side effects of common phrasing rather than choices.
 
 **Grounds:** Reading a draft aloud remains a human step in revision.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

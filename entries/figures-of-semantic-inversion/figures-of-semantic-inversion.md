@@ -59,12 +59,23 @@ Silva does not group these figures; this collection files them here by function:
 
 Inversion asks the reader to see past the literal words, which flatters readers who get it and misleads those who don't. In workplace writing, especially across cultures or in text without tone of voice, irony is among the riskiest figures to use.
 
+## Example: inversion that does not travel
+<!-- type: example -->
+
+A team calls its nine-month project "the quick fix," an [antiphrasis](antiphrasis.md) that confuses executives. A channel post, "Great, another reorg," is [irony](irony.md) a new hire reads as approval. A code review comment is [sarcasmus](sarcasmus.md) the author reads as contempt.
+
+Each figure in this set says something whose meaning is reversed by context. They work among people who share that context and misfire everywhere else, which is why written workplace text needs them less than speech does.
+
 ## Machine rhetorics: literal reading
 <!-- type: machine-rhetorics -->
+
+Models handle common irony better than they once did, but still misread inversion that depends on context the text does not state. Summaries of conversations can report ironic remarks as sincere. A human reviewer should check summaries of tense or joking exchanges.
 
 **Claim:** Models handle common irony and sarcasm better than they once did, but still misread inversion that depends on context the text does not state.
 
 **Grounds:** For summaries of meetings or messages, irony is a known failure point, so check any summary that quotes a sarcastic remark as a plain claim.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

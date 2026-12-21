@@ -58,12 +58,23 @@ Silva does not group these figures; this collection files them here by function:
 
 These tropes are not decoration: they shape how readers understand abstract things. Calling a codebase "legacy" or "debt," or a team "a family," frames every decision that follows. Choosing the comparison is choosing the argument.
 
+## Example: choosing the comparison for the reader
+<!-- type: example -->
+
+A support writer has to explain caching to three audiences. For customers, a [simile](simile.md): a cache is like keeping today's files on the desk instead of in the archive. For a sales deck, a [metaphor](metaphor.md): the cache is the product's short-term memory. For new engineers, a [conceit](conceit.md) that extends the desk image into rules about what goes on the desk and when it gets cleared.
+
+Each figure in this set compares, and they differ in how explicit and how extended the comparison is. The writer chooses by how much the reader needs to see the mapping: customers need it stated, engineers need it extended into rules.
+
 ## Machine rhetorics: metaphors that steer
 <!-- type: machine-rhetorics -->
+
+A model asked to explain caching "with a comparison" reaches for the most common analogy, often a library or a fridge, for every audience. Naming the figure (simile, metaphor or extended conceit) and the reader's field in the prompt produces a comparison fitted to each audience.
 
 **Claim:** Generated prose reaches for a small set of stock metaphors (journeys, landscapes, tapestries, toolkits) that steer meaning without being noticed.
 
 **Grounds:** Lance's style rules list several such words to avoid. The fix is not to remove tropes but to choose them, so each comparison fits the claim it carries.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

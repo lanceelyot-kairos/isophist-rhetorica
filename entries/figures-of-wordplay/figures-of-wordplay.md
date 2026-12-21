@@ -46,12 +46,23 @@ Silva also lists these, filed in other sets here: [antanaclasis](../figures-of-r
 
 Wordplay earns attention and goodwill when the audience gets it, and costs both when they do not. In professional writing it belongs in names, headlines and talks more than in instructions, where a double meaning is a defect.
 
+## Example: a pun in a title and a turn in a reply
+<!-- type: example -->
+
+A conference talk is titled with [paronomasia](paronomasia.md): "Content Models That Actually Model Content," where both senses state the thesis. On the panel, a speaker uses [asteismus](asteismus.md), catching the moderator's word "boring" and turning it back.
+
+Both figures play with words. The pun is planned; the turn happens in the moment. Both work because the double meaning says something true about the subject.
+
 ## Machine rhetorics: puns on demand
 <!-- type: machine-rhetorics -->
+
+Models generate puns readily, and most are the familiar ones. Wordplay depends on surprise and shared context, so a pun drawn from the audience's own vocabulary lands better than a stock one.
 
 **Claim:** Models generate puns readily, and most are the familiar ones.
 
 **Grounds:** Wordplay depends on surprise and on shared context, so generated puns are a starting list for a human to judge, not a finished line.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

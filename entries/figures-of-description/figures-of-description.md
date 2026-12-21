@@ -70,12 +70,23 @@ Professional writing uses these figures more than it admits. A product page, an 
 
 Description persuades when its details are chosen for the reader's decision. A long description with no selection tires the reader and hides the detail that mattered.
 
+## Example: one place described for different decisions
+<!-- type: example -->
+
+A facilities manager describes the same loading dock three times. For an insurer after a storm, [anemographia](anemographia.md) through damage: bent brackets, a displaced bin. For new delivery drivers, [topographia](topographia.md) in the order of approach: the gate, the ramp, the bell. For an accessibility audit, [enargia](enargia.md) that lets the reader see a wheelchair user stopped at a two-inch lip.
+
+Each figure in this set describes, and each chooses its details for a different decision. The insurer needs evidence, the driver needs a route and the auditor needs to see the barrier.
+
 ## Machine rhetorics: generic vividness
 <!-- type: machine-rhetorics -->
+
+A model asked to "describe the loading dock" produces a general scene with weather and atmosphere. Naming the reader and the decision, and asking for only the details that serve it, turns the description into one of this set's figures.
 
 **Claim:** Generated descriptions tend to reach for the same sensory details whatever the subject, which reads as vivid on the surface and empty underneath.
 
 **Grounds:** Models reproduce the most common descriptive phrasing for a kind of subject ("bustling streets," "crisp morning air"). The set's narrow categories help here, because asking for one kind of description (the place, the time, the action) and for details only this subject has gives a model less room to fall back on stock phrases.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

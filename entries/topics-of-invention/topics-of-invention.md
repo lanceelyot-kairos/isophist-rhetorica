@@ -54,12 +54,23 @@ Silva notes that some figures of thought match particular topics; [antitheton](.
 
 The topics turn "I have nothing to say" into a checklist of questions. They are most useful early, when a writer is generating material, and least useful as a template for the finished text, which should keep only the arguments that fit the audience.
 
+## Example: finding arguments for one proposal
+<!-- type: example -->
+
+A writer proposing shorter release notes runs through several topics. [Testimony](topic-testimony.md): support logs, the head of support and three customer interviews. [Relationship](topic-relationship.md): long notes cause tickets because readers skip them. [Comparison](topic-comparison.md): the support team cut reply length and satisfaction held. [Circumstances](topic-circumstances.md): the team has shortened two other document types already, so this is possible.
+
+Each topic is a place to look for arguments. Running through them turns one idea into a case with several kinds of support.
+
 ## Machine rhetorics: topics as prompts
 <!-- type: machine-rhetorics -->
+
+A model asked for "arguments for shorter release notes" gives generic benefits. Asked to work through named topics, using supplied data for each, it produces arguments tied to the case, and marks the topics where no evidence was given.
 
 **Claim:** The topics of invention map directly onto prompting: each topic is a question a writer can put to a model to generate material.
 
 **Grounds:** Asking a model for "definitions, comparisons and consequences of X" works better than asking for "ideas about X," because the topics give the request structure. The writer still has to judge which generated arguments are true and fit the audience.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

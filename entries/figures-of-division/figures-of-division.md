@@ -64,12 +64,23 @@ Silva does not group these figures; this collection files them here by function:
 
 Division is the move behind most document structure: the outline, the breakdown, the options list. A division persuades when its parts are complete and do not overlap, which is the same test an information architect applies to a navigation menu.
 
+## Example: dividing a status report
+<!-- type: example -->
+
+A program manager reports on a migration with three parts: content, links and redirects. [Merismus](merismus.md) divides the whole into those parts with a status each. [Distributio](distributio.md) assigns each part to its owner. [Dilemma](dilemma.md) frames the one hard choice: delay launch or launch without redirects. A reviewer asks whether there is a third option, and there is: launch with redirects for the top 500 pages only.
+
+The figures of division share a test: are the parts complete and do they not overlap? The manager's report passes, and the reviewer's question catches the false dilemma.
+
 ## Machine rhetorics: divisions a model invents
 <!-- type: machine-rhetorics -->
+
+Asked to break down a migration status, a model produces a tidy list of parts that overlap ("content" and "pages") and miss one ("redirects"). Supplying the real parts, or asking the model to check its division for gaps and overlaps, keeps it sound.
 
 **Claim:** Asked to break a topic down, models produce tidy divisions whose parts often overlap or leave gaps.
 
 **Grounds:** The classical tests for division (complete, non-overlapping, one principle of division at a time) are good review questions for any generated outline.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

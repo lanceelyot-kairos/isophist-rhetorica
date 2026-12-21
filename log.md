@@ -34,3 +34,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-21 | Claude | Rollout batch 7: 42 terms (repetition, wordplay, Gorgianic).
 2026-12-21 | Claude | Rollout batch 8: 47 terms (vices, metaplasm, strategies, parts of an oration, appeals).
 2026-12-21 | Claude | Rollout batch 9: 30 terms (progymnasmata kept their worked examples; pedagogy, topics). All 368 terms now follow the new pattern.
+2026-12-21 | Claude | Set pages: 37 sets gained a cross-member example, a worked AI example and a pointer to the member prompt blocks. Rollout complete.

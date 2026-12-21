@@ -70,12 +70,23 @@ Silva does not group these figures; this collection files them here by function:
 
 Amplification has a bad name in professional writing, where it is often mistaken for padding. The difference is whether the enlargement serves the reader's judgment. A climax that ends on the consequence that matters most is amplification; three sentences that say the same thing are not. In this set, the figures that order and explain (enumeratio, eutrepismus, metabasis, epexegesis) are some of the most useful in technical and workplace writing.
 
+## Example: three ways to enlarge one claim
+<!-- type: example -->
+
+A product team wants its release note to make one improvement felt: exports that used to fail on large files now succeed. The writer tries three figures from this set. [Climax](climax.md) climbs from one customer's success to the full set of affected accounts. [Enumeratio](enumeratio.md) divides the effect by who benefits: analysts, finance teams and auditors. [Diaskeue](diaskeue.md) gives one vivid circumstance: the finance lead who no longer stays late on the last day of the quarter splitting files by hand.
+
+The team uses enumeratio in the release note and diaskeue in the customer newsletter. Each figure enlarges the same claim differently, and the choice depends on the reader.
+
 ## Machine rhetorics: padding versus amplification
 <!-- type: machine-rhetorics -->
+
+Asked to "make this release note more compelling," a model lengthens it with adjectives and a closing line about transforming workflows. The text is longer without being enlarged. Naming the figure wanted, and supplying the facts it needs, produces amplification instead of padding.
 
 **Claim:** Generated text is often long without being amplified: it repeats rather than enlarges.
 
 **Grounds:** Models are shaped to be thorough, and thoroughness without selection becomes restatement. The figures of amplification give a reviser a test for each added sentence. Does it raise the force, order the parts, explain, or bring in new evidence? If none, it is padding.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

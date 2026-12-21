@@ -57,12 +57,23 @@ Silva does not group these figures; this collection files them here by function:
 
 Refutation persuades onlookers more than opponents. In professional writing the most useful of these figures are procatalepsis and anthypophora, which deal with objections calmly; the ridiculing and counter-accusing figures carry more risk to the writer's ethos.
 
+## Example: answering objections in a proposal
+<!-- type: example -->
+
+A proposal for a new documentation platform uses [procatalepsis](procatalepsis.md) to answer the cost objection before it is raised. In the review meeting, a skeptic uses [elenchus](elenchus.md) to expose a gap in the timeline. The author answers with [dicaeologia](dicaeologia.md), admitting the gap and explaining why the original date was set.
+
+The figures of refutation handle opposition. They work when the objections are the real ones and the answers carry evidence. A refutation of an objection nobody raised wastes the reader's time.
+
 ## Machine rhetorics: refuting without an opponent
 <!-- type: machine-rhetorics -->
+
+Generated text often refutes objections nobody raised, or weak versions of real ones, because a model choosing objections picks ones it can answer. Supplying the real objections from the people who will decide is the fix.
 
 **Claim:** Generated text often produces refutations of objections nobody raised, or weak versions of real ones.
 
 **Grounds:** A model has no stake in the opposing view, so unless prompted with the strongest objection it tends to answer easy ones.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

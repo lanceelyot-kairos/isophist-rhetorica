@@ -62,12 +62,23 @@ Silva does not group these figures; this collection files them here by function:
 
 Order is meaning. The position of a word in a sentence, or a section in a document, tells the reader what matters and what comes first. Plain-language practice puts the main point and the subject early; the figures of order describe the effects of breaking that pattern on purpose.
 
+## Example: order in instructions and in a keynote
+<!-- type: example -->
+
+A help article has [hysteron proteron](hysteron-proteron.md), "Click Save after entering your changes," and users lose work. The writer restores the order of events. The same team's keynote closes with [hyperbaton](hyperbaton.md), "Simple it isn't, but worth it," where inversion is a choice. A policy memo contains [synchysis](synchysis.md) so tangled that nobody can parse it.
+
+The figures of order depart from normal word order. In instructions, the departure is a fault; in a spoken line, it can be a figure. The test is whether the reader gains anything from the change.
+
 ## Machine rhetorics: default order
 <!-- type: machine-rhetorics -->
+
+Generated prose follows normal English word order almost without exception, which makes it good for instructions and flat for speeches. One deliberate inversion is a human revision; tangled order usually comes from stacked qualifications and can be split.
 
 **Claim:** Generated prose follows normal English word order almost without exception.
 
 **Grounds:** Models reproduce the most common patterns. That makes the figures of order, inversion above all, a set of deliberate moves a human writer can add, and a check on whether a generated document's sections come in the order the reader needs.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

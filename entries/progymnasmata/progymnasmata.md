@@ -104,8 +104,17 @@ Practise one move at a time. Each exercise isolates a skill so it can be repeate
 
 Treat the headings as a checklist, not a script. A heading that adds nothing for this audience can be dropped or moved.
 
+## Example: one subject through several exercises
+<!-- type: example -->
+
+A writing teacher assigns one subject, the move to remote work, through several exercises. [Narrative](progymnasma-narrative.md): retell what happened at the student's workplace. [Commonplace](progymnasma-commonplace.md): amplify a fault, such as meetings that should have been emails. [Comparison](progymnasma-comparison.md): office and remote work under the same headings. [Thesis](progymnasma-thesis.md): should employers require office days? [Law](progymnasma-law.md): defend or attack a specific company policy.
+
+The sequence moves from telling to arguing, and each exercise builds on the last. Students who finish it can handle the subject in any genre their jobs will ask for.
+
 ## Machine rhetorics: patterns for writing with AI
 <!-- type: machine-rhetorics -->
+
+A student asks a model to "write about remote work" and gets a general essay. Asking for each exercise in turn, with its headings, produces five pieces with different purposes, and the headings double as a rubric for checking each one.
 
 **Claim:** The progymnasmata suit writing with and for AI systems better than most modern composition sequences do.
 
@@ -117,6 +126,8 @@ Treat the headings as a checklist, not a script. A heading that adds nothing for
 > Use an exercise's headings twice: once to shape the request, and once as a rubric for reviewing the draft that comes back.
 
 This layer reflects Lance Cummings's work on machine rhetorics (Cummings, "Machine Rhetorics in the Classroom: Teaching Students to Write for AI," *Pedagogy* 26.3, 2026).
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -46,12 +46,23 @@ Silva also lists these figures of parallelism, filed in other sets here: [antith
 
 Parallel structure is one of the few stylistic rules that technical writing guides and classical handbooks agree on: list items in the same grammatical form, steps in the same mood, headings in the same pattern. It reduces the reader's effort because the form predicts the content.
 
+## Example: parallel steps and a parallel comparison
+<!-- type: example -->
+
+A help article rewrites mismatched steps as [parallelism](parallelism.md): "Open Settings. Select Privacy. Turn off the switch." A sales brief uses [syncrisis](syncrisis.md) for the one difference that matters: "Their plan charges per seat; ours charges per project." A mission statement drops a reflexive [tricolon](tricolon.md), "fast, reliable and secure," for one testable promise.
+
+Parallelism helps when the items are truly alike and hurts when it forces unlike items into the same form.
+
 ## Machine rhetorics: parallel to a fault
 <!-- type: machine-rhetorics -->
+
+Generated text is highly parallel, which makes it easy to read and easy to recognize. The fault is less the parallelism than the forced triad. Asking for the number of items the facts give, not three, is the simplest fix.
 
 **Claim:** Generated text is often highly parallel, which makes it easy to read and easy to recognize.
 
 **Grounds:** The problem is less parallelism than parallelism everywhere, especially in threes. Varying the length and form of lists is part of revising generated prose.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

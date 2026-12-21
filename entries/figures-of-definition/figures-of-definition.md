@@ -49,12 +49,23 @@ Silva also lists these figures of definition, filed in other sets here: [auxesis
 
 Definitions are where arguments are often won: whoever sets the definition sets the terms of the dispute (the definitional [stasis](../canons-of-rhetoric/stasis.md)). In professional writing, a clear horismus in a policy or spec prevents more disputes than any later clause.
 
+## Example: defining a term across a document
+<!-- type: example -->
+
+A compliance team writes a data retention policy. The draft uses "record" to mean any file in one section, only signed documents in another and database rows in a third. Readers apply the rules inconsistently. The revision opens with [horismus](horismus.md), defining "record" by how it differs from "file" and "draft," and uses that sense throughout.
+
+Elsewhere in the policy, a reviewer flags [meiosis](meiosis.md): "minor data incidents" for breaches affecting thousands of records. The definitions set the terms; the figures of definition also expose where a name is too small or too large for the thing it names.
+
 ## Machine rhetorics: definitions that drift
 <!-- type: machine-rhetorics -->
+
+A model drafting a long policy uses "record" in three senses across sections, because each section drew on different sources. Stating the definition at the top of the prompt, and asking the model to flag any use that does not fit it, keeps the term consistent.
 
 **Claim:** Generated documents often use a key term in slightly different senses across sections.
 
 **Grounds:** Stating a horismus early, and asking a model to hold to it, keeps a long generated document consistent.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

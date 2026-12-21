@@ -58,12 +58,23 @@ Silva does not group these figures; this collection files them here by function:
 
 Substitution is how language grows: nouns become verbs, names become words for qualities. Workplace jargon is mostly substitution ("let's action that," "she's our Swiss Army knife"), which is why it is efficient inside a group and opaque outside it.
 
+## Example: substitutions that clarify and that hide
+<!-- type: example -->
+
+A help article uses [periphrasis](../figures-of-definition/periphrasis.md), "the code we text you," in place of a term older customers do not know. A security report uses [euphemismus](euphemismus.md), "a data event," and hides a breach. A product page uses [anacoloutha](anacoloutha.md), "a home for your work," to add warmth.
+
+Each figure in this set puts one word in place of another. The test is what the substitution does: clarify, warm or conceal.
+
 ## Machine rhetorics: jargon
 <!-- type: machine-rhetorics -->
+
+Generated business prose reproduces common substitutions because they are frequent in its sources: "leverage," "impact" as verbs, euphemisms for bad news. A reviser can test each substitution by asking whether the plain word would be clearer.
 
 **Claim:** Generated business prose reproduces common substitutions ("leverage," "action," "impact" as verbs) because they are frequent in its sources.
 
 **Grounds:** A reviser can keep the substitutions the audience uses and translate the rest.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

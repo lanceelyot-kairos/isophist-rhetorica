@@ -48,8 +48,17 @@ Silva Rhetoricae places these at the top of its trees, before the appeals, the b
 
 These terms are where analysis starts. Before naming a figure or a structure, ask what the moment calls for, who is listening and what would fit. In professional writing they map closely to the questions of purpose, audience and context that style guides and content strategy already ask.
 
+## Example: one announcement measured against all five
+<!-- type: example -->
+
+A company must tell customers that a free plan is ending. The writer checks the draft against each encompassing term. Audience: long-time free users, many of them small nonprofits. Kairos: three months before the change, not the week before. Decorum: plain and respectful, with no celebration of the new paid tiers. Content and form: the facts are stored once and rendered as an email, a help article and an in-app banner. Rhetoric itself: the announcement has to persuade free users to stay as paying customers, not just inform them.
+
+The terms overlap, which is why they are grouped. A draft that gets the timing right and the tone wrong still fails. See [decorum](decorum.md) and [kairos](kairos.md) for the two most often missed.
+
 ## Machine rhetorics: context the model cannot see
 <!-- type: machine-rhetorics -->
+
+A model asked for "an announcement that our free plan is ending" produces an upbeat email that frames the change as exciting news, sent with no sense of timing or audience. Supplying the audience, the moment and the required tone in the prompt is the only way the model can apply these terms, because none of them is in the text itself.
 
 **Claim:** A language model sees only what is in its prompt and its shaping data, so kairos, audience and decorum must be supplied, not assumed.
 
@@ -57,6 +66,8 @@ These terms are where analysis starts. Before naming a figure or a structure, as
 
 > [!task]
 > Prompt pattern: state the moment, the audience and the expected register in the first lines of any writing prompt.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

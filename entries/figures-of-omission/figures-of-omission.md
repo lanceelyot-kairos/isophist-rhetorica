@@ -46,12 +46,23 @@ Silva lists [polysyndeton](../figures-of-repetition/polysyndeton.md) ([figures o
 
 What is left out speeds a sentence up and trusts the reader. Headlines, slide titles and interface labels run almost entirely on omission. The limit is the reader's ability to restore what is missing; past that, omission becomes obscurity.
 
+## Example: leaving out words where readers scan
+<!-- type: example -->
+
+An interface team writes an outage banner with [brachylogia](brachylogia.md): "Login, payments, search: down." The launch email uses [asyndeton](asyndeton.md): "We listened. We rebuilt the editor. We cut load time in half." A requirements document uses [ellipsis](ellipsis.md) by accident, "The user can export reports and the admin, settings," and two engineers build different things.
+
+Omission speeds reading where context fills the gap and causes errors where it does not. The banner and the email work; the requirement is rewritten in full sentences.
+
 ## Machine rhetorics: filling every gap
 <!-- type: machine-rhetorics -->
+
+Generated prose tends to supply every conjunction and every implied word, except in headings and bullets, where it omits verbs freely. The figures of omission tell a reviser where to cut and where to restore.
 
 **Claim:** Generated prose tends to supply every conjunction and every implied word.
 
 **Grounds:** Cutting conjunctions and implied repetitions is one of the fastest ways to tighten a generated draft, and the schemes of omission name the moves.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

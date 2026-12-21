@@ -49,12 +49,23 @@ Silva also lists these, filed in other sets here: [topographia](../figures-of-de
 
 Silva gives seven names for the short saying and says they are close to synonyms. This collection keeps two full entries: [paroemia](paroemia.md) for the anonymous traditional saying and [apothegm](apothegm.md) for the attributed one, with [gnome](../figures-of-amplification/gnome.md) as the general term. The distinction that matters in practice is whether the saying's force comes from tradition or from a named speaker.
 
+## Example: a saying at the start, attributed correctly
+<!-- type: example -->
+
+A content manager opens a migration kickoff with [paroemia](paroemia.md), "Measure twice, cut once," and states the audit plan it frames. A conference speaker uses an [apothegm](apothegm.md), a saying attached to a named writer, after checking the source, because the popular version of the quotation is wrong.
+
+Both figures use short sayings. The proverb borrows the audience's acceptance; the apothegm borrows a speaker's authority, which is why its attribution has to be right.
+
 ## Machine rhetorics: sayings as compressed arguments
 <!-- type: machine-rhetorics -->
+
+Models reach for familiar sayings and often attribute them to the wrong person. A proverb needs no source; an apothegm needs a verified one. A prompt that supplies the saying and its source keeps both honest.
 
 **Claim:** A proverb is a commonplace compressed into one line, which makes it attractive to generated text.
 
 **Grounds:** Models reach for familiar sayings to close paragraphs, and a closing proverb is now a recognizable pattern of machine prose. A saying works when it carries the argument, not when it decorates the end of one.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

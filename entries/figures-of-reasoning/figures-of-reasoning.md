@@ -68,12 +68,23 @@ Silva does not group these figures; this collection files them here by function:
 
 In professional writing, these figures are the difference between an assertion and an argument. A recommendation memo, a design rationale and a peer review all depend on them. The set is a practical check: does each claim come with a reason, and is the unstated premise one the reader actually accepts?
 
+## Example: one argument, several reasoning figures
+<!-- type: example -->
+
+An engineering lead argues for mandatory code review. [Enthymeme](enthymeme.md): "Support tickets tripled since we dropped reviews." A colleague states the hidden premise and finds it holds. [Sorites](sorites.md) chains the consequences to missed contract dates. [Paromologia](paromologia.md) concedes that reviews slow merges by a day. [Proecthesis](proecthesis.md) closes with the reason: 70 percent of incidents came from unreviewed changes.
+
+The figures of reasoning give an argument its shape. Each one is only as strong as the facts in it.
+
 ## Machine rhetorics: reasons that sound like reasons
 <!-- type: machine-rhetorics -->
+
+Generated text reproduces the surface shapes of reasoning, "because," "therefore," "this means," more reliably than it supplies sound premises. A prompt that asks for the evidence at each step, and the unstated premise of each enthymeme, keeps the reasoning honest.
 
 **Claim:** Generated text reproduces the surface shapes of reasoning ("because," "therefore," "this means") more reliably than it supplies sound premises.
 
 **Grounds:** Models learn the syntax of argument from the text that shapes them. The figures of reasoning give a reviewer named shapes to test. For each enthymeme, ask what the missing premise is and whether it holds.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

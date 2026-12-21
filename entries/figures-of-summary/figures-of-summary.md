@@ -49,12 +49,23 @@ The Latin name complexio, which Silva lists here, has a stub page: [complexio](c
 
 Choose the figure by what the reader needs at the end: a reminder (anacephalaeosis), momentum (accumulatio) or something to remember (epiphonema). Short texts rarely need a summary at all.
 
+## Example: summary sized to the document
+<!-- type: example -->
+
+A twelve-page audit ends with [anacephalaeosis](anacephalaeosis.md), four lines restating the findings. A case study ends with [epiphonema](epiphonema.md), one sentence that holds its lesson. A changelog ends with [symperasma](symperasma.md), a total that gives forty-two items a shape.
+
+Each summary fits its document's length and purpose. A one-page memo needs none of them; adding a recap there repeats what the reader just finished.
+
 ## Machine rhetorics: the reflexive recap
 <!-- type: machine-rhetorics -->
+
+Generated texts often end with a summary whether or not one is needed, which turns a figure of summary into filler. Asking for a summary only when the document is long, and for a closing line only when the body has earned it, keeps these figures useful.
 
 **Claim:** Generated texts often end with a summary whether or not one is needed, which turns a figure of summary into filler.
 
 **Grounds:** Restating closers ("In summary," "Overall") are among the most commonly flagged AI-writing patterns.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->

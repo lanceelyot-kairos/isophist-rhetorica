@@ -65,14 +65,25 @@ Silva also lists these, filed in other sets here: [tautologia](../figures-of-rep
 
 Naming a vice turns a vague sense that something reads badly into a diagnosis with a fix. Because a vice is a judgment relative to purpose, the same name can describe a deliberate effect in one text and a fault in another; the question is always whether the departure from ordinary usage served the reader.
 
+## Example: a revision pass through the vices
+<!-- type: example -->
+
+An editor reviews a vendor proposal and names what is wrong. [Cacozelia](cacozelia.md): "synergistic, best-of-breed paradigm." [Perissologia](perissologia.md): twenty words before the subject. [Bomphiologia](bomphiologia.md): a "visionary" team with no numbers. [Parelcon](parelcon.md): "each and every," "review and approve." Each name points to a specific fix.
+
+The vices are the tradition's checklist of faults. Naming them turns "this doesn't read well" into edits a writer can make.
+
 ## Machine rhetorics: a vocabulary for revision
 <!-- type: machine-rhetorics -->
+
+An editor pastes the vendor proposal into a model and asks for revision "to remove AI-sounding language." The result changes some words and keeps the structure. Asking instead for each named vice to be found and fixed, one at a time, produces a revision the editor can check line by line.
 
 **Claim:** The stylistic vices are the oldest checklist for what is now called AI slop.
 
 **Grounds:** Wordiness ([perissologia](perissologia.md), [macrologia](macrologia.md)), overworked figures ([periergia](periergia.md)), inflated claims ([bomphiologia](bomphiologia.md)) and padding with synonyms ([parelcon](parelcon.md)) are among the patterns readers flag in generated text.
 
 **Warrant:** A named vice gives a reviewer or a prompt something specific to check, which is why this set pairs with the ai-slop-check and figure-swap practice.
+
+Each member page carries a prompt block that applies its term inside a larger prompt.
 
 ## Sources
 <!-- type: reference; part: sources -->
