@@ -34,7 +34,7 @@ reviewed_on:
 ## What deliberative oratory is
 <!-- type: concept -->
 
-Deliberative oratory, sometimes called legislative, began in political assemblies. It concerns policy and the future: whether a course of action will help or harm. Aristotle gave it four special topics in two pairs, the good and the unworthy, and the advantageous and the disadvantageous. It has come to cover any argument for or against a future action. Its school exercise was the *suasoria*. (Silva Rhetoricae, "deliberative oratory.")
+Deliberative oratory, sometimes called legislative, began in political assemblies. It concerns policy and the future: whether a course of action will help or harm. Aristotle gave it four special topics in two pairs, the good and the unworthy, and the advantageous and the disadvantageous. It has come to cover any argument for or against a future action. Its school exercise was the *suasoria*.
 
 ## Names and related terms
 <!-- type: reference; part: names -->

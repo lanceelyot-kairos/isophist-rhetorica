@@ -41,7 +41,7 @@ Current state, for whoever picks up the work next.
 - Silva Rhetoricae is a credited source, rewritten, never copied (Lance, 2026-12-16).
 
 ## Waiting on Lance
-- Sample pattern (2026-12-21, Lance liked it): the branches-of-oratory set and its three terms now carry developed examples, worked AI examples and prompt blocks on each term page, with Silva cited inline and no "Our reading" labels (rules in AGENTS.md). Not marked reviewed. Rollout to the other entries waits on his go with a size estimate; 314 entries still carry "Our reading".
+- Sample pattern (2026-12-21, Lance liked it): the branches-of-oratory set and its three terms now carry developed examples, worked AI examples and prompt blocks on each term page, with no inline Silva citations (home page credit only) and no "Our reading" labels (rules in AGENTS.md). Not marked reviewed. Rollout to the other entries waits on his go with a size estimate; 314 entries still carry "Our reading".
 - Review of the content model and the pilot entries.
 - Field names, and the `progymnasma-` id prefix used to avoid clashes with future figure entries (encomium, proverb, ekphrasis).
 - The relation set in `ontology/relations.yaml`.

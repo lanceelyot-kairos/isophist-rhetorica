@@ -35,7 +35,7 @@ reviewed_on:
 ## What epideictic oratory is
 <!-- type: concept -->
 
-Epideictic oratory, from a Greek word meaning "fit for display," is also called ceremonial or demonstrative. It addresses public occasions in the here and now, such as funerals, and aims at praise or blame. Aristotle assigned it the special topics of virtue and vice. Students trained for it through progymnasmata such as the [encomium](../progymnasmata/progymnasma-encomium.md). (Silva Rhetoricae, "epideictic oratory.")
+Epideictic oratory, from a Greek word meaning "fit for display," is also called ceremonial or demonstrative. It addresses public occasions in the here and now, such as funerals, and aims at praise or blame. Aristotle assigned it the special topics of virtue and vice. Students trained for it through progymnasmata such as the [encomium](../progymnasmata/progymnasma-encomium.md).
 
 ## Names and related terms
 <!-- type: reference; part: names -->

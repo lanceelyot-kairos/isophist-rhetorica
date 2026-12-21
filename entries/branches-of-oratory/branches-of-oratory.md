@@ -30,7 +30,7 @@ reviewed_on:
 ## What the branches of oratory are
 <!-- type: concept -->
 
-Classical rhetoric divided oratory into three branches or kinds of causes (*genera causarum*). Aristotle tied each to a time, a purpose and its own special topics of invention. Students learned to recognize the right branch both to analyze speeches and to compose them. The three do not cover every kind of discourse; Quintilian listed many other divisions. (Silva Rhetoricae, "branches of oratory.")
+Classical rhetoric divided oratory into three branches or kinds of causes (*genera causarum*). Aristotle tied each to a time, a purpose and its own special topics of invention. Students learned to recognize the right branch both to analyze speeches and to compose them. The three do not cover every kind of discourse; Quintilian listed many other divisions.
 
 The branches persist because they map onto common social situations where persuasion matters.
 

@@ -23,3 +23,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-18 | Claude | Added review_status and reviewed_on to all 406 term and set entries (unreviewed); linter and schema check them; AGENTS.md documents the rule. MIT holder now Lance Cummings.
 2026-12-21 | Claude | Sample revision of branches-of-oratory: developed workplace examples, worked AI example and prompt block (proposed pattern, not rolled out); linter skips fenced code blocks.
 2026-12-21 | Claude | Branches of oratory: examples, AI examples and prompt blocks moved to each branch page; Silva cited inline; Our reading labels dropped there; AGENTS.md rules updated.
+2026-12-21 | Claude | Removed inline Silva citations from the branches of oratory pages (all general knowledge); AGENTS.md citation rule updated per Lance.

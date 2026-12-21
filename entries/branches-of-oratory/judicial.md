@@ -35,7 +35,7 @@ reviewed_on:
 ## What judicial oratory is
 <!-- type: concept -->
 
-Judicial oratory, also called forensic, began in the law courts. It argues about past events, either to accuse or to defend, using the special topics Aristotle assigned to it: the just and the unjust. Its exercise in schools was the *controversia*, a mock legal case. (Silva Rhetoricae, "judicial oratory.")
+Judicial oratory, also called forensic, began in the law courts. It argues about past events, either to accuse or to defend, using the special topics Aristotle assigned to it: the just and the unjust. Its exercise in schools was the *controversia*, a mock legal case.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
