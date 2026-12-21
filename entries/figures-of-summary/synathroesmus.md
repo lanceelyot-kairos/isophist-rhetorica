@@ -58,17 +58,34 @@ Synathroesmus, Greek for "a collection," has two senses in Silva Rhetoricae. It 
 
 Heaping works when the pile creates momentum or a sense of abundance. It fails when the reader stops distinguishing the items.
 
-## Example: describing a backlog
+## Example: a heap that makes the scale felt
 <!-- type: example -->
 
-"Bugs, requests, half-finished specs, unanswered tickets, stale branches: the backlog had become a landfill." The heap makes the scale felt before the metaphor names it.
+A team lead describes the state of the backlog at a planning meeting: "Bugs, requests, half-finished specs, unanswered tickets, stale branches, abandoned experiments: the backlog had become a landfill." The heap makes the scale felt before any number.
+
+Synathroesmus heaps up many words or expressions. Here each item is a different kind of thing, so the heap shows the backlog's variety as well as its size. The lead follows with the numbers: 1,400 items, 60 percent untouched in a year. The team agrees to a cleanup sprint.
 
 ## Machine rhetorics: lists that blur
 <!-- type: machine-rhetorics -->
 
+Generated text heaps words easily, but the items often blur into near synonyms: "issues, problems, challenges, concerns." Long lists of similar words lose the effect. A heap persuades when each item names something different.
+
 **Claim:** Generated text heaps words easily, but the items often blur into near synonyms.
 
-**Grounds:** Long adjective or noun lists are common in generated marketing copy, and readers skim them as a unit.
+**Grounds:** Long lists of similar words lose the force a heap of different things has.
+
+The block below applies synathroesmus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: synathroesmus
+Describe the subject with a heap of the different kinds of things in
+the Reference section, then give the numbers.
+- Make each item a different kind of thing.
+- Follow with one sentence of figures.
+
+## Reference: items and figures
+[List the different kinds of items and the figures.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -56,17 +56,34 @@ Erotema is the rhetorical question: a point affirmed or denied strongly by being
 
 A rhetorical question works when the answer is obvious to the audience and the question makes them supply it. If readers might answer the other way, it backfires.
 
-## Example: a budget meeting
+## Example: a question everyone answers silently
 <!-- type: example -->
 
-"Are we really going to keep paying for three tools that do the same thing?" Everyone in the room supplies the answer.
+In a budget meeting, a finance lead looks at the software subscriptions list and asks: "Are we really going to keep paying for three tools that do the same thing?" Everyone in the room supplies the answer.
+
+Erotema affirms a point strongly by asking it. It works because the facts were on the screen and the answer is obvious. The team cancels two subscriptions that afternoon. A rhetorical question that the facts did not already answer would have opened a debate instead of closing one.
 
 ## Machine rhetorics: questions as decoration
 <!-- type: machine-rhetorics -->
 
+Generated persuasive text scatters rhetorical questions as engagement devices: "Isn't it time to rethink your workflow?" Used everywhere, they weaken. An erotema works when the facts have already made the answer obvious.
+
 **Claim:** Generated persuasive text scatters rhetorical questions as engagement devices, which weakens them.
 
-**Grounds:** Openers such as "Have you ever wondered...?" are common in generated marketing and blog copy and are flagged as formulaic.
+**Grounds:** A rhetorical question persuades only when the facts already make the answer obvious.
+
+The block below applies erotema inside a larger prompt that already states the task.
+
+```markdown
+## Principle: erotema
+Use one rhetorical question, after the facts in the Reference section
+have made its answer obvious.
+- Present the facts first.
+- Use the device once.
+
+## Reference: facts
+[Paste the facts that make the answer clear.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

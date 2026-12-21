@@ -51,17 +51,34 @@ Tasis, Latin extensio, sustains the pronunciation of a word or phrase because of
 
 Lingering on a word in speech marks it as important and lets its sound do some of the work. In writing, the same effect needs spacing, italics or hyphenation.
 
-## Example: a podcast introduction
+## Example: stretching a name to make it stick
 <!-- type: example -->
 
-The host stretches the product's name, "Lumen," across two beats each time it is mentioned, so listeners remember both the name and its soft sound.
+A podcast host introduces a new product called Lumen. Each time the name comes up, the host stretches it across two beats, "Loo-men," so listeners remember both the name and its soft sound.
 
-## Machine rhetorics: see the set page
+Tasis sustains the pronunciation of a word because of its pleasant sound. It is a figure of delivery, and it works in audio because there is no written name for listeners to see. The marketing team notices that listeners who heard the podcast spell the name correctly in support emails more often than those who saw it in an ad.
+
+## Machine rhetorics: marking delivery for speech
 <!-- type: machine-rhetorics -->
+
+Text-to-speech systems apply tasis only when the script marks it. A writer preparing audio should mark which words to stretch, using the markup the system supports.
 
 **Claim:** Text-to-speech systems apply tasis only when the script marks it.
 
-**Grounds:** A writer preparing audio should mark which words to sustain; written prose gives the voice no cue.
+**Grounds:** A writer preparing audio has to mark which words to stretch.
+
+The block below applies tasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: tasis
+In the audio script, mark the word in the Reference section for
+sustained pronunciation each time it appears.
+- Use the speech markup the system supports.
+- Mark only that word.
+
+## Reference: word and system
+[Name the word and the text-to-speech system.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

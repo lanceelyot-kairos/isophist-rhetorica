@@ -54,17 +54,34 @@ Dicaeologia, Greek for "a plea in defense," admits what is charged but excuses i
 
 Admitting the act builds credibility; the excuse then has to be real. An excuse that shifts blame without evidence reads as evasion.
 
-## Example: a delayed launch
+## Example: admitting the delay and defending it
 <!-- type: example -->
 
-"Yes, we shipped two weeks late. A security review found an issue we couldn't release with, and fixing it was the right call." The delay is admitted and the reason given.
+A product team writes to customers about a delayed launch: "Yes, we shipped two weeks late. A security review found a flaw in how we stored session tokens, and releasing with it would have put your accounts at risk. Fixing it was the right call."
+
+Dicaeologia admits what is charged and excuses it by necessity. The admission is plain and first, which is what lets the defense work. Customers who were annoyed by the delay are reassured by the reason. An apology that hedged the delay ("if anyone was affected by the timing") would have read as evasive and made the security reason sound like an excuse.
 
 ## Machine rhetorics: drafting the apology
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated apologies tend to hedge the admission ("if anyone was affected"), weakening the dicaeologia.
+Generated apologies tend to hedge the admission, "if anyone was affected," weakening the dicaeologia. The figure depends on conceding the act fully before arguing that it was justified.
 
-**Grounds:** Hedged non-apologies are common in corporate statements that shape these models, so clear admission often has to be requested.
+**Claim:** Generated apologies tend to hedge the admission, weakening the dicaeologia.
+
+**Grounds:** The figure depends on conceding the act fully before arguing that it was justified.
+
+The block below applies dicaeologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: dicaeologia
+Admit the act in the Reference section plainly in the first sentence,
+then give the reason it was necessary.
+- Do not hedge the admission.
+- Give the specific reason.
+
+## Reference: act and reason
+[State what happened and why it was necessary.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -52,17 +52,34 @@ Oxymoron, Greek for "sharp-dull" and itself an example, puts two ordinarily oppo
 
 A good oxymoron names something that ordinary words cannot: a state that really is both. "Bittersweet" survives because the feeling is real. Many business phrases called oxymorons ("planned spontaneity") are jokes about a contradiction rather than figures that resolve one.
 
-## Example: a design principle
+## Example: a balance named in two opposing words
 <!-- type: example -->
 
-"Aim for structured flexibility: fixed fields where reports need consistency, open fields where writers need room." The oxymoron names the balance the template is after.
+A content strategist writes a design principle for a content model: "Aim for structured flexibility: fixed fields where reports need consistency, open fields where writers need room." The oxymoron names the balance the model has to strike.
+
+Oxymoron puts two opposing words side by side. Here it works because both words are true of the design and the definition that follows says exactly where each applies. Without the definition, "structured flexibility" would be a slogan. With it, the team can test any proposed field against the principle.
 
 ## Machine rhetorics: manufactured tension
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated taglines often reach for oxymoron to sound insightful ("effortless rigor," "quiet power").
+Generated taglines often reach for oxymoron to sound insightful: "effortless rigor," "quiet power." A real oxymoron names a tension the text then resolves. A tagline oxymoron with nothing behind it is decoration.
 
-**Grounds:** An oxymoron earns its place when the reader can say what the combination means; otherwise it is decoration.
+**Claim:** Generated taglines often reach for oxymoron to sound insightful.
+
+**Grounds:** An oxymoron persuades only when the text explains how both words are true.
+
+The block below applies oxymoron inside a larger prompt that already states the task.
+
+```markdown
+## Principle: oxymoron
+Use an oxymoron only if both words are true of the subject in the
+Reference section, and follow it with where each applies.
+- State the opposing words.
+- Explain each in one clause.
+
+## Reference: subject
+[Describe the subject and the two qualities in tension.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

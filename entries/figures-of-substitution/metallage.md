@@ -51,17 +51,34 @@ Metallage, from the Greek *meta*, "across," and *allage*, "change," treats a wor
 
 Quoting someone's phrase back as an object puts that phrase on trial. It is a compact way to characterize a habit of speech, and it can sting.
 
-## Example: a project update
+## Example: a phrase treated as an object
 <!-- type: example -->
 
-"We've retired 'temporary workaround' from our vocabulary; three of them are now five years old." The quoted phrase becomes the thing being criticized.
+A platform team's quarterly update includes the line: "We've retired 'temporary workaround' from our vocabulary. Three of them are now five years old." The quoted phrase becomes the thing being criticized.
 
-## Machine rhetorics: see the set page
+Metallage treats a word or phrase as an object inside another expression. Here it lets the team criticize a habit of mind by quoting its favorite phrase. Readers who have written "temporary workaround" in a ticket recognize themselves. The update then lists the three workarounds and the plan to replace them.
+
+## Machine rhetorics: scare quotes
 <!-- type: machine-rhetorics -->
+
+Models use quoted phrases as objects mostly in ironic or scare-quote form. Metallage is stronger when the phrase is quoted to examine it, as above, followed by the facts that show what is wrong with it.
 
 **Claim:** Models use quoted phrases as objects mostly in ironic or scare-quote form.
 
-**Grounds:** Metallage is stronger when the quoted phrase is one the audience actually says, which the writer knows and the model may not.
+**Grounds:** Metallage is stronger when the phrase is quoted to examine it and followed by facts.
+
+The block below applies metallage inside a larger prompt that already states the task.
+
+```markdown
+## Principle: metallage
+Quote the phrase in the Reference section as an object of criticism,
+then give the facts that show the problem.
+- Quote the phrase exactly.
+- Follow with specific evidence.
+
+## Reference: phrase and facts
+[Give the phrase and the facts about it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

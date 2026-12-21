@@ -52,17 +52,35 @@ Antanagoge, from the Greek *ant*, "against," and *anagoge*, "a leading up," puts
 
 Antanagoge persuades by admitting the cost first, which makes the compensating good believable. Spin that skips the admission is denial.
 
-## Example: announcing a migration
+## Example: a cost acknowledged, then balanced
 <!-- type: example -->
 
-"The move to the new platform will mean two weeks of slower publishing. At the end of it, every article gets versioning and translation for free." The cost is stated plainly before the gain.
+A content team announces a platform migration: "The move will mean two weeks of slower publishing, starting May 6. At the end of it, every article gets version history and translation support built in, with no extra work from you."
+
+Antanagoge puts a positive spin on something still acknowledged to be difficult. The difficulty comes first, stated plainly with a date, and the benefit follows. Writers are not happy about two slow weeks, but they accept them, because nobody hid the cost. An announcement that led with the benefits and buried the slowdown would have produced a flood of complaints in week one.
 
 ## Machine rhetorics: positive spin by default
 <!-- type: machine-rhetorics -->
 
+Corporate text drafted with models leans hard on antanagoge, often without stating the cost first: "This exciting upgrade brings powerful new features!" Tuning toward a positive tone produces spin that skips the acknowledgment. The figure works only when the difficulty is named plainly.
+
 **Claim:** Corporate text drafted with models leans hard on antanagoge.
 
-**Grounds:** Tuning toward a positive tone produces compensating clauses for every negative. Readers notice when the admission is minimized and the spin is maximized.
+**Grounds:** Tuning toward a positive tone produces spin that skips the acknowledgment of cost.
+
+The block below applies antanagoge inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antanagoge
+State the cost in the Reference section first and plainly, then the
+benefit.
+- Give the cost its date and duration.
+- Follow with the specific benefit.
+- Use no promotional language.
+
+## Reference: cost and benefit
+[State the difficulty and the benefit that balances it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

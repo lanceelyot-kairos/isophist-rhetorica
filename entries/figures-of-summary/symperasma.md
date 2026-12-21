@@ -51,17 +51,34 @@ Symperasma, Greek for "a finishing or end," is a conclusion that includes a brie
 
 A concluding summary is most useful when it adds a count, a total or a pattern the reader could not see while reading item by item.
 
-## Example: a release note
+## Example: a conclusion that gives the list a shape
 <!-- type: example -->
 
-A long changelog ends: "In all, this release closes 42 issues, 9 of them reported by customers." The summary gives the list a shape.
+A long changelog for a quarterly release ends: "In all, this release closes 42 issues, 9 of them reported by customers, and removes the last dependency on the old authentication service." The summary gives the list a shape.
+
+Symperasma is a conclusion that carries a brief summary. Readers who skimmed the forty-two items get the scale and the two facts that matter most: customer-reported fixes and the end of an old dependency. The release manager checked the count against the issue tracker before publishing.
 
 ## Machine rhetorics: totals worth checking
 <!-- type: machine-rhetorics -->
 
+Concluding counts in generated summaries need checking, because models can miscount items they have just listed. A total is a factual claim, and the source list is right there to count.
+
 **Claim:** Concluding counts in generated summaries need checking, because models can miscount items they have just listed.
 
-**Grounds:** Errors in counts and totals are a known weakness of language models when the numbers are not computed by a tool.
+**Grounds:** A total is a factual claim that is easy to verify against the list.
+
+The block below applies symperasma inside a larger prompt that already states the task.
+
+```markdown
+## Principle: symperasma
+End with a one-sentence conclusion that gives the total and the most
+important items from the Reference section.
+- Use the count from the Reference section, not your own.
+- Name the one or two items that matter most.
+
+## Reference: list and count
+[Paste the list and its verified count.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

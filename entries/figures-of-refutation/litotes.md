@@ -55,17 +55,34 @@ Litotes, from Greek for "plain" or "small," is deliberate understatement, often 
 
 Litotes signals confidence and restraint. It misfires when readers take the understatement literally, which is a real risk in international or translated contexts.
 
-## Example: a project update
+## Example: understatement that lets the result speak
 <!-- type: example -->
 
-"Cutting page load time in half was not a trivial change." The understatement lets the result speak without boasting.
+A performance engineer writes a project update: "Cutting page load time in half was not a trivial change. It touched the image pipeline, the caching layer and every product page template." The understatement lets the result speak without boasting.
+
+Litotes is deliberate understatement, often by denying the opposite. It suits a professional culture that distrusts self-promotion: the engineer's peers understand that "not a trivial change" means a hard one, and the details that follow show how hard. The director, reading the update, gives the team a public thanks in the next all-hands.
 
 ## Machine rhetorics: lost in translation
 <!-- type: machine-rhetorics -->
 
-**Claim:** Litotes is easily flattened in machine translation and summarization, where "not insignificant" can become "insignificant."
+Litotes is easily flattened in machine translation and summarization, where "not insignificant" can become "insignificant" or lose its emphasis. Understatement depends on readers decoding the double negative.
 
-**Grounds:** Negation and understatement are known trouble spots for automated language processing, so summaries of understated text need checking.
+**Claim:** Litotes is easily flattened in machine translation and summarization.
+
+**Grounds:** Understatement depends on readers decoding the double negative, which a summary or translation may drop.
+
+The block below applies litotes inside a larger prompt that already states the task.
+
+```markdown
+## Principle: litotes
+For text that will be translated or summarized, replace understatement
+with direct statement.
+- Replace "not trivial" with "difficult" or a specific fact.
+- Keep litotes only in text read by the original audience.
+
+## Reference: audience
+[Say whether the text will be translated or summarized.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,34 @@ Accumulatio, from the Latin for "heaping up," gathers points made throughout a s
 
 Accumulatio works when each point was already earned earlier; the heap reminds rather than introduces. Piling up new, unsupported charges reads as a rant.
 
-## Example: closing a case for change
+## Example: points gathered into a closing run
 <!-- type: example -->
 
-"The current tool loses drafts, breaks links on every update, hides version history, costs twice what the alternative does and has no support after March. We should move." Each point was argued earlier; here they land together.
+A content manager ends a two-page case for replacing a documentation tool: "The current tool loses drafts, breaks links on every update, hides version history, costs twice what the alternative does and has no support contract after June."
+
+Accumulatio gathers points made throughout a piece and presents them again in a forceful run. Each item in the closing sentence was argued earlier with evidence. The run works because the reader has already accepted each point; seeing them together makes the case feel overwhelming. The proposal is approved.
 
 ## Machine rhetorics: heaps without support
 <!-- type: machine-rhetorics -->
 
+Generated persuasive endings often pile up adjectives or benefits that the body never supported: "This solution is faster, smarter, more secure and more cost-effective." A model may add items to the final run that were never argued. Accumulatio should gather only what the body established.
+
 **Claim:** Generated persuasive endings often pile up adjectives or benefits that the body never supported.
 
-**Grounds:** A model can produce a climactic list on request regardless of whether the earlier text established each item, so the writer must check the heap against the body.
+**Grounds:** A model may add items to the closing run that were never argued.
+
+The block below applies accumulatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: accumulatio
+Close by gathering, in one sentence, only the points the body argued,
+each in a few words.
+- Include every point from the Reference section and no others.
+- Order them from least to most important.
+
+## Reference: points
+[List the points argued in the body.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

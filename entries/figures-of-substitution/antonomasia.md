@@ -64,17 +64,34 @@ Antonomasia, from the Greek for "naming instead," substitutes a descriptive phra
 
 Using a famous name for a quality ("a Picasso," "a Judas") borrows everything the audience knows about that person in one word. It works only if the audience shares the reference.
 
-## Example: a team retrospective
+## Example: a name that carries a method
 <!-- type: example -->
 
-"We need a Marie Kondo for the backlog." The name carries a whole method of decluttering, for an audience that knows it.
+In a team retrospective about an overgrown backlog, someone says: "We need a Marie Kondo for the backlog." Antonomasia substitutes a proper name for a quality associated with it, and the name carries a whole method of decluttering for an audience that knows it.
+
+The team gets the point at once: go through every item, keep what serves a purpose, thank the rest and let it go. They schedule a two-hour session and close 200 tickets. The reference works because the audience shares it. In a document for an international team, a local or generational reference might not travel.
 
 ## Machine rhetorics: references that travel
 <!-- type: machine-rhetorics -->
 
+Models use widely known antonomasia and miss local references a team would recognize. The strongest antonomasia often comes from the team's own history: "We need another Project Atlas" means something only to them.
+
 **Claim:** Models use widely known antonomasia and miss local references a team would recognize.
 
-**Grounds:** The strongest antonomasia uses a name the specific audience knows, which a writer has to supply.
+**Grounds:** The strongest references often come from the team's own history, which a model does not know.
+
+The block below applies antonomasia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antonomasia
+Use a name as shorthand for a quality only if the Reference section
+confirms the audience knows it.
+- Prefer names from the team's own history.
+- Explain the reference if any reader may not know it.
+
+## Reference: audience and references
+[Describe the audience and the names they share.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,34 @@ Anacoloutha replaces one word with another of close meaning, in a way that does 
 
 A one-way substitution elevates or colors the original word; "glory" makes the moonlight grand. The effect depends on the substitute adding something the reader welcomes.
 
-## Example: a product page
+## Example: a substitution that adds warmth
 <!-- type: example -->
 
-"Your work deserves a home" uses "home" for "storage," and the swap adds warmth that "storage" lacks; no one would say their house is "storage."
+A file storage company's homepage says: "Your work deserves a home." The word "home" stands in for "storage," and the substitution adds warmth that "storage" lacks. The swap does not reverse: nobody would call their house "storage."
 
-## Machine rhetorics: see the set page
+Anacoloutha replaces a word with another of close meaning in a way that does not reverse. Here the substitution carries an argument: the product is a place your work belongs, not a container. The rest of the page is plain, with prices and limits, so the one warm substitution stands out.
+
+## Machine rhetorics: warming up plain nouns
 <!-- type: machine-rhetorics -->
+
+Marketing copy drafted with models relies on anacoloutha to warm up plain nouns: "home," "journey," "story," "family." When every noun is warmed, none is. Choosing one substitution and keeping the rest plain keeps its force.
 
 **Claim:** Marketing copy drafted with models relies on anacoloutha to warm up plain nouns.
 
-**Grounds:** "home," "journey" and "story" for ordinary objects and processes are common substitutions in generated copy and wear out quickly.
+**Grounds:** "Home," "journey" and "story" become stock when used everywhere.
+
+The block below applies anacoloutha inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anacoloutha
+Use at most one warm substitution for a plain noun, in the headline
+only.
+- Keep all other nouns plain.
+- Do not use "journey," "story" or "family" as substitutes.
+
+## Reference: plain noun
+[Name the plain noun and the substitution to consider.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

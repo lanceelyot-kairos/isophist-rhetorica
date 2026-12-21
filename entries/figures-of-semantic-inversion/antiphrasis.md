@@ -58,17 +58,33 @@ Antiphrasis, Greek for "expressing by the opposite," is irony packed into one wo
 
 Because the contradiction is plain, antiphrasis rarely misleads; it reads as teasing. Nicknames often work this way ("Tiny" for a big man). In professional writing it is mostly a hazard for readers who take words literally.
 
-## Example: a project nickname
+## Example: an ironic project name
 <!-- type: example -->
 
-A team calls its sprawling migration project "the quick fix." The antiphrasis keeps the team honest about the scope, and confuses any executive who reads the name in a status report.
+A team calls its sprawling, nine-month platform migration "the quick fix." The antiphrasis, irony in one word, keeps the team honest about the scope and gives them a running joke.
 
-## Machine rhetorics: see irony
+The name causes trouble when it travels. An executive reads "quick fix" in a status report and asks why it needs three more engineers. The team lead renames it "platform migration" in documents that leave the team. Antiphrasis works inside a group that knows the joke and confuses anyone outside it.
+
+## Machine rhetorics: one-word irony taken literally
 <!-- type: machine-rhetorics -->
+
+One-word irony is easy for a model to take literally when it appears in names or labels. Ironic project names and labels pass through summaries as sincere descriptions. A model summarizing status reports will describe "the quick fix" as a small change.
 
 **Claim:** One-word irony is easy for a model to take literally when it appears in names or labels.
 
-**Grounds:** Ironic project names and nicknames should be explained when they enter documents a model will summarize.
+**Grounds:** Ironic names pass through summaries as sincere descriptions.
+
+The block below applies antiphrasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antiphrasis
+In documents for readers outside the team, replace ironic names and
+labels with plain descriptions.
+- List each ironic name and its plain replacement.
+
+## Reference: names
+[List the team's informal or ironic names and what they refer to.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

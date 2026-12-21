@@ -54,17 +54,35 @@ Mycterismus, from the Greek for "to sneer," is mockery delivered with a gesture:
 
 In mycterismus the words are polite and the body says the opposite. Writing loses the gesture, so its written equivalents (scare quotes, "sure," an eye-roll emoji) carry the mockery instead, less precisely.
 
-## Example: the written version
+## Example: the written stand-in for a look
 <!-- type: example -->
 
-In a chat: "Sure, I'm 'sure' the deadline is realistic." The scare quotes stand in for the look, and readers outside the team may miss them.
+In a meeting, a developer says "Sure, the deadline is realistic," with a raised eyebrow that everyone sees. In the chat version of the same conversation the next day, the same developer writes: "Sure, I'm 'sure' the deadline is realistic." The scare quotes stand in for the look.
+
+Mycterismus is mockery delivered with a gesture. In writing, the gesture has to be translated into punctuation or tone, and readers outside the team may miss it. The project manager, who was in the meeting, understood. The director, reading the chat log a week later, did not.
 
 ## Machine rhetorics: lost gestures
 <!-- type: machine-rhetorics -->
 
+Transcripts and summaries of meetings strip out mycterismus, so a sneered "sounds great" becomes agreement. A meeting summary generated from a transcript cannot see the eyebrow. Summaries of tense meetings need a check from someone who was there.
+
 **Claim:** Transcripts and summaries of meetings strip out mycterismus, so a sneered "sounds great" becomes agreement.
 
-**Grounds:** Automated meeting notes can record a sarcastic assent as a decision, which is worth checking when the notes assign work.
+**Grounds:** A transcript records the words and not the gesture that reversed their meaning.
+
+The block below applies mycterismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: mycterismus
+When summarizing a meeting, report agreements only where the
+transcript shows explicit agreement, and flag remarks that may have
+been sarcastic.
+- Quote any flagged remark.
+- Recommend confirming with an attendee.
+
+## Reference: transcript
+[Paste the transcript.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -54,17 +54,35 @@ A paradox, from the Greek for "contrary to opinion," contradicts itself on the s
 
 A paradox stops the reader, who has to work out how both halves can be true, and the working out makes the point stick. That effort is the risk too: a paradox the reader cannot resolve reads as nonsense.
 
-## Example: a writing guideline
+## Example: a contradiction that resolves
 <!-- type: example -->
 
-"The more you cut, the more the reader gets." The contradiction resolves once the reader sees that less text means more attention per point.
+A documentation team's writing guideline says: "The more you cut, the more the reader gets." The contradiction resolves once the reader sees that less text means more attention per point.
 
-## Machine rhetorics: aphorism machines
+A paradox contradicts itself on the surface and still states a truth. The guideline works because the resolution is quick and practical: the guide follows it with a before-and-after example where a 300-word paragraph becomes 90 words and keeps every instruction. Writers remember the line because it surprised them, and they apply it because the example showed how.
+
+## Machine rhetorics: paradoxes that resolve to nothing
 <!-- type: machine-rhetorics -->
+
+Models produce paradox-shaped aphorisms easily, and many resolve to nothing: "Sometimes the best way forward is to stand still." A paradox in a generated draft should be tested: does it resolve to a specific, useful truth?
 
 **Claim:** Models produce paradox-shaped aphorisms easily, and many resolve to nothing.
 
-**Grounds:** A paradox in a generated draft should be resolvable in one sentence; if the writer cannot do it, the reader will not either.
+**Grounds:** A paradox in a generated draft should resolve to a specific truth, or it is only a pleasing shape.
+
+The block below applies paradox inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paradox
+Use a paradox only if it resolves to the specific principle in the
+Reference section, and follow it with an example.
+- State the paradox.
+- Resolve it in one sentence.
+- Give a concrete example.
+
+## Reference: principle
+[State the principle and an example.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

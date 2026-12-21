@@ -51,17 +51,34 @@ Antirrhesis, from Greek words for "against" and "speech," rejects someone's opin
 
 Antirrhesis can be justified when a source's authority is the real issue. Used as a substitute for answering the claim, it becomes an ad hominem attack.
 
-## Example: dismissing a source
+## Example: rejecting a source and its authority
 <!-- type: example -->
 
-"That report comes from a vendor selling the product it recommends; its numbers are marketing, not research." The objection targets the source's authority directly.
+A team is deciding on a content platform, and one stakeholder circulates a report showing the platform cuts publishing time by 60 percent. The documentation lead replies: "That report comes from the vendor selling the platform. Its numbers come from three customers the vendor chose. That is marketing, not research."
+
+Antirrhesis rejects a claim and reproaches its source at the same time. It is fair here because the objection is specific: the report's authorship and sample are named. The lead then proposes a two-week trial with the team's own content, which settles the question with evidence the team trusts.
 
 ## Machine rhetorics: weighing sources
 <!-- type: machine-rhetorics -->
 
+Asking a model to assess a source's authority, not only its claims, supports fair antirrhesis. Generated summaries tend to report claims without noting who made them or why. A prompt that asks for the source's interest and method produces a fairer assessment.
+
 **Claim:** Asking a model to assess a source's authority, not only its claims, supports fair antirrhesis.
 
-**Grounds:** Generated summaries often report claims without noting who made them or their interests.
+**Grounds:** Generated summaries tend to report claims without noting who made them or what their interest is.
+
+The block below applies antirrhesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antirrhesis
+Assess the source in the Reference section: who produced it, what
+interest they have and how the data was gathered.
+- State each point factually.
+- Say whether the source's authority supports its main claim.
+
+## Reference: source
+[Paste or describe the report and its authorship.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

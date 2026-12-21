@@ -50,17 +50,34 @@ Acoloutha, from the Greek *acolouthos*, "following, attending upon," replaces on
 
 A reciprocal substitution varies the wording without changing the claim, which can relieve repetition. In technical writing it can also confuse readers who assume a new word means a new thing.
 
-## Example: a style guide rule
+## Example: a style rule on reciprocal substitutes
 <!-- type: example -->
 
-A guide permits "start" and "begin" as reciprocal substitutes in narrative text, but bans swapping "account" and "profile," because readers of the help center take those to be different objects.
+A software company's style guide allows "start" and "begin" as reciprocal substitutes in narrative text, since each can replace the other with no change in meaning. It bans swapping "account" and "profile," because readers of the help center take them as two different things in the product.
 
-## Machine rhetorics: see the set page
+Acoloutha replaces a word with a close synonym that could in turn replace it. The figure is harmless when the words really are interchangeable, as start and begin are. In technical writing, it becomes a problem when the reader is tracking terms: a reader who sees "profile" in step 3 and "account" in step 4 assumes two screens.
+
+## Machine rhetorics: elegant variation
 <!-- type: machine-rhetorics -->
+
+Models practice acoloutha constantly, varying terms for style. This elegant variation is a known tell, and in technical text it confuses readers who track terms. A term list in the prompt prevents most of it.
 
 **Claim:** Models practice acoloutha constantly, varying terms for style.
 
-**Grounds:** This "elegant variation" is a known tell, and in documentation it breaks term consistency. Fix one term per concept.
+**Grounds:** This elegant variation is a known tell, and in technical text it confuses readers who track terms.
+
+The block below applies acoloutha inside a larger prompt that already states the task.
+
+```markdown
+## Principle: acoloutha
+Use each term in the Reference section consistently. Do not substitute
+synonyms for product terms.
+- Use the exact term each time.
+- Vary only words outside the term list.
+
+## Reference: term list
+[List the product terms that must not vary.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -53,17 +53,34 @@ Anacephalaeosis, from Greek words meaning "back" and "head," is a recapitulation
 
 A recap helps when a text is long, technical or heard only once, so readers need the main points restated before acting. In a short text it repeats what readers just saw.
 
-## Example: the end of a long report
+## Example: a recap before the recommendations
 <!-- type: example -->
 
-A twelve-page audit ends with four short lines restating the four findings, each with its page number, before the recommendations. Readers who skimmed can find their way back.
+A twelve-page security audit ends with four short lines restating the four findings, each with its page number, before the recommendations. Readers who skipped to the end can see what was found; readers who read everything can check that nothing was dropped.
+
+Anacephalaeosis is a plain recapitulation of the main points. In a long report, it does real work: it reorients the reader and sets up the recommendations. The four lines take less than a minute to read. In a one-page memo, the same recap would repeat what the reader just finished.
 
 ## Machine rhetorics: summary by default
 <!-- type: machine-rhetorics -->
 
+Models add anacephalaeosis to texts of any length, which helps long reports and pads short answers. End-of-response summaries are a common pattern in assistant output. A recap should be asked for only when the text is long enough to need one.
+
 **Claim:** Models add anacephalaeosis to texts of any length, which helps long reports and pads short answers.
 
-**Grounds:** End-of-answer summaries are a common feature of assistant-style output, including answers only a few paragraphs long.
+**Grounds:** End-of-response summaries are a common pattern in assistant output, whether or not the text is long.
+
+The block below applies anacephalaeosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anacephalaeosis
+Add a recap of the main points only if the document is longer than the
+length in the Reference section.
+- List each point in one line with its location.
+- Put the recap before any recommendations.
+
+## Reference: length and points
+[Give the document's length and its main points.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

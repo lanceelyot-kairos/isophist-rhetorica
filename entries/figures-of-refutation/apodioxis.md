@@ -52,17 +52,35 @@ Apodioxis, Greek for "a chasing away," rejects an argument or proposal as impert
 
 Outright rejection persuades only when the audience already sees the argument as weak. Otherwise it looks like avoidance, and a sentence of reasons does more.
 
-## Example: declining a feature request
+## Example: rejecting a request with a reason
 <!-- type: example -->
 
-"We won't add a second login screen; it would duplicate the existing one and confuse every user who has two accounts." The rejection comes with its reason.
+A product team receives a feature request: a second login screen for users with two accounts. The product lead replies: "We won't add a second login screen. It would duplicate the existing one and confuse every user who has two accounts, which is the problem it is meant to solve. We're adding an account switcher in the menu instead, in the June release."
+
+Apodioxis rejects a proposal as needless or absurd. The rejection here is firm and comes with a reason and an alternative, which is what makes it acceptable to the person who asked. A softer reply ("We'll consider it for a future release") would have kept the request alive in the backlog for years.
 
 ## Machine rhetorics: polite non-rejection
 <!-- type: machine-rhetorics -->
 
+Assistant-style text rarely rejects anything outright, even when apodioxis is warranted. Models are shaped to keep options open. When a writer needs a clear no, the draft has to be told to say it.
+
 **Claim:** Assistant-style text rarely rejects anything outright, even when apodioxis is warranted.
 
-**Grounds:** Models are shaped toward agreeable, balanced responses, so a clear "no, and here is why" usually has to be requested.
+**Grounds:** Models are shaped to keep options open, which softens a necessary no into a maybe.
+
+The block below applies apodioxis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: apodioxis
+Decline the request in the Reference section clearly, with one reason
+and, if available, an alternative.
+- Say no in the first sentence.
+- Give the single most important reason.
+- Do not promise future consideration unless it is planned.
+
+## Reference: request and reason
+[Describe the request, the reason for declining and any alternative.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -53,17 +53,35 @@ A period, from the Greek *periodos*, "going around, course," is a sentence that 
 
 Suspension holds attention, since the reader cannot rest until the sense completes. A period gives weight to its final words, and it taxes readers who need the main point early.
 
-## Example: a keynote line
+## Example: a sentence that holds its point to the end
 <!-- type: example -->
 
-"When the documentation was out of date, when the support queue was three weeks deep, and when every release broke something no one had tested, one writer started keeping a list." The main clause waits until the end, so the list lands as the turning point.
+A keynote speaker tells the story of a documentation team's turnaround in one periodic sentence: "When the documentation was out of date, when the support queue was three weeks deep, and when every release broke something no one had tested, one writer started a checklist." The sense is held back until the final clause.
 
-## Machine rhetorics: see the set page
+The period builds suspense through its subordinate clauses and lands its point last, where it has the most force. Spoken aloud, it lets the audience feel the weight of the problems before hearing the small act that changed things. In a written report, the same content would be clearer in loose sentences, with the action first.
+
+## Machine rhetorics: loose sentences by default
 <!-- type: machine-rhetorics -->
+
+Plain-language guidance and model defaults both favor loose sentences, so periodic sentences are rare in generated prose. A writer who wants one, for a speech or a closing line, has to ask for it and should use it once.
 
 **Claim:** Plain-language guidance and model defaults both favor loose sentences, so periodic sentences are rare in generated prose.
 
-**Grounds:** That is usually right for instructions. A period is a deliberate choice for emphasis, used once, where the ending deserves the wait.
+**Grounds:** Loose sentences put the main clause first, which suits most professional writing.
+
+The block below applies period inside a larger prompt that already states the task.
+
+```markdown
+## Principle: period
+Write one periodic sentence for the key moment, holding the main
+clause until the end.
+- Build the subordinate clauses from the facts in the Reference
+  section.
+- Use loose sentences everywhere else.
+
+## Reference: situation and point
+[Describe the situation and the point to land.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

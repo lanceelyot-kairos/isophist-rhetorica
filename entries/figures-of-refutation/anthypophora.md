@@ -56,17 +56,34 @@ Anthypophora is reasoning aloud: asking a question and answering it at once, or 
 
 Anthypophora works when the question is one readers actually have. Invented questions that no reader would ask make the text feel staged.
 
-## Example: a help article
+## Example: the reader's question, asked and answered
 <!-- type: example -->
 
-"Will I lose my data when I switch plans? No. Your files stay where they are; only your storage limit changes." The article asks the reader's question in the reader's words.
+A help article for a cloud storage service opens a section with anthypophora: "Will I lose my files when I switch plans? No. Your files stay where they are; only your storage limit changes. If you move to a smaller plan and are over the new limit, you can still read and download everything, but you can't upload until you're under it."
+
+The article asks the reader's own question and answers it at once, starting with the one-word answer. It works because the question is real: support logs show it is the most common worry about downgrading. The answer covers the edge case the reader would ask about next.
 
 ## Machine rhetorics: the staged question
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated prose overuses anthypophora ("The result? Faster onboarding."), and the pattern is now a recognized AI tell.
+Generated prose overuses anthypophora in a clipped form: "The result? Faster onboarding." "The catch? There isn't one." The pattern is now a recognized AI tell. The figure works when the question is one the reader actually has and the answer gives information.
 
-**Grounds:** Short rhetorical question-and-answer pairs appear on AI-writing checklists alongside other formulaic constructions.
+**Claim:** Generated prose overuses anthypophora, and the pattern is now a recognized AI tell.
+
+**Grounds:** Clipped question-and-answer pairs appear so often in generated copy that readers recognize them.
+
+The block below applies anthypophora inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anthypophora
+Ask only the reader questions listed in the Reference section, each
+followed by a direct answer.
+- Start each answer with yes, no or the key fact.
+- Do not use clipped staged questions such as "The result?"
+
+## Reference: reader questions
+[Paste the questions readers actually ask.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

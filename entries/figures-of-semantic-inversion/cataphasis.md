@@ -51,17 +51,34 @@ Cataphasis, Greek for "an affirmation," is a kind of [paralipsis](paralipsis.md)
 
 Naming a charge while declining to argue it plants the charge without the burden of proof. That economy is also its weakness, since an alert audience notices the unsupported accusation.
 
-## Example: a vendor evaluation
+## Example: naming what is passed over
 <!-- type: example -->
 
-"Setting aside the vendor's unpaid invoices from last year, the product itself is adequate." The aside names the problem and declines to discuss it.
+A procurement lead writes a vendor evaluation: "Setting aside the vendor's unpaid invoices from last year and the two missed delivery dates, the product itself is adequate." The aside names the problems and declines to discuss them, so the reader hears them anyway.
 
-## Machine rhetorics: see the set page
+Cataphasis explicitly names the negative qualities it then passes over. In this evaluation it is deliberate: the lead wants the committee to know about the history without making it the formal basis for the recommendation. The committee asks about the invoices, and the discussion moves to whether the vendor can be trusted with a larger contract.
+
+## Machine rhetorics: unintended cataphasis
 <!-- type: machine-rhetorics -->
+
+"Setting aside" and "not to mention" constructions in generated text often perform cataphasis unintentionally. A model drafting an evaluation may name problems in an aside it means as neutral, which readers hear as pointed.
 
 **Claim:** "Setting aside" and "not to mention" constructions in generated text often perform cataphasis unintentionally.
 
-**Grounds:** If a point matters, argue it; if it does not, cut it.
+**Grounds:** Naming a problem in an aside draws attention to it, whether or not the writer intends that.
+
+The block below applies cataphasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: cataphasis
+Check the draft for asides that name problems while claiming to set
+them aside.
+- Quote each one.
+- Recommend either discussing the problem directly or removing it.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

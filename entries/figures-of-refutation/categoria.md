@@ -51,17 +51,34 @@ Categoria, Greek for "accusation, charge," opens an adversary's secret wickednes
 
 Public exposure works through surprise and the target's reaction; a visible flinch can do more than the charge itself. If the charges cannot be supported, the accuser loses far more than the accused.
 
-## Example: a contract dispute
+## Example: exposing what was assumed hidden
 <!-- type: example -->
 
-"Should we talk about the three invoices you billed for work your team never logged?" The question exposes what the other side assumed was hidden, in front of the people who matter.
+In a dispute over a contract, a client's finance lead asks the vendor in a meeting: "Should we talk about the three invoices you billed for work your team never logged in the time system?" The question exposes what the other side assumed was hidden, in front of the people who need to see it.
 
-## Machine rhetorics: see the set page
+Categoria opens an adversary's hidden wrongdoing to their face. It is a strong figure and a risky one. It is defensible here because the finance lead has the invoices and the time logs on the table. The vendor issues credits for all three invoices within a week.
+
+## Machine rhetorics: accusations need evidence
 <!-- type: machine-rhetorics -->
+
+Models resist drafting direct accusations, and rightly hedge unsupported ones. Categoria is only defensible with evidence in hand, so a drafted accusation should name the evidence alongside it.
 
 **Claim:** Models resist drafting direct accusations, and rightly hedge unsupported ones.
 
-**Grounds:** Categoria is only defensible with evidence in hand, which the writer must have before using it.
+**Grounds:** Categoria is only defensible with evidence in hand.
+
+The block below applies categoria inside a larger prompt that already states the task.
+
+```markdown
+## Principle: categoria
+State the charge only as supported by the evidence in the Reference
+section, and name the evidence.
+- State what the evidence shows, not what it suggests.
+- Ask the other party to explain.
+
+## Reference: evidence
+[List the documents or records that support the charge.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

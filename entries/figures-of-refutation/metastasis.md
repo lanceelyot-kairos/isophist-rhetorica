@@ -53,17 +53,34 @@ Metastasis, from Greek words meaning "beyond" and "placing," denies an opponent'
 
 Turning an argument around persuades when the same reasoning really does apply to the other side. A forced reversal looks like a debating trick.
 
-## Example: a budget debate
+## Example: turning the argument back
 <!-- type: example -->
 
-One team argues a project should be cut because it is behind schedule. Another replies that it is behind precisely because its budget was cut last quarter, so cutting again repeats the cause.
+In a budget debate, one team argues a project should be cut because it is three months behind schedule. The project lead replies: "It is behind precisely because its budget was cut by a third last quarter. Cutting it again will put it further behind, not save money."
+
+Metastasis denies an opponent's argument and turns it against them. The lateness that was supposed to justify the cut becomes evidence that the earlier cut caused the problem. The lead brings the staffing numbers before and after the cut. The committee restores half the budget.
 
 ## Machine rhetorics: testing an argument both ways
 <!-- type: machine-rhetorics -->
 
+Asking a model whether an argument can be turned against its maker is a quick robustness test. Many arguments rest on facts that cut both ways. A model can find the turn faster than the writer can, and the writer can then decide whether to address it.
+
 **Claim:** Asking a model whether an argument can be turned against its maker is a quick robustness test.
 
-**Grounds:** Reversal prompts expose reasoning that depends on who is speaking rather than on the evidence.
+**Grounds:** Many arguments rest on facts that cut both ways, and a model can find the turn quickly.
+
+The block below applies metastasis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: metastasis
+Show how the facts in the opponent's argument support the opposite
+conclusion.
+- Quote the opponent's argument.
+- Use the same facts, plus any context from the Reference section.
+
+## Reference: opponent's argument and context
+[Paste the argument and the context.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

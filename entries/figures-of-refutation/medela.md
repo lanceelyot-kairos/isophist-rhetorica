@@ -51,17 +51,34 @@ Medela, Latin for "healing" or "remedy," applies when a friend's faults can be n
 
 Medela works when the audience values the relationship and the fault is real but forgivable. It fails if it looks like covering for someone.
 
-## Example: speaking up for a colleague
+## Example: healing a colleague's mistake with good words
 <!-- type: example -->
 
-"Sam's handoff missed two steps, and that caused the delay. Sam has already written a checklist so it won't happen again, and I'd trust them with the next one." The fault is admitted and the repair is foregrounded.
+A release slipped because a developer's handoff missed two steps. In the retrospective, the team lead speaks up: "Sam's handoff missed two steps, and that caused the delay. Sam has already written a checklist so it won't happen again, and I'd trust Sam with the next release."
+
+Medela applies when a friend's faults can be neither denied nor defended. The lead concedes the fault in the first sentence, then changes the subject to the remedy and to Sam's standing. The room's attention moves from blame to the checklist. Sam keeps the next release and ships it on time.
 
 ## Machine rhetorics: tone in sensitive messages
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated messages about a colleague's mistake tend either to over-soften or to sound clinical; medela is a useful target to name in the prompt.
+Generated messages about a colleague's mistake tend either to over-soften ("there may have been some miscommunication") or to sound clinical. Medela is a useful model: state the fault plainly, then turn to the remedy and the person's standing.
 
-**Grounds:** Without guidance, models default to a neutral register that can read as cold in personal contexts.
+**Claim:** Generated messages about a colleague's mistake tend either to over-soften or to sound clinical.
+
+**Grounds:** Medela offers a structure for these messages: concede the fault, then turn to the remedy.
+
+The block below applies medela inside a larger prompt that already states the task.
+
+```markdown
+## Principle: medela
+State the colleague's mistake plainly, then describe the remedy
+already in place and express confidence in the person.
+- Name the mistake in one sentence.
+- Describe what has been done to fix it.
+
+## Reference: mistake and remedy
+[Describe the mistake, its effect and the remedy.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -57,17 +57,34 @@ Paralipsis, Greek for "leaving to one side," mentions something in the act of cl
 
 Paralipsis lets a speaker raise a point while seeming above raising it, which is why it appears so often in attack ads and debates. Readers who notice it may count the pretense against the speaker.
 
-## Example: a vendor comparison
+## Example: dwelling on what is not dwelt on
 <!-- type: example -->
 
-"I won't dwell on the three outages they had last quarter." The writer has dwelt on them, and a careful reader notices the move.
+A consultant writes a vendor comparison for a client: "I won't dwell on the three outages they had last quarter. The more important point is their support response time." The writer has dwelt on the outages, and a careful reader notices the move.
 
-## Machine rhetorics: see irony
+Paralipsis mentions something in the act of claiming not to. The consultant uses it to put the outages in front of the client without making them the formal basis for the recommendation. It works once. A report full of "I won't mention" asides would read as manipulative.
+
+## Machine rhetorics: stock paralipsis
 <!-- type: machine-rhetorics -->
 
-**Claim:** Paralipsis is a common pattern in persuasive generated copy ("Not to mention...", "Needless to say...").
+Paralipsis is a common pattern in persuasive generated copy: "Not to mention...", "Needless to say...". Those stock phrases perform the figure without the writer choosing it. A reviser should decide whether each one is deliberate.
 
-**Grounds:** Those stock openers are weak paralipsis; if the point matters, say it, and if it is needless, cut it.
+**Claim:** Paralipsis is a common pattern in persuasive generated copy.
+
+**Grounds:** Stock phrases such as "Not to mention" perform the figure without a deliberate choice.
+
+The block below applies paralipsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paralipsis
+Check the draft for phrases that mention something while claiming not
+to.
+- Quote each one.
+- Recommend stating the point directly or removing it.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

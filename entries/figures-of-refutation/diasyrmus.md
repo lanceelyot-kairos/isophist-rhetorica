@@ -53,17 +53,34 @@ Diasyrmus, Greek for "a tearing in pieces," rejects an argument by comparing it 
 
 Ridicule can expose a weak argument quickly, and audiences enjoy it. It costs ethos when the comparison is unfair, and it persuades only those who already agree.
 
-## Example: a planning meeting
+## Example: rejecting a plan with a ridiculous comparison
 <!-- type: example -->
 
-"Fixing the docs by adding more docs is like curing a messy desk by buying a second desk." The comparison makes the point and invites a laugh; it does not yet say what to do instead.
+In a planning meeting, someone proposes fixing the confusing documentation by adding a new "getting started" guide on top of the existing twelve. A writer replies: "Fixing the docs by adding more docs is like curing a messy desk by buying a second desk."
 
-## Machine rhetorics: analogies on request
+Diasyrmus rejects an argument by comparing it to something ridiculous. The comparison makes the point and invites a laugh, and the laugh is what makes it effective: the room sees the problem at once. It does not replace the argument, so the writer follows with a proposal to consolidate the twelve guides into four. The comparison is fair because the proposal really would add volume without reducing confusion.
+
+## Machine rhetorics: ridicule on request
 <!-- type: machine-rhetorics -->
+
+Models produce ridiculing analogies easily, which makes diasyrmus cheap and its fairness the writer's responsibility. A comparison that misrepresents the proposal wins a laugh and loses trust.
 
 **Claim:** Models produce ridiculing analogies easily, which makes diasyrmus cheap and its fairness the writer's responsibility.
 
-**Grounds:** Generated comparisons can misrepresent the position they mock; checking the analogy against the actual argument is part of review.
+**Grounds:** A ridiculous comparison that misrepresents the proposal persuades in the moment and damages trust afterward.
+
+The block below applies diasyrmus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: diasyrmus
+Reject the proposal in the Reference section with one comparison that
+fairly captures its flaw, then offer an alternative.
+- Check that the comparison matches the proposal's real effect.
+- Follow with a concrete alternative.
+
+## Reference: proposal and flaw
+[Describe the proposal and the flaw.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

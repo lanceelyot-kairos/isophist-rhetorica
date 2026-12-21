@@ -51,17 +51,34 @@ Proslepsis, from the Greek *pros*, "toward," and *lepsis*, "a taking," is [paral
 
 The pretense of restraint lets a speaker say everything while appearing to say nothing. Audiences see through the full version quickly, so proslepsis tends to discredit the speaker unless the audience is already hostile to the target.
 
-## Example: a competitive comparison
+## Example: passing over a matter while giving every detail
 <!-- type: example -->
 
-"We won't mention the competitor's three outages this quarter, or the eleven hours of downtime in March, or the fact that customers learned about it from social media." Every detail arrives inside the promise not to mention it.
+A sales deck includes this line: "We won't mention the competitor's three outages this quarter, or the eleven hours of downtime in March, or the fact that customers learned about it from social media before the status page." The speaker claims to pass over the matter and then supplies the full details.
 
-## Machine rhetorics: see the set page
+Proslepsis takes paralipsis to its extreme. The audience laughs, and the point lands, but a careful buyer notices the move and wonders what the presenter is not saying about their own record. The sales director cuts the line from the next version and replaces it with a neutral comparison of uptime numbers.
+
+## Machine rhetorics: thin veils
 <!-- type: machine-rhetorics -->
+
+Models produce proslepsis when asked for veiled attacks, and the veil is thin. The figure's dishonesty is visible to careful readers, so it should be used, if at all, knowing that.
 
 **Claim:** Models produce proslepsis when asked for veiled attacks, and the veil is thin.
 
-**Grounds:** The figure's dishonesty is its mechanism, which makes it a poor fit for professional writing.
+**Grounds:** The figure's dishonesty is visible to careful readers.
+
+The block below applies proslepsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: proslepsis
+State the comparison in the Reference section directly and neutrally,
+without claiming to pass over it.
+- Present the facts for both sides.
+- Do not use "we won't mention."
+
+## Reference: comparison
+[Give the facts for both sides.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,35 @@ Euphemismus, from the Greek *euphemizein*, "to speak fair," substitutes a more f
 
 A euphemism spares the audience, or the subject, a harsh word, which is a matter of decorum at a deathbed. It becomes deception when it hides a fact the audience needs, as in "workforce reduction" for layoffs.
 
-## Example: two uses, one fair and one not
+## Example: a fair euphemism and an unfair one
 <!-- type: example -->
 
-In a condolence note, "since Maria passed" is kind. In a status report, "the data was exposed to unauthorized parties" is fair; "we experienced a security event" is euphemism used to hide the facts.
+A condolence note from a manager says: "Since Maria passed, the team has kept Maria's name on the whiteboard." The euphemism is kind and fits the occasion.
+
+A security incident report the same month says the company "experienced a data event." That euphemism hides a breach of 40,000 customer records. Euphemismus substitutes a favorable term for a delicate one, and its fairness depends on whether it spares feelings or hides facts. The legal team rewrites the report: "On March 3, an attacker accessed 40,000 customer records."
 
 ## Machine rhetorics: softening by default
 <!-- type: machine-rhetorics -->
 
+Generated corporate text is heavily euphemistic. Models tuned toward a positive tone reach for euphemism even when the reader needs the plain fact. A reviser should test each euphemism: does it spare feelings or hide facts?
+
 **Claim:** Generated corporate text is heavily euphemistic.
 
-**Grounds:** Models tuned toward a positive tone reach for euphemism even where plain words are owed. Checking each soft term against the fact it replaces is a basic revision step.
+**Grounds:** Models tuned toward a positive tone reach for euphemism even when the reader needs the plain fact.
+
+The block below applies euphemismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: euphemismus
+Use plain terms for facts the reader needs. Keep a gentler term only
+where it spares feelings without hiding information.
+- Replace euphemisms for incidents, layoffs and price increases with
+  plain terms.
+- Keep gentle terms in condolences and personal messages.
+
+## Reference: occasion
+[Describe the occasion and what the reader needs to know.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

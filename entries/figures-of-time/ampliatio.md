@@ -52,17 +52,34 @@ Ampliatio, from the Latin *amplio*, "to extend," uses the name of something or s
 
 A name that outlives its reason keeps the old identity in view. That can honor a history ("the old mill district") or trap someone in a past they have left behind. Choosing the name is a choice about which part of the story the audience should remember.
 
-## Example: a product page
+## Example: an old name kept on purpose
 <!-- type: example -->
 
-A company still calls its rewritten tool "the Legacy Importer" two years after rebuilding it from scratch. The name signals continuity to longtime customers and, without meaning to, tells new ones it is old.
+A company still calls its rewritten import tool "the Legacy Importer," two years after rebuilding it from scratch. Ampliatio uses a name after the reason for it has ceased.
+
+The name is kept on purpose: longtime customers know it, and changing it would break their documentation and scripts. The product page explains in one line: "The Legacy Importer was rebuilt in 2024; the name stays for compatibility." New customers are briefly confused, and the line clears it up.
 
 ## Machine rhetorics: names in generated text
 <!-- type: machine-rhetorics -->
 
+Generated text keeps old product and team names when its sources do. Unintended ampliatio is a common problem in generated documentation, which may describe a renamed product by its old name. A current name list in the prompt prevents most of it.
+
 **Claim:** Generated text keeps old product and team names when its sources do.
 
-**Grounds:** Unintended ampliatio is a common error in AI-assisted documentation, because the model's sources predate the rename. A current glossary in the context reduces it.
+**Grounds:** Unintended ampliatio is common in generated documentation built from older sources.
+
+The block below applies ampliatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ampliatio
+Use the current names in the Reference section. Mention an old name
+only where readers need it for compatibility.
+- Replace any outdated name.
+- If an old name is kept, explain why in one line.
+
+## Reference: names
+[List current names and any old names still in use.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

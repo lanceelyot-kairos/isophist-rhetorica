@@ -55,17 +55,34 @@ Epiphonema, from Greek for "to speak out upon," gathers what came before into on
 
 A good epiphonema is earned by the passage before it and adds a turn the reader can carry away. Without the passage it is a slogan; repeated at the end of every paragraph it becomes a tic.
 
-## Example: the close of a case study
+## Example: a closing line that holds the lesson
 <!-- type: example -->
 
-A case study about a failed migration ends: "The tool was never the problem; the missing owner was." One sentence holds the lesson of four pages.
+A case study about a failed content migration ends: "The tool was never the problem; the missing owner was." One sentence holds the lesson of four pages, which documented how three teams each assumed another was responsible for the migration's content model.
 
-## Machine rhetorics: the one-line closer
+Epiphonema gathers what came before into one striking sentence. It works because the case study earned it: every section showed a decision falling between teams. Readers remember the line and repeat it in their own planning meetings. Without the four pages, the line would be an opinion.
+
+## Machine rhetorics: the unearned closer
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated paragraphs often end with an epiphonema that the paragraph did not earn, a pattern readers now associate with AI prose.
+Generated paragraphs often end with an epiphonema the paragraph did not earn, a pattern readers now associate with AI-generated text: "And that makes all the difference." A closing line should state a lesson the body has shown.
 
-**Grounds:** AI-writing checklists flag punchy one-line paragraph closers, and figure-swap revision often targets them first.
+**Claim:** Generated paragraphs often end with an epiphonema that the paragraph did not earn, a pattern readers now associate with AI text.
+
+**Grounds:** One-line closers that state a lesson the body did not show are a recognized tell.
+
+The block below applies epiphonema inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epiphonema
+End with one sentence that states the lesson the body in the Reference
+section has shown. Use no other closing lines.
+- Check that the body supports the lesson.
+- Do not end paragraphs with one-line summaries.
+
+## Reference: lesson
+[State the lesson and the evidence for it in the body.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

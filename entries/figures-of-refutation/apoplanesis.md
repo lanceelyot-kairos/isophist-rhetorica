@@ -51,17 +51,34 @@ Apoplanesis, Greek for "a leading astray," promises to address an issue and then
 
 A digression that looks like an answer can satisfy an inattentive audience. An attentive one notices that the question was never answered, and the speaker loses credibility for the dodge.
 
-## Example: a press briefing
+## Example: a promised answer that turns away
 <!-- type: example -->
 
-Asked when the data breach was discovered, a spokesperson says, "That's an important question, and it starts with how seriously we take security," then describes the company's training program. The date never comes.
+At a press briefing about a data breach, a reporter asks when the breach was discovered. The spokesperson says, "That's an important question, and it starts with how seriously we take security," then spends two minutes on the company's security investments. The date never comes.
 
-## Machine rhetorics: see the set page
+Apoplanesis promises to address an issue and evades it through a digression. The reporters notice, and the next day's story leads with the unanswered question. Recognizing the figure helps a reader or a journalist see that the answer was avoided, not just delayed. In this case, the company's later filing showed the breach had been known for six weeks.
+
+## Machine rhetorics: accidental evasion
 <!-- type: machine-rhetorics -->
+
+Generated answers sometimes perform apoplanesis by accident, drifting to adjacent material when the direct answer is unknown. A model asked a question it cannot answer may talk about the topic instead of saying it does not know.
 
 **Claim:** Generated answers sometimes perform apoplanesis by accident, drifting to adjacent material when the direct answer is unknown.
 
-**Grounds:** The fix is to state that the answer is unknown, which is honest where apoplanesis is evasive.
+**Grounds:** A model asked a question it cannot answer may produce related material instead of saying so.
+
+The block below applies apoplanesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: apoplanesis
+Answer the question in the Reference section directly in the first
+sentence. If the answer is not known, say so.
+- Do not add background before the answer.
+- Do not substitute related information for the answer.
+
+## Reference: question
+[State the question and the known facts.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

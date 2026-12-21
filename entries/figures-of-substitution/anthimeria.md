@@ -51,17 +51,35 @@ Anthimeria, from the Greek for "one part instead of another," uses one part of s
 
 Anthimeria is fast and vivid, and it is how English gets many new words ("to google," "an ask"). Inside an organization it builds shared shorthand; to outsiders the same words read as jargon. The audience decides which.
 
-## Example: internal versus external
+## Example: verbing nouns, internally and externally
 <!-- type: example -->
 
-In a team channel: "Can you calendar the review?" In a customer email: "Can you add the review to your calendar?" The anthimeria suits the first audience and not the second.
+In a team channel, a manager writes: "Can you calendar the review for Thursday?" Everyone understands. In a customer email, the same request reads: "Can you add the review to your calendar for Thursday?"
+
+Anthimeria uses one part of speech as another, most often a noun as a verb. It suits informal, internal writing, where speed matters and readers share the jargon. In external writing, especially to readers whose first language is not English, the verbed noun can confuse or sound careless. The manager's two versions show the same request at two levels of formality.
 
 ## Machine rhetorics: verbed nouns
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated business text uses established anthimeria ("leverage," "impact," "action") at high rates.
+Generated business text uses established anthimeria at high rates: "leverage," "impact," "action" as verbs. These are now common enough to pass, and they still read as jargon to many readers. A plainer verb usually works better.
 
-**Grounds:** These are worn substitutions; a reviser can replace each with the plain verb the reader would use.
+**Claim:** Generated business text uses established anthimeria at high rates.
+
+**Grounds:** Words like "leverage," "impact" and "action" used as verbs still read as jargon to many readers.
+
+The block below applies anthimeria inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anthimeria
+Replace nouns used as verbs with plain verbs, except in informal
+internal messages.
+- Replace "leverage" with "use," "impact" with "affect," "action" with
+  "do."
+- Keep the meaning.
+
+## Reference: audience
+[Say whether the text is internal or external.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

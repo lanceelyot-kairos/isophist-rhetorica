@@ -51,17 +51,34 @@ Membrum, Latin for "part" or "section," is roughly the English clause, with the 
 
 A membrum sets up an expectation that the next clause will answer, so a run of them creates suspense and weight. Too many, and the reader loses the thread before the sentence resolves.
 
-## Example: a policy statement
+## Example: clauses that complete each other
 <!-- type: example -->
 
-"We will not publish without review, we will not review without a checklist, and we will not keep a checklist no one has read." Three membra, each completing the one before.
+A publishing team writes its quality policy: "We will not publish without review, we will not review without a checklist, and we will not keep a checklist no one has read." Three membra, each completing the last, and each a rule the team enforces.
+
+Membrum is roughly the clause, with the emphasis on a clause as something that needs completing. The policy's clauses form a chain: each one depends on the one before, so the reader feels the whole system. The third clause has a twist that keeps the sentence from feeling mechanical, and it is the rule people quote.
 
 ## Machine rhetorics: clause chains
 <!-- type: machine-rhetorics -->
 
+Models build long chains of membra joined by "and" when asked for formal prose. The chain reads as weighty in a single sentence and tiring across a page. Using the figure once, where the clauses really depend on each other, keeps its force.
+
 **Claim:** Models build long chains of membra joined by "and" when asked for formal prose.
 
-**Grounds:** The chain reads as weighty in the first sentence and as padding by the third. Cutting a chain to two membra, or breaking it with an [articulus](articulus.md), restores the pace.
+**Grounds:** The chain reads as weighty in one sentence and tiring across a page.
+
+The block below applies membrum inside a larger prompt that already states the task.
+
+```markdown
+## Principle: membrum
+State the linked rules in the Reference section as a series of
+clauses, each completing the one before, in one sentence.
+- Use this structure once.
+- Make each clause a real rule.
+
+## Reference: rules
+[List the rules in the order they depend on each other.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

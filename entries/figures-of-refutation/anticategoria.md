@@ -51,17 +51,36 @@ Anticategoria, Greek for "counter charge," turns an opponent's accusation back o
 
 A counter-charge can expose hypocrisy, but it does not answer the original charge. Audiences notice when "you did it too" replaces a defense.
 
-## Example: a code review exchange
+## Example: a counter-charge that changes nothing
 <!-- type: example -->
 
-A reviewer flags missing tests; the author replies that the reviewer's last change had none either. Both points may be true, and the missing tests are still missing.
+In a code review, a reviewer flags that a pull request has no tests. The author replies: "Your change last week didn't have tests either." Both points are true, and the missing tests are still missing.
+
+Anticategoria turns an accusation back on the accuser. It can expose a double standard, and sometimes that is the real issue. Here it only deflects. The team lead steps in: both changes need tests, and the team agrees to a check that blocks merges without them. The counter-charge was useful only because it revealed that the rule had never been enforced.
 
 ## Machine rhetorics: whataboutism
 <!-- type: machine-rhetorics -->
 
+Anticategoria is the classical name for what online discourse calls whataboutism. Both deflect a charge by pointing to the accuser. A model can help a moderator or manager recognize the move and redirect to the original issue.
+
 **Claim:** Anticategoria is the classical name for what online discourse calls whataboutism.
 
-**Grounds:** Both deflect a charge by pointing to the accuser's conduct rather than answering it.
+**Grounds:** Both deflect a charge by pointing to the accuser's conduct instead of answering it.
+
+The block below applies anticategoria inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anticategoria
+Identify any reply in the thread that answers a charge by accusing the
+accuser, and draft a response that returns to the original issue.
+- Quote the counter-charge.
+- State the original issue plainly.
+- If the counter-charge reveals a real double standard, name it
+  separately.
+
+## Reference: thread
+[Paste the exchange.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -52,17 +52,34 @@ Synoeciosis, from the Greek for "making to dwell together," couples contraries w
 
 Antithesis says "this, not that"; synoeciosis says "both, at once." It suits honest descriptions of trade-offs, where a change is a gain and a loss together.
 
-## Example: a change announcement
+## Example: two contraries in one process
 <!-- type: example -->
 
-"The new process is slower to start and faster to finish." The two contraries describe one process, not a choice between two.
+A process lead announces a new review workflow: "The new process is slower to start and faster to finish. Drafts take an extra day to enter review, and they leave review with half as many rounds."
+
+Synoeciosis couples contraries without setting them against each other. The two qualities describe one process, not a choice between two. The figure is honest about the trade-off and shows why it is worth making: the extra day at the start saves several days at the end. Writers who were worried about the slower start accept it once they see the full cycle.
 
 ## Machine rhetorics: both-and
 <!-- type: machine-rhetorics -->
 
+Synoeciosis gives a reviser a way to turn a generated either-or into an honest both-and. Trade-offs are often presented as choices between options when they are really two features of one option.
+
 **Claim:** Synoeciosis gives a reviser a way to turn a generated either-or into an honest both-and.
 
-**Grounds:** Trade-offs are often presented as dilemmas; naming the simultaneous gain and loss is more accurate.
+**Grounds:** Trade-offs are often presented as choices when they are two qualities of one option.
+
+The block below applies synoeciosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: synoeciosis
+Describe the option in the Reference section by its two contrary
+qualities, then give the evidence for each.
+- State both qualities in one sentence.
+- Give a number for each.
+
+## Reference: option
+[Describe the option and its two contrary qualities.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

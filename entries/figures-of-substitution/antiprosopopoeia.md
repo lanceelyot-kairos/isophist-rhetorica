@@ -51,17 +51,35 @@ Antiprosopopoeia, from the Greek *anti*, "opposite," *prosopon*, "face, person,"
 
 Turning a person into a thing can express how they are treated or how they behave. It also diminishes them, which is the point when the speaker means to criticize and a risk when they do not.
 
-## Example: an engineering retrospective
+## Example: a person described as an object
 <!-- type: example -->
 
-"For six months, the on-call engineer was the team's smoke detector: ignored until it screamed." The object metaphor shows how the role was treated.
+An engineering retrospective includes this line: "For six months, the on-call engineer was the team's smoke detector: ignored until it screamed." Antiprosopopoeia represents a person as an object, and here the object metaphor shows how the role was treated.
 
-## Machine rhetorics: see the set page
+The figure is critical, and it is aimed at the team's practice, not the person. It works because everyone on the team recognizes the pattern: alerts were ignored until they became outages, and the person on call absorbed the cost. The retrospective's action item is a rotation and a rule that alerts get triaged within an hour.
+
+## Machine rhetorics: people as resources
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated workplace prose often reduces people to resources ("bandwidth," "headcount") without noticing.
+Generated workplace prose often reduces people to resources ("bandwidth," "headcount") without noticing. That is antiprosopopoeia by default. Used on purpose, the figure can show how people are being treated; used by habit, it hides them.
 
-**Grounds:** That is antiprosopopoeia as habit. Used deliberately, the figure criticizes; used by default, it dehumanizes.
+**Claim:** Generated workplace prose often reduces people to resources without noticing.
+
+**Grounds:** Terms like "bandwidth" and "headcount" turn people into quantities by default.
+
+The block below applies antiprosopopoeia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antiprosopopoeia
+Refer to people as people in the draft, except where an object
+metaphor is used deliberately to criticize how they are treated.
+- Replace "resources," "bandwidth" and "headcount" with the people or
+  roles.
+- Keep any deliberate metaphor and its target clear.
+
+## Reference: people
+[Describe the people and roles involved.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

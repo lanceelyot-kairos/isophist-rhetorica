@@ -55,17 +55,34 @@ Paradiastole, from the Greek *para*, "beside," and *stole*, "a sending," extenua
 
 Redescribing a trait changes the judgment of it without changing the facts. Because every vice sits next to a virtue, the move is always available, and audiences who notice it trust the speaker less.
 
-## Example: a performance review
+## Example: a vice described as a virtue
 <!-- type: example -->
 
-A manager writes that an employee "holds high standards for others' work" when colleagues describe the same person as dismissive of feedback. The phrase calls the vice a virtue.
+A manager writes a performance review that says an employee "holds high standards for others' work." Colleagues describe the same person as dismissive of feedback and slow to approve anything. Paradiastole refers to a vice as a virtue.
+
+The flattering phrase may be kind, but it leaves the employee without the information needed to improve, and it leaves the next manager with a misleading record. The HR partner asks the manager to add the behavior: "Takes an average of five days to review drafts and often rejects them without comments." The review can still note the high standards, alongside the cost.
 
 ## Machine rhetorics: vice into virtue
 <!-- type: machine-rhetorics -->
 
+Asked to describe flaws diplomatically, models perform paradiastole fluently: "detail-oriented" for slow, "passionate" for combative. That is useful for tone and dangerous in reviews and references, where the reader needs the facts.
+
 **Claim:** Asked to describe flaws diplomatically, models perform paradiastole fluently.
 
-**Grounds:** "detail-oriented" for slow and "passionate" for combative are standard generated redescriptions. Useful for tact, misleading as a record.
+**Grounds:** "Detail-oriented" for slow and "passionate" for combative soften flaws into apparent virtues.
+
+The block below applies paradiastole inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paradiastole
+Describe the behavior in the Reference section factually. Do not
+rename a flaw as a virtue.
+- State what the person does and its effect.
+- If a related strength is real, state it separately.
+
+## Reference: behavior
+[Describe the behavior and its effects.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

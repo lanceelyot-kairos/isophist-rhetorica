@@ -53,17 +53,34 @@ Egersis, given by Silva as the Greek name for *excitatio* (from the Latin "to ex
 
 Rousing works when it changes pace or stakes at the moment attention drops. Constant alarm stops working quickly.
 
-## Example: a long training session
+## Example: rousing a room where attention fades
 <!-- type: example -->
 
-Halfway through a security training, the presenter stops: "One of the three phishing emails on the next slide got past this team last month. Find it." The room wakes up.
+A security trainer is forty minutes into a one-hour session, and half the room is checking email. The trainer stops: "One of the three phishing emails on the next slide got past this team last month and cost us a locked account. Find it."
 
-## Machine rhetorics: attention hooks
+Egersis rouses an audience out of boredom. The trainer places it where attention actually fades, not at the start, and makes it a task with stakes the audience cares about. Phones go down, and the discussion of the three emails is the liveliest part of the session.
+
+## Machine rhetorics: hooks in the wrong place
 <!-- type: machine-rhetorics -->
+
+Generated content often front-loads attention hooks rather than placing them where attention actually fades. A model drafting a training script puts the hook in the first minute. Asking for a rousing moment at the midpoint, tied to the audience's own experience, produces egersis.
 
 **Claim:** Generated content often front-loads attention hooks rather than placing them where attention actually fades.
 
-**Grounds:** Hooks cluster in openings of generated posts and scripts, while long texts lose readers in the middle.
+**Grounds:** Attention drops in the middle of long sessions, where a generated script rarely places a hook.
+
+The block below applies egersis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: egersis
+At the midpoint of the session, insert one moment that rouses the
+audience with a task tied to their own experience.
+- Make it a short task, not a statement.
+- Use a real example from the Reference section.
+
+## Reference: audience and example
+[Describe the audience and one real incident they would recognize.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -62,17 +62,35 @@ Procatalepsis, Greek for "anticipation," refutes objections before they are rais
 
 Answering objections early builds trust and keeps readers from stalling on them. Raising objections no one has will plant doubts.
 
-## Example: a pricing page
+## Example: answering the objection before it is raised
 <!-- type: example -->
 
-"You might wonder why this costs more than the free tools. It includes support with a four-hour response time and data stored in your region." The page answers the price question before the reader leaves.
+A pricing page for a project management tool includes a short section: "You might wonder why this costs more than the free tools. It includes support with a four-hour response time, data stored in your region, and a guarantee that we never train models on your content."
+
+Procatalepsis refutes objections before they are raised. The page anticipates the most common reason buyers hesitate, the price, and answers it on its own terms. Sales calls stop starting with "why is it more expensive?" and start with "how does the regional storage work?"
 
 ## Machine rhetorics: FAQ generation
 <!-- type: machine-rhetorics -->
 
+Generated FAQs are procatalepsis at scale, and they are only as good as the objections chosen. Models generate plausible objections that may not be the ones real buyers have. Real objections come from sales calls and support tickets.
+
 **Claim:** Generated FAQs are procatalepsis at scale, and they are only as good as the objections chosen.
 
-**Grounds:** Models generate plausible questions, but real objections come from support tickets, sales calls and user research; grounding the FAQ in those sources improves it.
+**Grounds:** Models generate plausible objections that may not be the ones real buyers have.
+
+The block below applies procatalepsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: procatalepsis
+Answer the objections in the Reference section before the reader
+raises them.
+- State each objection in the reader's words.
+- Answer with specific facts.
+- Do not invent objections.
+
+## Reference: objections
+[List the real objections from sales or support.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -52,17 +52,34 @@ Anthropopatheia, from the Greek *anthropos*, "human," and *pathos*, "feeling," a
 
 Describing the divine in human terms makes it approachable, at the cost of precision. Theologians in many traditions treat such language as accommodation, true in what it conveys and not to be read literally.
 
-## Example: a broader use
+## Example: speaking of an institution as if it felt
 <!-- type: example -->
 
-In everyday speech the same move appears when people speak of an institution or a market as if it had feelings: "the market was nervous." Strictly that is [prosopopoeia](../figures-of-comparison/prosopopoeia.md); anthropopatheia names the case where the subject is God.
+A financial news report says: "The market was nervous ahead of the rate decision." Strictly, anthropopatheia ascribes human attributes to God; in everyday speech the same move appears when people speak of an institution or a market as if it had feelings.
 
-## Machine rhetorics: see the set page
+The figure is a kind of accommodation: it describes something too large or abstract to see in terms people understand. "Nervous" summarizes thousands of traders selling. The risk is that the figure hides the people: an analyst who writes "the market punished the company" may be obscuring the specific investors and decisions involved.
+
+## Machine rhetorics: accommodation in talk about AI
 <!-- type: machine-rhetorics -->
+
+The figure's logic of accommodation applies to how people talk about AI systems. Saying a model "knows" or "wants" something makes its behavior easier to describe and harder to understand accurately. A writer can choose that accommodation knowingly.
 
 **Claim:** The figure's logic of accommodation applies to how people talk about AI systems.
 
-**Grounds:** Saying a model "knows" or "thinks" describes it in human terms for convenience. Like anthropopatheia, the language helps understanding and misleads if taken literally.
+**Grounds:** Saying a model "knows" or "wants" something makes its behavior easier to describe and harder to understand accurately.
+
+The block below applies anthropopatheia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anthropopatheia
+Describe the system or institution in the Reference section by what it
+does, not by feelings or intentions.
+- Replace feeling words with the actions they summarize.
+- If a feeling word is kept, say what it stands for.
+
+## Reference: subject
+[Describe the system or institution and its actions.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

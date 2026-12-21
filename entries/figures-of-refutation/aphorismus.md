@@ -51,17 +51,34 @@ Aphorismus, Greek for "a distinction, definition," calls into question the prope
 
 Words carry claims inside them. Questioning whether a word fits can undo an argument that depended on the word's connotations without engaging its other premises.
 
-## Example: a planning meeting
+## Example: questioning the word itself
 <!-- type: example -->
 
-"You keep calling it a 'quick fix.' A change that touches billing, auth and the mobile app isn't quick by any measure we use." The objection is to the label, and the label was carrying the argument.
+In a planning meeting, a product owner keeps calling a proposed change a "quick fix." An engineer objects: "You keep calling it a quick fix. A change that touches billing, authentication and the mobile app isn't quick by any measure we use."
 
-## Machine rhetorics: see the set page
+Aphorismus calls into question the proper use of a word. The objection is to the label, not the change, and the label matters, because "quick fix" had been used to skip the design review. Once the word is challenged, the change goes through review, which finds a problem with refunds. The meeting notes now say "cross-system change."
+
+## Machine rhetorics: questioning vocabulary
 <!-- type: machine-rhetorics -->
+
+Generated text rarely questions its own vocabulary. Aphorismus is a useful editing move: ask a model whether each label in a draft fits what it names. "Simple," "minor" and "quick" are the words most worth checking.
 
 **Claim:** Generated text rarely questions its own vocabulary.
 
-**Grounds:** Aphorismus is a useful editing move. Asking whether "seamless," "simple" or "quick" is accurate catches claims hidden in words.
+**Grounds:** Aphorismus is a useful editing move for checking whether labels like "simple" or "minor" fit what they name.
+
+The block below applies aphorismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: aphorismus
+Check each label in the draft against the facts in the Reference
+section.
+- Quote any label that does not fit.
+- Suggest a more accurate word.
+
+## Reference: facts
+[Describe what the labels refer to.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

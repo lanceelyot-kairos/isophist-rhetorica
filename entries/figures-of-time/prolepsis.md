@@ -52,17 +52,35 @@ Prolepsis, from the Greek for "a preconception," is a figure of anticipation. Si
 
 Speaking of the future as present makes an outcome feel certain, which can rally an audience or overstate a plan. The figure is honest when the speaker has grounds for that certainty and misleading when the past tense hides a forecast.
 
-## Example: a launch memo
+## Example: describing the future as if present
 <!-- type: example -->
 
-"By March, every support article will have an owner and a review date." The writer uses the future tense, then shifts: "Customers find current answers; agents stop guessing." The second sentence is proleptic, describing the finished state as fact to make the goal concrete.
+A documentation lead writes a launch memo for a new content governance program: "By March, every support article will have an owner and a review date." Then the memo shifts tense: "Customers find current answers; agents stop sending outdated links."
 
-## Machine rhetorics: see the set page
+Prolepsis, in this sense, describes a future state as if it were already present. The shift helps readers picture the goal and commit to it. It works here because the memo first states the goal in the future tense with a date, so no reader mistakes the vision for a description of today.
+
+## Machine rhetorics: future features in present tense
 <!-- type: machine-rhetorics -->
+
+Models tend to describe intended features in the present tense when asked for marketing or announcement copy. That can mislead readers into thinking a feature exists. The future state should be marked as future before any shift to the present.
 
 **Claim:** Models tend to describe intended features in the present tense when asked for marketing or announcement copy.
 
-**Grounds:** That default produces prolepsis without the writer deciding on it. Ask which sentences describe what exists now.
+**Grounds:** Present-tense descriptions of planned features can mislead readers about what exists now.
+
+The block below applies prolepsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: prolepsis
+State the goal in the Reference section in the future tense with a
+date before describing it in the present tense.
+- Mark clearly what exists now and what is planned.
+- Use the present tense for the future state only after the date is
+  given.
+
+## Reference: goal
+[State the goal, its date and what exists now.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

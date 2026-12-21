@@ -57,17 +57,33 @@ Onomatopoeia, from the Greek for "name making," uses or invents a word whose sou
 
 Imitative words make a description immediate and are easy to remember, which is why they fill product names and interface sounds. In formal writing they read as informal.
 
-## Example: naming an interface sound
+## Example: naming sounds by their sound
 <!-- type: example -->
 
-A design spec calls the notification tone "the ping" and the error tone "the thunk." The names imitate the sounds, so everyone on the team knows which is which without a recording.
+A design spec for a desktop app calls the notification tone "the ping" and the error tone "the thunk." The names imitate the sounds, so everyone on the team knows which is which without playing them.
+
+Onomatopoeia uses a word whose sound imitates what it names. In design work, imitative names are practical: in meetings, bug reports and support articles, people describe what they heard. A bug report that says "I keep getting the thunk when I save" is immediately understood. The support article uses the same names for customers.
 
 ## Machine rhetorics: coinages
 <!-- type: machine-rhetorics -->
 
+Models can coin imitative names quickly, which is useful in naming brainstorms. Whether a name sounds right is something only a listener can judge, so the team should say the candidates aloud.
+
 **Claim:** Models can coin imitative names quickly, which is useful in naming brainstorms.
 
-**Grounds:** Whether the name sounds right is still a judgment made by saying it aloud.
+**Grounds:** Whether the name sounds right is something only a listener can judge.
+
+The block below applies onomatopoeia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: onomatopoeia
+Suggest imitative names for each sound in the Reference section.
+- Give three candidates per sound.
+- Note which ones are easy to tell apart when spoken.
+
+## Reference: sounds
+[Describe each sound and its purpose.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

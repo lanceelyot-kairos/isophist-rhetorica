@@ -60,17 +60,34 @@ Sarcasmus, from the Greek for "tearing flesh," is mockery, taunting or bitter ir
 
 Sarcasm can bond a group against an outsider, which is part of its pull. In written workplace communication it is the figure most likely to be read as hostile and least likely to be read as intended.
 
-## Example: a code review comment
+## Example: a nudge read as contempt
 <!-- type: example -->
 
-"Love how this function does nine things." The writer means it as a nudge; the author reads contempt. A plain comment ("Could we split this into smaller functions?") does the job.
+A senior developer leaves a code review comment: "Love how this function does nine things." The writer means it as a nudge. The junior author reads contempt and doesn't open another pull request for a week.
+
+Sarcasmus is mockery or bitter irony. In speech, among people who know each other well, a sarcastic line can be affectionate. In written review comments, read by someone with less power and less context, it lands harder than intended. The team lead suggests the plain version: "Could we split this into smaller functions? It handles parsing, validation and saving, which makes it hard to test."
 
 ## Machine rhetorics: tone detection
 <!-- type: machine-rhetorics -->
 
+Models flag obvious sarcasm in text but miss it when it depends on shared history. Tone-checking tools are a useful first pass on review comments and messages to junior colleagues; the writer still decides.
+
 **Claim:** Models flag obvious sarcasm in text but miss it when it depends on shared history.
 
-**Grounds:** Tone-checking tools are a useful first pass for sarcasm in professional messages, not a final one.
+**Grounds:** Tone-checking tools catch overt sarcasm and miss the kind that depends on context.
+
+The block below applies sarcasmus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: sarcasmus
+Check the comments for sarcasm and rewrite any you find as plain,
+specific requests.
+- Quote each sarcastic comment.
+- Give a plain version that states the problem and the request.
+
+## Reference: comments
+[Paste the review comments.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

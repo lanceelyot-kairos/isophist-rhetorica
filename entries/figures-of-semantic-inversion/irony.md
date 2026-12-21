@@ -63,17 +63,34 @@ Irony, from the Greek *eironeia*, "feigned ignorance," says something that impli
 
 Irony depends on a shared understanding of what the speaker really means. With an audience that shares it, irony builds solidarity; without, it reads as sincere or as contempt. Written irony lacks the voice cues that signal it in speech.
 
-## Example: a risk in a team channel
+## Example: irony that does not travel
 <!-- type: example -->
 
-"Great, another reorg." Colleagues read the irony. A new hire, or a translated summary, may read it as approval.
+In a team channel, after the third reorganization in a year is announced, someone posts: "Great, another reorg." Colleagues read the irony at once. A new hire, two weeks in, reads it as approval and replies with enthusiasm.
+
+Irony says something that implies its contrary. It depends on the audience knowing the speaker's real view, which colleagues do and the new hire does not. The team lead messages the new hire privately to explain, and posts a plain summary of what the reorg means for the team. Irony is efficient among insiders and confusing to everyone else.
 
 ## Machine rhetorics: irony in summaries
 <!-- type: machine-rhetorics -->
 
+Generated summaries of conversations sometimes report ironic remarks as sincere claims. When a summary of the thread above says "the team welcomed the reorganization," it has misread irony. A human reviewer should check summaries of emotional discussions.
+
 **Claim:** Generated summaries of conversations sometimes report ironic remarks as sincere claims.
 
-**Grounds:** When a summary will be acted on, flag remarks that may have been ironic and check them against the source.
+**Grounds:** When a summary reports a sentiment, it may have taken irony literally.
+
+The block below applies irony inside a larger prompt that already states the task.
+
+```markdown
+## Principle: irony
+When summarizing the conversation, flag any remark that may be ironic
+and report it as uncertain.
+- Quote the remark.
+- Note the context that suggests irony.
+
+## Reference: conversation
+[Paste the conversation.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
