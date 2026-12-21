@@ -54,17 +54,34 @@ Hypallage, Greek for "interchange," shifts the application of words so that they
 
 The modern "transferred epithet" ("a sleepless night," "a nervous cigarette") is a mild, accepted hypallage: the adjective belongs to a person but lands on a thing. It compresses a feeling into an object. Stronger swaps are comic, as Bottom's are.
 
-## Example: a product review
+## Example: an adjective that belongs to someone else
 <!-- type: example -->
 
-"It was a long, angry hour on hold." The anger belongs to the caller, not the hour, and the transferred adjective carries it.
+A customer leaves a review of a utility company: "It was a long, angry hour on hold." The anger belongs to the caller, not the hour, and the transferred adjective carries it.
+
+Hypallage attaches a word to the wrong partner, and here the shift does two things. It says how the caller felt without saying "I was angry," and it makes the hour itself the offender. The company's support director quotes the line in a meeting about wait times, because it says more about the experience than the average-hold-time chart does.
 
 ## Machine rhetorics: stock transferred epithets
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated prose uses a stock set of transferred epithets ("a quiet confidence," "a restless energy").
+Generated prose uses a stock set of transferred epithets: "a quiet confidence," "a restless energy," "a nervous silence." The familiar ones no longer register as figures. A fresh hypallage names a feeling by attaching it to the thing that caused it.
 
-**Grounds:** The familiar ones have stopped working as figures; a reviser can keep the fresh ones and replace the rest with plain statements.
+**Claim:** Generated prose uses a stock set of transferred epithets.
+
+**Grounds:** The familiar ones no longer register as figures; a fresh one attaches the feeling to its cause.
+
+The block below applies hypallage inside a larger prompt that already states the task.
+
+```markdown
+## Principle: hypallage
+Express the feeling in the Reference section by attaching an adjective
+to the thing that caused it, not to the person.
+- Use one transferred adjective.
+- Avoid stock phrases such as "quiet confidence."
+
+## Reference: feeling and cause
+[Name the feeling and what caused it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

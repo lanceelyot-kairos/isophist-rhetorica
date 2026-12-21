@@ -51,17 +51,34 @@ Prosapodosis divides a statement into parts and supplies a reason for each, usua
 
 A reason for each part keeps a list honest: every item has to justify itself. The parallel order helps the reader match reasons to parts. The figure gets heavy when the list is long and the reasons repeat.
 
-## Example: a vendor recommendation
+## Example: a reason for each part
 <!-- type: example -->
 
-"We recommend the first vendor for hosting, because its uptime record is the longest; the second for support, because it staffs our time zone; and neither for analytics, because both lock the data in." Each choice comes with its reason.
+A technical lead writes a vendor recommendation: "We recommend the first vendor for hosting, because its uptime record is the longest; the second for support, because it staffs our time zone; and neither for analytics, because both charge per event and our volume would triple the cost."
+
+Prosapodosis divides a statement into parts and supplies a reason for each, in the same order. The structure lets the reader check each recommendation against its reason, and it shows the recommendation was thought through part by part. The procurement team accepts the split recommendation in one meeting.
 
 ## Machine rhetorics: lists without reasons
 <!-- type: machine-rhetorics -->
 
+Generated recommendations often list options with features but no reasons tied to the reader's situation. Asking for one reason per part, tied to a fact about this case, produces prosapodosis.
+
 **Claim:** Generated recommendations often list options with features but no reasons tied to the reader's situation.
 
-**Grounds:** Asking for one reason per item, tied to the reader's stated need, turns a feature list into prosapodosis.
+**Grounds:** Asking for one reason per part, tied to a fact about this case, produces the figure.
+
+The block below applies prosapodosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: prosapodosis
+For each part of the recommendation, give one reason tied to a fact in
+the Reference section.
+- Keep the parts and reasons in the same order.
+- Use parallel structure.
+
+## Reference: parts and facts
+[List the parts of the recommendation and the facts behind each.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

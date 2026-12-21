@@ -51,17 +51,35 @@ Anangeon, Greek for "necessary," argues that something had to happen, or has to 
 
 Necessity shifts responsibility from choice to circumstance. The argument stands or falls on whether the audience accepts that the alternatives were truly closed.
 
-## Example: explaining a breaking change
+## Example: a breaking change that had to happen
 <!-- type: example -->
 
-"We had to drop support for the old API version: the security patch could not be backported to it." The release note argues that the change was forced, not chosen.
+A software company drops support for an old API version, and developers are annoyed. The release note argues necessity: "We had to drop support for API version 2. The security patch for the authentication flaw could not be backported to it, and keeping it open would have left every v2 client exposed."
 
-## Machine rhetorics: see the set page
+Anangeon argues that something had to be done because there was no real alternative. It persuades here because the alternative is named and closed: backporting was tried and was not possible. The note also gives developers a migration guide and a ninety-day window, which shows the company understands the cost it is imposing.
+
+## Machine rhetorics: loose necessity
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated explanations often claim necessity loosely ("we had no choice but to").
+Generated explanations often claim necessity loosely: "We had no choice but to..." Anangeon persuades only when the closed alternatives are named and the reason they were closed is given.
 
-**Grounds:** Anangeon persuades only when the closed alternatives are named. The writer should list them or drop the claim.
+**Claim:** Generated explanations often claim necessity loosely.
+
+**Grounds:** Anangeon persuades only when the closed alternatives are named.
+
+The block below applies anangeon inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anangeon
+Explain why the action in the Reference section was necessary by
+naming the alternative and why it was not possible.
+- State the alternative that was considered.
+- Give the specific reason it failed.
+- Say what the reader can do now.
+
+## Reference: action and alternative
+[Describe the action, the alternative and why it was ruled out.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

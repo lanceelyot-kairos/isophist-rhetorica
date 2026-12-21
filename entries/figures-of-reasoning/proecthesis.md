@@ -51,17 +51,34 @@ Proecthesis, from the Greek for "a setting out by way of conclusion," ends with 
 
 Ending on the reason leaves the reader with the justification, which is often what they will repeat. It works when the reason is the strongest part; it falls flat when the reason is weaker than the claim it closes.
 
-## Example: closing a policy announcement
+## Example: ending on the reason
 <!-- type: example -->
 
-"Starting next month, all contractors will use company laptops. Our insurer now requires it, and the last breach started on a personal device." The announcement ends on why.
+An IT director closes a policy announcement: "Starting next month, all contractors will use company laptops. Our insurer now requires it, and the last breach started on a personal device." The paragraph ends with the reason that justifies what came before.
 
-## Machine rhetorics: closing lines
+Proecthesis closes with a justification. Placing the reason last means it is the thing readers remember, and it answers the question most of them have: why? Contractors who were annoyed by the policy are less annoyed when they learn the insurer requires it and that the last breach started this way.
+
+## Machine rhetorics: summary closers
 <!-- type: machine-rhetorics -->
+
+Generated paragraphs often end on a summary rather than a reason: "In short, this policy helps keep us secure." Summary closers are common in the writing that shapes these models. Ending on the specific reason is more persuasive.
 
 **Claim:** Generated paragraphs often end on a summary rather than a reason.
 
-**Grounds:** Summary closers are common in the writing that shapes these models. Replacing the summary with the justifying reason turns a restatement into proecthesis.
+**Grounds:** Summary closers are common in the writing that shapes these models.
+
+The block below applies proecthesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: proecthesis
+End the announcement with the specific reason for it, from the
+Reference section.
+- Do not end with a summary.
+- Make the reason concrete.
+
+## Reference: reason
+[State the reason for the decision.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

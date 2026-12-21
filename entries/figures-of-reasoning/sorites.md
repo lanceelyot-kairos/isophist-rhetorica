@@ -51,17 +51,34 @@ Sorites, from the Greek *soros*, "heap," links enthymemes into a chain: each con
 
 A chain persuades by momentum, and momentum is its risk. Each link may be plausible while the chain as a whole carries a small doubt forward and multiplies it. Slowing down and examining one link is often enough to break it.
 
-## Example: a budget request
+## Example: a chain of consequences
 <!-- type: example -->
 
-"Without a second tester, regression tests run weekly instead of daily. Weekly runs mean bugs reach staging. Bugs in staging delay releases. Delayed releases miss the contract dates." Each link is reasonable; the reader should still ask how likely each one is.
+A QA lead writes a budget request: "Without a second tester, regression tests run weekly instead of daily. Weekly runs mean bugs reach staging. Bugs in staging delay releases. Delayed releases miss the contract dates with our two largest customers."
+
+Sorites links enthymemes into a chain, each conclusion becoming the reason for the next. The chain takes a small staffing question and connects it to the outcome the budget holders care most about. Each link can be checked: test schedules, bug counts in staging, release dates and contract terms. The request is approved.
 
 ## Machine rhetorics: fluent chains
 <!-- type: machine-rhetorics -->
 
+Models produce sorites fluently, and the fluency hides weak links. Each step in a generated chain is locally plausible. Asking for evidence at each link, and marking links that have none, keeps the chain honest.
+
 **Claim:** Models produce sorites fluently, and the fluency hides weak links.
 
-**Grounds:** Each step in a generated chain is locally plausible. Asking for a probability or a source at each link exposes where the chain is stretched.
+**Grounds:** Each step in a generated chain is locally plausible, so weak links pass unnoticed.
+
+The block below applies sorites inside a larger prompt that already states the task.
+
+```markdown
+## Principle: sorites
+Build a chain of consequences from the first fact to the outcome in
+the Reference section, one link per sentence.
+- Give the evidence for each link.
+- Mark any link that has no evidence.
+
+## Reference: first fact and outcome
+[State the starting fact, the outcome and the evidence for each step.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

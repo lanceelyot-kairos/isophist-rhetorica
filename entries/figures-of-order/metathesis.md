@@ -55,17 +55,33 @@ Metathesis, Greek for "transposition," swaps letters within a word. Silva calls 
 
 As wordplay, metathesis makes anagrams and spoonerisms. In professional writing, it matters mostly as the difference between regional spellings, which a style guide settles once.
 
-## Example: a style guide rule
+## Example: fixing one direction of a swap
 <!-- type: example -->
 
-"Use American spelling: center, theater, fiber." The rule fixes one direction of a metathesis that readers otherwise see as inconsistency.
+A company's style guide has a short rule: "Use American spelling: center, theater, fiber." Writers in the London office had been writing centre, theatre and fibre, so the same product page showed both forms.
+
+Metathesis swaps letters within a word, and the re/er swap is a familiar historical case. Readers see the mix as inconsistency, and on a product page it looks careless. The rule fixes one direction. The London writers are fine with it once the reason is clear: the main market is American, and the spell checker is set to US English.
 
 ## Machine rhetorics: spelling variants
 <!-- type: machine-rhetorics -->
 
+Generated text mixes regional spellings when its sources do. Naming the spelling convention in the prompt or style sheet prevents most of it.
+
 **Claim:** Generated text mixes regional spellings when its sources do.
 
-**Grounds:** Naming the spelling convention in the prompt or style sheet prevents most of it.
+**Grounds:** Naming the spelling convention in the prompt or style sheet prevents most of the mixing.
+
+The block below applies metathesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: metathesis
+Use the spelling convention named in the Reference section throughout.
+- Check every word with a regional variant.
+- List any word you changed.
+
+## Reference: convention
+[Name the spelling convention (for example, US or UK English).]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

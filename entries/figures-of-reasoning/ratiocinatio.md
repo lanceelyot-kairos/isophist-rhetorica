@@ -54,17 +54,35 @@ Ratiocinatio, from the Latin *ratio*, "reason," is reasoning with oneself throug
 
 Asking "why?" in the text slows the reader at the point where the reasoning matters and shows that the writer expected the question. It reads as staged when the question is one no reader would ask.
 
-## Example: a post-incident review
+## Example: asking why to mark what matters
 <!-- type: example -->
 
-"We rolled back within ten minutes. Why so fast? Because the alert fired on the first failed payment, not the hundredth." The question signals which detail explains the outcome.
+A post-incident review reads: "We rolled back within ten minutes. Why so fast? Because the alert fired on the first failed payment, not the hundredth." The self-asked question signals which detail matters.
+
+Ratiocinatio is reasoning with oneself through questions. The question works because it is the one readers would ask, and the answer is the lesson of the review: alert thresholds set at the first failure. The review uses the device once. Every other paragraph states its point directly.
 
 ## Machine rhetorics: the FAQ voice
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated explanations overuse the self-asked question ("So why does this matter?").
+Generated explanations overuse the self-asked question: "So why does this matter?" The pattern is common in blog and marketing writing. It works when the question is the one the reader would ask and the answer is the key fact.
 
-**Grounds:** The pattern is common in blog and marketing writing. Ratiocinatio earns its place when the question is one the reader would actually ask at that point.
+**Claim:** Generated explanations overuse the self-asked question.
+
+**Grounds:** The pattern is common in blog and marketing writing and loses force through repetition.
+
+The block below applies ratiocinatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ratiocinatio
+Use one self-asked question, before the most important fact in the
+Reference section.
+- Ask the question the reader would ask.
+- Answer it with the fact.
+- Do not use the device elsewhere.
+
+## Reference: key fact
+[State the most important fact.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

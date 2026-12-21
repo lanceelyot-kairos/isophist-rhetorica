@@ -51,17 +51,34 @@ Antilogy, from the Greek *anti*, "against," and *logia*, "speaking," is a contra
 
 If every question admits two arguments, judgment has to come from weighing them, not from assuming one side is obvious. Training in antilogy teaches a speaker to anticipate the other case before an opponent makes it.
 
-## Example: a design decision record
+## Example: writing both cases before deciding
 <!-- type: example -->
 
-The record states the strongest case for server-side rendering, then the strongest case for client-side, before the team's choice. Writing both cases is antilogy put to work.
+A web team writes a decision record about rendering. It states the strongest case for server-side rendering (faster first load, better for search, works without JavaScript), then the strongest case for client-side (simpler hosting, richer interactions, a team that already knows the framework), before stating the choice.
+
+Antilogy, in its wider sense, is the practice of building contrary arguments on any question. Writing both cases is what makes the choice credible to the people who preferred the other option. A year later, when a new engineer asks why the team chose server-side rendering, the record shows that the alternative was taken seriously.
 
 ## Machine rhetorics: both sides on demand
 <!-- type: machine-rhetorics -->
 
+Models can argue either side of almost any question when asked, which makes them antilogy machines. That is useful for testing a position. It also means a fluent argument from a model is not evidence that the position is right.
+
 **Claim:** Models can argue either side of almost any question when asked, which makes them antilogy machines.
 
-**Grounds:** That is useful for testing an argument and risky as a default, since balanced output can hide the fact that the evidence is not balanced.
+**Grounds:** That is useful for testing a position, and it means a fluent argument is not evidence on its own.
+
+The block below applies antilogy inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antilogy
+Write the strongest case for each option in the Reference section,
+using only the facts given, before any recommendation.
+- Give each case the same length.
+- Do not recommend.
+
+## Reference: options and facts
+[Name the options and paste the relevant facts.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

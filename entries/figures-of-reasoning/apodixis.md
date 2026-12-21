@@ -51,17 +51,35 @@ Apodixis, Greek for "a showing forth, exposition," proves a statement by appeali
 
 Proof from shared experience needs no evidence beyond the audience's own lives, which makes it quick and hard to dispute. It fails when the "common" experience is narrower than the speaker assumes.
 
-## Example: a usability argument
+## Example: proving by shared experience
 <!-- type: example -->
 
-"Everyone has abandoned a form that asked for the same address twice. Ours asks three times." The appeal to shared experience does the proving.
+A UX researcher argues for simplifying a checkout form: "Everyone has abandoned a form that asked for the same address twice. Ours asks three times." The appeal to shared experience does the proving.
 
-## Machine rhetorics: see the set page
+Apodixis proves a statement by appealing to common knowledge. It works here because the experience really is common, and because the second sentence connects it to a specific, checkable fact. The researcher adds the analytics: 30 percent of users leave at the second address field. The shared experience persuades the room; the data persuades the budget holder.
+
+## Machine rhetorics: assumed experience
 <!-- type: machine-rhetorics -->
 
-**Claim:** Models overuse appeals to universal experience ("we've all been there").
+Models overuse appeals to universal experience: "We've all been there." The phrase assumes a shared experience it never checks. Apodixis works when the experience is specific and truly common to the audience.
 
-**Grounds:** The phrase assumes a shared experience it never checks. Apodixis is strongest when the experience is concrete and the audience recognizes it at once.
+**Claim:** Models overuse appeals to universal experience.
+
+**Grounds:** The phrase assumes a shared experience it never checks.
+
+The block below applies apodixis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: apodixis
+Support the claim with one specific experience the audience in the
+Reference section has had, then connect it to the case.
+- Name the experience concretely.
+- Follow with the fact about this case.
+- Do not use "we've all been there."
+
+## Reference: audience and case
+[Describe the audience and the specific fact about this case.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

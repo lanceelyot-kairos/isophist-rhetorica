@@ -59,17 +59,34 @@ Paroemia, from the Greek for "by the way," is the proverb: a short traditional s
 
 A proverb argues by testimony: it invokes what everyone already accepts. That makes it efficient with a general audience and weak with a skeptical one, since a proverb can usually be answered by its opposite ("look before you leap" against "he who hesitates is lost").
 
-## Example: a project kickoff
+## Example: a proverb where the argument starts
 <!-- type: example -->
 
-A manager opens a content migration: "Measure twice, cut once. We'll spend the first two weeks auditing before we move a single page." The proverb frames the audit as common sense instead of delay.
+A content manager opens a migration kickoff: "Measure twice, cut once. We'll spend the first two weeks auditing before we move a single page." The proverb frames the audit as common sense before anyone can object to the time it takes.
 
-## Machine rhetorics: see the set page
+Paroemia is the proverb, the traditional saying everyone has heard. Its value is that the audience already accepts it, so the speaker borrows that acceptance. Here the proverb comes first, where the argument starts, and does its work before the plan is laid out. Used at the end of the meeting as a summary, it would have been decoration.
+
+## Machine rhetorics: proverbs as summary
 <!-- type: machine-rhetorics -->
+
+Proverbs in generated text tend to arrive at the ends of paragraphs, as summary: "After all, a stitch in time saves nine." A proverb placed where the argument starts does more work, because the audience accepts the plan through it.
 
 **Claim:** Proverbs in generated text tend to arrive at the ends of paragraphs, as summary.
 
-**Grounds:** A proverb placed where the argument starts does more work than one placed where it stops, and that placement is a decision for the writer.
+**Grounds:** A proverb placed where the argument starts does more work than one placed at the end.
+
+The block below applies paroemia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paroemia
+Open with the proverb in the Reference section, then state the plan it
+supports.
+- Use the proverb once, at the start.
+- Follow it immediately with the concrete plan.
+
+## Reference: proverb and plan
+[Give the proverb and the plan it frames.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

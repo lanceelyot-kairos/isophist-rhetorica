@@ -51,17 +51,35 @@ Pareuresis, Greek for "pretense," puts forward a convincing excuse. Its Latin na
 
 An excuse persuades when it fits what the audience already believes about the circumstances. One excuse is believable; a string of them suggests the real cause is being hidden.
 
-## Example: a missed deadline
+## Example: an excuse that can be checked
 <!-- type: example -->
 
-"The vendor's API changed without notice on Tuesday, and the integration had to be rebuilt." The excuse is specific and checkable, which is what makes it convincing.
+A team lead explains a missed deadline to a client: "The vendor's API changed without notice on Tuesday, and the integration had to be rebuilt. The change log and our support ticket are attached. The new delivery date is Friday."
 
-## Machine rhetorics: see the set page
+Pareuresis puts forward a convincing excuse. What makes this one convincing is that it is specific and checkable: a date, a cause and attached evidence. The client accepts it and asks whether the contract should require the vendor to give notice. A vague excuse ("unforeseen technical issues") would have damaged the client's trust.
+
+## Machine rhetorics: plausible excuses
 <!-- type: machine-rhetorics -->
+
+Models will draft excuses that sound convincing whether or not they are true. Pareuresis is where the gap between plausible and true matters most, so the facts in a drafted excuse have to come from the writer.
 
 **Claim:** Models will draft excuses that sound convincing whether or not they are true.
 
-**Grounds:** Pareuresis is where the gap between plausible and accurate matters most, and the writer has to supply the facts.
+**Grounds:** Pareuresis is where the gap between plausible and true matters most.
+
+The block below applies pareuresis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: pareuresis
+Explain the delay using only the facts in the Reference section, with
+dates and evidence.
+- State the cause specifically.
+- Say what evidence is available.
+- Give the new date.
+
+## Reference: facts
+[List what happened, when and what evidence exists.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -52,17 +52,34 @@ Synthesis, Greek for "composition" (Latin *compositio*), is the apt arrangement 
 
 Good arrangement is mostly invisible: sentences that flow, stresses that fall where the meaning does. Reading aloud is the oldest test for it.
 
-## Example: a sentence, smoothed
+## Example: a sentence that sounds right
 <!-- type: example -->
 
-Before: "The results of the test of the system were positive." After: "The system passed its tests." The revision removes the string of "of the" phrases that made the sentence clank.
+A test report says: "The results of the test of the system were positive." The sentence is grammatical and awkward: a string of "of the" phrases that sound clumsy together.
+
+Synthesis is the apt arrangement of words, especially in how adjoining sounds and words fit together. The revision is "The system passed its tests." It is shorter, it puts the subject first, and it sounds right when read aloud. Synthesis is often invisible: readers notice it only when it is missing.
 
 ## Machine rhetorics: fluency is not arrangement
 <!-- type: machine-rhetorics -->
 
+Generated prose is fluent at the sentence level, which can pass for synthesis. Fluency is local; synthesis also covers how sentences sit together across a paragraph. A model can be asked to read a paragraph for rhythm and repeated sounds as a separate pass.
+
 **Claim:** Generated prose is fluent at the sentence level, which can pass for synthesis.
 
-**Grounds:** Fluency is local; synthesis also covers how sentences and sections fit together, which is where generated documents tend to drift.
+**Grounds:** Fluency is local; synthesis also covers how sentences sit together across a paragraph.
+
+The block below applies synthesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: synthesis
+Revise the paragraph so it reads smoothly aloud.
+- Remove strings of repeated prepositional phrases.
+- Vary sentence length and openings across the paragraph.
+- Do not change the meaning.
+
+## Reference: paragraph
+[Paste the paragraph.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

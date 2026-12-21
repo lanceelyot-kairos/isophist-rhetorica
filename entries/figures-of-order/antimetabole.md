@@ -55,17 +55,34 @@ Antimetabole, Greek for "turning about in the opposite direction," repeats words
 
 Reversing the same words makes a point and its counterpoint in one sentence, and the repetition makes it easy to remember. That is why it fills slogans and speeches. Its risk is glibness: the symmetry can sound truer than the claim is.
 
-## Example: a documentation motto
+## Example: a two-way rule in reversed words
 <!-- type: example -->
 
-"Write docs that match the code, and code that matches the docs." The same two nouns trade places, and the reversal states a two-way rule.
+A documentation team adopts a motto for its docs-as-code workflow: "Write docs that match the code, and code that matches the docs." The same two nouns trade places, and the reversal states a two-way rule.
 
-## Machine rhetorics: manufactured reversals
+Antimetabole repeats words in reverse order, and here the reversal carries meaning. The first half tells writers to check the code; the second tells engineers that a change to the code is not finished until the docs match. Both halves are enforced: the build fails if an API endpoint is undocumented. The motto works because it is short, symmetrical and literally true of the team's process.
+
+## Machine rhetorics: reversing words without reversing meaning
 <!-- type: machine-rhetorics -->
+
+Models produce antimetabole readily when asked for a memorable line, and the results often reverse words without reversing meaning: "Don't just work on your career, let your career work on you." The figure needs the second half to say something the first does not.
 
 **Claim:** Models produce antimetabole readily when asked for a memorable line, and the results often reverse words without reversing meaning.
 
-**Grounds:** Test a generated reversal by asking whether each half makes a claim you would defend on its own.
+**Grounds:** The reversal has to state a second, true claim; otherwise the symmetry is decoration.
+
+The block below applies antimetabole inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antimetabole
+Write a line that repeats two key terms in reverse order, where each
+half states a separate rule from the Reference section.
+- Check that both halves are true and different.
+- Offer three versions.
+
+## Reference: two rules
+[State the two rules the line should carry.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,34 @@ An acrostic, from the Greek for "end of a row," arranges the first letters of su
 
 Acrostics are a memory device as much as an ornament. Professional writing uses them as acronyms for procedures and checklists, where the spelled word helps people recall the steps.
 
-## Example: a checklist name
+## Example: a word down the margin
 <!-- type: example -->
 
-A support team's escalation steps (Stop, Assess, Fix, Escalate) spell SAFE down the left margin, so new staff remember the order.
+A support team writes its escalation procedure so the first letters spell SAFE: Stop and read the full ticket. Assess the customer's impact. Fix what you can in the first reply. Escalate anything you cannot fix within an hour.
+
+The acrostic gives new staff a word to remember, and the word itself fits the purpose of the procedure. It works because each step is real and in the right order; the team rewrote the procedure first and found the word second. An earlier attempt to make the steps spell HELP forced in a step ("Listen empathetically") that no one could define.
 
 ## Machine rhetorics: forced acronyms
 <!-- type: machine-rhetorics -->
 
+Models generate acrostic acronyms easily, and many are forced to fit the word. A model asked to make a procedure spell a word will bend the steps to fit. An acronym is worth keeping only if each step would survive without it.
+
 **Claim:** Models generate acrostic acronyms easily, and many are forced to fit the word.
 
-**Grounds:** An acronym is worth keeping only if each step would have been named that way anyway.
+**Grounds:** An acronym is worth keeping only if each step would stand on its own without it.
+
+The block below applies acrostic inside a larger prompt that already states the task.
+
+```markdown
+## Principle: acrostic
+Check whether the real steps in the Reference section, in their
+correct order, can spell a short word.
+- Do not change the steps or their order to fit a word.
+- If no word fits, say so.
+
+## Reference: steps
+[List the real steps in order.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,33 @@ Anastrophe, Greek for "turning back," departs from normal word order for emphasi
 
 Each kind of anastrophe stresses the word that moved. Fronting the object ("Troubles, everybody's got") sounds conversational; moving an adjective after its noun sounds literary.
 
-## Example: a product tagline
+## Example: fronting the words that matter
 <!-- type: example -->
 
-"Fast it is. Free it isn't." Fronting the adjectives puts the two claims where the reader looks first.
+A software company's pricing page has a short tagline for its premium plan: "Fast it is. Cheap it isn't. Worth it, every month." Fronting the adjectives puts the claims where the reader looks first.
 
-## Machine rhetorics: see hyperbaton
+Anastrophe departs from normal word order for emphasis, and the inversion makes the tagline sound spoken and a little playful. It works because the rest of the page is plain: prices, limits and a comparison table. One inverted line stands out; a page of them would read like a parody.
+
+## Machine rhetorics: one inversion
 <!-- type: machine-rhetorics -->
+
+Anastrophe is a one-word or one-phrase revision that changes a sentence's voice. Generated drafts rarely invert word order, so one deliberate inversion can break the even rhythm of a page. Use it sparingly, where the fronted word carries the claim.
 
 **Claim:** Anastrophe is a one-word revision that changes a sentence's voice.
 
-**Grounds:** Use it sparingly in generated drafts, where one inverted sentence stands out and three sound mannered.
+**Grounds:** Generated drafts rarely invert word order, so one deliberate inversion stands out against the even rhythm.
+
+The block below applies anastrophe inside a larger prompt that already states the task.
+
+```markdown
+## Principle: anastrophe
+Invert normal word order in one line only, to put the key word first.
+- Choose the line that carries the main claim.
+- Keep every other sentence in normal order.
+
+## Reference: key claim
+[State the claim and the word that should come first.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

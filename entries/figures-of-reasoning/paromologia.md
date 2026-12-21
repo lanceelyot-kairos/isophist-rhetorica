@@ -56,17 +56,34 @@ Paromologia, from the Greek for "partial agreement," admits a weaker point to ma
 
 **Qualifier:** The concession has to be real and the stronger point has to follow. A concession made only to be brushed aside reads as a tactic.
 
-## Example: a project retrospective
+## Example: admitting the weaker point
 <!-- type: example -->
 
-"The migration took twice as long as we estimated. It also finished with no data loss and no downtime, which is what the client was paying for." The admission makes the stronger point easier to accept.
+A project lead writes a retrospective for a client: "The migration took twice as long as we estimated. It also finished with no data loss and no downtime, which is what you were paying for."
 
-## Machine rhetorics: the reflexive 'while'
+Paromologia admits a weaker point to make a stronger one. The admission comes first and is stated plainly, which earns the reader's trust for the claim that follows. The client's next contract includes the same team. A retrospective that led with the success and buried the overrun would have looked defensive.
+
+## Machine rhetorics: the reflexive "while"
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text overuses the concession frame ("While X has merits, Y..."), which drains paromologia of its force.
+Generated text overuses the concession frame, "While X has merits, Y...", which drains paromologia of its force. Balance becomes a habit. The figure works when the concession is real and stated plainly, and the stronger point follows with evidence.
 
-**Grounds:** Balanced-sounding openings are common in assistant-style writing. A concession persuades when it costs the writer something; a reflexive one costs nothing and gains nothing.
+**Claim:** Generated text overuses the concession frame, which drains paromologia of its force.
+
+**Grounds:** Balance becomes a habit; the concession has to be real to persuade.
+
+The block below applies paromologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paromologia
+Admit the weaker point in the Reference section plainly in one
+sentence, then state the stronger point with its evidence.
+- Do not use "while" or "although" to soften the admission.
+- Make the stronger point the last sentence.
+
+## Reference: weaker and stronger
+[State the weaker point and the stronger one.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

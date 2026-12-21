@@ -70,17 +70,34 @@ Silva records a second, narrower sense: a figure that draws a conclusion from th
 
 **Qualifier:** That only works when the missing premise is one they already hold. When it is not, the argument has a gap the audience may not notice, which is why the enthymeme is also where much manipulation hides.
 
-## Example: a design review
+## Example: an argument with a premise left out
 <!-- type: example -->
 
-"We should drop the second confirmation step; support tickets about it have tripled since launch." The unstated premise is that support volume measures user frustration, which the room may or may not accept.
+In a design review, a product designer says: "We should drop the second confirmation step. Support tickets about it have tripled since launch." The unstated premise is that support volume measures user frustration, and that frustration outweighs the step's protection against mistakes.
+
+The enthymeme persuades the room quickly, because most people accept the unstated premise. One engineer does not: the second step exists to prevent accidental deletions, and tickets about deletions would be worse. Stating the premise exposes the real trade-off, and the team keeps the step but rewrites it.
 
 ## Machine rhetorics: missing premises
 <!-- type: machine-rhetorics -->
 
+Enthymemes in generated text often rest on premises no one checked, because the model was never asked to state them. "Because" clauses carry hidden assumptions. Asking a model to state the unstated premise of an argument is a quick and useful check.
+
 **Claim:** Enthymemes in generated text often rest on premises no one checked, because the model was never asked to state them.
 
-**Grounds:** "Because" clauses are easy to produce. Asking a model to list the unstated premise behind each of its conclusions is a useful review step, and an instance of the task above.
+**Grounds:** "Because" clauses carry hidden assumptions that readers may not share.
+
+The block below applies enthymeme inside a larger prompt that already states the task.
+
+```markdown
+## Principle: enthymeme
+For each argument in the draft, state the unstated premise it depends
+on.
+- Write each premise as a full sentence.
+- Mark any premise the reader might not accept.
+
+## Reference: draft
+[Paste the argument.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

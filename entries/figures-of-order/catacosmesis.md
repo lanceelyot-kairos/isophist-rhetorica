@@ -51,17 +51,34 @@ Catacosmesis, from the Greek for "setting in order," arranges words from greates
 
 Fixed pairs such as "sun and moon" and "president and vice president" follow catacosmesis, and reversing them sounds wrong. In documents, it governs the order of names, ranks and steps; a reader notices when it is broken.
 
-## Example: an acknowledgments line
+## Example: order by rank
 <!-- type: example -->
 
-"Thanks to the dean, the department chair and the program staff." The order follows rank; reversing it would read as a choice.
+A conference program's acknowledgments line reads: "Thanks to the dean, the department chair and the program staff." The order follows rank, greatest to least, which is catacosmesis.
 
-## Machine rhetorics: conventional order
+The order is conventional, and that is its value: readers do not notice it. Reversing the order would read as a choice, perhaps a pointed one: "Thanks to the program staff, the department chair and the dean" says the staff did the most work. The organizer considered that version, since the staff did do the most work, and chose to keep the conventional order in the program and thank the staff by name in the opening remarks.
+
+## Machine rhetorics: conventional order by default
 <!-- type: machine-rhetorics -->
+
+Models follow catacosmesis in fixed pairs and lists, because the conventional order is the common one. The figure becomes a choice only when the writer considers breaking it.
 
 **Claim:** Models follow catacosmesis in fixed pairs because the conventional order is the common one.
 
-**Grounds:** The figure becomes a choice only when a writer reverses the order on purpose, which a model will not do unasked.
+**Grounds:** The figure becomes a choice only when the writer considers the alternative order.
+
+The block below applies catacosmesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: catacosmesis
+List the people or items in the Reference section in the order
+specified, by rank, by time or by importance.
+- Follow the stated principle consistently.
+- If another order would send a message, mention it.
+
+## Reference: items and principle
+[List the items and the ordering principle.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,34 @@ Enantiosis, from the Greek *enantios*, "opposite," uses contrary descriptions to
 
 Holding contraries together captures something that a single description cannot, as when money is both servant and master. The tension makes the audience work, and the resolution sticks.
 
-## Example: describing a tool
+## Example: paired contraries that say where a tool helps
 <!-- type: example -->
 
-"Automation is a tireless intern and a terrible manager." The paired contraries say where the tool helps and where it should not decide.
+A team lead describes a new automation tool at an all-hands: "Automation is a tireless intern and a terrible manager." The paired contraries say where the tool helps (repetitive tasks, done without complaint) and where it should not decide (priorities, judgment calls).
 
-## Machine rhetorics: see the set page
+Enantiosis uses contrary descriptions together, often with a paradoxical edge. The line works because each half maps to a real rule the team follows: the tool runs the tests and formats the release notes; humans decide what ships. The team puts the line in its onboarding doc.
+
+## Machine rhetorics: contraries without resolution
 <!-- type: machine-rhetorics -->
+
+Paired contraries are a common shape in generated aphorisms, often without a resolving insight. The money example ("an excellent servant but a cruel master") works because it says when the thing helps and when it harms. A generated contrary should be checked for that.
 
 **Claim:** Paired contraries are a common shape in generated aphorisms, often without a resolving insight.
 
-**Grounds:** The money example works because both halves are true in different situations. A contrary pair that is only clever reads as filler.
+**Grounds:** The classic examples work because each contrary names a real condition.
+
+The block below applies enantiosis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: enantiosis
+Describe the subject in the Reference section with two contrary
+images, each mapped to a real rule.
+- Make each half name when the subject helps or harms.
+- Follow with the rules.
+
+## Reference: subject and rules
+[Describe the subject and when it helps and harms.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

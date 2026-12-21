@@ -52,17 +52,34 @@ Syllogismus, from the Greek *syn*, "together," and *logos*, "reasoning," offers 
 
 Letting the audience draw the conclusion makes it theirs, and it is harder to dispute an image than a claim. The figure misfires when the conclusion is less obvious than the writer thinks, and the audience draws a different one.
 
-## Example: a dashboard screenshot in a proposal
+## Example: an image that draws its own conclusion
 <!-- type: example -->
 
-A slide shows the error-rate graph with one annotation: "the day we turned off the retry queue." No conclusion is stated; the spike beside the annotation makes it.
+A proposal to restore a retry queue includes one slide: the error-rate graph for the past month, with a single annotation pointing to a spike: "the day we turned off the retry queue." No conclusion is stated. The spike beside the annotation makes it.
+
+Syllogismus offers an image or remark and leaves the audience to draw the obvious conclusion. It persuades because the audience draws the conclusion themselves, which makes it theirs. The slide gets the queue restored in one meeting. A slide that said "Turning off the retry queue caused a 400 percent spike in errors" would have been just as accurate and less persuasive.
 
 ## Machine rhetorics: saying everything
 <!-- type: machine-rhetorics -->
 
+Generated text rarely uses syllogismus, because it tends to state every conclusion. Explicitness is rewarded in assistant-style output. A writer who wants the audience to draw the conclusion has to ask for the conclusion to be left out.
+
 **Claim:** Generated text rarely uses syllogismus, because it tends to state every conclusion.
 
-**Grounds:** Explicitness is rewarded in assistant-style writing. A writer who wants the effect has to cut the stated conclusion from the draft and check that the image still carries it.
+**Grounds:** Explicitness is rewarded in assistant-style output.
+
+The block below applies syllogismus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: syllogismus
+Present the evidence in the Reference section with one short
+annotation, and do not state the conclusion.
+- Choose the single most telling piece of evidence.
+- Keep the annotation to a few words.
+
+## Reference: evidence
+[Describe the evidence and the conclusion the audience should draw.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

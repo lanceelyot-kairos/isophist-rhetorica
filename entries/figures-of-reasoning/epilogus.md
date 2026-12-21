@@ -52,17 +52,34 @@ Epilogus, from the Greek *epi*, "in addition," and *logos*, "speech," provides a
 
 Stating the consequence saves the audience the work of inferring it and steers which consequence they see. The inference has to follow plainly, or it reads as a leap.
 
-## Example: closing a metrics review
+## Example: an inference about what comes next
 <!-- type: example -->
 
-"Sign-ups are flat and support tickets doubled. If nothing changes, the team will spend next quarter answering questions instead of building." The figure draws the likely outcome from the numbers.
+A product manager closes a metrics review: "Sign-ups are flat and support tickets doubled. If nothing changes, the team will spend next quarter answering questions instead of building." The figure supplies the inference the data implies.
 
-## Machine rhetorics: see the set page
+Epilogus infers what is likely to follow. It turns a set of numbers into a forecast the audience can act on. The inference is stated as likely, not certain, and it names the consequence the audience cares about: the next quarter's roadmap. The leadership team approves a documentation sprint.
+
+## Machine rhetorics: data without inference
 <!-- type: machine-rhetorics -->
+
+Generated summaries often stop at the data and leave the inference unstated, or state it as certain. Epilogus says what is likely to follow, with the reason, which a model will do when asked to name the consequence for a specific audience.
 
 **Claim:** Generated summaries often stop at the data and leave the inference unstated, or state it as certain.
 
-**Grounds:** Epilogus says what is likely, with the qualifier intact.
+**Grounds:** Epilogus says what is likely to follow, which a model will do when asked to name a consequence.
+
+The block below applies epilogus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epilogus
+After the data in the Reference section, state what is likely to
+follow if nothing changes.
+- State it as likely, not certain.
+- Name the consequence the audience cares about.
+
+## Reference: data and audience
+[Paste the data and describe the audience.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

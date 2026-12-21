@@ -57,17 +57,34 @@ Aetiologia, from the Greek *aitia*, "cause," and *logos*, attributes a cause to 
 
 A claim with a reason is more persuasive than a bare claim, even when the reason is thin. That makes aetiologia powerful and easy to abuse: a reason that sounds like a reason may not be one.
 
-## Example: a code review comment
+## Example: a suggestion that carries its reason
 <!-- type: example -->
 
-"Let's move this query out of the loop, since it runs once per row and the table has fifty thousand rows." The suggestion carries its own justification.
+A senior engineer leaves a code review comment: "Let's move this query out of the loop, since it runs once per row and the table has fifty thousand rows." The suggestion carries its own justification in a short clause.
 
-## Machine rhetorics: because as filler
+Aetiologia attributes a cause to a statement. In a code review, it turns a request into something the author can evaluate and learn from. The junior developer moves the query and, in the next pull request, catches a similar loop without being told. A comment without the reason, "move this out of the loop," would have been followed and not understood.
+
+## Machine rhetorics: "because" as filler
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text often attaches reasons that restate the claim ("this is important because it matters").
+Generated text often attaches reasons that restate the claim: "This is important because it matters to users." The form of aetiologia is there; the cause is missing. A real reason adds a fact the claim did not contain.
 
-**Grounds:** The form of aetiologia is easy to imitate. A reviewer can check whether the reason adds information the claim did not already contain.
+**Claim:** Generated text often attaches reasons that restate the claim.
+
+**Grounds:** The form of aetiologia is there, but the "because" clause adds no new fact.
+
+The block below applies aetiologia inside a larger prompt that already states the task.
+
+```markdown
+## Principle: aetiologia
+Give each recommendation a short reason that adds a fact from the
+Reference section.
+- Put the reason in the same sentence.
+- Check that the reason is not a restatement of the claim.
+
+## Reference: recommendations and facts
+[List each recommendation and the fact that justifies it.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

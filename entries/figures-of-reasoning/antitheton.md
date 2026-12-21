@@ -55,17 +55,34 @@ Antitheton, from the Greek *anti*, "against," and *tithenai*, "to set," is a pro
 
 Contraries illuminate each other: showing the bitter end of flattery argues against its pleasant start. The argument holds only when the two terms really are contraries, not merely different.
 
-## Example: a case for documentation
+## Example: a case built from contraries
 <!-- type: example -->
 
-"An undocumented feature is cheap to ship and expensive to support; a documented one costs more up front and saves every week after." The case rests on the reversal between start and end.
+A documentation lead argues for funding: "An undocumented feature is cheap to ship and expensive to support; a documented one costs more up front and saves every week after." The case rests on the contrary costs and timings of the two choices.
 
-## Machine rhetorics: see the set page
+Antitheton is a proof built from contraries, not just a sentence with balanced opposites. The lead supports each half with numbers: support tickets per undocumented feature, writer hours per documented one. The contraries organize the argument, and the numbers make it hold. The funding is approved for two writers.
+
+## Machine rhetorics: the shape without the argument
 <!-- type: machine-rhetorics -->
+
+Models produce the shape of antithesis far more often than the argument of antitheton. "Not X but Y" sentences balance words without proving anything. Antitheton needs each contrary supported by evidence.
 
 **Claim:** Models produce the shape of antithesis far more often than the argument of antitheton.
 
-**Grounds:** "not X but Y" sentences balance words without proving anything. Antitheton needs a real opposition that carries the point.
+**Grounds:** "Not X but Y" sentences balance words without proving anything.
+
+The block below applies antitheton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: antitheton
+Build the argument from the two contrary options in the Reference
+section, supporting each with its evidence.
+- State the contrast in one sentence.
+- Support each side with a number or fact.
+
+## Reference: options and evidence
+[Name the two options and the evidence for each.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

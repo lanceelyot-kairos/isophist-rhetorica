@@ -29,3 +29,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-21 | Claude | Rollout batch 2: 37 terms (balance, comparison, definition, description).
 2026-12-21 | Claude | Rollout batch 3: 44 terms (dialogue, division, ethos, grammar, interruption).
 2026-12-21 | Claude | Rollout batch 4: 44 terms (obscuring, omission, pathos).
+2026-12-21 | Claude | Rollout batch 5: 37 terms (order, parallelism, place, reasoning).

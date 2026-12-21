@@ -55,17 +55,34 @@ Hysteron proteron, Greek for "the later first," puts first what should come late
 
 Mentioning the later thing first can stress it, since it is what the speaker cares about most. In procedures it is a defect: a step listed after the step that depends on it.
 
-## Example: a procedure, fixed
+## Example: steps in the order they happen
 <!-- type: example -->
 
-Before: "Click Save after entering your changes." After: "Enter your changes. Click Save." The steps now appear in the order they happen.
+A help article for a scheduling tool says: "Click Save after entering your changes." Users click Save first, then enter changes, and lose them. The instruction puts the later step first.
+
+Hysteron proteron puts first what should come later in time. In a story or a poem, the reversal can create emphasis. In instructions, it is a defect, because readers act on each phrase as they read it. The fix is to write the steps in the order they happen: "Enter your changes. Click Save." Support tickets about lost changes drop within a month.
 
 ## Machine rhetorics: sequence checks
 <!-- type: machine-rhetorics -->
 
+Generated instructions sometimes describe outcomes before the steps that produce them, or embed a later step in an earlier sentence. Reading a generated procedure for hysteron proteron, one step at a time, is a quick and reliable check.
+
 **Claim:** Generated instructions sometimes describe outcomes before the steps that produce them.
 
-**Grounds:** Reading a generated procedure for hysteron proteron, steps out of time order, is a quick check worth running every time.
+**Grounds:** Reading a generated procedure for hysteron proteron catches steps the reader would perform in the wrong order.
+
+The block below applies hysteron proteron inside a larger prompt that already states the task.
+
+```markdown
+## Principle: hysteron proteron
+Check the procedure so that every step appears in the order the reader
+performs it.
+- Put each action in its own step.
+- Move any "after" or "before" clauses so the order is literal.
+
+## Reference: procedure
+[Paste the procedure.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

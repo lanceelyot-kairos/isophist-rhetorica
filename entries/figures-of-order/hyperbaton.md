@@ -57,17 +57,34 @@ Hyperbaton, Greek for "stepping over," inverts normal word order. Silva treats i
 
 Inversion moves a word into a stressed position, usually the start or end of a sentence, so the reader notices it. Used once, it adds emphasis or a formal voice; used often, it reads as archaic or as Yoda.
 
-## Example: a keynote line
+## Example: inversion in a keynote line
 <!-- type: example -->
 
-"Simple it isn't, but worth it, every time." The inverted order puts "simple" and "worth it" in the stressed positions.
+A product director closes a keynote about a difficult platform rebuild: "Simple it isn't, but worth it, every time." The inverted order puts "simple" and "worth it" in the stressed positions, at the start of each clause.
+
+Hyperbaton inverts normal word order, and in a spoken line the inversion changes the rhythm enough to make the audience listen. The line admits the cost (it isn't simple) and makes the claim (it's worth it) in eight words. The talk's slides are plain, so the one inverted line is what the audience repeats in the hallway afterward.
 
 ## Machine rhetorics: inversion as a human move
 <!-- type: machine-rhetorics -->
 
+Models rarely invert word order unless asked to sound poetic. A single deliberate inversion can break the even rhythm of generated prose. Used more than once in a piece, it starts to sound mannered.
+
 **Claim:** Models rarely invert word order unless asked to sound poetic.
 
-**Grounds:** A single deliberate inversion can break the even rhythm of generated prose, which is why it shows up in Lance's figure-swap revisions.
+**Grounds:** A single deliberate inversion can break the even rhythm of generated prose.
+
+The block below applies hyperbaton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: hyperbaton
+Invert normal word order in the closing line only, to stress the words
+that carry the claim.
+- Keep all other sentences in normal order.
+- Make sure the inverted line is still easy to say aloud.
+
+## Reference: claim
+[State the closing claim and the words to stress.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

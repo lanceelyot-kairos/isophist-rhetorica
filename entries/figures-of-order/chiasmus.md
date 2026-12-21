@@ -51,17 +51,34 @@ Chiasmus, from the Greek letter chi (X), repeats ideas or grammatical structures
 
 The crossing pattern closes on itself, which makes a sentence feel complete and balanced. It is a strong ending for a section and a weak choice for instructions, where readers want sequence, not symmetry.
 
-## Example: a team principle
+## Example: a principle in ABBA form
 <!-- type: example -->
 
-"Write for the reader who skims; reward the one who reads closely." Reader and behavior trade places across the two halves.
+A content team's writing principles include: "Write for the reader who skims; reward the one who reads closely." The structure is ABBA: write, skimmer; close reader, reward. Reader and behavior trade places across the two halves.
+
+Chiasmus repeats ideas in inverted order, and here the inversion maps the two kinds of readers to two kinds of obligation. Headings, summaries and bold terms serve the skimmer. Examples, reasons and edge cases serve the close reader. The principle settles arguments about whether to cut detail: keep it, but make sure the skimmer does not have to read it.
 
 ## Machine rhetorics: terms in practice
 <!-- type: machine-rhetorics -->
 
+Many people, and many models, use "chiasmus" for what Silva calls antimetabole, the reversal of the same words. Silva notes that antimetabole is sometimes called chiasmus. When asking a model for chiasmus, specifying "ABBA structure with different words" avoids getting antimetabole instead.
+
 **Claim:** Many people, and many models, use "chiasmus" for what Silva calls antimetabole.
 
-**Grounds:** Silva notes that antimetabole "is sometimes known as chiasmus." The distinction matters for analysis, so this collection keeps both entries and links them.
+**Grounds:** Silva notes that antimetabole is sometimes known as chiasmus, and the looser usage dominates in everyday sources.
+
+The block below applies chiasmus inside a larger prompt that already states the task.
+
+```markdown
+## Principle: chiasmus
+Write a line in ABBA structure, inverting the ideas in the Reference
+section without repeating the same words.
+- Pair two ideas with two roles or behaviors.
+- Use different words in the second half.
+
+## Reference: ideas
+[State the two ideas and the two roles or behaviors to pair.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

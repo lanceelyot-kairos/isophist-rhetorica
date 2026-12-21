@@ -57,17 +57,33 @@ Silva notes a disagreement. The *Rhetorica ad Herennium* treats contrarium as a 
 
 Arguing from a contrary persuades when the two cases really are opposed and the harder one is already settled. It misfires when the audience sees a difference between the cases that the writer skipped.
 
-## Example: a staffing argument
+## Example: the harder case already succeeded
 <!-- type: example -->
 
-"We shipped the full redesign with four people. Are we really worried about a settings page with six?" The harder case already succeeded, so the easier one should too.
+A product manager argues for a small team on a new project: "We shipped the full redesign with four people. Are we really worried about a settings page with six?" The harder case already succeeded, so the easier one should too.
+
+Contrarium juxtaposes opposing statements so that one proves the other. The force comes from the comparison: the redesign was harder, the team smaller. The argument holds only if the cases are really comparable. A skeptic asks whether the settings page has dependencies the redesign did not, and the answer, none that matter, settles it.
 
 ## Machine rhetorics: false contraries
 <!-- type: machine-rhetorics -->
 
+Generated contrarium often pairs cases that only look opposed. The pattern is easy to produce from surface features. A reviewer should check that the harder case really was harder and the situations really comparable.
+
 **Claim:** Generated contrarium often pairs cases that only look opposed.
 
-**Grounds:** The pattern is easy to produce from surface features. The reviewer's question is whether the settled case really is harder in the way that matters.
+**Grounds:** The pattern is easy to produce from surface features; the comparison has to be checked.
+
+The block below applies contrarium inside a larger prompt that already states the task.
+
+```markdown
+## Principle: contrarium
+Argue from the harder case in the Reference section to the easier one.
+- State why the first case was harder.
+- Confirm that the two cases are comparable.
+
+## Reference: cases
+[Describe both cases and how they compare.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

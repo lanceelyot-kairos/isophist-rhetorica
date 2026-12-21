@@ -52,17 +52,34 @@ Syncrisis, from the Greek for "to compare," sets two things side by side in para
 
 Parallel clauses make a comparison easy to read, which helps a fair comparison and also makes an unfair one persuasive. The test is whether the two clauses compare the same kind of thing.
 
-## Example: a competitive analysis
+## Example: one difference in parallel form
 <!-- type: example -->
 
-"Their plan charges per seat; ours charges per project." The parallel form puts the one difference that matters in plain view.
+A sales team's competitive brief includes one line: "Their plan charges per seat; ours charges per project." The parallel form puts the one difference that matters in plain view.
 
-## Machine rhetorics: comparison tables in prose
+Syncrisis sets two things side by side in parallel clauses. The line works because it was chosen. The brief's authors found that most prospects who chose the competitor did so for features, and most who switched later did so because per-seat pricing grew with their team. The comparison is the brief's main argument, so it gets its own line. Other differences go in a table.
+
+## Machine rhetorics: criteria left to the model
 <!-- type: machine-rhetorics -->
+
+Models handle syncrisis well when the comparison criteria are given and poorly when they are left to the model. A model asked to compare two products will list every difference with equal weight. Naming the one difference that matters, and why, produces the figure.
 
 **Claim:** Models handle syncrisis well when the comparison criteria are given and poorly when they are left to the model.
 
-**Grounds:** A model will compare on the most common features, which may not be the ones the reader is deciding on.
+**Grounds:** A model asked to compare two things lists every difference with equal weight.
+
+The block below applies syncrisis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: syncrisis
+Compare the two things in the Reference section in one pair of
+parallel clauses, on the criterion given.
+- Use the same structure in both clauses.
+- Put the other differences in a table, if needed.
+
+## Reference: things and criterion
+[Name the two things and the one criterion that matters most.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

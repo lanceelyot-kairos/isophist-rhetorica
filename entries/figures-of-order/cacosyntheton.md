@@ -53,17 +53,34 @@ Cacosyntheton, Greek for "ill put together," is the vice of placing words badly:
 
 The line between anastrophe and cacosyntheton is whether the inversion does work. If moving the word adds no emphasis, it is just awkward.
 
-## Example: a sentence to fix
+## Example: an adjective in the wrong place
 <!-- type: example -->
 
-Before: "The report final will be sent Friday." After: "The final report will go out Friday." Nothing was gained by moving the adjective.
+An operations manager emails the team: "The report final will be sent Friday." Readers stumble, reread and move on. The writer did not mean anything by the order; it came from editing an earlier sentence.
+
+Cacosyntheton is the vice of placing words badly. The fix is to restore the natural order: "The final report will go out Friday." Nothing was gained by moving the adjective, which is the test for the vice: an inversion is a figure when it buys emphasis or rhythm, and a fault when it buys nothing. Editors catch most of these by reading aloud.
 
 ## Machine rhetorics: translation artifacts
 <!-- type: machine-rhetorics -->
 
+Cacosyntheton appears in machine-translated text more than in generated English. When a generated or translated passage has odd word order, the source language is often the cause, and a native reviewer is the fix.
+
 **Claim:** Cacosyntheton appears in machine-translated text more than in generated English.
 
-**Grounds:** When a generated passage has odd word order, check whether it was translated or patterned on another language.
+**Grounds:** When a passage has odd word order, the source language's syntax is often showing through.
+
+The block below applies cacosyntheton inside a larger prompt that already states the task.
+
+```markdown
+## Principle: cacosyntheton
+Check the draft for words in unnatural order and restore normal order
+where the inversion adds nothing.
+- Quote each awkward phrase and give the fix.
+- Keep inversions that add emphasis on purpose.
+
+## Reference: draft
+[Paste the draft and say whether it was translated.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

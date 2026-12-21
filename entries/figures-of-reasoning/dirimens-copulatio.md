@@ -54,17 +54,34 @@ Dirimens copulatio, Latin for "separating combination," balances a statement wit
 
 Qualifying a claim with its counterweight shows the writer has looked at both sides. Overused, the balance becomes a tic that keeps every claim from landing.
 
-## Example: a performance summary
+## Example: praise and qualification together
 <!-- type: example -->
 
-"The new search is faster; it is also less forgiving of typos, which is where most of the complaints come from." The praise and the qualification arrive together.
+A search team writes a performance summary for a new search engine: "The new search is faster. It is also less forgiving of typos, which is where most of the complaints come from." The praise and the qualification arrive together.
+
+Dirimens copulatio balances a statement with a contrary, qualifying one. The summary is more credible because it does not hide the weakness, and the weakness points to the next piece of work: typo tolerance. Leadership trusts the team's next summary more because this one was balanced.
 
 ## Machine rhetorics: the overused frame
 <!-- type: machine-rhetorics -->
 
+"Not only X, but also Y" is one of the most recognizable patterns in generated prose. Style guides for AI-assisted writing limit it. The figure works in its plain form: a statement, then a qualifying one, each with a fact.
+
 **Claim:** "Not only X, but also Y" is one of the most recognizable patterns in generated prose.
 
-**Grounds:** Style guides for AI-assisted writing, including the ones Lance uses in revision, flag it as a tell. Dirimens copulatio is a real figure with a real use, and the fault is frequency, not form.
+**Grounds:** Style guides for AI-assisted writing limit the construction to once per document.
+
+The block below applies dirimens copulatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: dirimens copulatio
+State the main result, then the qualifying fact, in two plain
+sentences.
+- Do not use "not only... but also."
+- Give a fact for each.
+
+## Reference: result and qualification
+[State the main result and its limitation.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

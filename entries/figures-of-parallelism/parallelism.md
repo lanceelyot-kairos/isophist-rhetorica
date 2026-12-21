@@ -51,17 +51,34 @@ Parallelism, from the Greek *parallelos*, "side by side," is similarity of struc
 
 Matching form tells the reader the items are of the same kind, so they can compare them without effort. Breaking the pattern then signals a difference. Faulty parallelism, where items of the same kind take different forms, is one of the most common errors in instructions and lists.
 
-## Example: procedure steps
+## Example: steps with the same structure
 <!-- type: example -->
 
-Before: "1. Open the settings. 2. The user should select Privacy. 3. Toggling the switch." After: "1. Open Settings. 2. Select Privacy. 3. Turn off the switch." Each step now starts with a verb.
+A settings help article has three steps: "1. Open the settings. 2. The user should select Privacy. 3. Toggling the switch." Each step has a different structure, and readers slow down at each change.
+
+The revision is parallel: "1. Open Settings. 2. Select Privacy. 3. Turn off the switch." Each step begins with an imperative verb and names one thing. Parallelism lets readers predict the shape of the next step, so they spend their attention on the content. It also exposes missing or extra steps, because an item that does not fit the pattern stands out.
 
 ## Machine rhetorics: parallel by default
 <!-- type: machine-rhetorics -->
 
+Models produce parallel lists reliably, which makes parallelism one of the things they do well. The risk runs the other way: forcing unlike items into parallel form, which makes them look equal when they are not.
+
 **Claim:** Models produce parallel lists reliably, which makes parallelism one of the things they do well.
 
-**Grounds:** The risk runs the other way. Generated text is so consistently parallel that varying it becomes part of making the prose sound like a person wrote it.
+**Grounds:** The risk runs the other way: forcing unlike items into the same form makes them look equal.
+
+The block below applies parallelism inside a larger prompt that already states the task.
+
+```markdown
+## Principle: parallelism
+Write each item in the list with the same grammatical structure.
+- Start each step with an imperative verb.
+- If an item does not fit the pattern, check whether it belongs in the
+  list.
+
+## Reference: items
+[List the items or steps.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

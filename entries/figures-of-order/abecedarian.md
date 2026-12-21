@@ -51,17 +51,34 @@ An abecedarian is an [acrostic](acrostic.md) whose initial letters do not spell 
 
 Alphabetical order signals completeness and helps memory. It constrains word choice, which can produce invention or strained filler.
 
-## Example: a training checklist
+## Example: a checklist that runs through the alphabet
 <!-- type: example -->
 
-A safety checklist runs from Access badge to Zone lock, one item per letter. Trainees remember it, though the team admits Q and X were hard.
+A warehouse safety team writes a shift-start checklist that runs from A to Z, one item per letter: Access badge visible, Battery chargers unplugged, Cones placed at loading doors, and so on to Zone locks checked. Trainees memorize it in a week, because the alphabet gives them the order for free.
 
-## Machine rhetorics: see the set page
+The team admits that some letters were hard. Q became "Quarantine area clear" and X became "eXits unblocked," which everyone groans at and nobody forgets. The abecedarian works because each item is a real safety step; the constraint helped the team remember a list they would otherwise skip parts of. Where no real step fit a letter, they left the letter out rather than invent one.
+
+## Machine rhetorics: padding the hard letters
 <!-- type: machine-rhetorics -->
+
+Models produce abecedarian lists easily and pad the hard letters with filler such as "X-tra caution" or "Quality mindset." The constraint should serve the content. Dropping letters that have no real item is better than inventing items to fill them.
 
 **Claim:** Models produce abecedarian lists easily and pad the hard letters.
 
-**Grounds:** The constraint should serve the content. Dropping letters that have nothing real to say is better than inventing items.
+**Grounds:** The constraint should serve the content. Dropping letters that have no real item is better than padding.
+
+The block below applies abecedarian inside a larger prompt that already states the task.
+
+```markdown
+## Principle: abecedarian
+Arrange the items in the Reference section alphabetically by first
+letter.
+- Use only the real items given.
+- Skip any letter that has no real item.
+
+## Reference: items
+[List the real steps or items.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

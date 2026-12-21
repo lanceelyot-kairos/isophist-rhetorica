@@ -52,17 +52,34 @@ Synchysis, from the Greek for "mingling" or "confusing," is a confused arrangeme
 
 In English, synchysis is almost always a fault. A sentence whose words must be sorted before they can be read has failed its reader.
 
-## Example: a sentence to fix
+## Example: a sentence too tangled to read
 <!-- type: example -->
 
-Before: "Approved by the committee, which met Tuesday, the budget, revised, goes to the board." After: "The committee approved the revised budget on Tuesday. It now goes to the board."
+A board memo contains this sentence: "Approved by the committee, which met Tuesday, the budget, revised, goes to the board." The words are all there, but the order is so mixed that readers have to reconstruct the sentence.
+
+Synchysis is a confused arrangement of words. In Latin poetry it could be deliberate; in a memo it is a fault. The fix is to split and reorder: "The committee approved the revised budget on Tuesday. It now goes to the board." Two short sentences in normal order carry the same information with no rereading.
 
 ## Machine rhetorics: long sentences
 <!-- type: machine-rhetorics -->
 
+Synchysis shows up in generated legal and policy text that stacks qualifying phrases. Splitting such sentences is the fix, and a model can do it reliably when asked.
+
 **Claim:** Synchysis shows up in generated legal and policy text that stacks qualifying phrases.
 
-**Grounds:** Splitting such sentences is the fix, and a model will do it well when asked.
+**Grounds:** Splitting such sentences is the fix, and a model can do it reliably when asked.
+
+The block below applies synchysis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: synchysis
+Rewrite any sentence in the draft that a reader would need to reread,
+using normal word order and shorter sentences.
+- Put the subject and verb near the start.
+- Split sentences with more than one qualifying phrase.
+
+## Reference: draft
+[Paste the draft.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

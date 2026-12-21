@@ -51,17 +51,34 @@ A tricolon, from the Greek for "three clauses," is three parallel members of the
 
 Three items feel complete: enough to establish a pattern, few enough to remember. That is why tricolon closes speeches and why it is overused. A series of two or four often reads as more considered, because it does not fall into the expected rhythm.
 
-## Example: a mission statement, revised
+## Example: when three is the right number, and when it is not
 <!-- type: example -->
 
-Before: "We build tools that are fast, reliable, and secure." After: "We build tools that stay up during your busiest hour." The revision trades a reflexive tricolon for one concrete promise.
+A company's mission statement reads: "We build tools that are fast, reliable and secure." It is a tricolon, three parallel members of the same length, and it sounds like every other mission statement.
+
+The revision replaces the empty triple: "We build tools that stay up during your busiest hour." It names one promise customers can test. The company keeps a tricolon elsewhere, in a launch email, where it is earned: "We cut load time in half, added offline mode and fixed 200 bugs." Three facts, each different, each checkable. The figure was never the problem; the problem was three adjectives that said nothing.
 
 ## Machine rhetorics: the rule of three
 <!-- type: machine-rhetorics -->
 
+The three-item series is one of the most recognizable patterns in generated prose. Revision guides for AI-assisted writing flag reflexive triads and recommend varying list length. A tricolon should be three things because there are three things.
+
 **Claim:** The three-item series is one of the most recognizable patterns in generated prose.
 
-**Grounds:** Revision guides for AI-assisted writing, including Lance's style rules, flag reflexive groups of three. Tricolon is a real figure with a long history, and the tell is frequency, so a reviser keeps the threes that earn their rhythm and varies the rest.
+**Grounds:** Revision guides for AI-assisted writing flag reflexive triads and recommend varying list length.
+
+The block below applies tricolon inside a larger prompt that already states the task.
+
+```markdown
+## Principle: tricolon
+Use a series of three only if the Reference section lists exactly
+three distinct facts.
+- Otherwise use the number of items the facts give.
+- Make each item a fact, not an adjective.
+
+## Reference: facts
+[List the facts to include.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

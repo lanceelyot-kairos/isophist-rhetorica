@@ -52,17 +52,34 @@ Apothegm, from the Greek for "something clearly spoken," is another of Silva's t
 
 An attributed saying borrows the speaker's authority as well as the saying's wit, so the apothegm suits audiences who know and respect the source. With an audience that does not, it reduces to an unsupported claim.
 
-## Example: a talk on documentation
+## Example: a saying with its speaker
 <!-- type: example -->
 
-"As Kurt Vonnegut said of semicolons, all they do is show you've been to college." The attribution makes the jab memorable and lets the speaker deliver it at one remove.
+A speaker at a writing conference uses an attributed saying to make a point about punctuation: "Kurt Vonnegut, in A Man Without a Country, advised writers not to use semicolons, which he said only show that you've been to college." The attribution makes the jab memorable and lets the speaker deliver it without owning it.
+
+An apothegm is a pithy saying attached to a known speaker, as in Plutarch's collections. The attribution matters: the line carries Vonnegut's authority and humor. The speaker checked the source before the talk, because this particular saying is often misquoted. The talk then argues the opposite: semicolons are fine when the clauses are closely related.
 
 ## Machine rhetorics: attributed sayings
 <!-- type: machine-rhetorics -->
 
-**Claim:** Apothegms carry the same risk as [anamnesis](../figures-of-ethos/anamnesis.md) in generated text: the attribution may be invented or wrong.
+Apothegms carry the same risk as anamnesis in generated text: the attribution may be invented or wrong. Famous sayings attract misattribution, and a model will produce the popular version with confidence.
 
-**Grounds:** Famous sayings attract misattribution in human writing too, and models reproduce those errors. Check the source before keeping the name.
+**Claim:** Apothegms carry the same risk as anamnesis in generated text: the attribution may be invented or wrong.
+
+**Grounds:** Famous sayings attract misattribution, and a model produces the popular version with confidence.
+
+The block below applies apothegm inside a larger prompt that already states the task.
+
+```markdown
+## Principle: apothegm
+Use only the attributed sayings in the Reference section, quoted
+exactly, with their sources.
+- Give the speaker and where the saying appears.
+- If no verified saying is given, use none.
+
+## Reference: sayings
+[Paste each saying with its verified source.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
