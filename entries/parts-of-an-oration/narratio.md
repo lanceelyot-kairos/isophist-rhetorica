@@ -55,17 +55,33 @@ The narratio follows the introduction. The speaker gives an account of what happ
 
 The facts section persuades by selection and order even when every fact is true. It works when it gives readers exactly the background they need for the argument that follows.
 
-## Example: background in a proposal
+## Example: background in three sentences
 <!-- type: example -->
 
-A proposal's background section explains, in three sentences, how the current process works, where it breaks and what it costs. Anything that does not set up the argument is cut.
+A proposal's background section explains in three sentences how the current process works, where it breaks and what it costs: "Writers submit drafts by email. Reviews get lost in inboxes, and the average draft waits nine days for feedback. That delay pushed three releases last quarter."
+
+The narratio is the account of what happened. This one includes only what the proposal needs: the process, the failure and its cost. Anything else, such as the history of how the email process started, would delay the point and belongs in an appendix if anywhere.
 
 ## Machine rhetorics: background bloat
 <!-- type: machine-rhetorics -->
 
+Generated reports often overbuild the narratio, with long background sections that delay the point. A model asked for "context" will supply a lot of it. Limiting the background to what the argument needs keeps the reader moving.
+
 **Claim:** Generated reports often overbuild the narratio, with long background sections that delay the point.
 
-**Grounds:** Without instruction on length, models tend to give comprehensive context; readers then skim past it to find the argument.
+**Grounds:** A model asked for context supplies more than the argument needs.
+
+The block below applies narratio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: narratio
+Write the background in three sentences: how it works now, where it
+breaks and what that costs.
+- Use only facts from the Reference section.
+
+## Reference: current state
+[Describe the current process, its failure and its cost.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

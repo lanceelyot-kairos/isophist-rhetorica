@@ -54,17 +54,32 @@ Diastole, from the Greek for "placing apart," lengthens a vowel or syllable beyo
 
 Lengthening a syllable slows the line and puts weight on it. In speech and voice work, a stretched word ("so-o-o close") does the same thing for emphasis.
 
-## Example: a voice interface script
+## Example: a lengthened syllable in a voice script
 <!-- type: example -->
 
-A narration script marks "almost there" with a lengthened "al-most" for the voice actor, so listeners feel the wait before the confirmation.
+A narration script for an app's loading screen marks "almost there" with a lengthened "al-most" for the voice actor, so listeners feel the wait before the confirmation. The stretched syllable buys a moment.
 
-## Machine rhetorics: see the set page
+Diastole lengthens a syllable beyond its usual length. In audio, it gives timing and feeling to a phrase. The script marks it with a hyphen and a note, because a voice actor or a speech system will not stretch it unless told. User testing finds the loading screen feels shorter with the lengthened phrase than with a silent progress bar.
+
+## Machine rhetorics: marking length for speech systems
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Speech systems lengthen syllables only when the script marks it. A writer preparing audio should mark any intended lengthening with the markup the system supports.
 
-**Grounds:** A diastole turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Speech systems lengthen syllables only when the script marks it.
+
+**Grounds:** Text-to-speech applies default timing unless the script specifies otherwise.
+
+The block below applies diastole inside a larger prompt that already states the task.
+
+```markdown
+## Principle: diastole
+Mark the syllable in the Reference section for lengthening, using the
+speech markup the system supports.
+
+## Reference: phrase and system
+[Give the phrase and the speech system.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

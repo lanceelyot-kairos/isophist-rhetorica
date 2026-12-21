@@ -55,17 +55,32 @@ Synaloepha, from the Greek for "to smear or melt together," omits one of two vow
 
 Merging words across a vowel smooths the sound and speeds the line. Written out with an apostrophe, it also tells the reader exactly how to pronounce the line.
 
-## Example: dialogue in a training scenario
+## Example: natural speech in a training script
 <!-- type: example -->
 
-A customer-service script writes "I'll take th'other one" so trainees hear a natural customer voice rather than a stiff one.
+A customer-service training script writes a customer's line as "I'll take th'other one," so trainees hear a natural customer voice rather than a stiff one. Synaloepha omits one of two vowels that meet across words.
 
-## Machine rhetorics: see the set page
+The script's authors want trainees to practice with customers who sound real. The agent's lines in the same script use standard spelling, so the contrast also shows the difference between how customers talk and how agents should write. Trainees report that the scenarios feel closer to real calls.
+
+## Machine rhetorics: normalized dialogue
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Models normalize contractions across words in dialogue, which makes scripted speech sound stiff. A script that should sound natural has to specify which lines keep spoken forms.
 
-**Grounds:** A synaloepha turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Models normalize contractions across words in dialogue, which makes scripted speech sound stiff.
+
+**Grounds:** Standard spelling is the default, even in dialogue meant to sound spoken.
+
+The block below applies synaloepha inside a larger prompt that already states the task.
+
+```markdown
+## Principle: synaloepha
+Write the customer's lines with natural spoken contractions. Write the
+agent's lines in standard form.
+
+## Reference: speakers
+[Describe each speaker and their register.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

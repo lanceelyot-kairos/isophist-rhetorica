@@ -53,17 +53,33 @@ The partitio (or *divisio*) follows the statement of facts. The speaker outlines
 
 A preview helps readers of longer texts hold the structure in mind, and it commits the writer to delivering what was promised, a pattern taken up by [epanodos](../figures-of-repetition/epanodos.md). In short texts it is overhead.
 
-## Example: a report roadmap
+## Example: a roadmap the report keeps
 <!-- type: example -->
 
-"This report covers three findings: access, backups and logging, then recommends fixes for each." Readers know the shape before they start.
+An audit report's second paragraph says: "This report covers three findings: access, backups and logging, then recommends fixes for each." Readers know the shape before they start, and the report follows it exactly: three sections, three recommendations.
+
+The partitio outlines what is coming. It helps readers find their way and lets them hold the writer to the plan. Here the partitio is short and precise, and the report keeps its promise, so readers trust it. The IT director jumps straight to the backups section, which is the one their team owns.
 
 ## Machine rhetorics: promises a draft must keep
 <!-- type: machine-rhetorics -->
 
+Generated documents often include a roadmap paragraph that the body then fails to follow, adding sections or changing their order. A model writing a long document should be given the outline and asked to follow it exactly.
+
 **Claim:** Generated documents often include a roadmap paragraph that the body then fails to follow.
 
-**Grounds:** In long single-pass outputs the opening preview and the later sections can diverge; checking the body against the preview is a quick structural test.
+**Grounds:** Long generated texts drift from their opening outline.
+
+The block below applies partitio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: partitio
+State the sections in the Reference section in one sentence, then
+write them in that order with the same names.
+- Do not add sections.
+
+## Reference: sections
+[List the sections in order.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

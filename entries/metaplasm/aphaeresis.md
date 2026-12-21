@@ -56,17 +56,32 @@ Aphaeresis, from the Greek for "a taking away," omits a letter or syllable at th
 
 Clipping the front of a word makes it informal and fast. Once a clipped form becomes standard, it is no longer a figure, just a word.
 
-## Example: internal chat
+## Example: a dropped syllable in a team channel
 <!-- type: example -->
 
-"'Cause the build failed, I'm rerunning." Fine in a team channel; the full "because" belongs in the incident report.
+In a team chat, an engineer writes: "'Cause the build failed, I'm rerunning." The dropped first syllable is aphaeresis, and it is fine in a channel where speed matters and everyone knows the speaker.
 
-## Machine rhetorics: see the set page
+In the incident report written later that day, the same engineer writes "because." The shortened form signals informality, which suits chat and does not suit a document that may be read by a director or an auditor. The engineer switches registers without thinking about it, which is what fluent writers do.
+
+## Machine rhetorics: informal forms and register
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Informal clipped forms in generated text depend on the register requested. A model asked for a casual tone may clip words in a way that reads as careless in a formal context. Naming the document type keeps the register right.
 
-**Grounds:** A aphaeresis turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Informal clipped forms in generated text depend on the register requested.
+
+**Grounds:** A model asked for casual tone may carry clipped forms into contexts that need full ones.
+
+The block below applies aphaeresis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: aphaeresis
+Use full word forms in formal documents. Allow clipped forms only in
+the informal channels listed in the Reference section.
+
+## Reference: document type
+[Say whether the text is chat, email or a formal document.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -51,17 +51,32 @@ Episynaloephe, from the Greek *synaleiphein*, "to smear or melt together," blend
 
 Merging syllables tightens rhythm to fit a meter or a speaking pace. In prose it shows up as natural contraction, which signals register as much as rhythm.
 
-## Example: a voice interface script
+## Example: contractions for a conversational voice
 <!-- type: example -->
 
-A script for a voice assistant writes "you're all set" rather than "you are all set," so the synthesized voice keeps a conversational pace.
+A script for a voice assistant writes "you're all set" rather than "you are all set." The contraction blends two syllables into one, and the synthesized voice keeps a conversational rhythm instead of sounding like a form letter.
 
-## Machine rhetorics: see the set page
+Episynaloephe melts two syllables together. In voice scripts, contractions matter more than in print, because a speech system reads exactly what is written. The design team tests both versions with users, who rate the contracted version as friendlier and clearer.
+
+## Machine rhetorics: contractions track register
 <!-- type: machine-rhetorics -->
+
+Contraction choices in generated text track register settings more than rhythm. A model asked for formal tone avoids contractions even in voice scripts where they would sound natural. Scripts for speech should specify contractions directly.
 
 **Claim:** Contraction choices in generated text track register settings more than rhythm.
 
-**Grounds:** Episynaloephe is a sound decision; checking text aloud shows where blending helps the line.
+**Grounds:** Formal tone settings suppress contractions even where speech would use them.
+
+The block below applies episynaloephe inside a larger prompt that already states the task.
+
+```markdown
+## Principle: episynaloephe
+For voice scripts, use contractions wherever a person would naturally
+use them in speech.
+
+## Reference: script
+[Paste the script.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

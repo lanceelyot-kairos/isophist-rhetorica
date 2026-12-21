@@ -56,17 +56,32 @@ Apocope, from the Greek for "a cutting off," omits a letter or syllable at the e
 
 Cutting the end of a word makes it quick and casual. Settled clippings are ordinary vocabulary; new ones signal an informal or insider register.
 
-## Example: a product name
+## Example: a shortened word that became standard
 <!-- type: example -->
 
-A team shortens "documentation" to "docs" in the navigation and keeps the full word in the page title. The apocope is now standard enough for a menu label.
+A documentation team shortens "documentation" to "docs" in the site's navigation and keeps the full word in the page title and search metadata. The apocope is now standard enough for a menu, where space is short, and readers recognize it.
 
-## Machine rhetorics: see the set page
+Apocope cuts a letter or syllable from the end of a word. Many apocopes have become standard: "docs," "info," "app." The team's choice to keep the full word in titles and metadata reflects how people search: some type "docs," some "documentation," and both should find the page.
+
+## Machine rhetorics: short and long forms for search
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Clipped forms change the word a system sees. A page that uses only "docs" may not match a search for "documentation." Keeping both forms, the short in navigation and the full in metadata, serves people and search.
 
-**Grounds:** A apocope turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Clipped forms change the word a system sees, which can affect search and retrieval.
+
+**Grounds:** A page using only the short form may not match searches for the full form.
+
+The block below applies apocope inside a larger prompt that already states the task.
+
+```markdown
+## Principle: apocope
+Use the short form in the Reference section for navigation and the
+full form in titles and metadata.
+
+## Reference: forms
+[Give the short and full forms.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

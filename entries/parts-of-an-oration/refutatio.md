@@ -52,20 +52,33 @@ The refutatio follows the proof and answers the opponent's counterarguments. The
 
 Answering objections shows readers the writer has considered them, which builds trust. Ignoring a known objection leaves it standing in the reader's mind.
 
-## Example: objections in a proposal
+## Example: answering the real objections
 <!-- type: example -->
 
-A proposal anticipates two objections, cost and disruption, and answers each with a sentence of evidence: the vendor's fixed price, and a migration plan that runs over a holiday week.
+A proposal for a new documentation platform anticipates two objections, cost and disruption, and answers each with a sentence of evidence: "The vendor has agreed to a fixed price for three years. The migration runs in parallel with the old system for a month, so no writer loses access."
+
+The refutatio answers counterarguments. These are the objections the budget committee actually raised last time, so answering them in advance removes the main obstacles. A third objection, training time, is answered in an appendix with the vendor's training plan.
 
 ## Machine rhetorics: strawman objections
 <!-- type: machine-rhetorics -->
 
+Generated refutations often answer weak versions of objections that are easy to dismiss. A model inventing objections will pick ones it can answer. Real objections come from the people who will decide.
+
 **Claim:** Generated refutations often answer weak versions of objections that are easy to dismiss.
 
-**Grounds:** A model has no stake in the opposing view; prompting it to state the strongest objection first produces sturdier refutations.
+**Grounds:** A model choosing objections will tend to pick ones it can answer.
 
-> [!task]
-> Prompt pattern: "State the strongest objection a skeptical reader would raise, in their words, then answer it."
+The block below applies refutatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: refutatio
+Answer each objection in the Reference section, in the decision-
+makers' own words, with one sentence of evidence.
+- Do not add objections.
+
+## Reference: objections and evidence
+[List the real objections and the evidence that answers each.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

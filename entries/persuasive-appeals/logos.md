@@ -52,17 +52,34 @@ Silva links logos to the [topics of invention](../topics-of-invention/topics-of-
 
 Logos persuades readers who are willing to follow an argument. It is weakest when the audience does not trust the speaker or does not care about the question; then the other appeals have to open the door.
 
-## Example: a business case
+## Example: a business case built on numbers
 <!-- type: example -->
 
-A proposal to automate invoice matching gives the current error rate, the hours spent on corrections and the expected savings, then shows how the numbers were calculated. The reader can check each step.
+A finance analyst proposes automating invoice matching. The proposal gives the current error rate (4 percent of 12,000 monthly invoices), the hours spent on corrections (60 a month) and the expected savings (45 of those hours, based on a three-month pilot), then shows how the savings cover the tool's cost within eight months.
+
+Logos is the appeal to reason, through argument and evidence. Each step follows from the one before, and each number has a source. The CFO checks the pilot data and approves. The proposal persuades because a skeptical reader can follow and verify every link.
 
 ## Machine rhetorics: plausible reasoning
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated text can imitate the shape of logos, with premises, transitions and conclusions, without the reasoning being sound.
+Generated text can imitate the shape of logos, with premises, transitions and conclusions, without the evidence. "Therefore" and "as a result" make reasoning sound sound. Each step should be checked against a source.
 
-**Grounds:** Fluent "therefore" and "as a result" transitions appear in generated arguments whose steps do not actually follow, which is why fact and logic checks remain the writer's job.
+**Claim:** Generated text can imitate the shape of logos, with premises, transitions and conclusions, without the evidence.
+
+**Grounds:** Logical connectives make reasoning sound valid whether or not the premises are supported.
+
+The block below applies logos inside a larger prompt that already states the task.
+
+```markdown
+## Principle: logos
+Build the argument from the numbers in the Reference section, one step
+per sentence, with the source of each number.
+- Show the calculation.
+- Mark any step without a source.
+
+## Reference: numbers and sources
+[List each figure and where it comes from.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

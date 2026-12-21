@@ -50,17 +50,33 @@ Ethos is the persuasive appeal of the speaker's character, especially as the spe
 
 Ethos is built by what a text shows: accurate details, fair treatment of other views, and plain acknowledgment of limits. Claims about one's own expertise help only when the audience can verify them.
 
-## Example: a documentation page
+## Example: a page that earns trust by admitting limits
 <!-- type: example -->
 
-A troubleshooting guide earns trust by stating which versions it covers, admitting a known bug it cannot yet fix and linking to the changelog. Readers believe the rest because the page was honest about its edges.
+A troubleshooting guide earns trust by stating which software versions it covers, admitting a known bug it cannot yet fix and linking to the changelog where the fix will appear. Readers who hit the bug find the page, see that the team knows about it and wait for the fix instead of filing a ticket.
+
+Ethos is the appeal of character, especially as the text establishes it. The guide shows knowledge (version-specific steps), candor (the admitted bug) and goodwill (the link to the fix). Support tickets about the bug are a third of what they were for a similar bug last year.
 
 ## Machine rhetorics: whose character?
 <!-- type: machine-rhetorics -->
 
+AI-generated text raises an ethos problem: the reader cannot tell whose character stands behind the words. A confident generated answer has the tone of expertise without a person accountable for it. Naming the author, the review and the date restores some of that accountability.
+
 **Claim:** AI-generated text raises an ethos problem: the reader cannot tell whose character stands behind the words.
 
-**Grounds:** Readers judge credibility by the author, and AI involvement complicates authorship, which is why disclosure practices and provenance statements have emerged in publishing and academia.
+**Grounds:** Generated text can sound expert without anyone being accountable for its claims.
+
+The block below applies ethos inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ethos
+State who wrote or reviewed the content, what versions or dates it
+covers and any known limits.
+- Use the details in the Reference section.
+
+## Reference: author and scope
+[Name the author or reviewer, the scope and any known limits.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

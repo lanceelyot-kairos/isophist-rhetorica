@@ -52,20 +52,34 @@ Silva notes that criticism of rhetoric usually targets an overuse of pathos at t
 
 Pathos is honest when the emotion fits the facts and helps readers see what is at stake. It becomes manipulation when it substitutes for reasons, or when the feeling is out of proportion to the situation.
 
-## Example: a fundraising page
+## Example: one student's account and then the numbers
 <!-- type: example -->
 
-A library's fundraising page opens with one student's account of using the library's laptops to finish a degree, then gives the program's numbers. The story makes readers care; the figures make the case.
+A public library's fundraising page opens with one student's account: "I finished my nursing degree on the library's laptops, after my own broke in my second year. I couldn't afford a new one." Then it gives the program's numbers: 300 laptops lent last year, 80 percent to students.
+
+Pathos appeals to emotion. Cicero recommended it for conclusions, but it works anywhere when it is grounded. The student's account makes readers feel the stakes; the numbers show the account is typical. Donations rise over the previous year's campaign, which led with numbers alone.
 
 ## Machine rhetorics: emotion at scale
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated persuasive copy often reaches for stock emotional language ("heartbreaking," "life-changing") that readers learn to discount.
+Generated persuasive copy often reaches for stock emotional language, "heartbreaking," "life-changing," which readers discount. Pathos works through a specific person's real experience, which the writer has to supply with permission.
 
-**Grounds:** Repeated emotional intensifiers are a recognizable pattern in generated marketing and appeal text, and overused intensifiers lose force.
+**Claim:** Generated persuasive copy often reaches for stock emotional language, which readers discount.
 
-> [!principle]
-> Let a specific case carry the feeling. Cut the adjectives that announce it.
+**Grounds:** Pathos works through specific experience, and stock words signal its absence.
+
+The block below applies pathos inside a larger prompt that already states the task.
+
+```markdown
+## Principle: pathos
+Open with the real account in the Reference section, quoted or closely
+paraphrased, then give the numbers.
+- Use no stock emotional words.
+- Use the account only with the person's permission.
+
+## Reference: account and numbers
+[Paste the account and the program figures.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

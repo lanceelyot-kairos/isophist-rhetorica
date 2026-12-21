@@ -56,17 +56,33 @@ The exordium is the introduction. It announces the subject and purpose and usual
 
 A good opening tells readers what the text is about, why it matters to them and why they should trust it, quickly. Long warm-ups waste the reader's best attention.
 
-## Example: an email opening
+## Example: an opening that states the purpose and the credibility
 <!-- type: example -->
 
-"I'm writing to propose moving our onboarding docs to the new platform before the spring hiring wave. I led the last migration, and I've checked the costs with finance." Subject, purpose and credibility in two sentences.
+A writer opens a proposal email: "I'm writing to propose moving our onboarding docs to the new platform before the spring hiring wave. I led the last migration, and I've checked the plan with IT." In two sentences, the reader knows the subject, the purpose, the timing and why to trust the writer.
+
+The exordium is the introduction, and it builds ethos. This one does it without throat-clearing or credentials beyond what matters. The recipient, a director with 200 unread emails, reads the rest because the first two sentences told them it was worth it.
 
 ## Machine rhetorics: the throat-clearing opener
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated texts often open with throat-clearing ("In today's fast-paced world...") instead of a working exordium.
+Generated texts often open with throat-clearing, "In today's fast-paced world...", instead of the subject. An exordium should state the subject and purpose in the first sentence and the writer's relevant credibility in the second.
 
-**Grounds:** Generic scene-setting openers are a familiar marker of generated prose and are commonly flagged in AI-writing checklists.
+**Claim:** Generated texts often open with throat-clearing instead of the subject.
+
+**Grounds:** Generic openers are common in the text that shapes these models.
+
+The block below applies exordium inside a larger prompt that already states the task.
+
+```markdown
+## Principle: exordium
+Open with the subject and purpose in one sentence, then the writer's
+relevant credibility from the Reference section in one sentence.
+- Use no general opening statements.
+
+## Reference: purpose and credibility
+[State the purpose and why the reader should trust the writer.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

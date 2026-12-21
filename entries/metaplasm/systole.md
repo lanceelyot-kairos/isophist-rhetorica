@@ -53,17 +53,32 @@ Systole, from the Greek for "placing together," shortens a naturally long vowel.
 
 Shortening a vowel to force a rhyme or meter is a poet's license that readers notice. Used rarely, it can be playful; used to rescue a weak rhyme, it shows the strain.
 
-## Example: a jingle
+## Example: a clipped vowel for a rhyme
 <!-- type: example -->
 
-A radio jingle rhymes "deal" with "still" by clipping the vowel of "deal." The listener hears a near-rhyme and the brand accepts it because the tune carries it.
+A radio jingle rhymes "deal" with "still" by clipping the vowel of "deal" so it sounds closer to "dill." The listener hears a near-rhyme, and the brand accepts it because the tune carries it.
 
-## Machine rhetorics: see the set page
+Systole shortens a long vowel, often for meter or rhyme. In a jingle, the shortening is an acceptable trade for a catchy line. In the written ad copy, the words stand on their own and the rhyme is not attempted. The copywriter notes the difference so no one tries to force the rhyme into print.
+
+## Machine rhetorics: rhyme on the page and in the ear
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Models generating rhymes work from spelling and can produce rhymes that only work if a vowel is shortened. A writer should read generated rhymes aloud before using them.
 
-**Grounds:** A systole turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Models generating rhymes work from spelling and can produce rhymes that only work if a vowel is shortened.
+
+**Grounds:** Spelling and sound diverge in English, and a model working from text may miss it.
+
+The block below applies systole inside a larger prompt that already states the task.
+
+```markdown
+## Principle: systole
+Offer rhyme candidates for the line in the Reference section, and mark
+any that rely on a shortened or changed vowel.
+
+## Reference: line
+[Give the line and the word to rhyme.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

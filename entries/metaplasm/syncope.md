@@ -56,17 +56,32 @@ Syncope, from the Greek for "striking off together," cuts letters or syllables f
 
 Syncope compresses a word to fit a meter or to match how people talk. Poets use it for rhythm; in formal prose the shortened form reads as either archaic ("o'er") or careless ("libary").
 
-## Example: a song lyric in an ad
+## Example: a cut syllable marked for the singer
 <!-- type: example -->
 
-A jingle sings "ev'ry day" as two syllables to fit the beat. The printed script keeps the apostrophe so the singer knows where the cut falls.
+A radio jingle sings "ev'ry day" as two syllables to fit the beat. The printed script keeps the apostrophe so the singer knows where the cut falls.
 
-## Machine rhetorics: see the set page
+Syncope removes letters or syllables from the middle of a word. In lyrics and verse, it fits words to rhythm. The apostrophe is an instruction to the performer, and it also tells anyone reading the script that the shortening is deliberate. The web version of the ad copy spells "every day" in full.
+
+## Machine rhetorics: syncope and pronunciation guides
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Text-to-speech systems read syncopated spellings unpredictably; some pronounce "ev'ry" correctly and some do not. Scripts for synthesized speech should use the system's pronunciation markup rather than apostrophes.
 
-**Grounds:** A syncope turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Text-to-speech systems read syncopated spellings unpredictably.
+
+**Grounds:** Apostrophes that guide a human singer may not guide a speech system.
+
+The block below applies syncope inside a larger prompt that already states the task.
+
+```markdown
+## Principle: syncope
+For human performers, mark cut syllables with apostrophes. For
+synthesized speech, use the system's pronunciation markup.
+
+## Reference: performer
+[Say whether the script is for a person or a speech system.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

@@ -56,17 +56,32 @@ Epenthesis, from the Greek for "placing in addition," adds a letter, sound or sy
 
 Inserted sounds often reflect how people actually speak, which makes epenthesis useful for voice in dialogue. In formal text an inserted letter reads as misspelling.
 
-## Example: a transcript
+## Example: a pronunciation kept in a transcript
 <!-- type: example -->
 
-A podcast transcript keeps a guest's "athalete" for "athlete" to preserve the voice, with a style note that dialogue keeps pronunciation and narration does not.
+A podcast transcript keeps a guest's pronunciation "athalete" for "athlete" to preserve the guest's voice. The style note says: dialogue keeps pronunciation; narration and show notes use standard spelling.
 
-## Machine rhetorics: see the set page
+Epenthesis adds a sound to the middle of a word. In a transcript, keeping it can be a choice for authenticity. The style note keeps the choice from spreading: the show notes, which are searched and quoted, spell "athlete" normally. Listeners who read the transcript hear the guest's voice; listeners who search find the episode.
+
+## Machine rhetorics: transcription choices
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Automatic transcription usually normalizes pronunciation, which removes epenthesis and other features of a speaker's voice. Where voice matters, the transcript has to be edited by hand.
 
-**Grounds:** A epenthesis turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Automatic transcription usually normalizes pronunciation, which removes features of a speaker's voice.
+
+**Grounds:** Speech-to-text systems output standard spellings by default.
+
+The block below applies epenthesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: epenthesis
+In quoted dialogue, keep the speaker's pronunciation where the
+Reference section says to. Use standard spelling everywhere else.
+
+## Reference: style note
+[State when to keep pronunciation.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

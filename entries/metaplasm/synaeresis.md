@@ -52,17 +52,32 @@ Synaeresis, Greek for "a drawing together," contracts two syllables into one. Si
 
 Contraction usually reflects how a community says a word, so it carries local identity. Writing the contracted form signals belonging or imitation, depending on who writes it.
 
-## Example: a tourism campaign
+## Example: an insider pronunciation in a headline
 <!-- type: example -->
 
-A city campaign uses "Nawlins" in a headline for locals and "New Orleans" in the visitor guide. The synaeresis marks insider voice; the full name serves search and newcomers.
+A city's tourism campaign uses "Nawlins" in a headline aimed at locals and "New Orleans" in the visitor guide. The synaeresis marks an insider voice; the full name serves visitors and search engines.
 
-## Machine rhetorics: see the set page
+Synaeresis contracts two syllables into one. Used in print, it signals how insiders say the name. The campaign uses it deliberately, once, for an audience that will recognize it. Visitors who search for the city find the guide, because its title uses the standard spelling.
+
+## Machine rhetorics: spellings and findability
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Contracted spellings change the word a system sees. A page titled only "Nawlins" may not appear in searches for "New Orleans." The standard form should appear in titles and metadata.
 
-**Grounds:** A synaeresis turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Contracted spellings change the word a system sees, which affects search.
+
+**Grounds:** A page using only the contracted form may not match searches for the standard name.
+
+The block below applies synaeresis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: synaeresis
+Use the contracted form only where the Reference section allows it,
+and the standard form in titles and metadata.
+
+## Reference: forms and audience
+[Give both forms and say who each is for.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

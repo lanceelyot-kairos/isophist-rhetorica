@@ -52,17 +52,34 @@ The peroratio concludes the oration. It conventionally appeals through [pathos](
 
 A conclusion should leave readers knowing what to do or feel next. A recap alone rarely moves anyone; a recap with a clear ask does.
 
-## Example: the close of a proposal
+## Example: a close that names the decision
 <!-- type: example -->
 
-A proposal ends with one sentence restating the benefit, one naming the decision needed and by when, and one reminding readers what the delay is costing customers.
+A proposal ends with three sentences: "Moving to the new platform cuts review time from nine days to two. We need a decision by March 1 to finish before the spring hiring wave. If we wait, forty new writers will start on the old process."
+
+The peroratio concludes. It conventionally appeals to feeling and sums up. This one restates the benefit, names the decision and its deadline, and closes with a concrete consequence of waiting. The director decides on February 20.
 
 ## Machine rhetorics: the summary that restates
 <!-- type: machine-rhetorics -->
 
-**Claim:** Generated texts tend to end with a restating summary ("In conclusion...") rather than a peroratio that asks for action.
+Generated texts tend to end with a restating summary, "In conclusion...", rather than a peroratio that asks for something. A conclusion should name the decision needed and the cost of not making it.
 
-**Grounds:** Restating closers are among the most frequently flagged AI-writing patterns.
+**Claim:** Generated texts tend to end with a restating summary rather than a peroratio that asks for something.
+
+**Grounds:** Summary closers are common in generated text and rarely state the decision needed.
+
+The block below applies peroratio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: peroratio
+End with three sentences: the main benefit, the decision needed and
+its deadline, and the consequence of waiting.
+- Use the facts in the Reference section.
+- Do not begin with "In conclusion."
+
+## Reference: benefit and decision
+[State the benefit, the decision, the deadline and the consequence of waiting.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

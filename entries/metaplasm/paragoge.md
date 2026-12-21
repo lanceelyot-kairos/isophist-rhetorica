@@ -56,17 +56,32 @@ Paragoge, from the Greek for "carrying beyond," adds a letter or syllable to the
 
 An added ending can fit a rhythm or make a word feel more complete or emphatic. When it changes nothing, readers hear it as padding or dialect.
 
-## Example: marketing copy
+## Example: added endings that carry tone
 <!-- type: example -->
 
-A campaign uses "amongst" and "whilst" to sound formal and British. The added endings carry tone for some readers and fussiness for others; the choice depends on the audience.
+A marketing campaign for a tea brand uses "amongst" and "whilst" to sound formal and British. The added endings carry tone for some readers and fussiness for others. The brand team keeps them in the campaign and removes them from the help center, where readers want plain answers.
 
-## Machine rhetorics: see the set page
+Paragoge adds a letter or syllable to the end of a word. "Amongst" and "whilst" are standard in British English and marked in American English. The choice to use them is a choice about audience, and the brand makes it differently for each channel.
+
+## Machine rhetorics: regional forms
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Generated text mixes regional forms when its sources do, and may use "whilst" in an American help article. Naming the regional standard in the prompt keeps forms consistent.
 
-**Grounds:** A paragoge turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Generated text mixes regional forms when its sources do.
+
+**Grounds:** Naming the regional standard keeps word forms consistent.
+
+The block below applies paragoge inside a larger prompt that already states the task.
+
+```markdown
+## Principle: paragoge
+Use the regional standard named in the Reference section. Use marked
+forms only in the channels listed there.
+
+## Reference: standard and channels
+[Name the regional standard and any channels where marked forms are allowed.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

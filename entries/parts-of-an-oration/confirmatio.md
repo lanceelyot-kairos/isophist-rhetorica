@@ -53,17 +53,35 @@ The confirmatio follows the outline and forms the body of the speech, where the 
 
 Proof persuades when each claim has evidence the audience accepts, in an order that builds. Strongest arguments usually go first or last, not buried in the middle.
 
-## Example: the case in a proposal
+## Example: the case in a proposal, with evidence
 <!-- type: example -->
 
-A proposal's justification section gives three reasons, each with data: support tickets avoided, hours saved, and a pilot team's results. Each reason gets its own paragraph and its own evidence.
+A proposal for a documentation tool has a justification section that gives three reasons, each with data: support tickets about setup avoided (estimated 600 a year, based on a pilot), writer hours saved (12 a week, measured over a month) and a pilot team's result (time to publish down from five days to two).
+
+The confirmatio is the body of the argument, where the proof is offered. Each reason is a claim with its evidence, and the order runs from the reason the budget committee cares most about to the one they care least about. The committee asks one question, about the pilot's size, and approves.
 
 ## Machine rhetorics: claims without grounds
 <!-- type: machine-rhetorics -->
 
+Generated arguments often assert benefits without evidence, producing a confirmatio of claims alone: "This tool will improve efficiency and reduce costs." A model can only supply evidence that is in what it was given. The writer has to provide the numbers.
+
 **Claim:** Generated arguments often assert benefits without evidence, producing a confirmatio of claims alone.
 
-**Grounds:** Unless the prompt supplies data, a model can only offer general reasons or invent specifics; both weaken proof.
+**Grounds:** A model can only supply evidence that it has been given.
+
+The block below applies confirmatio inside a larger prompt that already states the task.
+
+```markdown
+## Principle: confirmatio
+Present each reason in the Reference section as a claim followed by
+its evidence.
+- Use only the evidence given.
+- Order the reasons by importance to the reader.
+- Mark any reason that has no evidence.
+
+## Reference: reasons and evidence
+[List each reason and its evidence.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

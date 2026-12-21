@@ -53,17 +53,33 @@ Ecthlipsis, from the Greek for "squeezing out," omits or elides letters or sylla
 
 Ecthlipsis is a rule of Latin scansion more than a choice of style. Its value for modern writers is as a name for any elision that fits words to a fixed pattern.
 
-## Example: fitting a fixed field
+## Example: compression for a fixed field
 <!-- type: example -->
 
-A notification limited to 40 characters becomes "Mtg moved: Thu 3pm, Rm 204." The compression follows the field's limit the way ecthlipsis follows the meter's.
+A meeting reminder must fit a 40-character notification field. The full message, "Your meeting has been moved to Thursday at 3 p.m. in Room 204," becomes "Mtg moved: Thu 3pm, Rm 204." The compression follows the field's limit the way ecthlipsis followed meter.
 
-## Machine rhetorics: see the set page
+Ecthlipsis elides letters or syllables for meter in Latin verse. The modern equivalent is compression for a fixed field: notifications, labels, table columns. Every elision has to be one readers will decode at a glance. "Mtg" and "Rm" pass; "Mvd" for "moved" would not.
+
+## Machine rhetorics: compression readers can decode
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+Models compress well when given a character limit, and sometimes choose abbreviations readers will not decode. Checking each abbreviation against what the audience knows keeps compressed text readable.
 
-**Grounds:** A elision turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** Models compress well when given a character limit, and sometimes choose abbreviations readers will not decode.
+
+**Grounds:** A model may abbreviate by pattern without knowing which abbreviations the audience recognizes.
+
+The block below applies ecthlipsis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: ecthlipsis
+Compress the message in the Reference section to the character limit
+using only abbreviations the audience will recognize.
+- List the abbreviations used.
+
+## Reference: message and limit
+[Give the message, the limit and the audience.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->

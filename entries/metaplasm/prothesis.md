@@ -56,17 +56,32 @@ Prothesis, from the Greek for "placing before," adds a letter or syllable to the
 
 An added syllable at the front can fit a meter, mark an archaic or regional voice, or intensify a word. Out of those settings it reads as a mistake or an affectation.
 
-## Example: a product voice
+## Example: an added prefix for a storybook tone
 <!-- type: example -->
 
-A hiking app's copy says "Let's go a-wandering." The added "a-" gives an old, storybook tone that the brand wants; the same move in an error message would be noise.
+A hiking app's welcome screen says: "Let's go a-wandering." The added "a-" gives an old, storybook tone that the brand wants. The same move in an error message would read as a joke at the user's expense, so error messages say plainly: "We couldn't load the trail map. Check your connection and try again."
 
-## Machine rhetorics: see the set page
+Prothesis adds a letter or syllable to the beginning of a word. Here it marks a brand voice in one place where play fits. The brand guide lists the screens where playful forms are allowed and the screens where they are not.
+
+## Machine rhetorics: playful forms in the wrong place
 <!-- type: machine-rhetorics -->
 
-**Claim:** Metaplasms matter to machine readers because they change the word a system sees.
+A model asked for a brand voice may carry playful forms into contexts where they do not fit, such as errors or billing. A brand guide that lists where play is allowed prevents it.
 
-**Grounds:** A prothesis turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Claim:** A model given a playful brand voice may carry it into contexts where it does not fit.
+
+**Grounds:** Voice instructions applied uniformly do not distinguish welcome screens from error messages.
+
+The block below applies prothesis inside a larger prompt that already states the task.
+
+```markdown
+## Principle: prothesis
+Use playful word forms only on the screens listed in the Reference
+section. Use plain language everywhere else.
+
+## Reference: screens
+[List the screens where playful forms are allowed.]
+```
 
 ## Sources
 <!-- type: reference; part: sources -->
