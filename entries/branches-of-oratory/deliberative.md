@@ -25,8 +25,8 @@ silva_url: https://rhetoric.byu.edu/Branches%20of%20Oratory/Deliberative.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [deliberative, policy, proposal, future, advantage]
 date_drafted: 2026-12-16
-review_status: unreviewed
-reviewed_on:
+review_status: reviewed
+reviewed_on: 2026-12-22
 ---
 
 # Deliberative oratory
@@ -34,7 +34,28 @@ reviewed_on:
 ## What deliberative oratory is
 <!-- type: concept -->
 
-Deliberative oratory, sometimes called legislative, began in political assemblies. It concerns policy and the future: whether a course of action will help or harm. Aristotle gave it four special topics in two pairs, the good and the unworthy, and the advantageous and the disadvantageous. It has come to cover any argument for or against a future action. Its school exercise was the *suasoria*.
+Deliberative oratory, sometimes called legislative, began in political assemblies. It concerns policy and the future: whether a course of action will help or harm. Its school exercise was the *suasoria*, a practice speech advising a historical figure facing a decision (see [declamation](../rhetorical-pedagogy/declamation.md)).
+
+Aristotle named five subjects that assemblies deliberate about most (*Rhetoric* 1.4). They still map onto ordinary organizational decisions.
+
+| Aristotle's subject | What it covered | Workplace equivalent |
+|---|---|---|
+| Ways and means | Revenue and public spending | Budgets, headcount, pricing |
+| War and peace | When to fight, when to make terms | Competition, partnerships, mergers |
+| National defense | Guarding territory and its forts | Security, risk, continuity planning |
+| Imports and exports | Food supply and trade | Vendors, supply chains, sourcing |
+| Legislation | Which laws to pass | Policies, standards, style guides |
+
+Behind all five sits one end, the happiness of the community, which Aristotle breaks into the goods a choice can secure or lose (1.5-6). He gave the branch four special topics in two pairs. Each pair asks a different question of the same option.
+
+| Pair | Topic | Question it asks |
+|---|---|---|
+| Worth | The good | Is this the right thing to do? |
+| Worth | The unworthy | Would doing this shame us? |
+| Interest | The advantageous | Will this serve us? |
+| Interest | The disadvantageous | Will this cost or harm us? |
+
+The branch now covers any argument for or against a future action.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -56,7 +77,7 @@ Deliberative writing persuades by weighing consequences. It is strongest when it
 
 A documentation team ships a release on a Friday with the wrong API version in its install guide. Customers follow the guide, their builds break, and support takes 140 tickets over the weekend. A week later the team lead writes to the director about what to do next. That proposal is the deliberative document. It looks forward and weighs options by their consequences.
 
-The lead sets out two options. The first keeps the manual clean-machine check and enforces it with a sign-off field the release tool won't skip. The second adds an automated test that runs every install guide against the current build. "The test costs about two days of engineering time to set up and a few minutes per release after that. The November 3 weekend cost support roughly three days. The manual check failed once under deadline pressure and would face the same pressure again. I recommend the automated test, with a decision by December 15 so it is in place for the January release."
+The lead sets out two options. The first keeps the manual clean-machine check and enforces it with a sign-off field the release tool won't skip. The second adds an automated test that runs every install guide against the current build. "The test costs about two days of engineering time to set up and a few minutes per release after that. The release weekend cost support roughly three days. The manual check failed once under deadline pressure and would face the same pressure again. I recommend the automated test, with a decision by December 15 so it is in place for the January release."
 
 The past appears only as evidence for a consequence. The proposal does not reopen who skipped the check; the incident review settled what happened, and this document builds on it.
 

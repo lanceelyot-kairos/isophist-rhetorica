@@ -36,3 +36,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-21 | Claude | Rollout batch 9: 30 terms (progymnasmata kept their worked examples; pedagogy, topics). All 368 terms now follow the new pattern.
 2026-12-21 | Claude | Set pages: 37 sets gained a cross-member example, a worked AI example and a pointer to the member prompt blocks. Rollout complete.
 2026-12-22 | Claude | Added review-log/ with one file per review day (2026-12-21, 2026-12-22); rule in AGENTS.md; folder excluded from Pages.
+2026-12-22 | Claude | Deliberative oratory: applied Lance's review (expanded opening with five subjects and special-topics tables, suasoria link, release-weekend fix); marked reviewed; review-log updated.
