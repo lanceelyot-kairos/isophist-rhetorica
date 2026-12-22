@@ -11,5 +11,6 @@ exclude:
   - TASKS.md
   - HANDOFF.md
   - log.md
+  - review-log
   - README.md
   - .gitignore

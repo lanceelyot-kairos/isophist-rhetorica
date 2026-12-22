@@ -33,6 +33,7 @@ The repository is public on GitHub only if Lance makes it so. Write every entry 
 | `TASKS.md` | Open work, in Lance's order | |
 | `HANDOFF.md` | Current state and decisions so far | Update at the end of each session |
 | `log.md` | Append-only, one line per operation | Newest at the bottom |
+| `review-log/` | One file per review day, `YYYY-MM-DD.md`: entry reviewed, flags, Lance's decisions, lead, status | Whoever applies a review's changes updates that day's file |
 | `_archive/` | Retired files | Nothing is deleted outright |
 
 Entry format: YAML frontmatter as defined in `_models/term-entry.md`, then typed parts. Headings show no type label; their wording signals the type ("What the fable exercise is", "How to retell a fable"). The type is recorded in a hidden marker on the line under each heading, such as `<!-- type: concept -->`. Information types label parts, never whole files.
@@ -98,6 +99,9 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 
 **Track Lance's review in frontmatter.**
 (Added 2026-12-18, Lance.) Every term and set entry carries `review_status` (`unreviewed` or `reviewed`) and `reviewed_on` (empty, or the review date as YYYY-MM-DD). New entries start as `unreviewed` with `reviewed_on` empty. Set an entry to `reviewed`, with the date, only when Lance has reviewed it himself in the rhetoric channel, and make his requested edits in the same commit. A model's own check never counts as review. The `status` field (draft, ready and so on) is separate and tracks the writing, not his review. The linter checks both fields.
+
+**Log each review day in `review-log/`.**
+(Added 2026-12-22, Lance.) `review-log/` holds one file per review day, named `YYYY-MM-DD.md`. Whoever applies a review's changes updates that day's file, including its status line.
 
 **Write in Lance's style.**
 (Added 2026-12-16.) Sentence-case headings. Bullets only for short items; use tables for longer comparable items. Vary sentence structure. Avoid AI-tell words (delve, crucial, robust, seamless, tapestry, landscape) and stock phrases ("it's important to note"). AI does not "think"; content "shapes" models rather than "training" them. Let facts carry the weight.
