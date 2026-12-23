@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[epanalepsis]]"]
 prepares_for: []
 employs: ["[[anaphora]]", "[[epistrophe]]"]
-related: ["[[anaphora]]", "[[epistrophe]]", "[[coenotes]]"]
+related: []
 domain: stable
 status: draft
 sources:

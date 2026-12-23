@@ -11,12 +11,14 @@ description: "The repetition of a word with no other words between, for emphasis
 answers_question: "What is epizeuxis, and how does it differ from diacope?"
 groups: [word, idea]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[conduplicatio]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[diacope]]"]
 prepares_for: []
 employs: []
-related: ["[[diacope]]", "[[conduplicatio]]", "[[ploce]]"]
+related: []
 domain: stable
 status: draft
 sources:

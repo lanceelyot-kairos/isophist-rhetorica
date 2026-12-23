@@ -132,6 +132,9 @@ def main():
         for target in links(fm.get("opposes", [])):
             if target in entries and stem not in links(entries[target][1].get("opposes", [])):
                 warnings.append(f"opposes is symmetric: {target} should list {stem}")
+        for target in links(fm.get("contrasts_with", [])):
+            if target in entries and stem not in links(entries[target][1].get("contrasts_with", [])):
+                warnings.append(f"contrasts_with is symmetric: {target} should list {stem}")
 
     # Stubs point to a written term that lists the stub's name
     for stem, (path, fm, _) in entries.items():

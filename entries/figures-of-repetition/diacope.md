@@ -11,12 +11,14 @@ description: "The repetition of a word with one or more words between, usually t
 answers_question: "What is diacope, and how does it differ from epizeuxis?"
 groups: [word]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[conduplicatio]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[epizeuxis]]"]
 prepares_for: []
 employs: []
-related: ["[[epizeuxis]]", "[[conduplicatio]]", "[[polysyndeton]]"]
+related: ["[[polysyndeton]]"]
 domain: stable
 status: draft
 sources:
@@ -50,6 +52,9 @@ It differs from [epizeuxis](epizeuxis.md), where the repeated words come back to
 | English | the doubler |
 | Group | Repetition of words |
 | Related figures | [Epizeuxis](epizeuxis.md), [conduplicatio](conduplicatio.md), [polysyndeton](polysyndeton.md) |
+
+> [!note] For Lance
+> No reason is given for the `related` link to [polysyndeton](polysyndeton.md). Keep it and say why, or remove it?
 
 ## When it works and when it misfires
 <!-- type: principle -->

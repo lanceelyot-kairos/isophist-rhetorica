@@ -11,12 +11,14 @@ description: "Ending a series of lines, phrases, clauses or sentences with the s
 answers_question: "What is epistrophe, and how does it differ from anaphora?"
 groups: [word, clause]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[traductio]]"]
 precedes: []
 follows: []
 opposes: ["[[anaphora]]"]
+contrasts_with: ["[[mesodiplosis]]"]
 prepares_for: []
 employs: []
-related: ["[[anaphora]]", "[[symploce]]", "[[coenotes]]"]
+related: []
 domain: stable
 status: draft
 sources:

@@ -10,12 +10,13 @@ names:
 description: "Three parallel members of the same length in a series."
 answers_question: "What is a tricolon, and why are threes so common in AI-generated prose?"
 part_of: ["[[figures-of-parallelism]]", "[[figures-of-balance]]"]
+kind_of: ["[[isocolon]]"]
 precedes: []
 follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[isocolon]]", "[[parallelism]]", "[[climax]]"]
+related: ["[[parallelism]]", "[[climax]]"]
 domain: stable
 status: draft
 sources:

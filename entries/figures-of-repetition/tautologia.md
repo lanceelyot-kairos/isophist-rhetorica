@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[exergasia]]", "[[synonymia]]"]
 prepares_for: []
 employs: []
-related: ["[[synonymia]]", "[[pleonasm]]", "[[homiologia]]", "[[exergasia]]"]
+related: ["[[pleonasm]]", "[[homiologia]]"]
 domain: stable
 status: draft
 sources:

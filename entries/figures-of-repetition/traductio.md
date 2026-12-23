@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[paregmenon]]", "[[polyptoton]]"]
 prepares_for: []
 employs: []
-related: ["[[ploce]]", "[[antanaclasis]]", "[[diaphora]]", "[[polyptoton]]", "[[anaphora]]", "[[epistrophe]]"]
+related: []
 domain: stable
 status: draft
 sources:

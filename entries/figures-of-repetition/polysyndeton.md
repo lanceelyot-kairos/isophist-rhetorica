@@ -16,7 +16,7 @@ follows: []
 opposes: ["[[asyndeton]]"]
 prepares_for: []
 employs: []
-related: ["[[asyndeton]]", "[[diacope]]"]
+related: ["[[diacope]]"]
 domain: stable
 status: draft
 sources:

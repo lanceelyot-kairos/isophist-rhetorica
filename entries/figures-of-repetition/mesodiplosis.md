@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[mesarchia]]", "[[anaphora]]", "[[epistrophe]]"]
 prepares_for: []
 employs: []
-related: ["[[mesarchia]]", "[[anaphora]]", "[[epistrophe]]", "[[antithesis]]"]
+related: ["[[antithesis]]"]
 domain: stable
 status: draft
 sources:

@@ -11,12 +11,13 @@ description: "The repetition of one phrase at the beginning and another at the e
 answers_question: "What is coenotes, and how does it differ from symploce?"
 groups: [clause]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[symploce]]"]
 precedes: []
 follows: []
 opposes: []
 prepares_for: []
 employs: ["[[anaphora]]", "[[epistrophe]]"]
-related: ["[[symploce]]", "[[anaphora]]", "[[epistrophe]]"]
+related: []
 domain: stable
 status: draft
 sources:

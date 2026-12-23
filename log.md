@@ -38,3 +38,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-22 | Claude | Added review-log/ with one file per review day (2026-12-21, 2026-12-22); rule in AGENTS.md; folder excluded from Pages.
 2026-12-22 | Claude | Deliberative oratory: applied Lance's review (expanded opening with five subjects and special-topics tables, suasoria link, release-weekend fix); marked reviewed; review-log updated.
 2026-12-23 | Claude | Epideictic oratory: applied Lance's review (Latin name, special-topics link, expanded principle, two sources); marked reviewed; review-log/2026-12-23.md added.
+2026-12-23 | Claude | Link types: added kind_of and contrasts_with to the relation vocabulary, model, template and linter; retyped the related links in figures of repetition; traductio removed from polyptoton's names. 11 unexplained related links and 2 judgment calls flagged For Lance. Nothing marked reviewed.

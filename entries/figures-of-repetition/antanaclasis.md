@@ -11,12 +11,14 @@ description: "The repetition of a word or phrase whose meaning changes the secon
 answers_question: "What is antanaclasis, and how does it differ from antistasis?"
 groups: [word]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[traductio]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[ploce]]", "[[polyptoton]]", "[[paronomasia]]"]
 prepares_for: []
 employs: []
-related: ["[[ploce]]", "[[diaphora]]", "[[polyptoton]]", "[[paronomasia]]"]
+related: []
 domain: stable
 status: draft
 sources:

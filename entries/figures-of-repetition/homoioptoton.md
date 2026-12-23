@@ -11,12 +11,13 @@ description: "The repetition of similar case endings in adjacent words or in wor
 answers_question: "What is homoioptoton, and what happens to it in English?"
 groups: [sound]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[homoioteleuton]]"]
 precedes: []
 follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[homoioteleuton]]", "[[isocolon]]"]
+related: ["[[isocolon]]"]
 domain: stable
 status: draft
 sources:
@@ -53,6 +54,9 @@ English has few case endings, so the figure barely exists in it. Silva notes tha
 | English | like inflections |
 | Group | Repetition of letters, syllables and sounds |
 | Related figures | [Homoioteleuton](homoioteleuton.md), [isocolon](isocolon.md) |
+
+> [!note] For Lance
+> Marked as a kind of [homoioteleuton](homoioteleuton.md). This was a judgment call, so please confirm it. No reason is given for the `related` link to [isocolon](isocolon.md). Keep it and say why, or remove it?
 
 ## When it works and when it misfires
 <!-- type: principle -->

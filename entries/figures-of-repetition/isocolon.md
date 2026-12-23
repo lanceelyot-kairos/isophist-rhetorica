@@ -11,12 +11,13 @@ description: "A series of parallel clauses or phrases of the same length and str
 answers_question: "What is isocolon, and why does equal length make phrases memorable?"
 groups: [clause]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[parallelism]]"]
 precedes: []
 follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[parallelism]]", "[[antithesis]]", "[[tricolon]]", "[[paromoiosis]]", "[[homoioteleuton]]"]
+related: ["[[antithesis]]", "[[homoioteleuton]]"]
 domain: stable
 status: draft
 sources:

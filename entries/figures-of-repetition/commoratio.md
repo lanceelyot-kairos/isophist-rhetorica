@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[epimone]]"]
 prepares_for: []
 employs: []
-related: ["[[epimone]]", "[[exergasia]]", "[[epanodos]]"]
+related: ["[[exergasia]]", "[[epanodos]]"]
 domain: stable
 status: draft
 sources:

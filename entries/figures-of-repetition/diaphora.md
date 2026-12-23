@@ -11,12 +11,14 @@ description: "The repetition of a name or title so that it first names someone a
 answers_question: "What is diaphora, and how can one word name both a person and a quality?"
 groups: [word]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[antanaclasis]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[ploce]]"]
 prepares_for: []
 employs: []
-related: ["[[antanaclasis]]", "[[traductio]]", "[[ploce]]"]
+related: []
 domain: stable
 status: draft
 sources:
@@ -49,6 +51,9 @@ The figure is close to [antanaclasis](antanaclasis.md), since the meaning shifts
 | English | None recorded |
 | Group | Repetition of words |
 | Related figures | [Antanaclasis](antanaclasis.md), [traductio](traductio.md), [ploce](ploce.md) |
+
+> [!note] For Lance
+> Marked as a kind of [antanaclasis](antanaclasis.md). This was a judgment call, so please confirm it.
 
 ## When it works and when it misfires
 <!-- type: principle -->

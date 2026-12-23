@@ -15,8 +15,8 @@ precedes: []
 follows: []
 opposes: []
 prepares_for: []
-employs: []
-related: ["[[isocolon]]", "[[assonance]]"]
+employs: ["[[isocolon]]", "[[assonance]]"]
+related: []
 domain: stable
 status: draft
 sources:

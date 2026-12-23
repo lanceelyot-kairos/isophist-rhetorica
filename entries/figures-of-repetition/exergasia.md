@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[repotia]]", "[[tautologia]]"]
 prepares_for: []
 employs: []
-related: ["[[synonymia]]", "[[repotia]]", "[[commoratio]]", "[[progymnasmata]]"]
+related: ["[[synonymia]]", "[[commoratio]]", "[[progymnasmata]]"]
 domain: stable
 status: draft
 sources:

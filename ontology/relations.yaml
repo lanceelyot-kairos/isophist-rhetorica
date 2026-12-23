@@ -6,6 +6,11 @@ part_of:
   inverse: has_part
   maps_to: { schema: isPartOf, skos: broader }
 
+kind_of:
+  definition: Every case of the subject is also a case of the object (isocolon is a kind of parallelism).
+  inverse: has_kind
+  maps_to: { schema: null, skos: broader }
+
 precedes:
   definition: In an ordered set, the subject comes directly before the object.
   inverse: follows
@@ -18,6 +23,11 @@ follows:
 
 opposes:
   definition: The subject does the contrary job of the object (refutation and confirmation; encomium and vituperation).
+  symmetric: true
+  maps_to: { schema: null, owl: "custom SymmetricProperty" }
+
+contrasts_with:
+  definition: The two are easy to confuse, and one nameable feature separates them (diacope has words between the repetitions, epizeuxis has none).
   symmetric: true
   maps_to: { schema: null, owl: "custom SymmetricProperty" }
 

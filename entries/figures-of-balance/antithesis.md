@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[contrarium]]", "[[syncrisis]]", "[[parallelism]]", "[[chiasmus]]"]
+related: ["[[contrarium]]", "[[syncrisis]]", "[[parallelism]]", "[[chiasmus]]", "[[isocolon]]", "[[mesodiplosis]]"]
 domain: stable
 status: draft
 sources:

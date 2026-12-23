@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[anadiplosis]]", "[[symploce]]"]
 prepares_for: []
 employs: []
-related: ["[[anadiplosis]]", "[[symploce]]", "[[epanodos]]"]
+related: ["[[epanodos]]"]
 domain: stable
 status: draft
 sources:

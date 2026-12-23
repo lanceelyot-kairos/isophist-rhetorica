@@ -33,6 +33,7 @@ Current state, for whoever picks up the work next.
 - Licenses (2026-12-18, Lance agreed): content under CC BY 4.0 (`LICENSE`, verbatim legal code), scripts under MIT (`_tools/LICENSE`, holder Lance Cummings). README, home page and AGENTS.md explain the split and the Silva CC BY 3.0 credit that travels with adapted material. Same day: fixed 10 doubled words left by the link conversion ("[deliberative oratory](...) oratory").
 - Review tracking (2026-12-18, Lance's ask): all 406 term and set entries now have `review_status: unreviewed` and an empty `reviewed_on`; the linter accepts only unreviewed (no date) or reviewed (with a YYYY-MM-DD date). A weekday routine in the channel brings Lance one unreviewed entry; his edits and the reviewed mark come back to this task's thread.
 - Every entry has `> [!note] For Lance` callouts where a decision or check is his. Search for "For Lance" to find them.
+- Link types (2026-12-23, Lance agreed): `kind_of` and `contrasts_with` added, applied to figures of repetition only. Traductio is the general term for repeating a word; ploce, conduplicatio and antanaclasis are kinds of it. Traductio and polyptoton are separate figures. Lance decides the 11 unexplained `related` links and 2 judgment calls as he reviews each entry (search "For Lance"). Other sets still use the older links.
 
 ## Decisions so far
 - Formal knowledge base, separate from kb2, aimed at an ontology and a knowledge graph (Lance, 2026-12-16).

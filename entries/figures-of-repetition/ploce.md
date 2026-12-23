@@ -11,12 +11,14 @@ description: "A general term for repeating a single word for emphasis, sometimes
 answers_question: "What is ploce, and how does it relate to polyptoton and antanaclasis?"
 groups: [general, word]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[traductio]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[antanaclasis]]", "[[diaphora]]", "[[polyptoton]]"]
 prepares_for: []
 employs: []
-related: ["[[conduplicatio]]", "[[polyptoton]]", "[[antanaclasis]]", "[[diaphora]]"]
+related: ["[[conduplicatio]]"]
 domain: stable
 status: draft
 sources:

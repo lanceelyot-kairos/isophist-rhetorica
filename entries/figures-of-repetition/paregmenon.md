@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[traductio]]"]
 prepares_for: []
 employs: []
-related: ["[[polyptoton]]", "[[traductio]]"]
+related: []
 domain: stable
 status: draft
 sources:

@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: ["[[zeugma]]"]
+contrasts_with: ["[[hypozeuxis]]"]
 prepares_for: []
 employs: []
-related: ["[[zeugma]]", "[[hypozeuxis]]", "[[isocolon]]"]
+related: ["[[isocolon]]"]
 domain: stable
 status: draft
 sources:
@@ -49,6 +50,9 @@ It is the opposite of [zeugma](../figures-of-division/zeugma.md), where one verb
 | English | None recorded |
 | Group | Repetition of ideas |
 | Related figures | [Zeugma](../figures-of-division/zeugma.md), [hypozeuxis](hypozeuxis.md), [isocolon](isocolon.md) |
+
+> [!note] For Lance
+> No reason is given for the `related` link to [isocolon](isocolon.md). Keep it and say why, or remove it?
 
 ## How to use diazeugma
 <!-- type: task -->

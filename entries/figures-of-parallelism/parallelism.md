@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[isocolon]]", "[[tricolon]]", "[[antithesis]]", "[[syncrisis]]"]
+related: ["[[tricolon]]", "[[antithesis]]", "[[syncrisis]]"]
 domain: stable
 status: draft
 sources:

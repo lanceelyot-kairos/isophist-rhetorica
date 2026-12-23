@@ -11,12 +11,13 @@ description: "The repetition of a word or words, especially in neighboring phras
 answers_question: "What is conduplicatio, and how does it differ from other figures of word repetition?"
 groups: [general, word]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[traductio]]"]
 precedes: []
 follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[ploce]]", "[[epizeuxis]]", "[[diacope]]"]
+related: ["[[ploce]]"]
 domain: stable
 status: draft
 sources:

@@ -51,6 +51,9 @@ The two senses meet in practice: a verbless run of phrases often says the same k
 | Group | Repetition of ideas |
 | Related figures | [Synonymia](synonymia.md), [isocolon](isocolon.md), [asyndeton](../figures-of-omission/asyndeton.md) |
 
+> [!note] For Lance
+> No reason is given for the `related` link to [asyndeton](../figures-of-omission/asyndeton.md) or [isocolon](isocolon.md). Keep it and say why, or remove it?
+
 ## When it works and when it misfires
 <!-- type: principle -->
 

@@ -11,9 +11,11 @@ description:
 answers_question: 
 position: 
 part_of: []
+kind_of: []
 precedes: []
 follows: []
 opposes: []
+contrasts_with: []
 prepares_for: []
 employs: []
 related: []

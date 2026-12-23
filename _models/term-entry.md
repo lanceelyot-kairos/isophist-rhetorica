@@ -15,8 +15,10 @@ One file per rhetorical term. The file name is the entry's `id` plus `.md`.
 | `answers_question` | yes | The question a reader would type to find this entry | none yet; exported as a `Question` whose answer is the entry |
 | `position` | if the set is ordered | Integer place in the sequence | `position` |
 | `part_of` | yes | Wiki links to broader terms or sets this term is a part of | `isPartOf`; `skos:broader` |
+| `kind_of` | no | Broader terms this one is a kind of: every X is also a Y | `skos:broader` |
 | `precedes` / `follows` | if the set is ordered | Wiki link to the next and previous term | custom; see `ontology/relations.yaml` |
 | `opposes` | no | Terms that do the contrary job | custom |
+| `contrasts_with` | no | Terms easily confused with this one, separated by one nameable feature | custom |
 | `prepares_for` | no | Terms this one is practice for | custom |
 | `employs` | no | Figures or techniques this term regularly uses | custom |
 | `related` | no | Other related terms | `skos:related`; `mentions` |

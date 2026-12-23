@@ -15,7 +15,7 @@ follows: []
 opposes: ["[[polysyndeton]]"]
 prepares_for: []
 employs: []
-related: ["[[polysyndeton]]", "[[brachylogia]]", "[[isocolon]]", "[[homoioteleuton]]", "[[tricolon]]"]
+related: ["[[brachylogia]]", "[[isocolon]]", "[[homoioteleuton]]", "[[tricolon]]"]
 domain: stable
 status: draft
 sources:

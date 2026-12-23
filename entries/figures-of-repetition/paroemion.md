@@ -11,12 +11,13 @@ description: "Alliteration taken to an extreme, where nearly every word in a sen
 answers_question: "What is paroemion, and why did older rhetoric treat it as a fault?"
 groups: [sound]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[alliteration]]"]
 precedes: []
 follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[alliteration]]"]
+related: []
 domain: stable
 status: draft
 sources:

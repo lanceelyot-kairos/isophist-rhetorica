@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[epanalepsis]]"]
 prepares_for: []
 employs: []
-related: ["[[epanalepsis]]", "[[symploce]]"]
+related: ["[[symploce]]"]
 domain: stable
 status: draft
 sources:
@@ -53,6 +54,9 @@ The figure builds a chain. Each link hands the reader something already known an
 | English | the redouble |
 | Group | Repetition of words |
 | Related figures | [Epanalepsis](epanalepsis.md), [symploce](symploce.md) |
+
+> [!note] For Lance
+> No reason is given for the `related` link to [symploce](symploce.md). Keep it and say why, or remove it?
 
 ## How to use anadiplosis
 <!-- type: task -->

@@ -13,9 +13,10 @@ part_of: ["[[figures-of-pathos]]", "[[figures-of-amplification]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[synonymia]]"]
 prepares_for: []
 employs: []
-related: ["[[synathroesmus]]", "[[synonymia]]", "[[climax]]", "[[exergasia]]", "[[epitrochasmus]]"]
+related: ["[[synathroesmus]]", "[[climax]]", "[[exergasia]]", "[[epitrochasmus]]"]
 domain: stable
 status: draft
 sources:

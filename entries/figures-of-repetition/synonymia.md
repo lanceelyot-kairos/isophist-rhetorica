@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[tautologia]]", "[[congeries]]"]
 prepares_for: []
 employs: []
-related: ["[[exergasia]]", "[[tautologia]]", "[[scesis-onomaton]]", "[[congeries]]"]
+related: ["[[exergasia]]", "[[scesis-onomaton]]"]
 domain: stable
 status: draft
 sources:

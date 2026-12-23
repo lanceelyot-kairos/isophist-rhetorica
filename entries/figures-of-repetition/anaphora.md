@@ -11,12 +11,14 @@ description: "The repetition of the same word or words at the beginning of succe
 answers_question: "What is anaphora, and when does a repeated opening help or hurt?"
 groups: [word, clause]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[traductio]]"]
 precedes: []
 follows: []
 opposes: ["[[epistrophe]]"]
+contrasts_with: ["[[mesodiplosis]]"]
 prepares_for: []
 employs: []
-related: ["[[epistrophe]]", "[[symploce]]", "[[isocolon]]"]
+related: ["[[isocolon]]"]
 domain: stable
 status: draft
 sources:
@@ -54,6 +56,9 @@ Anaphora is the mirror of [epistrophe](epistrophe.md), which repeats endings. Co
 | English | the figure of report |
 | Group | Repetition of words; Repetition of clauses and phrases |
 | Related figures | [Epistrophe](epistrophe.md), [symploce](symploce.md), [isocolon](isocolon.md) |
+
+> [!note] For Lance
+> No reason is given for the `related` link to [isocolon](isocolon.md). Keep it and say why, or remove it?
 
 ## How to use anaphora
 <!-- type: task -->

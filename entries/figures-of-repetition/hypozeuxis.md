@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: ["[[zeugma]]"]
+contrasts_with: ["[[diazeugma]]"]
 prepares_for: []
 employs: []
-related: ["[[zeugma]]", "[[diazeugma]]", "[[isocolon]]"]
+related: ["[[isocolon]]"]
 domain: stable
 status: draft
 sources:
@@ -52,6 +53,9 @@ It sits close to [diazeugma](diazeugma.md), which gives one subject several verb
 | English | the substitute |
 | Group | Repetition of ideas |
 | Related figures | [Zeugma](../figures-of-division/zeugma.md), [diazeugma](diazeugma.md), [isocolon](isocolon.md) |
+
+> [!note] For Lance
+> No reason is given for the `related` link to [isocolon](isocolon.md). Keep it and say why, or remove it?
 
 ## When it works and when it misfires
 <!-- type: principle -->

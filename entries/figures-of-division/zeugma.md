@@ -15,7 +15,7 @@ follows: []
 opposes: ["[[diazeugma]]", "[[hypozeuxis]]"]
 prepares_for: []
 employs: []
-related: ["[[syllepsis]]", "[[prozeugma]]", "[[mesozeugma]]", "[[hypozeugma]]", "[[epizeugma]]", "[[diazeugma]]", "[[hypozeuxis]]", "[[parallelism]]"]
+related: ["[[syllepsis]]", "[[prozeugma]]", "[[mesozeugma]]", "[[hypozeugma]]", "[[epizeugma]]", "[[parallelism]]"]
 domain: stable
 status: draft
 sources:

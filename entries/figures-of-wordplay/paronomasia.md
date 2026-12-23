@@ -13,9 +13,10 @@ part_of: ["[[figures-of-wordplay]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[antanaclasis]]", "[[polyptoton]]"]
 prepares_for: []
 employs: []
-related: ["[[antanaclasis]]", "[[polyptoton]]", "[[syllepsis]]", "[[metathesis]]", "[[asteismus]]"]
+related: ["[[syllepsis]]", "[[metathesis]]", "[[asteismus]]"]
 domain: stable
 status: draft
 sources:

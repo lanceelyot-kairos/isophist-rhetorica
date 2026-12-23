@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[commoratio]]"]
 prepares_for: []
 employs: []
-related: ["[[commoratio]]", "[[epizeuxis]]"]
+related: ["[[epizeuxis]]"]
 domain: stable
 status: draft
 sources:
@@ -51,6 +52,9 @@ Where [commoratio](commoratio.md) dwells on an argument, epimone dwells on an as
 | English | the love burden |
 | Group | Repetition of ideas |
 | Related figures | [Commoratio](commoratio.md), [epizeuxis](epizeuxis.md) |
+
+> [!note] For Lance
+> No reason is given for the `related` link to [epizeuxis](epizeuxis.md). Keep it and say why, or remove it?
 
 ## When it works and when it misfires
 <!-- type: principle -->

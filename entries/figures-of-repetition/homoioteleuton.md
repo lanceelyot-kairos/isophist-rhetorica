@@ -16,7 +16,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[homoioptoton]]", "[[isocolon]]", "[[alliteration]]"]
+related: ["[[isocolon]]", "[[alliteration]]"]
 domain: stable
 status: draft
 sources:

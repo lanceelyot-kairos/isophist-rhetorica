@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[exergasia]]"]
 prepares_for: []
 employs: []
-related: ["[[exergasia]]", "[[synonymia]]"]
+related: ["[[synonymia]]"]
 domain: stable
 status: draft
 sources:
@@ -49,6 +50,9 @@ Silva also records a second, unrelated sense: a speech celebrating a wedding fea
 | English | second round of drinks |
 | Group | Repetition of clauses and phrases |
 | Related figures | [Exergasia](exergasia.md), [synonymia](synonymia.md) |
+
+> [!note] For Lance
+> No reason is given for the `related` link to [synonymia](synonymia.md). Keep it and say why, or remove it?
 
 ## When it works and when it misfires
 <!-- type: principle -->

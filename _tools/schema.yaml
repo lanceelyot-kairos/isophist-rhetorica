@@ -29,7 +29,7 @@ part_types: [concept, reference, principle, process, task, example, machine-rhet
 # Visible labels that headings should no longer start with.
 old_labels: [Concept, Reference, Principle, Process, Task]
 
-link_fields: [in_set, part_of, precedes, follows, opposes, prepares_for, employs, related, members]
+link_fields: [in_set, part_of, kind_of, precedes, follows, opposes, contrasts_with, prepares_for, employs, related, members]
 
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 

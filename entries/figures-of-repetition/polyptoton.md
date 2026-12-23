@@ -5,18 +5,20 @@ kind: term
 in_set: "[[figures-of-repetition]]"
 names:
   greek: [polyptoton, paregmenon]
-  latin: [traductio, adnominatio]
+  latin: [adnominatio]
   english: [the translacer, many inflections]
 description: "The repetition of a word in different grammatical forms, or of words from the same root, close together."
 answers_question: "What is polyptoton, and why does repeating a root in different forms work?"
 groups: [word]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[paregmenon]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[ploce]]", "[[antanaclasis]]", "[[paronomasia]]", "[[traductio]]"]
 prepares_for: []
 employs: []
-related: ["[[paregmenon]]", "[[traductio]]", "[[ploce]]", "[[antanaclasis]]", "[[paronomasia]]"]
+related: []
 domain: stable
 status: draft
 sources:
@@ -48,7 +50,7 @@ Several names overlap here. Adnominatio is used as a synonym when it means repea
 |---|---|
 | Pronunciation | po-lyp-to'-ton |
 | Greek | polyptoton, paregmenon |
-| Latin | traductio, adnominatio |
+| Latin | adnominatio |
 | English | the translacer, many inflections |
 | Group | Repetition of words |
 | Related figures | [Paregmenon](paregmenon.md), [traductio](traductio.md), [ploce](ploce.md), [antanaclasis](antanaclasis.md), [paronomasia](../figures-of-wordplay/paronomasia.md) |

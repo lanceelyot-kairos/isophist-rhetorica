@@ -11,12 +11,14 @@ description: "The repetition of the same word or words at the beginning and in t
 answers_question: "What is mesarchia, and how does it differ from anaphora and mesodiplosis?"
 groups: [word, clause]
 part_of: ["[[figures-of-repetition]]"]
+kind_of: ["[[anaphora]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[mesodiplosis]]"]
 prepares_for: []
 employs: []
-related: ["[[anaphora]]", "[[mesodiplosis]]", "[[traductio]]", "[[epizeuxis]]"]
+related: ["[[epizeuxis]]"]
 domain: stable
 status: draft
 sources:
@@ -49,6 +51,9 @@ It is one of several figures named for exactly where a repetition falls. Compare
 | English | None recorded |
 | Group | Repetition of words; Repetition of clauses and phrases |
 | Related figures | [Anaphora](anaphora.md), [mesodiplosis](mesodiplosis.md), [traductio](traductio.md), [epizeuxis](epizeuxis.md) |
+
+> [!note] For Lance
+> No reason is given for the `related` link to [epizeuxis](epizeuxis.md). Keep it and say why, or remove it?
 
 ## When it works and when it misfires
 <!-- type: principle -->

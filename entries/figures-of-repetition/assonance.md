@@ -14,9 +14,10 @@ part_of: ["[[figures-of-repetition]]"]
 precedes: []
 follows: []
 opposes: []
+contrasts_with: ["[[alliteration]]", "[[consonance]]"]
 prepares_for: []
 employs: []
-related: ["[[consonance]]", "[[alliteration]]", "[[paromoiosis]]"]
+related: []
 domain: stable
 status: draft
 sources:
