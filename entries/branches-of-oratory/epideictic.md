@@ -5,7 +5,7 @@ kind: term
 in_set: "[[branches-of-oratory]]"
 names:
   greek: [epideiktikos]
-  latin: []
+  latin: [genus demonstrativum]
   english: [epideictic oratory, ceremonial oratory, demonstrative oratory]
 description: "The branch of oratory for public occasions in the present, aimed at praise or blame."
 answers_question: "What is epideictic oratory, and why does it matter beyond ceremonies?"
@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[judicial]]", "[[deliberative]]", "[[progymnasma-encomium]]"]
+related: ["[[judicial]]", "[[deliberative]]", "[[progymnasma-encomium]]", "[[special-topics-epideictic]]"]
 domain: stable
 status: draft
 sources:
@@ -26,8 +26,8 @@ silva_url: https://rhetoric.byu.edu/Branches%20of%20Oratory/Epideictic.htm
 attribution: "Adapted from Silva Rhetoricae by Gideon O. Burton, Brigham Young University (rhetoric.byu.edu), CC BY 3.0."
 keywords: [epideictic, ceremonial, praise, blame, values]
 date_drafted: 2026-12-16
-review_status: unreviewed
-reviewed_on:
+review_status: reviewed
+reviewed_on: 2026-12-23
 ---
 
 # Epideictic oratory
@@ -35,7 +35,9 @@ reviewed_on:
 ## What epideictic oratory is
 <!-- type: concept -->
 
-Epideictic oratory, from a Greek word meaning "fit for display," is also called ceremonial or demonstrative. It addresses public occasions in the here and now, such as funerals, and aims at praise or blame. Aristotle assigned it the special topics of virtue and vice. Students trained for it through progymnasmata such as the [encomium](../progymnasmata/progymnasma-encomium.md).
+Epideictic oratory comes from a Greek word meaning "fit for display" and is also called ceremonial or demonstrative. Cicero and the Rhetorica ad Herennium call it *genus demonstrativum*.
+
+It addresses public occasions in the here and now, such as funerals, and aims at praise or blame. Aristotle assigned it the [special topics of virtue and vice](../topics-of-invention/special-topics-epideictic.md). Students trained for it through progymnasmata such as the [encomium](../progymnasmata/progymnasma-encomium.md).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -43,14 +45,18 @@ Epideictic oratory, from a Greek word meaning "fit for display," is also called 
 | | |
 |---|---|
 | Greek | epideiktikos |
-| Latin | None recorded |
+| Latin | genus demonstrativum |
 | English | epideictic oratory, ceremonial oratory, demonstrative oratory |
-| Related | [Judicial oratory](judicial.md), [deliberative oratory](deliberative.md), [encomium](../progymnasmata/progymnasma-encomium.md) |
+| Related | [Judicial oratory](judicial.md), [deliberative oratory](deliberative.md), [special topics of epideictic oratory](../topics-of-invention/special-topics-epideictic.md), [encomium](../progymnasmata/progymnasma-encomium.md) |
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
 Epideictic writing restates what a community values by praising or blaming someone in its name. It succeeds through specific deeds and fails through generic praise that could fit anyone.
+
+Praise also gives advice. Aristotle saw that the two share a form: "one should be proud of what one has earned, not of what luck brought" is counsel, and the same thought said of a person becomes praise (Rhetoric 1.9.35-36). Laurent Pernot builds on this in Epideictic Rhetoric (2015). Ceremonial praise was never only display, because holding up one person's deeds tells the whole audience what to keep doing.
+
+A recognition note works the same way. It looks back at one writer, but everyone else reads it as guidance, so it misfires when the deed it praises isn't one the team actually wants repeated.
 
 ## Example: the recognition note after a failed release
 <!-- type: example -->
@@ -92,3 +98,5 @@ a person or team for a value the reader shares.
 
 - Silva Rhetoricae, "epideictic oratory," rhetoric.byu.edu. CC BY 3.0.
 - Aristotle, *Rhetoric* 1.9; Cicero, *De Inventione* 2.59; Cicero, *De Oratore* 2.84.340-2.85.349 (cited by Silva).
+- Rhetorica ad Herennium 1.2; Cicero, De Inventione 1.7 (genus demonstrativum).
+- Laurent Pernot, Epideictic Rhetoric: Questioning the Stakes of Ancient Praise (University of Texas Press, 2015).
