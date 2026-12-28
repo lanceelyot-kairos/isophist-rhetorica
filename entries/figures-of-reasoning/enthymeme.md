@@ -34,9 +34,11 @@ reviewed_on:
 ## What enthymeme is
 <!-- type: concept -->
 
-The enthymeme, from the Greek for "a thought" or "a consideration," is the reasoning typical of rhetoric. It is often called a truncated syllogism: one premise of the full logical form is left unstated, and what remains is usually a conclusion coupled with a reason. "We cannot trust this man, for he has perjured himself" omits the major premise that perjurers cannot be trusted. Linked enthymemes make a [sorites](sorites.md).
+Enthymeme comes from the Greek for "a thought" or "a consideration." Its Latin name is *conclusio*, and in English it is also called the rhetorical syllogism.
 
-Silva records a second, narrower sense: a figure that draws a conclusion from the truth of its contrary ("If to be foolish is evil, then it is virtuous to be wise").
+It is the reasoning typical of rhetoric. It is often called a truncated syllogism: one premise of the full logical form is left unstated, and what remains is usually a conclusion coupled with a reason. "We cannot trust this man, for he has perjured himself" omits the major premise that perjurers cannot be trusted. Linked enthymemes make a [sorites](sorites.md).
+
+A second, narrower sense is a figure that draws a conclusion from the truth of its contrary ("If to be foolish is evil, then it is virtuous to be wise").
 
 ## Names and related figures
 <!-- type: reference; part: names -->

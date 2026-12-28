@@ -33,7 +33,11 @@ reviewed_on:
 ## What apodixis is
 <!-- type: concept -->
 
-Apodixis, Greek for "a showing forth, exposition," proves a statement by appealing to common knowledge or general experience. Silva gives only the definition. Aristotle uses *apodeixis* for demonstration in the strict, logical sense; the rhetorical figure is looser. Apodixis points to what everyone knows, where [martyria](../figures-of-ethos/martyria.md) points to what the speaker alone has seen.
+Apodixis is Greek for "a showing forth, exposition." It is also spelled apodeixis, and in English it is called proof from common experience.
+
+It proves a statement by appealing to common knowledge or general experience. Silva gives only the definition.
+
+Aristotle uses *apodeixis* for demonstration in the strict, logical sense. The rhetorical figure is looser. Apodixis points to what everyone knows, where [martyria](../figures-of-ethos/martyria.md) points to what the speaker alone has seen.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +53,18 @@ Apodixis, Greek for "a showing forth, exposition," proves a statement by appeali
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Proof from shared experience needs no evidence beyond the audience's own lives, which makes it quick and hard to dispute. It fails when the "common" experience is narrower than the speaker assumes.
+Proof from shared experience needs no evidence beyond the audience's own lives, which makes it quick and hard to dispute. It fails when the "common" experience is narrower than the speaker assumes. It also misfires when the experience is asserted rather than named, so the audience is told they have been there without being shown where.
+
+In workplace writing apodixis opens usability arguments, change proposals and support articles. Name one concrete experience the readers have had, then connect it to a checkable fact about this case.
 
 ## Example: proving by shared experience
 <!-- type: example -->
 
 A UX researcher argues for simplifying a checkout form: "Everyone has abandoned a form that asked for the same address twice. Ours asks three times." The appeal to shared experience does the proving.
 
-Apodixis proves a statement by appealing to common knowledge. It works here because the experience really is common, and because the second sentence connects it to a specific, checkable fact. The researcher adds the analytics: 30 percent of users leave at the second address field. The shared experience persuades the room; the data persuades the budget holder.
+Apodixis proves a statement by appealing to common knowledge. It works here because the experience really is common, and because the second sentence connects it to a specific, checkable fact.
+
+The researcher adds the analytics: 30 percent of users leave at the second address field. The shared experience persuades the room. The data persuades the budget holder.
 
 ## Machine rhetorics: assumed experience
 <!-- type: machine-rhetorics -->

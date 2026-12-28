@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[effictio]]", "[[ethopoeia]]", "[[prosopographia]]"]
+related: ["[[effictio]]", "[[ethopoeia]]", "[[prosopographia]]", "[[enargia]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,11 @@ reviewed_on:
 ## What characterismus is
 <!-- type: concept -->
 
-Characterismus, from the Greek for "designation by a characteristic mark," describes a person's character. Silva marks out its neighbors: limited to the body, the description is [effictio](effictio.md); limited to habits and manners, it is [ethopoeia](ethopoeia.md). Characterismus covers both, and Silva counts it as a kind of enargia mainly when it describes physical traits.
+Characterismus comes from the Greek for "designation by a characteristic mark." It is also called description of character.
+
+It describes a person's character. Silva marks out its neighbors. Limited to the body, the description is [effictio](effictio.md). Limited to habits and manners, it is [ethopoeia](ethopoeia.md).
+
+Characterismus covers both, and Silva counts it as a kind of [enargia](enargia.md) mainly when it describes physical traits.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +56,9 @@ Characterismus, from the Greek for "designation by a characteristic mark," descr
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A character description is an argument about a person. It persuades when the traits chosen add up to a judgment the reader can check against what the person did.
+A character description is an argument about a person. It persuades when the traits chosen add up to a judgment the reader can check against what the person did. It misfires when it settles for trait words that any description could use, or when the traits are picked to flatter or wound rather than to inform.
+
+In professional writing characterismus does its work in reference letters, performance reviews and award nominations. A reader trusts a trait more when an incident stands behind it, so name what the person did and let the judgment follow.
 
 ## Example: character shown through habits
 <!-- type: example -->

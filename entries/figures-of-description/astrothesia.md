@@ -33,7 +33,9 @@ reviewed_on:
 ## What astrothesia is
 <!-- type: concept -->
 
-Astrothesia describes the stars. Silva's example is a sonnet that tries several comparisons for stars in turn, then admits the speaker cannot reduce them to words. The figure tends toward wonder, and toward the limits of description.
+Astrothesia is also called description of stars.
+
+It describes the stars. Silva's example is a sonnet that tries several comparisons for stars in turn, then admits the speaker cannot reduce them to words. The figure tends toward wonder, and toward the limits of description.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Astrothesia describes the stars. Silva's example is a sonnet that tries several 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Describing something as large as the night sky usually works by comparison to smaller, familiar things. The comparisons persuade when they are fresh and fail when they are the ones everyone uses.
+Describing something as large as the night sky usually works by comparison to smaller, familiar things. The comparisons persuade when they are fresh and fail when they are the ones everyone uses. The figure also misfires when the writer stays with wonder and never tells the reader what is actually there to see.
+
+At work, astrothesia belongs in program notes, observing guides and event pages for planetariums or parks. There it means telling readers where to look and when, and letting the sight itself supply the wonder.
 
 ## Example: telling the reader where to look
 <!-- type: example -->

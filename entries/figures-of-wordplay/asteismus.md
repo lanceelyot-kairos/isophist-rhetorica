@@ -37,7 +37,9 @@ reviewed_on:
 ## What asteismus is
 <!-- type: concept -->
 
-Asteismus, from the Greek for "of the city," is urbane, polite mockery. More specifically, it is a reply that catches a word from the first speaker and throws it back with a twist. Silva's example is Beatrice and Benedick in *Much Ado About Nothing*, trading "parrot-teacher" for "a bird of my tongue is better than a beast of yours." Puttenham called it "the merry scoff" or "the civil jest." Less often, Silva notes, it names a witty comparison with a literal and an allegorical sense at once.
+Asteismus comes from the Greek for "of the city." Its Latin names are *urbanitas* and *facetia*, and Puttenham called it "the merry scoff" or "the civil jest."
+
+It is urbane, polite mockery. More specifically, it is a reply that catches a word from the first speaker and throws it back with a twist. Silva's example is Beatrice and Benedick in *Much Ado About Nothing*, trading "parrot-teacher" for "a bird of my tongue is better than a beast of yours." Less often, it names a witty comparison with a literal and an allegorical sense at once.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +56,9 @@ Asteismus, from the Greek for "of the city," is urbane, polite mockery. More spe
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Repartee wins an exchange by turning the other speaker's words against them, which shows quickness and control. In professional settings it reads as confident if gentle and as hostile if not; the line between asteismus and [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md) is the bite.
+Repartee wins an exchange by turning the other speaker's words against them, which shows quickness and control. It misfires when the twist has teeth. The line between asteismus and [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md) is the bite.
+
+In professional settings it reads as confident if gentle and as hostile if not. It suits panels, question sessions and meetings where a light reply can make a real point, as long as the other person can laugh too.
 
 ## Example: catching a word and throwing it back
 <!-- type: example -->

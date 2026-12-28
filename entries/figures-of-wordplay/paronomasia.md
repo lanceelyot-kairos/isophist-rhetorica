@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[antanaclasis]]", "[[polyptoton]]", "[[syllepsis]]", "[[metathesis]]", "[[asteismus]]"]
+related: ["[[antanaclasis]]", "[[polyptoton]]", "[[syllepsis]]", "[[metathesis]]", "[[asteismus]]", "[[metaplasm]]"]
 domain: stable
 status: draft
 sources:
@@ -39,7 +39,9 @@ reviewed_on:
 ## What paronomasia is
 <!-- type: concept -->
 
-Paronomasia, from the Greek for "altering slightly in naming," plays on words that sound alike but mean different things: the pun. Silva's examples include a friar's jab at Erasmus as *Errans mus* ("erring mouse") and "A pun is its own reword." The *Rhetorica ad Herennium* explains how the likeness is made, by adding, removing or changing letters (metaplasm). Puttenham called it "the nicknamer." This collection files adnominatio, which Silva also uses for [polyptoton](../figures-of-repetition/polyptoton.md), as a stub under polyptoton.
+Paronomasia comes from the Greek for "altering slightly in naming." It is also called prosonomasia. Its Latin names are *adnominatio*, *agnominatio* and *allusio*, and Puttenham called it "the nicknamer."
+
+It plays on words that sound alike but mean different things: the pun. Silva's examples include a friar's jab at Erasmus as *Errans mus* ("erring mouse") and "A pun is its own reword." The *Rhetorica ad Herennium* explains how the likeness is made, by adding, removing or changing letters ([metaplasm](../metaplasm/metaplasm.md)). This collection files adnominatio, which Silva also uses for [polyptoton](../figures-of-repetition/polyptoton.md), as a stub under polyptoton.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -56,7 +58,9 @@ Paronomasia, from the Greek for "altering slightly in naming," plays on words th
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A pun makes the reader hold two meanings at once, which can make a line memorable or make it groan. It works best when both meanings serve the point.
+A pun makes the reader hold two meanings at once, which can make a line memorable or make it groan. It works best when both meanings serve the point. It groans when only one meaning does any work, or when the play is so familiar that the audience is ahead of it.
+
+In workplace writing puns belong in talk titles, newsletter headlines and product names more than in instructions or contracts. Choose a word from the audience's own vocabulary, and check that both senses say something true about the subject.
 
 ## Example: a pun that carries both senses
 <!-- type: example -->

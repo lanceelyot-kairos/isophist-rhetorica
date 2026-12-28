@@ -34,7 +34,9 @@ reviewed_on:
 ## What peristasis is
 <!-- type: concept -->
 
-Peristasis, from the Greek for "a standing around," describes the circumstances attending a person or event: time, place, occasion, personal characteristics, background, education and habits. Silva places it among the figures of amplification, since circumstances enlarge a subject by surrounding it with detail.
+Peristasis comes from the Greek for "a standing around." Its Latin name is *circumstantiae descriptio*, and in English it is called description of circumstances.
+
+It describes the circumstances attending a person or event: time, place, occasion, personal characteristics, background, education and habits. Silva places it among the [figures of amplification](../figures-of-amplification/figures-of-amplification.md), since circumstances enlarge a subject by surrounding it with detail.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,14 +53,18 @@ Peristasis, from the Greek for "a standing around," describes the circumstances 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Circumstances change how an act is judged. A mistake made on the first day differs from the same mistake made after training. Peristasis persuades by supplying the context that tips the judgment; it misfires when the context reads as excuse-making.
+Circumstances change how an act is judged. A mistake made on the first day differs from the same mistake made after training. Peristasis persuades by supplying the context that tips the judgment. It misfires when the context reads as excuse-making.
+
+In workplace writing peristasis does its work in performance reviews, incident reports and grant progress reports. List circumstances a reader can confirm, and put them before the result so the result is read in their light.
 
 ## Example: circumstances that change the weighing
 <!-- type: example -->
 
 A manager writes a quarterly performance review for a technical writer. The result alone, the release documentation delivered on time, sounds routine. The manager adds peristasis: "This quarter Riley covered two roles after a colleague left in February, onboarded a new hire in March, and still met the April release date with every API page updated."
 
-The circumstances change how the review committee weighs the result. Delivering on time under normal conditions is expected; delivering on time while covering a second role and training someone is a different achievement. Each circumstance is a fact the committee can confirm, which is why it persuades. A sentence about Riley's "dedication" would not have moved the committee the same way.
+The circumstances change how the review committee weighs the result. Delivering on time under normal conditions is expected. Delivering on time while covering a second role and training someone is a different achievement.
+
+Each circumstance is a fact the committee can confirm, which is why it persuades. A sentence about Riley's "dedication" would not have moved the committee the same way.
 
 ## Machine rhetorics: context on demand
 <!-- type: machine-rhetorics -->
@@ -77,7 +83,7 @@ Add the circumstances in the Reference section to the result, so the
 reader can weigh it.
 - Use only circumstances listed in the Reference section.
 - Put the circumstances before the result.
-- Do not characterize the person; let the circumstances speak.
+- Do not characterize the person. Let the circumstances speak.
 
 ## Reference: result and circumstances
 [State the result and list the verified circumstances.]

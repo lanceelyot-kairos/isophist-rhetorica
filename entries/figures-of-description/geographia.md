@@ -33,7 +33,9 @@ reviewed_on:
 ## What geographia is
 <!-- type: concept -->
 
-Geographia, "writing about the earth," describes land and landforms to create an illusion of reality. Silva gives the definition without an example.
+Geographia comes from the Greek for "writing about the earth." It is also called description of the earth.
+
+It describes land and landforms to create an illusion of reality. Silva gives the definition without an example.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Geographia, "writing about the earth," describes land and landforms to create an
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Landscape description earns its place when the land matters to what happens: where water runs, where a road can go, what a slope does to a building.
+Landscape description earns its place when the land matters to what happens: where water runs, where a road can go, what a slope does to a building. A reader who can picture the shape of the ground can work out the consequences for themselves. The figure misfires as scenery, when hills and valleys set a mood and change nothing.
+
+In workplace writing geographia belongs in flood notices, site reports and planning documents. Give direction, height and named places, and tie each landform to the effect the reader cares about.
 
 ## Example: the shape of the land explains the risk
 <!-- type: example -->

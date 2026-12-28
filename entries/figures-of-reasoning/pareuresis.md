@@ -33,7 +33,9 @@ reviewed_on:
 ## What pareuresis is
 <!-- type: concept -->
 
-Pareuresis, Greek for "pretense," puts forward a convincing excuse. Its Latin names are adinventio and excusatio. Silva relates it to [dicaeologia](../figures-of-refutation/dicaeologia.md), which defends an act as just, and to [anangeon](anangeon.md), the plea of necessity. The Greek name's sense of pretense is a reminder that an excuse can be convincing without being true; what makes it a figure is its plausibility.
+Pareuresis is Greek for "pretense." Its Latin names are *adinventio* and *excusatio*, and in English it is called the excuse.
+
+It puts forward a convincing excuse. It is related to [dicaeologia](../figures-of-refutation/dicaeologia.md), which defends an act as just, and to [anangeon](anangeon.md), the plea of necessity. The Greek name's sense of pretense is a reminder that an excuse can be convincing without being true. What makes it a figure is its plausibility.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Pareuresis, Greek for "pretense," puts forward a convincing excuse. Its Latin na
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An excuse persuades when it fits what the audience already believes about the circumstances. One excuse is believable; a string of them suggests the real cause is being hidden.
+An excuse persuades when it fits what the audience already believes about the circumstances. One excuse is believable. A string of them suggests the real cause is being hidden.
+
+In workplace writing pareuresis appears in delay notices, missed-deadline emails and incident summaries. Make the excuse specific and checkable, attach the evidence and give the new date in the same message.
 
 ## Example: an excuse that can be checked
 <!-- type: example -->

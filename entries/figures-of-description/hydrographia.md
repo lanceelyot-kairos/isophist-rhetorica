@@ -33,7 +33,9 @@ reviewed_on:
 ## What hydrographia is
 <!-- type: concept -->
 
-Hydrographia, "writing about water," describes water (a river, the sea, rain) to create an illusion of reality. Silva gives the definition without an example.
+Hydrographia comes from the Greek for "writing about water." It is also called description of water.
+
+It describes water (a river, the sea, rain) to create an illusion of reality. Silva gives the definition without an example.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Hydrographia, "writing about water," describes water (a river, the sea, rain) to
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Like the other narrow figures of description, hydrographia matters when the water does something in the account: rises, floods, carries, blocks.
+Like the other narrow [figures of description](figures-of-description.md), hydrographia matters when the water does something in the account: rises, floods, carries, blocks. Described that way, it explains a danger that a bare warning only asserts. It misfires as decoration, when water glints and laps and the reader learns nothing about what it will do.
+
+At work, hydrographia shows up in safety notices, flood warnings and site reports. Say what the water does and under which conditions, so the reader can plan around it.
 
 ## Example: water described so the warning makes sense
 <!-- type: example -->

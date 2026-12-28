@@ -33,7 +33,9 @@ reviewed_on:
 ## What ratiocinatio is
 <!-- type: concept -->
 
-Ratiocinatio, from the Latin *ratio*, "reason," is reasoning with oneself through questions. In its narrower sense the speaker makes a statement, asks the reason for it, and answers: "Old age is superior to youth. Why? The body has been tamed and the mind ripened." In that sense it is close to [aetiologia](aetiologia.md); in the broader sense it can equal [anthypophora](../figures-of-refutation/anthypophora.md).
+Ratiocinatio comes from the Latin *ratio*, "reason." In English it is called reasoning.
+
+It is reasoning with oneself through questions. In its narrower sense the speaker makes a statement, asks the reason for it, and answers: "Old age is superior to youth. Why? The body has been tamed and the mind ripened." In that sense it is close to [aetiologia](aetiologia.md). In the broader sense it can equal [anthypophora](../figures-of-refutation/anthypophora.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Ratiocinatio, from the Latin *ratio*, "reason," is reasoning with oneself throug
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Asking "why?" in the text slows the reader at the point where the reasoning matters and shows that the writer expected the question. It reads as staged when the question is one no reader would ask.
+Asking "why?" in the text slows the reader at the point where the reasoning matters and shows that the writer expected the question. It reads as staged when the question is one no reader would ask. It also misfires when every paragraph asks its own question, which turns an argument into a script.
+
+In workplace writing ratiocinatio suits post-incident reviews, explainers and decision records. Ask the question readers would ask at the one point where the reasoning matters most, then answer it directly.
 
 ## Example: asking why to mark what matters
 <!-- type: example -->

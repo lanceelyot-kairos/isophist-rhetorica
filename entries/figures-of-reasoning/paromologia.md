@@ -34,7 +34,9 @@ reviewed_on:
 ## What paromologia is
 <!-- type: concept -->
 
-Paromologia, from the Greek for "partial agreement," admits a weaker point to make a stronger one: "Yes, I may have been a petty thief, but I am no felon." Puttenham called it "the figure of admittance." Silva lists it among the figures of reasoning and of amplification.
+Paromologia comes from the Greek for "partial agreement." It is also spelled paramologia, and its other Greek names are synchoresis and epichoresis. Its Latin names are *concessio* and *confessio*, and Puttenham called it "the figure of admittance."
+
+It admits a weaker point to make a stronger one: "Yes, I may have been a petty thief, but I am no felon." Silva lists it among the [figures of reasoning](figures-of-reasoning.md) and of [amplification](../figures-of-amplification/figures-of-amplification.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -70,7 +72,7 @@ Generated text overuses the concession frame, "While X has merits, Y...", which 
 
 **Claim:** Generated text overuses the concession frame, which drains paromologia of its force.
 
-**Grounds:** Balance becomes a habit; the concession has to be real to persuade.
+**Grounds:** Balance becomes a habit. The concession has to be real to persuade.
 
 The block below applies paromologia inside a larger prompt that already states the task.
 

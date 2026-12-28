@@ -33,7 +33,9 @@ reviewed_on:
 ## What prosapodosis is
 <!-- type: concept -->
 
-Prosapodosis divides a statement into parts and supplies a reason for each, usually in the same order as the parts. Silva files it with both the figures of reasoning and the figures of division. It is [aetiologia](aetiologia.md) applied to every item of a list.
+Prosapodosis is a Greek term with no recorded Latin or English name.
+
+It divides a statement into parts and supplies a reason for each, usually in the same order as the parts. Silva files it with both the [figures of reasoning](figures-of-reasoning.md) and the [figures of division](../figures-of-division/figures-of-division.md). It is [aetiologia](aetiologia.md) applied to every item of a list.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,6 +52,8 @@ Prosapodosis divides a statement into parts and supplies a reason for each, usua
 <!-- type: principle -->
 
 A reason for each part keeps a list honest: every item has to justify itself. The parallel order helps the reader match reasons to parts. The figure gets heavy when the list is long and the reasons repeat.
+
+In workplace writing prosapodosis suits recommendations, budget requests and vendor comparisons that split a decision into parts. Give each part its own reason in the same order as the parts, and keep the list short enough that the reasons stay distinct.
 
 ## Example: a reason for each part
 <!-- type: example -->

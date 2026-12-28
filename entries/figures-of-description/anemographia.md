@@ -33,7 +33,9 @@ reviewed_on:
 ## What anemographia is
 <!-- type: concept -->
 
-Anemographia, "writing about the wind," describes wind to create an illusion of reality. Silva's example is a single line whose sound and rhythm imitate wind, so the figure can work through [onomatopoeia](../figures-of-sound/onomatopoeia.md) and meter as well as through images.
+Anemographia comes from the Greek for "writing about the wind." It is also called description of wind.
+
+It describes wind to create an illusion of reality. Silva's example is a single line whose sound and rhythm imitate wind, so the figure can work through [onomatopoeia](../figures-of-sound/onomatopoeia.md) and meter as well as through images.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Anemographia, "writing about the wind," describes wind to create an illusion of 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Wind is invisible, so it is described through what it does to other things: trees, water, people. That makes it a useful exercise in describing causes by their effects.
+Wind is invisible, so it is described through what it does to other things: trees, water, people. That makes it a useful exercise in describing causes by their effects. It misfires when the writer reaches for adjectives instead, so the wind is "fierce" or "howling" and the reader sees nothing that moved.
+
+In workplace writing anemographia turns up in storm reports, site inspections and insurance claims. There the effects need to be ones a second person could go and check, such as how far an object was thrown or which bracket bent.
 
 ## Example: wind described by its damage
 <!-- type: example -->

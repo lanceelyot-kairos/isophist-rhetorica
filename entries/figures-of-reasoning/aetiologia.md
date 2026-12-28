@@ -36,7 +36,9 @@ reviewed_on:
 ## What aetiologia is
 <!-- type: concept -->
 
-Aetiologia, from the Greek *aitia*, "cause," and *logos*, attributes a cause to a statement, often in a short explanatory clause: "I do not mistrust the judges, for they are just." Puttenham called it "the reason rend" and "the tell cause." It is the simplest figure of reasoning and the base of the [enthymeme](enthymeme.md).
+Aetiologia comes from the Greek *aitia*, "cause," and *logos*. It is also spelled etiologia, and its other Greek name is apodeixis. Its Latin names are *redditio causae* and *ratiocinatio*. Puttenham called it "the reason rend" and "the tell cause."
+
+It attributes a cause to a statement, often in a short explanatory clause: "I do not mistrust the judges, for they are just." It is the simplest figure of reasoning and the base of the [enthymeme](enthymeme.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -55,7 +57,9 @@ Aetiologia, from the Greek *aitia*, "cause," and *logos*, attributes a cause to 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A claim with a reason is more persuasive than a bare claim, even when the reason is thin. That makes aetiologia powerful and easy to abuse: a reason that sounds like a reason may not be one.
+A claim with a reason is more persuasive than a bare claim, even when the reason is thin. That makes aetiologia powerful and easy to abuse: a reason that sounds like a reason may not be one. The figure misfires when the "because" clause only restates the claim, or names a cause the reader can see does not hold.
+
+In workplace writing aetiologia belongs in code reviews, recommendations and change requests. Put a short reason beside each request, and check that it adds a fact the request did not already contain.
 
 ## Example: a suggestion that carries its reason
 <!-- type: example -->
@@ -67,7 +71,7 @@ Aetiologia attributes a cause to a statement. In a code review, it turns a reque
 ## Machine rhetorics: "because" as filler
 <!-- type: machine-rhetorics -->
 
-Generated text often attaches reasons that restate the claim: "This is important because it matters to users." The form of aetiologia is there; the cause is missing. A real reason adds a fact the claim did not contain.
+Generated text often attaches reasons that restate the claim: "This is important because it matters to users." The form of aetiologia is there. The cause is missing. A real reason adds a fact the claim did not contain.
 
 **Claim:** Generated text often attaches reasons that restate the claim.
 

@@ -5,7 +5,7 @@ kind: term
 in_set: "[[figures-of-description]]"
 names:
   greek: [ekphrasis, ecphrasis]
-  latin: []
+  latin: [evidentia]
   english: [description, description of a work of art]
 description: "Vivid description that places a subject before the audience's eyes; later, the literary description of a work of art."
 answers_question: "What is ekphrasis, and how does its narrow modern sense differ from the classical one?"
@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[enargia]]", "[[progymnasma-description]]", "[[topographia]]", "[[pragmatographia]]"]
+related: ["[[enargia]]", "[[progymnasma-description]]", "[[topographia]]", "[[pragmatographia]]", "[[progymnasmata]]"]
 domain: stable
 status: draft
 sources:
@@ -34,7 +34,9 @@ reviewed_on:
 ## What ekphrasis is
 <!-- type: concept -->
 
-Ekphrasis, from the Greek for "to speak out," has three senses in Silva. It is vivid description that places an object, person or event before the listener's eyes, much like [enargia](enargia.md). It is the Greek name of the progymnasmata exercise in description ([description](../progymnasmata/progymnasma-description.md)). And in a narrower sense, fixed by Philostratus in the second century, it is the literary description of a work of art.
+Ekphrasis comes from the Greek for "to speak out." It is also spelled ecphrasis, and its Latin name is *evidentia*.
+
+It has three senses. It is vivid description that places an object, person or event before the listener's eyes, much like [enargia](enargia.md). It is the Greek name of the [progymnasmata](../progymnasmata/progymnasmata.md) exercise in description ([description](../progymnasmata/progymnasma-description.md)). And in a narrower sense, fixed by Philostratus in the second century, it is the literary description of a work of art.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,17 +45,19 @@ Ekphrasis, from the Greek for "to speak out," has three senses in Silva. It is v
 |---|---|
 | Pronunciation | ek'-fra-sis |
 | Greek | ekphrasis, ecphrasis |
-| Latin | None recorded |
+| Latin | evidentia |
 | English | description, description of a work of art |
 | Related | [Enargia](enargia.md), [description](../progymnasmata/progymnasma-description.md), [topographia](topographia.md), [pragmatographia](pragmatographia.md) |
 
 > [!note] For Lance
-> The id uses the spelling ekphrasis, which the progymnasmata entries already linked to; Silva spells it ecphrasis. Both spellings are listed under Greek names.
+> The id uses the spelling ekphrasis, which the progymnasmata entries already linked to. Silva spells it ecphrasis. Both spellings are listed under Greek names.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-In its narrow sense, ekphrasis has to do two things at once: describe the work and say what it means. A description that only lists what is in the painting leaves out why anyone should look; one that only interprets loses the reader who has not seen it.
+In its narrow sense, ekphrasis has to do two things at once: describe the work and say what it means. A description that only lists what is in the painting leaves out why anyone should look. One that only interprets loses the reader who has not seen it. When it holds both, a reader who never sees the work can still follow what is said about it.
+
+Workplace ekphrasis is most often alt text, a caption or a figure description in a report. The same balance applies there: say what the image shows, then what the reader should take from it.
 
 ## Example: alt text as everyday ekphrasis
 <!-- type: example -->

@@ -33,7 +33,9 @@ reviewed_on:
 ## What chorographia is
 <!-- type: concept -->
 
-Chorographia, from the Greek *choros*, "country," and *grapho*, "to write," describes a particular nation. Silva gives the definition without an example.
+Chorographia comes from the Greek *choros*, "country," and *grapho*, "to write." It is also called description of a nation.
+
+It describes a particular nation. Silva gives the definition without an example.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,16 @@ Chorographia, from the Greek *choros*, "country," and *grapho*, "to write," desc
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Describing a whole country invites generalization, and generalization about a people slides easily into stereotype. The figure works best when it describes what can be observed (land, institutions, customs) and names its sources.
+Describing a whole country invites generalization, and generalization about a people slides easily into stereotype. The figure works best when it describes what can be observed (land, institutions, customs) and names its sources. It misfires when one visitor's impression stands in for a whole population, or when the details chosen are the ones every brochure repeats.
+
+In workplace writing chorographia shows up in travel briefs, relocation guides and country reports for staff posted abroad. The useful version sticks to facts a reader will act on in the first days and says where each fact came from.
 
 ## Example: a practical description of a country
 <!-- type: example -->
 
-A university's study abroad office writes a pre-departure brief for students going to Poland. The first draft describes the country's "rich history and warm hospitality." The revision is practical chorographia: "Poland uses the złoty, not the euro; most places take cards. Trains between Kraków and Warsaw run about every hour and take two and a half hours. Most shops close early on Saturday, and under Sunday trading rules many stay closed on Sunday, so buy groceries on Saturday."
+A university's study abroad office writes a pre-departure brief for students going to Poland. The first draft describes the country's "rich history and warm hospitality." The revision is practical chorographia: "Poland uses the złoty, not the euro. Most places take cards. Trains between Kraków and Warsaw run about every hour and take two and a half hours. Most shops close early on Saturday, and under Sunday trading rules many stay closed on Sunday, so buy groceries on Saturday."
 
-Every sentence is checkable and every one changes what a student will do in the first week. The history can come in the orientation session; the brief is for getting through the arrival.
+Every sentence is checkable and every one changes what a student will do in the first week. The history can come in the orientation session. The brief is for getting through the arrival.
 
 ## Machine rhetorics: national generalizations
 <!-- type: machine-rhetorics -->

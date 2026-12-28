@@ -34,9 +34,11 @@ reviewed_on:
 ## What prosopographia is
 <!-- type: concept -->
 
-Prosopographia, from the Greek *prosopon*, "face" or "person," vividly describes someone's face or character. It also covers imaginary beings such as devils or harpies. Silva illustrates it with a passage from Erasmus that describes a man as monstrous in body and mind.
+Prosopographia comes from the Greek *prosopon*, "face" or "person." It is also spelled prosographia, and in English it is called counterfeit countenance or description of persons.
 
-It describes a person; [prosopopoeia](../figures-of-comparison/prosopopoeia.md) makes an absent person or a thing speak.
+It vividly describes someone's face or character. It also covers imaginary beings such as devils or harpies. Silva illustrates it with a passage from Erasmus that describes a man as monstrous in body and mind.
+
+It describes a person. [Prosopopoeia](../figures-of-comparison/prosopopoeia.md) makes an absent person or a thing speak.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ It describes a person; [prosopopoeia](../figures-of-comparison/prosopopoeia.md) 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A description of a person persuades when its details point toward a judgment the audience can share. Piled-up insult, as in the Erasmus passage, is effective in invective and damaging anywhere a writer needs to seem fair.
+A description of a person persuades when its details point toward a judgment the audience can share. Piled-up insult, as in the Erasmus passage, is effective in invective and damaging anywhere a writer needs to seem fair. A description the audience senses is slanted makes them doubt the writer as well as the subject.
+
+In workplace writing prosopographia shows up in user personas, case studies and speaker biographies. Draw each detail from evidence, such as interviews or records, and tie it to what the reader needs to decide.
 
 ## Example: a persona built from research
 <!-- type: example -->

@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[enargia]]", "[[geographia]]"]
+related: ["[[enargia]]", "[[geographia]]", "[[metaphor]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What dendrographia is
 <!-- type: concept -->
 
-Dendrographia, from the Greek *dendron*, "tree," describes a tree to create an illusion of reality. Silva's example describes a winter tree through a comparison to a thin arm and grasping fingers.
+Dendrographia comes from the Greek *dendron*, "tree." It is also called description of a tree.
+
+It describes a tree to create an illusion of reality. Silva's example describes a winter tree through a comparison to a thin arm and grasping fingers.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Dendrographia, from the Greek *dendron*, "tree," describes a tree to create an i
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The figure is a reminder that a single object, closely described, can carry the mood of a whole scene. It also shows how easily description turns into metaphor.
+The figure is a reminder that a single object, closely described, can carry the mood of a whole scene. It also shows how easily description turns into [metaphor](../figures-of-comparison/metaphor.md). That is where the figure misfires: once the tree becomes an arm or a skeleton, the reader stops learning about the tree itself.
+
+In workplace writing dendrographia appears in arborist reports, site surveys and planning applications. A reader deciding whether to keep or fell a tree needs its lean and condition described plainly enough to act on.
 
 ## Example: one tree, described for a decision
 <!-- type: example -->
@@ -62,7 +66,7 @@ Each detail is literal and measurable, and together they support the recommendat
 ## Machine rhetorics: metaphor by default
 <!-- type: machine-rhetorics -->
 
-Asked to describe a tree, a model slides quickly into metaphor: "gnarled limbs reaching like fingers toward the sky." Figurative description is common in literary text. Technical writing that needs dendrographia without metaphor has to ask for literal, measurable details.
+Asked to describe a tree, a model slides quickly into [metaphor](../figures-of-comparison/metaphor.md): "gnarled limbs reaching like fingers toward the sky." Figurative description is common in literary text. Technical writing that needs dendrographia without metaphor has to ask for literal, measurable details.
 
 **Claim:** Generated descriptions of objects slide quickly into metaphor.
 

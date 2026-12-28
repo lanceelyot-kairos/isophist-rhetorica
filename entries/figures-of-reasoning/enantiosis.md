@@ -33,7 +33,9 @@ reviewed_on:
 ## What enantiosis is
 <!-- type: concept -->
 
-Enantiosis, from the Greek *enantios*, "opposite," uses contrary descriptions together, often with a paradoxical edge. Silva's examples include "Money is an excellent servant but a cruel master," "I could neither continue listening nor turn away," and Psalm 1:1, which defines the blessed man by everything he does not do. Silva relates it to [antithesis](../figures-of-balance/antithesis.md), [antitheton](antitheton.md), [paradox](../figures-of-semantic-inversion/paradox.md) and [oxymoron](../figures-of-semantic-inversion/oxymoron.md).
+Enantiosis comes from the Greek *enantios*, "opposite." Its Latin name is *contentio*, and in English it is called contraries or contrariety.
+
+It uses contrary descriptions together, often with a paradoxical edge. Silva's examples include "Money is an excellent servant but a cruel master," "I could neither continue listening nor turn away," and Psalm 1:1, which defines the blessed man by everything he does not do. It is related to [antithesis](../figures-of-balance/antithesis.md), [antitheton](antitheton.md), [paradox](../figures-of-semantic-inversion/paradox.md) and [oxymoron](../figures-of-semantic-inversion/oxymoron.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,16 @@ Enantiosis, from the Greek *enantios*, "opposite," uses contrary descriptions to
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Holding contraries together captures something that a single description cannot, as when money is both servant and master. The tension makes the audience work, and the resolution sticks.
+Holding contraries together captures something that a single description cannot, as when money is both servant and master. The tension makes the audience work, and the resolution sticks. It misfires when the two halves never resolve into a point, so the reader is left with a clever line and nothing to act on.
+
+In workplace writing enantiosis gives a memorable frame to a policy or a tool, as in a line for an all-hands or an onboarding guide. Map each contrary to a real rule, and follow the line with the rules themselves.
 
 ## Example: paired contraries that say where a tool helps
 <!-- type: example -->
 
 A team lead describes a new automation tool at an all-hands: "Automation is a tireless intern and a terrible manager." The paired contraries say where the tool helps (repetitive tasks, done without complaint) and where it should not decide (priorities, judgment calls).
 
-Enantiosis uses contrary descriptions together, often with a paradoxical edge. The line works because each half maps to a real rule the team follows: the tool runs the tests and formats the release notes; humans decide what ships. The team puts the line in its onboarding doc.
+Enantiosis uses contrary descriptions together, often with a paradoxical edge. The line works because each half maps to a real rule the team follows: the tool runs the tests and formats the release notes. Humans decide what ships. The team puts the line in its onboarding doc.
 
 ## Machine rhetorics: contraries without resolution
 <!-- type: machine-rhetorics -->

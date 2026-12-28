@@ -34,7 +34,9 @@ reviewed_on:
 ## What syllogismus is
 <!-- type: concept -->
 
-Syllogismus, from the Greek *syn*, "together," and *logos*, "reasoning," offers a remark or an image and leaves the audience to draw the obvious conclusion. It is like an enthymeme but more compact, and it often relies on an image. Silva warns against confusing it with the syllogism of formal logic. Its examples include pointing at a man's yellowed fingertips to settle whether he smokes.
+Syllogismus comes from the Greek *syn*, "together," and *logos*, "reasoning." It is also spelled syllogismos, and in English it is called omission of the conclusion.
+
+It offers a remark or an image and leaves the audience to draw the obvious conclusion. It is like an [enthymeme](enthymeme.md) but more compact, and it often relies on an image. It should not be confused with the syllogism of formal logic. Silva's examples include pointing at a man's yellowed fingertips to settle whether he smokes.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,6 +53,8 @@ Syllogismus, from the Greek *syn*, "together," and *logos*, "reasoning," offers 
 <!-- type: principle -->
 
 Letting the audience draw the conclusion makes it theirs, and it is harder to dispute an image than a claim. The figure misfires when the conclusion is less obvious than the writer thinks, and the audience draws a different one.
+
+In workplace writing syllogismus works on slides, dashboards and one-page summaries, where a single annotated chart can carry the point. Show the image to someone outside the project first, to see whether they draw the conclusion you intend.
 
 ## Example: an image that draws its own conclusion
 <!-- type: example -->

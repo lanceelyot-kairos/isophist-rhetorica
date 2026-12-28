@@ -50,7 +50,7 @@ Silva groups these figures under the persuasive appeal of logos, beside the figu
 
 Silva also lists [anthypophora](../figures-of-refutation/anthypophora.md) and [apophasis](../figures-of-refutation/apophasis.md) (filed with the [figures of refutation](../figures-of-refutation/figures-of-refutation.md)) and [commoratio](../figures-of-repetition/commoratio.md) (filed with the [figures of repetition](../figures-of-repetition/figures-of-repetition.md)) as figures of reasoning.
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -66,19 +66,23 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-In professional writing, these figures are the difference between an assertion and an argument. A recommendation memo, a design rationale and a peer review all depend on them. The set is a practical check: does each claim come with a reason, and is the unstated premise one the reader actually accepts?
+In professional writing, these figures are the difference between an assertion and an argument. A recommendation memo, a design rationale and a peer review all depend on them.
+
+The set is a practical check: does each claim come with a reason, and is the unstated premise one the reader actually accepts?
 
 ## Example: one argument, several reasoning figures
 <!-- type: example -->
 
-An engineering lead argues for mandatory code review. [Enthymeme](enthymeme.md): "Support tickets tripled since we dropped reviews." A colleague states the hidden premise and finds it holds. [Sorites](sorites.md) chains the consequences to missed contract dates. [Paromologia](paromologia.md) concedes that reviews slow merges by a day. [Proecthesis](proecthesis.md) closes with the reason: 70 percent of incidents came from unreviewed changes.
+An engineering lead argues for mandatory code review. [Enthymeme](enthymeme.md): "Support tickets tripled since we dropped reviews." A colleague states the hidden premise and finds it holds.
+
+[Sorites](sorites.md) chains the consequences to missed contract dates. [Paromologia](paromologia.md) concedes that reviews slow merges by a day. [Proecthesis](proecthesis.md) closes with the reason: 70 percent of incidents came from unreviewed changes.
 
 The figures of reasoning give an argument its shape. Each one is only as strong as the facts in it.
 
 ## Machine rhetorics: reasons that sound like reasons
 <!-- type: machine-rhetorics -->
 
-Generated text reproduces the surface shapes of reasoning, "because," "therefore," "this means," more reliably than it supplies sound premises. A prompt that asks for the evidence at each step, and the unstated premise of each enthymeme, keeps the reasoning honest.
+Generated text reproduces the surface shapes of reasoning, "because," "therefore," "this means," more reliably than it supplies sound premises. A prompt that asks for the evidence at each step, and the unstated premise of each [enthymeme](enthymeme.md), keeps the reasoning honest.
 
 **Claim:** Generated text reproduces the surface shapes of reasoning ("because," "therefore," "this means") more reliably than it supplies sound premises.
 

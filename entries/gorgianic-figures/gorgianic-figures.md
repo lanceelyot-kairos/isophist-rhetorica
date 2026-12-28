@@ -28,7 +28,7 @@ reviewed_on:
 ## What the gorgianic figures are
 <!-- type: concept -->
 
-Gorgias of Leontini (fifth century BCE) was among the earliest Greek orators and an influential theorist of oratory. He brought the artistry of poetry into prose, and his speeches, including the *Encomium of Helen*, lean on figures that combine repetition with contrast. Silva lists those figures as "Gorgianic." Most are filed in other sets here. Two that Silva names without pages of their own, parechesis and parisosis, are filed in this set, so it works both as a home for them and as a cross-reference to a historical style.
+Gorgias of Leontini (fifth century BCE) was among the earliest Greek orators and an influential theorist of oratory. He brought the artistry of poetry into prose, and his speeches, including the *Encomium of Helen*, lean on figures that combine repetition with contrast. Silva lists those figures as "Gorgianic." Most are filed in other sets here. Two that Silva names without pages of their own, [parechesis](parechesis.md) and [parisosis](parisosis.md), are filed in this set, so it works both as a home for them and as a cross-reference to a historical style.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -45,7 +45,9 @@ Gorgias of Leontini (fifth century BCE) was among the earliest Greek orators and
 ## Using the set today
 <!-- type: principle -->
 
-The Gorgianic style shows what happens when sound and symmetry carry an argument: it dazzles and it invites suspicion. Plato's attacks on the sophists are partly attacks on this style. Used sparingly, the same figures give a line weight; stacked, they read as performance.
+The Gorgianic style shows what happens when sound and symmetry carry an argument: it dazzles and it invites suspicion. Plato's attacks on the sophists are partly attacks on this style.
+
+Used sparingly, the same figures give a line weight. Stacked, they read as performance.
 
 ## Example: sound and balance in one line
 <!-- type: example -->
@@ -57,7 +59,7 @@ The Gorgianic figures make prose sound crafted through sound echo and balance. U
 ## Machine rhetorics: symmetry by default
 <!-- type: machine-rhetorics -->
 
-Generated prose overuses Gorgianic figures, especially antithesis and balanced clauses. A reviser can keep one deliberate instance and vary the rest.
+Generated prose overuses Gorgianic figures, especially [antithesis](../figures-of-balance/antithesis.md) and balanced clauses. A reviser can keep one deliberate instance and vary the rest.
 
 **Claim:** Generated prose overuses Gorgianic figures, especially antithesis and balanced clauses.
 

@@ -34,7 +34,9 @@ reviewed_on:
 ## What chronographia is
 <!-- type: concept -->
 
-Chronographia, from the Greek *chronos*, "time," describes a time: a date in history, an hour of the day, a season. Puttenham called it the "counterfait time." Silva's example is the opening of Longfellow's "Paul Revere's Ride," which fixes the date before telling the story.
+Chronographia comes from the Greek *chronos*, "time." It is also spelled cronographia, and Puttenham called it the "counterfait time."
+
+It describes a time: a date in history, an hour of the day, a season. Silva's example is the opening of Longfellow's "Paul Revere's Ride," which fixes the date before telling the story.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Chronographia, from the Greek *chronos*, "time," describes a time: a date in his
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Setting the time early orients the reader and tells them what kind of account follows. A date alone is a fact; chronographia adds what that time was like.
+Setting the time early orients the reader and tells them what kind of account follows. A date alone is a fact. Chronographia adds what that time was like. The figure misfires when the description is only mood, with weather and light that change nothing in the account that follows.
+
+In workplace writing chronographia belongs at the top of incident reports, timelines and project histories. Say what the time meant for the people involved, such as who was on shift or which deadline was close, so the reader can see why events went as they did.
 
 ## Example: a time that explains the error
 <!-- type: example -->

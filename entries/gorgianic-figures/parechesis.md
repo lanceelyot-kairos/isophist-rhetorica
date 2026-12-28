@@ -34,7 +34,9 @@ reviewed_on:
 ## What parechesis is
 <!-- type: concept -->
 
-Parechesis, from the Greek *para*, "beside," and *echein*, "to sound," is the repetition of the same or similar sounds in words placed near each other. Silva names it among the Gorgianic figures, "including alliteration," but gives it no page of its own. Greek grammarians used the term for sound likeness across words of different meaning, which places it between [alliteration](../figures-of-repetition/alliteration.md) (repeated initial sounds) and [paronomasia](../figures-of-wordplay/paronomasia.md) (a play on near-identical words). Treat parechesis as the wider family, with alliteration as its most common case.
+Parechesis comes from the Greek *para*, "beside," and *echein*, "to sound." In English it is called sound echo.
+
+It is the repetition of the same or similar sounds in words placed near each other. Silva names it among the [Gorgianic figures](gorgianic-figures.md), "including alliteration," but gives it no page of its own. Greek grammarians used the term for sound likeness across words of different meaning, which places it between [alliteration](../figures-of-repetition/alliteration.md) (repeated initial sounds) and [paronomasia](../figures-of-wordplay/paronomasia.md) (a play on near-identical words). Treat parechesis as the wider family, with alliteration as its most common case.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,16 @@ Parechesis, from the Greek *para*, "beside," and *echein*, "to sound," is the re
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Echoed sounds tie words together in the ear, and listeners tend to read a sound link as a meaning link. That makes parechesis useful for pairing ideas the speaker wants remembered together, and risky when the sound promises a connection the argument cannot support.
+Echoed sounds tie words together in the ear, and listeners tend to read a sound link as a meaning link. That makes parechesis useful for pairing ideas the speaker wants remembered together, and risky when the sound promises a connection the argument cannot support. It works best on a short line that people will repeat.
+
+In workplace writing parechesis turns up in team principles, product names and slide titles. Check that the paired words name a real contrast or relationship, and keep the echo to one line rather than a whole page.
 
 ## Example: shared sounds that pull two words together
 <!-- type: example -->
 
 A product team's principle reads: "Ship the fix, not the fuss." The shared f and the matched short vowels pull the two nouns into one unit, so the contrast is heard before it is parsed. The principle is about releases: deliver the correction without a long announcement.
 
-Parechesis repeats similar sounds in nearby words, one of the Gorgianic figures. The sound echo makes the principle memorable, and the contrast states a real rule. The team uses it to cut release announcements down to two sentences.
+Parechesis repeats similar sounds in nearby words, one of the [Gorgianic figures](gorgianic-figures.md). The sound echo makes the principle memorable, and the contrast states a real rule. The team uses it to cut release announcements down to two sentences.
 
 ## Machine rhetorics: sound without sense
 <!-- type: machine-rhetorics -->

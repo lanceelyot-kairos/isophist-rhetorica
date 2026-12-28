@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[ekphrasis]]", "[[energia]]", "[[progymnasma-description]]"]
+related: ["[[ekphrasis]]", "[[energia]]", "[[progymnasma-description]]", "[[topic-division]]"]
 domain: stable
 status: draft
 sources:
@@ -35,9 +35,11 @@ reviewed_on:
 ## What enargia is
 <!-- type: concept -->
 
-Enargia, from the Greek *enarges*, "visible" or "manifest," is the general name for vivid description. Silva treats it as the head of a family: description of a place, a time, an action or a person each has its own figure, and each is a kind of enargia.
+Enargia comes from the Greek *enarges*, "visible" or "manifest." Its other Greek names are diatyposis and hypotyposis, and its Latin names are *demonstratio* and *descriptio*.
 
-Description draws on invention in two ways. It lists a subject's attributes (the topic of subject and adjuncts), and it often divides a subject into parts and names them (the topic of division).
+It is the general name for vivid description. Silva treats it as the head of a family: description of a place, a time, an action or a person each has its own figure, and each is a kind of enargia.
+
+Description draws on invention in two ways. It lists a subject's attributes (the topic of subject and adjuncts), and it often divides a subject into parts and names them (the [topic of division](../topics-of-invention/topic-division.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -67,6 +69,8 @@ Description draws on invention in two ways. It lists a subject's attributes (the
 <!-- type: principle -->
 
 Vivid description persuades by giving the audience the experience of witnessing. Quintilian valued it because a judge who can see the scene is moved more than one who is told about it. It misfires when the vividness is decoration: a reader who is shown everything is shown nothing in particular.
+
+In workplace writing enargia earns its place in audit findings, incident reports and proposals, where a reader has to judge something they did not see. Pick the details that bear on the decision and leave the rest out.
 
 ## Example: an audit finding the reader can see
 <!-- type: example -->

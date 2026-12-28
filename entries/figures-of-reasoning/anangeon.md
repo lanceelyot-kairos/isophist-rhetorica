@@ -33,7 +33,9 @@ reviewed_on:
 ## What anangeon is
 <!-- type: concept -->
 
-Anangeon, Greek for "necessary," argues that something had to happen, or has to be done, because there was no real alternative. Silva's example is a defendant's plea: "Yes, I killed him, but it was in self-defense." Silva points to [stasis](../canons-of-rhetoric/stasis.md) theory and [judicial oratory](../branches-of-oratory/judicial.md). In stasis terms, anangeon concedes the fact and disputes its quality, claiming that necessity changes what the act was.
+Anangeon is Greek for "necessary." In English it is called the argument from necessity.
+
+It argues that something had to happen, or has to be done, because there was no real alternative. Silva's example is a defendant's plea: "Yes, I killed him, but it was in self-defense." Silva points to [stasis](../canons-of-rhetoric/stasis.md) theory and [judicial oratory](../branches-of-oratory/judicial.md). In stasis terms, anangeon concedes the fact and disputes its quality, claiming that necessity changes what the act was.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Anangeon, Greek for "necessary," argues that something had to happen, or has to 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Necessity shifts responsibility from choice to circumstance. The argument stands or falls on whether the audience accepts that the alternatives were truly closed.
+Necessity shifts responsibility from choice to circumstance. The argument stands or falls on whether the audience accepts that the alternatives were truly closed. It misfires when a closed alternative turns out to have been open, because then the plea of necessity reads as cover for a choice.
+
+In workplace writing anangeon shows up in release notes, policy changes and incident reports that explain an unpopular decision. Name the alternative that was considered and say why it failed, then tell readers what they can do now.
 
 ## Example: a breaking change that had to happen
 <!-- type: example -->

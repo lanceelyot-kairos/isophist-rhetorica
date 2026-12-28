@@ -33,7 +33,9 @@ reviewed_on:
 ## What effictio is
 <!-- type: concept -->
 
-Effictio, from the Latin *effingere*, "to fashion," depicts a person's body, often from head to foot. Silva notes that it began in forensic rhetoric as a way to identify an accused person clearly, and was later adapted to poetry, where it became the blazon.
+Effictio comes from the Latin *effingere*, "to fashion." In English it is also called blazon, portrayal or word portrait.
+
+It depicts a person's body, often from head to foot. It began in forensic rhetoric as a way to identify an accused person clearly, and was later adapted to poetry, where it became the blazon.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Effictio, from the Latin *effingere*, "to fashion," depicts a person's body, oft
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Physical description identifies; it rarely persuades on its own. In forensic use its value is precision. In praise or blame, it works only when the body stands for something about the person.
+Physical description identifies. It rarely persuades on its own. In praise or blame, it works only when the body stands for something about the person, and it misfires when appearance is made to stand in for a character the writer has not shown.
+
+In forensic use its value is precision. The same holds for workplace writing that has to identify someone, such as a missing-person notice or a security alert. There, describe what a stranger could recognize and leave judgment out.
 
 ## Example: a description made for recognition
 <!-- type: example -->

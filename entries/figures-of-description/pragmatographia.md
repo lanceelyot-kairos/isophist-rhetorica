@@ -34,7 +34,9 @@ reviewed_on:
 ## What pragmatographia is
 <!-- type: concept -->
 
-Pragmatographia, from the Greek *pragma*, "a thing done," describes an action or event. Drama uses it to report what happened offstage. Silva's example is Horatio telling Hamlet how the ghost appeared on the watch: who saw it, when, how it moved, and what the witnesses did.
+Pragmatographia comes from the Greek *pragma*, "a thing done." In English it is also called counterfeit action or description of actions.
+
+It describes an action or event. Drama uses it to report what happened offstage. Silva's example is Horatio telling Hamlet how the ghost appeared on the watch: who saw it, when, how it moved, and what the witnesses did.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,12 +52,14 @@ Pragmatographia, from the Greek *pragma*, "a thing done," describes an action or
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Describing an action persuades when it gives the sequence clearly and includes the witnesses' reactions, which tell the audience how to take it. It misfires when the order of events is confused.
+Describing an action persuades when it gives the sequence clearly and includes the witnesses' reactions, which tell the audience how to take it. It misfires when the order of events is confused, or when the writer jumps to a verdict and the reader gets a conclusion in place of the events.
+
+In workplace writing pragmatographia is the core of bug reports, incident timelines and witness statements. Give each step in order, with times where you have them, and note anything that varied between attempts.
 
 ## Example: a bug report written as a witness
 <!-- type: example -->
 
-A user files a bug report about lost data. The first report said "Saving doesn't work." The developer asks for more, and the second report is pragmatographia: "I clicked Save at about 3:15. The spinner ran for about ten seconds. Then the form cleared and showed no error message. When I reopened the record from the list, none of my changes were there. This happened twice; the third time, with fewer fields filled in, it saved."
+A user files a bug report about lost data. The first report said "Saving doesn't work." The developer asks for more, and the second report is pragmatographia: "I clicked Save at about 3:15. The spinner ran for about ten seconds. Then the form cleared and showed no error message. When I reopened the record from the list, none of my changes were there. This happened twice. The third time, with fewer fields filled in, it saved."
 
 The description gives the action step by step, as a witness would, including timing and the one variation that worked. The developer reproduces the bug in five minutes: a timeout on large forms that failed silently.
 

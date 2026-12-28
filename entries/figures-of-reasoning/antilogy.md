@@ -33,7 +33,9 @@ reviewed_on:
 ## What antilogy is
 <!-- type: concept -->
 
-Antilogy, from the Greek *anti*, "against," and *logia*, "speaking," is a contradiction in terms or ideas. Silva also gives the wider sense: the theory, attributed to Protagoras, that two contrary arguments can be made about everything. That theory underlies the practice of arguing [in utramque partem](../figures-of-balance/in-utramque-partem.md), on both sides of a question. Antilogy is less a figure than a stance, the sophistic premise that makes rhetoric necessary.
+Antilogy comes from the Greek *anti*, "against," and *logia*, "speaking." Its Greek form is *antilogia*, and in English it is also called contradiction.
+
+It is a contradiction in terms or ideas. It also has a wider sense: the theory, attributed to Protagoras, that two contrary arguments can be made about everything. That theory underlies the practice of arguing [in utramque partem](../figures-of-balance/in-utramque-partem.md), on both sides of a question. Antilogy is less a figure than a stance, the sophistic premise that makes rhetoric necessary.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Antilogy, from the Greek *anti*, "against," and *logia*, "speaking," is a contra
 ## When it works and when it misfires
 <!-- type: principle -->
 
-If every question admits two arguments, judgment has to come from weighing them, not from assuming one side is obvious. Training in antilogy teaches a speaker to anticipate the other case before an opponent makes it.
+If every question admits two arguments, judgment has to come from weighing them, not from assuming one side is obvious. Training in antilogy teaches a speaker to anticipate the other case before an opponent makes it. It misfires when two-sidedness becomes a habit, so that every question looks evenly balanced and the writer never commits.
+
+In workplace writing antilogy is the discipline behind decision records, options papers and design reviews. Write the strongest case for each option from the same facts, then state the choice and why it won.
 
 ## Example: writing both cases before deciding
 <!-- type: example -->

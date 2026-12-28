@@ -34,7 +34,9 @@ reviewed_on:
 ## What epilogus is
 <!-- type: concept -->
 
-Epilogus, from the Greek *epi*, "in addition," and *logos*, "speech," provides an inference about what is likely to follow. The Latin name is conclusio. As a part of a speech, *epilogos* is the Greek name for the conclusion (see [peroratio](../parts-of-an-oration/peroratio.md)); as a figure, Silva defines it more narrowly, as drawing out the likely consequence of what has been said.
+Epilogus comes from the Greek *epi*, "in addition," and *logos*, "speech." Its Latin name is *conclusio*, and in English it is called the inference of what follows.
+
+It provides an inference about what is likely to follow. As a part of a speech, *epilogos* is the Greek name for the conclusion (see [peroratio](../parts-of-an-oration/peroratio.md)). As a figure, Silva defines it more narrowly, as drawing out the likely consequence of what has been said.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Epilogus, from the Greek *epi*, "in addition," and *logos*, "speech," provides a
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Stating the consequence saves the audience the work of inferring it and steers which consequence they see. The inference has to follow plainly, or it reads as a leap.
+Stating the consequence saves the audience the work of inferring it and steers which consequence they see. The inference has to follow plainly, or it reads as a leap. It also misfires when a likely consequence is stated as certain, which invites the audience to argue with the forecast instead of acting on it.
+
+In workplace writing epilogus closes metrics reviews, status reports and risk summaries. After the data, say what is likely to happen if nothing changes, and name the consequence this audience cares about.
 
 ## Example: an inference about what comes next
 <!-- type: example -->

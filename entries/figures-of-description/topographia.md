@@ -35,7 +35,9 @@ reviewed_on:
 ## What topographia is
 <!-- type: concept -->
 
-Topographia, "writing about a place," describes a place so the audience can picture it. Puttenham called it the "counterfait place." When the place is imaginary, the figure is [topothesia](topothesia.md).
+Topographia comes from the Greek for "writing about a place." Puttenham called it the "counterfait place," and in English it is also called description of place.
+
+It describes a place so the audience can picture it. When the place is imaginary, the figure is [topothesia](topothesia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,12 +54,14 @@ Topographia, "writing about a place," describes a place so the audience can pict
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A place description works when it is organized the way someone would move through or look at the place. It misfires when it lists features in no order, leaving the reader to assemble the map.
+A place description works when it is organized the way someone would move through or look at the place. It misfires when it lists features in no order, leaving the reader to assemble the map. Ordered by movement, the description works as a route as well as a picture.
+
+In workplace writing topographia appears in directions, site guides and facilities notes. Start where the reader starts, and name landmarks they will actually see in the order they will meet them.
 
 ## Example: directions in the order of the walk
 <!-- type: example -->
 
-A field research team writes directions to a monitoring station for new volunteers. The first draft described the site from above: the lot, the trail system, the station's coordinates. Volunteers got lost. The revision describes the place in the order of the walk: "Park in the gravel lot past the boat ramp. The trailhead is behind the kiosk with the green roof. After a quarter mile the boardwalk forks; take the left fork. The monitoring station is just past the second bench, on the right, behind a low fence."
+A field research team writes directions to a monitoring station for new volunteers. The first draft described the site from above: the lot, the trail system, the station's coordinates. Volunteers got lost. The revision describes the place in the order of the walk: "Park in the gravel lot past the boat ramp. The trailhead is behind the kiosk with the green roof. After a quarter mile the boardwalk forks. Take the left fork. The monitoring station is just past the second bench, on the right, behind a low fence."
 
 Topographia here does more than let the reader picture the place. It lets them move through it. Every landmark is one a volunteer will see, in the order they will see it.
 

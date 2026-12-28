@@ -34,7 +34,11 @@ reviewed_on:
 ## What mimesis is
 <!-- type: concept -->
 
-Mimesis, Greek for "imitation," has two senses in Silva. It is the Greek name for the pedagogy of [imitation](../rhetorical-pedagogy/imitation.md), and it is the figure of imitating another person's gestures, pronunciation or words. Silva's example is from Exodus 15:9, where the song mimics the enemy: "I will pursue, I will overtake, I will divide the spoil." Silva points to [delivery](../canons-of-rhetoric/delivery.md) and to the impersonation exercise ([impersonation](../progymnasmata/progymnasma-impersonation.md)). [sermocinatio](../figures-of-amplification/sermocinatio.md) invents speech for a character, while mimesis imitates the manner of an actual speaker.
+Mimesis is Greek for "imitation." It is also spelled mimisis. Its Latin name is *imitatio*, and in English it is also called description of sayings.
+
+It has two senses. It is the Greek name for the pedagogy of [imitation](../rhetorical-pedagogy/imitation.md), and it is the figure of imitating another person's gestures, pronunciation or words. Silva's example is from Exodus 15:9, where the song mimics the enemy: "I will pursue, I will overtake, I will divide the spoil." Silva points to [delivery](../canons-of-rhetoric/delivery.md) and to the impersonation exercise ([impersonation](../progymnasmata/progymnasma-impersonation.md)).
+
+[Sermocinatio](../figures-of-amplification/sermocinatio.md) invents speech for a character, while mimesis imitates the manner of an actual speaker.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +54,9 @@ Mimesis, Greek for "imitation," has two senses in Silva. It is the Greek name fo
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Imitating an opponent's words lets the audience hear them in a light the speaker chooses, which can expose or mock. Fair imitation persuades; caricature that the audience recognizes as unfair backfires.
+Imitating an opponent's words lets the audience hear them in a light the speaker chooses, which can expose or mock. Fair imitation persuades. Caricature that the audience recognizes as unfair backfires.
+
+In workplace writing mimesis turns up in design reviews, retrospectives and user research reports, where a team quotes a request or a complaint back to itself. Keep the quotation accurate and short, and aim the point at the request rather than the person who made it.
 
 ## Example: imitation that sets up a critique
 <!-- type: example -->
@@ -66,7 +72,7 @@ Models imitate voices and styles readily, which makes mimesis cheap to generate.
 
 **Claim:** Models imitate voices and styles readily, which makes mimesis cheap to generate.
 
-**Grounds:** The ethical line is the same as in speech. Imitation for analysis or fair critique is legitimate; imitation presented as the person's real words is not.
+**Grounds:** The ethical line is the same as in speech. Imitation for analysis or fair critique is legitimate. Imitation presented as the person's real words is not.
 
 The block below applies mimesis inside a larger prompt that already states the task.
 

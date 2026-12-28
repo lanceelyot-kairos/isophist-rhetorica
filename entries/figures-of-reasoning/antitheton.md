@@ -37,7 +37,11 @@ reviewed_on:
 ## What antitheton is
 <!-- type: concept -->
 
-Antitheton, from the Greek *anti*, "against," and *tithenai*, "to set," is a proof or composition built from contraries. Silva notes that it is often confused with [antithesis](../figures-of-balance/antithesis.md), the figure of speech that sets opposing terms side by side, but that antitheton is better treated as a figure of thought, tied to the topic of contraries in [topics of invention](../topics-of-invention/topics-of-invention.md). Sherry's example: "Flattery hath pleasant beginnings, but the same hath very bitter endings." Antithesis is a pattern in the words; antitheton is an argument that something is good or bad because its opposite is the reverse.
+Antitheton comes from the Greek *anti*, "against," and *tithenai*, "to set." Its Latin names are *compositum ex contrariis* and *contentio*, and in English it has been called the quarreller, the renconter and contention.
+
+It is a proof or composition built from contraries. Silva notes that it is often confused with [antithesis](../figures-of-balance/antithesis.md), the figure of speech that sets opposing terms side by side, but that antitheton is better treated as a figure of thought, tied to the topic of contraries in [topics of invention](../topics-of-invention/topics-of-invention.md). Sherry's example: "Flattery hath pleasant beginnings, but the same hath very bitter endings."
+
+Antithesis is a pattern in the words. Antitheton is an argument that something is good or bad because its opposite is the reverse.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,19 +57,21 @@ Antitheton, from the Greek *anti*, "against," and *tithenai*, "to set," is a pro
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Contraries illuminate each other: showing the bitter end of flattery argues against its pleasant start. The argument holds only when the two terms really are contraries, not merely different.
+Contraries illuminate each other: showing the bitter end of flattery argues against its pleasant start. The argument holds only when the two terms really are contraries, not merely different. When they are only different, the balanced sentence still sounds like proof, and a careful reader notices the gap.
+
+In workplace writing antitheton suits funding requests, business cases and design trade-offs. Set the two options against each other in one sentence, then back each side with its own number or fact.
 
 ## Example: a case built from contraries
 <!-- type: example -->
 
-A documentation lead argues for funding: "An undocumented feature is cheap to ship and expensive to support; a documented one costs more up front and saves every week after." The case rests on the contrary costs and timings of the two choices.
+A documentation lead argues for funding: "An undocumented feature is cheap to ship and expensive to support. A documented one costs more up front and saves every week after." The case rests on the contrary costs and timings of the two choices.
 
 Antitheton is a proof built from contraries, not just a sentence with balanced opposites. The lead supports each half with numbers: support tickets per undocumented feature, writer hours per documented one. The contraries organize the argument, and the numbers make it hold. The funding is approved for two writers.
 
 ## Machine rhetorics: the shape without the argument
 <!-- type: machine-rhetorics -->
 
-Models produce the shape of antithesis far more often than the argument of antitheton. "Not X but Y" sentences balance words without proving anything. Antitheton needs each contrary supported by evidence.
+Models produce the shape of [antithesis](../figures-of-balance/antithesis.md) far more often than the argument of antitheton. "Not X but Y" sentences balance words without proving anything. Antitheton needs each contrary supported by evidence.
 
 **Claim:** Models produce the shape of antithesis far more often than the argument of antitheton.
 

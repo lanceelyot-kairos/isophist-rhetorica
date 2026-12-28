@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[characterismus]]", "[[prosopopoeia]]", "[[sermocinatio]]"]
+related: ["[[characterismus]]", "[[prosopopoeia]]", "[[sermocinatio]]", "[[enargia]]", "[[progymnasma-impersonation]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,9 @@ reviewed_on:
 ## What ethopoeia is
 <!-- type: concept -->
 
-Ethopoeia, from the Greek *ethos*, "character," and *poeia*, "making," describes and portrays a person's character: their tendencies, manners and feelings. Silva treats it as a kind of enargia and points to the progymnasmata exercise in impersonation, where students write what a given person would say in a given situation.
+Ethopoeia comes from the Greek *ethos*, "character," and *poeia*, "making." It is also spelled aetopeia. Its Latin name is *moralis confictio*, and in English it is called description of manners.
+
+It describes and portrays a person's character: their tendencies, manners and feelings. Silva treats it as a kind of [enargia](enargia.md) and points to the [progymnasmata](../progymnasmata/progymnasmata.md) exercise in [impersonation](../progymnasmata/progymnasma-impersonation.md), where students write what a given person would say in a given situation.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,12 +55,14 @@ Ethopoeia, from the Greek *ethos*, "character," and *poeia*, "making," describes
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Ethopoeia persuades when the portrayed character behaves consistently. A single detail out of character breaks the illusion.
+Ethopoeia persuades when the portrayed character behaves consistently. A single detail out of character breaks the illusion. It also misfires when the character is given only in adjectives, which leaves each reader to invent the behavior.
+
+In professional writing ethopoeia is the method behind voice guides, user personas and onboarding scripts. Describe what the character does and what it refuses to do, and give a sample or two, so that different writers produce the same person.
 
 ## Example: a voice described as a character
 <!-- type: example -->
 
-A software company's support style guide used to say "be friendly and helpful." Every writer interpreted it differently. The revision describes a character: "Our support voice is a patient colleague who knows the product well. Never rushed, never chirpy. Willing to say 'I don't know yet; I'll find out by tomorrow.' Explains the why when a customer is frustrated, and skips it when they just want the fix."
+A software company's support style guide used to say "be friendly and helpful." Every writer interpreted it differently. The revision describes a character: "Our support voice is a patient colleague who knows the product well. Never rushed, never chirpy. Willing to say 'I don't know yet. I'll find out by tomorrow.' Explains the why when a customer is frustrated, and skips it when they just want the fix."
 
 Ethopoeia describes tendencies, manners and feelings so others can produce them. The guide adds two sample replies in that voice. New support writers sound consistent within a week, because they are imitating a person they can picture rather than applying adjectives.
 

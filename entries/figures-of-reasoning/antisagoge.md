@@ -33,7 +33,11 @@ reviewed_on:
 ## What antisagoge is
 <!-- type: concept -->
 
-Antisagoge, from the Greek *anti*, "instead," *eis*, "in," and *agein*, "to bring," has two senses in Silva. The first, making a concession before making one's point, is the same as [paromologia](paromologia.md), filed there: "Yes, it is most difficult to learn languages, but most necessary." The second uses a hypothetical situation or a precept to set out opposed consequences, usually reward and punishment. Silva's example is Deuteronomy 30, where Moses sets "life and good, and death and evil" before the people and spells out what follows from each path. This entry covers the second sense.
+Antisagoge comes from the Greek *anti*, "instead," *eis*, "in," and *agein*, "to bring." In English it is called the bringing in instead.
+
+It has two senses in Silva. The first, making a concession before making one's point, is the same as [paromologia](paromologia.md), filed there: "Yes, it is most difficult to learn languages, but most necessary."
+
+The second uses a hypothetical situation or a precept to set out opposed consequences, usually reward and punishment. Silva's example is Deuteronomy 30, where Moses sets "life and good, and death and evil" before the people and spells out what follows from each path. This entry covers the second sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +53,9 @@ Antisagoge, from the Greek *anti*, "instead," *eis*, "in," and *agein*, "to brin
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Laying out both outcomes makes the choice concrete and puts its weight on the audience. The figure persuades when both consequences are credible; a punishment nobody believes in turns it into empty threat.
+Laying out both outcomes makes the choice concrete and puts its weight on the audience. The figure persuades when both consequences are credible. A punishment nobody believes in turns it into empty threat.
+
+In workplace writing antisagoge suits policy announcements, deadlines and change notices. State the reward and the cost in parallel sentences, and be sure the organization will actually apply both.
 
 ## Example: a reward and a penalty together
 <!-- type: example -->

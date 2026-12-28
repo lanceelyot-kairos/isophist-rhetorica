@@ -33,7 +33,9 @@ reviewed_on:
 ## What contrarium is
 <!-- type: concept -->
 
-Contrarium, Latin for "contrary," juxtaposes two opposing statements so that one proves the other: "Are we afraid to fight on the plains those we hurled down from the hills?" More loosely it can mean any composition of opposites, like [antithesis](../figures-of-balance/antithesis.md).
+Contrarium is Latin for "contrary." In English it is also called reasoning from contraries.
+
+It juxtaposes two opposing statements so that one proves the other: "Are we afraid to fight on the plains those we hurled down from the hills?" More loosely it can mean any composition of opposites, like [antithesis](../figures-of-balance/antithesis.md).
 
 Silva notes a disagreement. The *Rhetorica ad Herennium* treats contrarium as a figure of diction, perhaps because such statements are often concise and parallel. Quintilian treats it as a method of argument, the topic of contraries.
 
@@ -55,7 +57,9 @@ Silva notes a disagreement. The *Rhetorica ad Herennium* treats contrarium as a 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Arguing from a contrary persuades when the two cases really are opposed and the harder one is already settled. It misfires when the audience sees a difference between the cases that the writer skipped.
+Arguing from a contrary persuades when the two cases really are opposed and the harder one is already settled. It misfires when the audience sees a difference between the cases that the writer skipped. Once that happens, the reader stops trusting the comparison and starts looking for other gaps.
+
+In workplace writing contrarium shows up in staffing requests, project proposals and status reports that argue from a past success. Say why the earlier case was harder, and confirm that the two cases are alike in the ways that matter.
 
 ## Example: the harder case already succeeded
 <!-- type: example -->
@@ -71,7 +75,7 @@ Generated contrarium often pairs cases that only look opposed. The pattern is ea
 
 **Claim:** Generated contrarium often pairs cases that only look opposed.
 
-**Grounds:** The pattern is easy to produce from surface features; the comparison has to be checked.
+**Grounds:** The pattern is easy to produce from surface features. The comparison has to be checked.
 
 The block below applies contrarium inside a larger prompt that already states the task.
 

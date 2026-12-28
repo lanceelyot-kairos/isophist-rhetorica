@@ -33,7 +33,9 @@ reviewed_on:
 ## What proecthesis is
 <!-- type: concept -->
 
-Proecthesis, from the Greek for "a setting out by way of conclusion," ends with a reason that justifies what came before. Silva's example is Matthew 9:13, where a saying closes with the reason for it: "for I am not come to call the righteous, but sinners to repentance." It is [aetiologia](aetiologia.md) placed at the end.
+Proecthesis comes from the Greek for "a setting out by way of conclusion." Its Latin name is *expositio*.
+
+It ends with a reason that justifies what came before. Silva's example is Matthew 9:13, where a saying closes with the reason for it: "for I am not come to call the righteous, but sinners to repentance." It is [aetiologia](aetiologia.md) placed at the end.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Proecthesis, from the Greek for "a setting out by way of conclusion," ends with 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Ending on the reason leaves the reader with the justification, which is often what they will repeat. It works when the reason is the strongest part; it falls flat when the reason is weaker than the claim it closes.
+Ending on the reason leaves the reader with the justification, which is often what they will repeat. It works when the reason is the strongest part. It falls flat when the reason is weaker than the claim it closes.
+
+In workplace writing proecthesis suits policy announcements, change notices and recommendations, where readers will ask why. Close with the specific reason, and save it for last only if it is the strongest thing you have.
 
 ## Example: ending on the reason
 <!-- type: example -->

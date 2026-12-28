@@ -33,7 +33,9 @@ reviewed_on:
 ## What sorites is
 <!-- type: concept -->
 
-Sorites, from the Greek *soros*, "heap," links enthymemes into a chain: each conclusion becomes the reason for the next. Silva's example moves from a witness's past perjury to distrust of his testimony, to the collapse of the accusation, to a call for dismissal. Silva also notes that sorites can be a fallacy, because the speed of the chain leaves no time to examine the assumptions behind each link.
+Sorites comes from the Greek *soros*, "heap." In English it is also called the chain argument.
+
+It links [enthymemes](enthymeme.md) into a chain: each conclusion becomes the reason for the next. Silva's example moves from a witness's past perjury to distrust of his testimony, to the collapse of the accusation, to a call for dismissal. Sorites can also be a fallacy, because the speed of the chain leaves no time to examine the assumptions behind each link.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,6 +52,8 @@ Sorites, from the Greek *soros*, "heap," links enthymemes into a chain: each con
 <!-- type: principle -->
 
 A chain persuades by momentum, and momentum is its risk. Each link may be plausible while the chain as a whole carries a small doubt forward and multiplies it. Slowing down and examining one link is often enough to break it.
+
+In workplace writing sorites drives budget requests and risk assessments that connect a small cause to a large outcome. Make each link checkable on its own, so a skeptical reader can test the chain one step at a time.
 
 ## Example: a chain of consequences
 <!-- type: example -->

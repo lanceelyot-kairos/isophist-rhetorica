@@ -33,7 +33,9 @@ reviewed_on:
 ## What dirimens copulatio is
 <!-- type: concept -->
 
-Dirimens copulatio, Latin for "separating combination," balances a statement with a contrary, qualifying one. It often takes the form "not only... but also." Silva files it with the figures of reasoning, balance and amplification, and points to arguing on both sides ([in utramque partem](../figures-of-balance/in-utramque-partem.md)).
+Dirimens copulatio is Latin for "separating combination."
+
+It balances a statement with a contrary, qualifying one. It often takes the form "not only... but also." Silva files it with the [figures of reasoning](figures-of-reasoning.md), [balance](../figures-of-balance/figures-of-balance.md) and [amplification](../figures-of-amplification/figures-of-amplification.md), and points to arguing on both sides ([in utramque partem](../figures-of-balance/in-utramque-partem.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,12 +49,14 @@ Dirimens copulatio, Latin for "separating combination," balances a statement wit
 | Related | [In utramque partem](../figures-of-balance/in-utramque-partem.md), [paromologia](paromologia.md), [contrarium](contrarium.md) |
 
 > [!note] For Lance
-> Dirimens copulatio keeps its Latin name; Silva gives no Greek equivalent.
+> Dirimens copulatio keeps its Latin name. Silva gives no Greek equivalent.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Qualifying a claim with its counterweight shows the writer has looked at both sides. Overused, the balance becomes a tic that keeps every claim from landing.
+Qualifying a claim with its counterweight shows the writer has looked at both sides. Overused, the balance becomes a tic that keeps every claim from landing. Used once, it earns trust, because readers believe a writer who names the weakness before they find it.
+
+In workplace writing dirimens copulatio belongs in performance summaries, launch reports and evaluations. State the main result, then the qualifying fact, each in its own plain sentence with evidence behind it.
 
 ## Example: praise and qualification together
 <!-- type: example -->

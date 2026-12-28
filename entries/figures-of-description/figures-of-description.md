@@ -30,7 +30,7 @@ reviewed_on:
 
 The figures of description share one aim: to place something before the audience's eyes, so that hearing about it feels close to seeing it. [Enargia](enargia.md) is the general name for that aim. Most of the other figures in the set are enargia narrowed to one kind of subject, and their Greek names say which: *topo-* for place, *chrono-* for time, *pragmato-* for action, *prosopo-* for a face or person.
 
-Description also connects to invention. Silva ties nearly every figure here to the topic of subject and adjuncts, since describing something means listing its attributes, and to the progymnasmata exercise of [description](../progymnasmata/progymnasma-description.md).
+Description also connects to [invention](../canons-of-rhetoric/invention.md). Silva ties nearly every figure here to the topic of subject and adjuncts, since describing something means listing its attributes, and to the [progymnasmata](../progymnasmata/progymnasmata.md) exercise of [description](../progymnasmata/progymnasma-description.md).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -57,7 +57,7 @@ Description also connects to invention. Silva ties nearly every figure here to t
 | [Icon](icon.md) | A person's likeness, through imagery |
 | [Peristasis](peristasis.md) | The circumstances around a person or event |
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|

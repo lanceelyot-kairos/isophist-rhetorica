@@ -37,7 +37,9 @@ reviewed_on:
 ## What icon is
 <!-- type: concept -->
 
-Icon, from the Greek *eikon*, "image," has two senses in Silva. It paints a person's likeness through imagery, and it compares a person to the explicit image of another. Puttenham called it "resemblance by imagerie." The figure sits between description and comparison, alongside [parabola](../figures-of-comparison/parabola.md) and [paradigma](../figures-of-comparison/paradigma.md).
+Icon comes from the Greek *eikon*, "image." Its Latin name is *imago*, and Puttenham called it "resemblance by imagerie."
+
+It has two senses. It paints a person's likeness through imagery, and it compares a person to the explicit image of another. The figure sits between description and comparison, alongside [parabola](../figures-of-comparison/parabola.md) and [paradigma](../figures-of-comparison/paradigma.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -55,7 +57,9 @@ Icon, from the Greek *eikon*, "image," has two senses in Silva. It paints a pers
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An icon persuades when the image it compares to is one the audience knows well and judges the same way the writer does. An image the audience does not recognize, or values differently, does nothing.
+An icon persuades when the image it compares to is one the audience knows well and judges the same way the writer does. An image the audience does not recognize, or values differently, does nothing. The figure also misfires when the image is so common that it sets no particular standard.
+
+In workplace writing an icon helps in hiring briefs, role descriptions and project pitches, where a list of qualities is hard to picture. Choose an image from the reader's own field and say which of its qualities apply.
 
 ## Example: a role described by a familiar image
 <!-- type: example -->
