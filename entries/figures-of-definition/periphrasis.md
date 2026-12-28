@@ -35,7 +35,9 @@ reviewed_on:
 ## What periphrasis is
 <!-- type: concept -->
 
-Periphrasis, from the Greek for "speaking around," replaces a name with a descriptive phrase. Silva files the figure under its Latin-derived name, circumlocution, and notes three uses: euphemism, amplification, and hinting at something without stating it. Puttenham called it "the figure of ambage." Silva's example is Laertes warning Ophelia about Hamlet with a metaphor for her virginity.
+Periphrasis comes from the Greek for "speaking around." It is also spelled perifrasis, and its Latin names are *circumlocutio* and *circumitio*. In English it is talking around, or circumlocution, and Puttenham called it "the figure of ambage." Silva files the figure under its Latin-derived name, [circumlocution](circumlocution.md).
+
+It replaces a name with a descriptive phrase. It has three uses: [euphemism](../figures-of-substitution/euphemismus.md), [amplification](../general-strategies/amplification.md), and hinting at something without stating it. Silva's example is Laertes warning Ophelia about Hamlet with a metaphor for her virginity.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,14 +56,18 @@ Periphrasis, from the Greek for "speaking around," replaces a name with a descri
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Talking around a name can soften, enlarge or hint. It is also the root of bureaucratic vagueness: "workforce reduction" for layoffs. The figure is honest when the reader can still tell what is meant.
+Talking around a name can soften, enlarge or hint. The figure is honest when the reader can still tell what is meant. It misfires when the phrase hides the thing it stands for, or runs so long that the reader loses the sentence around it.
+
+It is also the root of bureaucratic vagueness: "workforce reduction" for layoffs. In professional writing, use a descriptive phrase when it names what the reader actually sees or does, and give the plain term alongside it.
 
 ## Example: a description the reader recognizes
 <!-- type: example -->
 
 A help article for a bank's mobile app has a section titled "Two-factor authentication." Analytics show older customers skip it, and support calls about locked accounts keep coming. The writer retitles the section with a periphrasis: "The code we text you after you enter your password."
 
-The descriptive phrase replaces the name with something the reader recognizes from experience. It is longer, but it names the thing the reader actually sees on the phone. The technical term stays in the body, introduced once, for readers who will meet it elsewhere. Periphrasis here clarifies, which is its legitimate use; the same figure turns into euphemism when it softens bad news, as in "a reduction in force" for layoffs.
+The descriptive phrase replaces the name with something the reader recognizes from experience. It is longer, but it names the thing the reader actually sees on the phone. The technical term stays in the body, introduced once, for readers who will meet it elsewhere.
+
+Periphrasis here clarifies, which is its legitimate use. The same figure turns into [euphemism](../figures-of-substitution/euphemismus.md) when it softens bad news, as in "a reduction in force" for layoffs.
 
 ## Machine rhetorics: euphemism by default
 <!-- type: machine-rhetorics -->

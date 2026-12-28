@@ -30,7 +30,11 @@ reviewed_on:
 ## What rhetorical pedagogy is
 <!-- type: concept -->
 
-Rhetoric has been tied to schooling from Greek and Roman curricula through the medieval trivium and Renaissance humanist education. Methods varied, but a few assumptions held steady. Speaking and writing well are not only a gift; theory and practice can build on whatever talent a student brings ([rhetorical ability](rhetorical-ability.md)). Good communication has to be observed and taken apart before it can be learned ([rhetorical analysis](rhetorical-analysis.md)), which is why the handbooks began as descriptions of what successful speakers did and only later hardened into an art, or *tekhne*.
+Rhetorical pedagogy is also called rhetorical education.
+
+Rhetoric has been tied to schooling from Greek and Roman curricula through the medieval trivium and Renaissance humanist education. Methods varied, but a few assumptions held steady.
+
+Speaking and writing well are not only a gift. Theory and practice can build on whatever talent a student brings ([rhetorical ability](rhetorical-ability.md)). Good communication has to be observed and taken apart before it can be learned ([rhetorical analysis](rhetorical-analysis.md)), which is why the handbooks began as descriptions of what successful speakers did and only later hardened into an art, or *tekhne*.
 
 Peter Ramus divided the whole enterprise into analysis and genesis: reading closely for strategies, then composing with them. Between the two sits [imitation](imitation.md), and around it a ladder of [rhetorical exercises](rhetorical-exercises.md), from the [progymnasmata](../progymnasmata/progymnasmata.md) up to full [declamation](declamation.md). [Copia](copia.md) names both the goal of all this practice, a ready store of things to say and ways to say them, and the Renaissance textbook that taught it.
 
@@ -51,7 +55,9 @@ The [progymnasmata](../progymnasmata/progymnasmata.md) form their own set: the f
 ## Using the set today
 <!-- type: principle -->
 
-The sequence matters more than any single method. Analysis without composing produces critics who cannot write; composing without models produces writers who repeat their own habits. The old order, from observing to imitating to composing on one's own, still describes how people learn a new genre at work.
+The sequence matters more than any single method. Analysis without composing produces critics who cannot write. Composing without models produces writers who repeat their own habits.
+
+The old order, from observing to imitating to composing on one's own, still describes how people learn a new genre at work. Onboarding that skips the first two steps leaves a new writer to learn the genre by trial and error on live documents.
 
 ## Example: a new writer's first quarter
 <!-- type: example -->
@@ -63,7 +69,7 @@ The pedagogy moves from studying models to producing work. Each method builds on
 ## Machine rhetorics: analysis and genesis with a model
 <!-- type: machine-rhetorics -->
 
-A model can support every step: analyzing models with supplied terms, producing variations for copia, changing forms in exercises. The writer still has to choose, judge and revise, which is the part the pedagogy was designed to train.
+A model can support every step: analyzing models with supplied terms, producing variations for [copia](copia.md), changing forms in exercises. The writer still has to choose, judge and revise, which is the part the pedagogy was designed to train.
 
 **Claim:** Ramus's pair of analysis and genesis describes a sound way to work with a language model.
 

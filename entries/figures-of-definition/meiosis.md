@@ -39,7 +39,9 @@ reviewed_on:
 ## What meiosis is
 <!-- type: concept -->
 
-Meiosis, from the Greek for "to make smaller," refers to something by a name disproportionately smaller than its nature: "It's just a flesh wound," said of a lost leg. Silva calls it a kind of [litotes](../figures-of-refutation/litotes.md) and treats it as equivalent to tapinosis. Its opposite is [auxesis](../figures-of-amplification/auxesis.md) in the sense of inflated naming.
+Meiosis comes from the Greek for "to make smaller." It is also called [tapinosis](tapinosis.md). Its Latin names are *extenuatio*, *detractio* and *diminutio*, and its English names are "the disabler" and belittling.
+
+It refers to something by a name disproportionately smaller than its nature: "It's just a flesh wound," said of a lost leg. Silva calls it a kind of [litotes](../figures-of-refutation/litotes.md) and treats it as equivalent to tapinosis. Its opposite is [auxesis](../figures-of-amplification/auxesis.md) in the sense of inflated naming.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -58,7 +60,9 @@ Meiosis, from the Greek for "to make smaller," refers to something by a name dis
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Understatement can persuade by showing restraint, which reads as confidence, or it can belittle an opponent's point by naming it small. It misfires when the reader takes the small name at face value and misses how serious the thing is.
+Understatement can persuade by showing restraint, which reads as confidence, or it can belittle an opponent's point by naming it small. It misfires when the reader takes the small name at face value and misses how serious the thing is. It also misfires the other way, when readers already know the real size and take the small name as a sign that the writer is hiding something.
+
+In professional writing meiosis is safest in low-stakes talk among peers. In anything that reports harm to customers or users, such as an incident report or an apology, give the facts at their real size first and let readers judge them.
 
 ## Example: the hiccup that cost trust
 <!-- type: example -->

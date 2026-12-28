@@ -33,7 +33,9 @@ reviewed_on:
 ## What accumulatio is
 <!-- type: concept -->
 
-Accumulatio, from the Latin for "heaping up," gathers points made throughout a speech and presents them again in a forceful, climactic run. Silva calls it a blend of summary and [climax](../figures-of-amplification/climax.md). Its classic use is in praise or blame, where qualities or charges pile up until the conclusion feels unavoidable.
+Accumulatio comes from the Latin for "heaping up." It is also called *frequentatio*.
+
+It gathers points made throughout a speech and presents them again in a forceful, climactic run. It blends summary and [climax](../figures-of-amplification/climax.md). Its classic use is in praise or blame, where qualities or charges pile up until the conclusion feels unavoidable.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,18 @@ Accumulatio, from the Latin for "heaping up," gathers points made throughout a s
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Accumulatio works when each point was already earned earlier; the heap reminds rather than introduces. Piling up new, unsupported charges reads as a rant.
+Accumulatio works when each point was already earned earlier. The heap reminds rather than introduces. Piling up new, unsupported charges reads as a rant, and a run that goes on too long buries its strongest point in the middle.
+
+In a proposal or a recommendation memo, keep the closing run to points the body argued with evidence. Put each in a few words and save the one that matters most for last.
 
 ## Example: points gathered into a closing run
 <!-- type: example -->
 
 A content manager ends a two-page case for replacing a documentation tool: "The current tool loses drafts, breaks links on every update, hides version history, costs twice what the alternative does and has no support contract after June."
 
-Accumulatio gathers points made throughout a piece and presents them again in a forceful run. Each item in the closing sentence was argued earlier with evidence. The run works because the reader has already accepted each point; seeing them together makes the case feel overwhelming. The proposal is approved.
+Accumulatio gathers points made throughout a piece and presents them again in a forceful run. Each item in the closing sentence was argued earlier with evidence.
+
+The run works because the reader has already accepted each point. Seeing them together makes the case feel overwhelming. The proposal is approved.
 
 ## Machine rhetorics: heaps without support
 <!-- type: machine-rhetorics -->

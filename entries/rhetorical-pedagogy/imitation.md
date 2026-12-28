@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[rhetorical-analysis]]", "[[rhetorical-exercises]]", "[[copia]]", "[[mimesis]]", "[[invention]]", "[[virtues-of-style]]"]
+related: ["[[rhetorical-analysis]]", "[[rhetorical-exercises]]", "[[copia]]", "[[mimesis]]", "[[invention]]", "[[virtues-of-style]]", "[[amplification]]"]
 domain: stable
 status: draft
 sources:
@@ -35,9 +35,11 @@ reviewed_on:
 ## What imitation is
 <!-- type: concept -->
 
-Imitation was a basic method in Roman and Renaissance schooling, the practical counterpart (*exercitatio*) to theory (*ars*; see [rhetorical ability](rhetorical-ability.md)). It ran at every level. Beginners copied a model's spelling and grammar; more advanced students parsed, then moved into [rhetorical analysis](rhetorical-analysis.md) of figures, arguments and arrangement, recording passages in copybooks to quote or imitate later.
+Imitation is the English form of the Latin *imitatio*. Its Greek name is *mimesis*, and it is also called the imitation of models.
 
-Most imitative exercises took one of two shapes: keep the model's form and supply new content, or keep its content and supply a new form. The aim was a graded apprenticeship in the best expression of the best authors. Imitation was the bridge from reading to writing, and the place where [arrangement](../canons-of-rhetoric/arrangement.md) and [style](../canons-of-rhetoric/style.md) were handled together rather than as separate chapters. It sits close to amplification and variation: students moved from tight imitations to loose ones, using models as starting points for longer work of their own.
+It was a basic method in Roman and Renaissance schooling, the practical counterpart (*exercitatio*) to theory (*ars*), the pair discussed under [rhetorical ability](rhetorical-ability.md). It ran at every level. Beginners copied a model's spelling and grammar. More advanced students parsed, then moved into [rhetorical analysis](rhetorical-analysis.md) of figures, arguments and arrangement, recording passages in copybooks to quote or imitate later.
+
+Most imitative exercises took one of two shapes: keep the model's form and supply new content, or keep its content and supply a new form. The aim was a graded apprenticeship in the best expression of the best authors. Imitation was the bridge from reading to writing, and the place where [arrangement](../canons-of-rhetoric/arrangement.md) and [style](../canons-of-rhetoric/style.md) were handled together rather than as separate chapters. It sits close to [amplification](../general-strategies/amplification.md) and variation: students moved from tight imitations to loose ones, using models as starting points for longer work of their own.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -62,6 +64,8 @@ Most imitative exercises took one of two shapes: keep the model's form and suppl
 <!-- type: principle -->
 
 A common misreading holds that imitation meant copying style only. Quintilian and Erasmus both teach students to imitate a model's arguments and content as well. The method can go wrong: servile imitation of one author (the Renaissance cult of Cicero) or copying a model's worst habits. Its strength is that it gives students ready ways to express themselves and trains them to see exactly what makes a model work.
+
+In professional writing, imitation is how a writer learns a house style or a new genre. Borrow the structure of a strong proposal or help article and fill it with your own content. Name what you are borrowing, so the shape transfers without the wording.
 
 ## Example: borrowing a form, writing new content
 <!-- type: example -->

@@ -28,7 +28,7 @@ reviewed_on:
 ## What the figures of definition are
 <!-- type: concept -->
 
-Defining is a basic mode of discourse, Silva notes, and definition is one of the topics of invention. The figures of definition define directly ([horismus](horismus.md)), talk around a name ([periphrasis](periphrasis.md)), pile up qualities without a definition ([systrophe](systrophe.md)), or rename something to shrink it ([meiosis](meiosis.md)) or enlarge it ([auxesis](../figures-of-amplification/auxesis.md)).
+Defining is a basic mode of discourse, and [definition](../topics-of-invention/topic-definition.md) is one of the [topics of invention](../topics-of-invention/topics-of-invention.md). The figures of definition define directly ([horismus](horismus.md)), talk around a name ([periphrasis](periphrasis.md)), pile up qualities without a definition ([systrophe](systrophe.md)), or rename something to shrink it ([meiosis](meiosis.md)) or enlarge it ([auxesis](../figures-of-amplification/auxesis.md)).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -42,19 +42,21 @@ Defining is a basic mode of discourse, Silva notes, and definition is one of the
 | [Circumlocution](circumlocution.md) | Stub: the Latin-English name for periphrasis |
 | [Tapinosis](tapinosis.md) | Stub: a synonym for meiosis |
 
-Silva also lists these figures of definition, filed in other sets here: [auxesis](../figures-of-amplification/auxesis.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [correctio](../figures-of-amplification/correctio.md) (a stub for [epanorthosis](../figures-of-pathos/epanorthosis.md)); [exergasia](../figures-of-repetition/exergasia.md) and [synonymia](../figures-of-repetition/synonymia.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); and [parenthesis](../figures-of-interruption/parenthesis.md) ([figures of interruption](../figures-of-interruption/figures-of-interruption.md)).
+Silva also lists other figures of definition, filed in other sets here. [Auxesis](../figures-of-amplification/auxesis.md) is among the [figures of amplification](../figures-of-amplification/figures-of-amplification.md). [Correctio](../figures-of-amplification/correctio.md) is a stub for [epanorthosis](../figures-of-pathos/epanorthosis.md). [Exergasia](../figures-of-repetition/exergasia.md) and [synonymia](../figures-of-repetition/synonymia.md) are among the [figures of repetition](../figures-of-repetition/figures-of-repetition.md), and [parenthesis](../figures-of-interruption/parenthesis.md) is among the [figures of interruption](../figures-of-interruption/figures-of-interruption.md).
 
 ## Using the set today
 <!-- type: principle -->
 
-Definitions are where arguments are often won: whoever sets the definition sets the terms of the dispute (the definitional [stasis](../canons-of-rhetoric/stasis.md)). In professional writing, a clear horismus in a policy or spec prevents more disputes than any later clause.
+Definitions are where arguments are often won: whoever sets the definition sets the terms of the dispute (the definitional [stasis](../canons-of-rhetoric/stasis.md)). The figures misfire when a definition is quietly slanted, or when a renaming shrinks or swells a thing so far that readers notice and stop trusting the writer.
+
+In professional writing, a clear [horismus](horismus.md) in a policy or spec prevents more disputes than any later clause. Define the key term once, near the top, and hold to that sense, so no reader has to guess which meaning a later section intends.
 
 ## Example: defining a term across a document
 <!-- type: example -->
 
 A compliance team writes a data retention policy. The draft uses "record" to mean any file in one section, only signed documents in another and database rows in a third. Readers apply the rules inconsistently. The revision opens with [horismus](horismus.md), defining "record" by how it differs from "file" and "draft," and uses that sense throughout.
 
-Elsewhere in the policy, a reviewer flags [meiosis](meiosis.md): "minor data incidents" for breaches affecting thousands of records. The definitions set the terms; the figures of definition also expose where a name is too small or too large for the thing it names.
+Elsewhere in the policy, a reviewer flags [meiosis](meiosis.md): "minor data incidents" for breaches affecting thousands of records. The definitions set the terms. The figures of definition also expose where a name is too small or too large for the thing it names.
 
 ## Machine rhetorics: definitions that drift
 <!-- type: machine-rhetorics -->
@@ -63,7 +65,7 @@ A model drafting a long policy uses "record" in three senses across sections, be
 
 **Claim:** Generated documents often use a key term in slightly different senses across sections.
 
-**Grounds:** Stating a horismus early, and asking a model to hold to it, keeps a long generated document consistent.
+**Grounds:** Stating a [horismus](horismus.md) early, and asking a model to hold to it, keeps a long generated document consistent.
 
 Each member page carries a prompt block that applies its term inside a larger prompt.
 

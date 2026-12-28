@@ -34,7 +34,9 @@ reviewed_on:
 ## What abbreviation is
 <!-- type: concept -->
 
-Abbreviation is the general strategy of condensing, the companion to [amplification](amplification.md). Both were used in [rhetorical pedagogy](../rhetorical-pedagogy/rhetorical-pedagogy.md) to make students adept at handling form and content (see [copia](../rhetorical-pedagogy/copia.md)); Hermogenes recommended amplifying and abbreviating literary models in his progymnasmata, which ties abbreviation closely to [imitation](../rhetorical-pedagogy/imitation.md). The exercise of boiling a passage down to a pithy summary was called epitome (see [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md)).
+Abbreviation is also called condensing. The exercise of boiling a passage down to a pithy summary was called epitome (see [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md)).
+
+It is the general strategy of condensing, the companion to [amplification](amplification.md). Both were used in [rhetorical pedagogy](../rhetorical-pedagogy/rhetorical-pedagogy.md) to make students adept at handling form and content (see [copia](../rhetorical-pedagogy/copia.md)). Hermogenes recommended amplifying and abbreviating literary models in his [progymnasmata](../progymnasmata/progymnasmata.md), which ties abbreviation closely to [imitation](../rhetorical-pedagogy/imitation.md).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -58,12 +60,14 @@ Abbreviation is the general strategy of condensing, the companion to [amplificat
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Abbreviation tests whether the writer knows what matters. It fails when it drops the condition or exception that changes the meaning.
+Abbreviation tests whether the writer knows what matters. It fails when it drops the condition or exception that changes the meaning. It also fails when it keeps the right facts but strips the context a reader needs to act on them.
+
+In professional writing abbreviation produces status lines and executive summaries. Start from the questions the reader will ask first, keep the facts that answer them, and link to the full version.
 
 ## Example: an incident report condensed to one line
 <!-- type: example -->
 
-A four-paragraph incident report becomes one line for the status page: "Logins failed for some users from 9:10 to 9:40 ET; fixed, no data lost." Abbreviation condenses the content to what a status-page reader needs: what broke, when, whether it is fixed and whether anything was lost.
+A four-paragraph incident report becomes one line for the status page: "Logins failed for some users from 9:10 to 9:40 ET. Fixed, no data lost." Abbreviation condenses the content to what a status-page reader needs: what broke, when, whether it is fixed and whether anything was lost.
 
 The full report stays linked for anyone who wants the cause and the follow-up work. Abbreviation is a skill: deciding which facts survive the cut. The writer kept the time window and the data reassurance because those are the questions customers ask first, and cut the cause because customers rarely need it on the status page.
 

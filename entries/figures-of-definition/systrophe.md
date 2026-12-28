@@ -33,7 +33,9 @@ reviewed_on:
 ## What systrophe is
 <!-- type: concept -->
 
-Systrophe, from the Greek for "turning together," lists many qualities or descriptions of something without ever defining it. Silva's example is Hamlet's "What a piece of work is a man," which piles up qualities (noble in reason, infinite in faculties, like an angel, like a god) and ends by calling the whole "this quintessence of dust."
+Systrophe comes from the Greek for "turning together." In English it is called a heaping of qualities.
+
+It lists many qualities or descriptions of something without ever defining it. Silva's example is Hamlet's "What a piece of work is a man," which piles up qualities (noble in reason, infinite in faculties, like an angel, like a god) and ends by calling the whole "this quintessence of dust."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Systrophe, from the Greek for "turning together," lists many qualities or descri
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Listing qualities lets the reader assemble the definition, which can be more moving than a definition given. In technical writing it is a weakness: a requirement described by a list of qualities ("fast, intuitive, flexible") still has not been defined.
+Listing qualities lets the reader assemble the definition, which can be more moving than a definition given. It misfires when the list grows so long that no picture forms, or when every quality is one the reader would assume anyway.
+
+In technical writing it is a weakness: a requirement described by a list of qualities ("fast, intuitive, flexible") still has not been defined. Name the task or fact that shows each quality, and keep the bare list for passages meant to move the reader rather than guide what they do.
 
 ## Example: replacing qualities with the job
 <!-- type: example -->

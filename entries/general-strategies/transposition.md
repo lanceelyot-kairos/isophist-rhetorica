@@ -33,7 +33,11 @@ reviewed_on:
 ## What transposition is
 <!-- type: concept -->
 
-Transposition is one of the four [general rhetorical strategies](general-strategies.md): changing the normal order or arrangement. It works at several levels. Letters within a word are transposed in [metathesis](../figures-of-order/metathesis.md); the grammatical order of words in [hyperbaton](../figures-of-order/hyperbaton.md), which names the whole family of such figures; the time order of events in [hysteron proteron](../figures-of-order/hysteron-proteron.md). Rhetorical [imitation](../rhetorical-pedagogy/imitation.md) also used transposition as a method, rearranging a model to make something new.
+Transposition, in Latin *transmutatio* or *transferendo*, is also called reordering.
+
+It is one of the four [general rhetorical strategies](general-strategies.md): changing the normal order or arrangement. It works at several levels.
+
+Letters within a word are transposed in [metathesis](../figures-of-order/metathesis.md). The grammatical order of words is transposed in [hyperbaton](../figures-of-order/hyperbaton.md), which names the whole family of such figures. The time order of events is transposed in [hysteron proteron](../figures-of-order/hysteron-proteron.md). Rhetorical [imitation](../rhetorical-pedagogy/imitation.md) also used transposition as a method, rearranging a model to make something new.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -52,7 +56,9 @@ Transposition is one of the four [general rhetorical strategies](general-strateg
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Order carries emphasis: the beginning and end of a sentence are the strong positions. Transposition moves the important element into one of them. It fails when the reader can no longer follow the syntax.
+Order carries emphasis: the beginning and end of a sentence are the strong positions. Transposition moves the important element into one of them. It fails when the reader can no longer follow the syntax, or when every sentence is turned around for emphasis, so nothing stands out.
+
+In warnings and instructions, put the action first and the consequence last, where it carries stress. In a report, move the finding to the start of the paragraph instead of leaving it after the background.
 
 ## Example: moving the consequence to the end
 <!-- type: example -->

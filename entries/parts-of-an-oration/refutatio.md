@@ -35,7 +35,9 @@ reviewed_on:
 ## What refutatio is
 <!-- type: concept -->
 
-The refutatio follows the proof and answers the opponent's counterarguments. The [refutation](../progymnasmata/progymnasma-refutation.md) exercise was designed to prepare students for it.
+Refutatio is Latin for "refutation."
+
+It follows the proof ([confirmatio](confirmatio.md)) and answers the opponent's counterarguments. The [refutation](../progymnasmata/progymnasma-refutation.md) exercise was designed to prepare students for it.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ The refutatio follows the proof and answers the opponent's counterarguments. The
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Answering objections shows readers the writer has considered them, which builds trust. Ignoring a known objection leaves it standing in the reader's mind.
+Answering objections shows readers the writer has considered them, which builds trust. Ignoring a known objection leaves it standing in the reader's mind. The refutatio misfires when it answers a weaker version of an objection than the one readers hold, or gives the opposing case more room than the writer's own.
+
+In a proposal, answer the objections the decision makers have actually raised, each with a sentence of evidence. An objection that needs more room can go in an appendix, with a pointer from the main text.
 
 ## Example: answering the real objections
 <!-- type: example -->

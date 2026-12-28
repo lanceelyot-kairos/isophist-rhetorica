@@ -33,7 +33,9 @@ reviewed_on:
 ## What symperasma is
 <!-- type: concept -->
 
-Symperasma, Greek for "a finishing or end," is a conclusion that includes a brief summary of what came before. Where [anacephalaeosis](anacephalaeosis.md) names the recap itself, symperasma names the conclusion that carries one. Silva draws its example from the genealogy in Matthew, which ends by counting the generations it has listed.
+Symperasma comes from the Greek for "a finishing or end." It is also called athroesmus, and in English a concluding summary.
+
+It is a conclusion that includes a brief summary of what came before. Where [anacephalaeosis](anacephalaeosis.md) names the recap itself, symperasma names the conclusion that carries one. Silva draws its example from the genealogy in Matthew, which ends by counting the generations it has listed.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Symperasma, Greek for "a finishing or end," is a conclusion that includes a brie
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A concluding summary is most useful when it adds a count, a total or a pattern the reader could not see while reading item by item.
+A concluding summary is most useful when it adds a count, a total or a pattern the reader could not see while reading item by item. It misfires when it only repeats the last few items, or when the total is wrong, since a reader who checks one number and finds it off stops trusting the rest.
+
+In release notes or a project close-out, end with the total and the one or two items that matter most. Check every number against its source before the document goes out.
 
 ## Example: a conclusion that gives the list a shape
 <!-- type: example -->

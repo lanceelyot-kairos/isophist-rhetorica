@@ -36,7 +36,9 @@ reviewed_on:
 ## What partitio is
 <!-- type: concept -->
 
-The partitio (or *divisio*) follows the statement of facts. The speaker outlines what is coming, according to the point at issue ([stasis](../canons-of-rhetoric/stasis.md)). Quintilian says it blends with the *propositio* and helps the audience's [memory](../canons-of-rhetoric/memory.md).
+Partitio is Latin for "division." It is also called *divisio*, and in English the division or outline.
+
+It follows the statement of facts ([narratio](narratio.md)). The speaker outlines what is coming, according to the point at issue ([stasis](../canons-of-rhetoric/stasis.md)). Quintilian says it blends with the *propositio* and helps the audience's [memory](../canons-of-rhetoric/memory.md).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ The partitio (or *divisio*) follows the statement of facts. The speaker outlines
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A preview helps readers of longer texts hold the structure in mind, and it commits the writer to delivering what was promised, a pattern taken up by [epanodos](../figures-of-repetition/epanodos.md). In short texts it is overhead.
+A preview helps readers of longer texts hold the structure in mind, and it commits the writer to delivering what was promised, a pattern taken up by [epanodos](../figures-of-repetition/epanodos.md). In short texts it is overhead. It also misfires when the body breaks the promise, adding sections or changing their order, so the preview misleads.
+
+In a report, a one-sentence roadmap after the background works well, as long as the section headings use the same names in the same order.
 
 ## Example: a roadmap the report keeps
 <!-- type: example -->

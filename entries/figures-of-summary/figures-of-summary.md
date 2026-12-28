@@ -47,14 +47,16 @@ The Latin name complexio, which Silva lists here, has a stub page: [complexio](c
 ## Using the set today
 <!-- type: principle -->
 
-Choose the figure by what the reader needs at the end: a reminder (anacephalaeosis), momentum (accumulatio) or something to remember (epiphonema). Short texts rarely need a summary at all.
+Choose the figure by what the reader needs at the end: a reminder ([anacephalaeosis](anacephalaeosis.md)), momentum ([accumulatio](accumulatio.md)) or something to remember ([epiphonema](epiphonema.md)). Short texts rarely need a summary at all. Any of these misfires when it restates points the body never made, or when it is added out of habit rather than need.
+
+In professional writing, size the summary to the document. A long report earns a recap before its recommendations, while an email of a few paragraphs usually ends best on the request itself.
 
 ## Example: summary sized to the document
 <!-- type: example -->
 
 A twelve-page audit ends with [anacephalaeosis](anacephalaeosis.md), four lines restating the findings. A case study ends with [epiphonema](epiphonema.md), one sentence that holds its lesson. A changelog ends with [symperasma](symperasma.md), a total that gives forty-two items a shape.
 
-Each summary fits its document's length and purpose. A one-page memo needs none of them; adding a recap there repeats what the reader just finished.
+Each summary fits its document's length and purpose. A one-page memo needs none of them. Adding a recap there repeats what the reader just finished.
 
 ## Machine rhetorics: the reflexive recap
 <!-- type: machine-rhetorics -->

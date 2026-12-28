@@ -36,7 +36,9 @@ reviewed_on:
 ## What confirmatio is
 <!-- type: concept -->
 
-The confirmatio follows the outline and forms the body of the speech, where the speaker offers arguments as proof. The appeal to [logos](../persuasive-appeals/logos.md) dominates here.
+Confirmatio is the Latin name for the proof, also called the confirmation. Its Greek name is *pistis*.
+
+It follows the outline ([partitio](partitio.md)) and forms the body of the speech, where the speaker offers arguments as proof. The appeal to [logos](../persuasive-appeals/logos.md) dominates here.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ The confirmatio follows the outline and forms the body of the speech, where the 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Proof persuades when each claim has evidence the audience accepts, in an order that builds. Strongest arguments usually go first or last, not buried in the middle.
+Proof persuades when each claim has evidence the audience accepts, in an order that builds. Strongest arguments usually go first or last, not buried in the middle. The confirmatio misfires when claims arrive without evidence, or when evidence piles up with no claim to tell readers what it shows.
+
+In a proposal or business case, this is the justification section. Pair each reason with its evidence, and order the reasons by what the decision makers care about most.
 
 ## Example: the case in a proposal, with evidence
 <!-- type: example -->

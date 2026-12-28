@@ -35,7 +35,9 @@ reviewed_on:
 ## What anacephalaeosis is
 <!-- type: concept -->
 
-Anacephalaeosis, from Greek words meaning "back" and "head," is a recapitulation of the facts: going back over the heads of the argument. It is the plain summary of the [peroratio](../parts-of-an-oration/peroratio.md). Latin writers called it *enumeratio*, and Silva also gives *complexio* as a Latin term for it.
+Anacephalaeosis comes from Greek words meaning "back" and "head." Latin writers called it *enumeratio*, and Silva also gives [*complexio*](complexio.md) as a Latin term for it.
+
+It is a recapitulation of the facts: going back over the heads of the argument. It is the plain summary of the [peroratio](../parts-of-an-oration/peroratio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,12 +53,14 @@ Anacephalaeosis, from Greek words meaning "back" and "head," is a recapitulation
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A recap helps when a text is long, technical or heard only once, so readers need the main points restated before acting. In a short text it repeats what readers just saw.
+A recap helps when a text is long, technical or heard only once, so readers need the main points restated before acting. In a short text it repeats what readers just saw. It also misfires when the recap slips in a point the body never made, or rewords the findings so loosely that readers cannot match them to the sections they came from.
+
+In reports and audits, put the recap just before the recommendations. Tie each point to the page or section where it was argued, so a reader can check it.
 
 ## Example: a recap before the recommendations
 <!-- type: example -->
 
-A twelve-page security audit ends with four short lines restating the four findings, each with its page number, before the recommendations. Readers who skipped to the end can see what was found; readers who read everything can check that nothing was dropped.
+A twelve-page security audit ends with four short lines restating the four findings, each with its page number, before the recommendations. Readers who skipped to the end can see what was found. Readers who read everything can check that nothing was dropped.
 
 Anacephalaeosis is a plain recapitulation of the main points. In a long report, it does real work: it reorients the reader and sets up the recommendations. The four lines take less than a minute to read. In a one-page memo, the same recap would repeat what the reader just finished.
 

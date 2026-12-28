@@ -33,7 +33,9 @@ reviewed_on:
 ## What copia is
 <!-- type: concept -->
 
-Copia was both a goal and a method of Renaissance rhetorical instruction, and it is best understood through the book that made it famous: Erasmus's *De duplici copia verborum ac rerum*, "On the twofold abundance of expressions and ideas." The first part taught students to vary an idea through many forms and figures, building copia of words (*verba*). The second taught them to invent and vary arguments, building copia of things (*res*). The goal was a store of matter and ways of saying it, so that a student was ready for any occasion.
+Copia is Latin for "abundance." It is also called copiousness or fullness of expression, and Erasmus's phrase *copia verborum ac rerum* names its two kinds.
+
+It was both a goal and a method of Renaissance rhetorical instruction, and it is best understood through the book that made it famous: Erasmus's *De duplici copia verborum ac rerum*, "On the twofold abundance of expressions and ideas." The first part taught students to vary an idea through many forms and figures, building copia of words (*verba*). The second taught them to invent and vary arguments, building copia of things (*res*). The goal was a store of matter and ways of saying it, so that a student was ready for any occasion.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -53,12 +55,16 @@ Copia was both a goal and a method of Renaissance rhetorical instruction, and it
 
 Copia is a means, not an end. Erasmus's famous chapter gives several hundred versions of "Your letter pleased me greatly," but the point of having many versions is choosing the one that fits. Abundance without [decorum](../encompassing-terms/decorum.md) produces the swollen style the tradition criticized.
 
+In professional writing copia means drafting several versions of a headline or subject line before settling on one. The drafts are cheap. The time goes into choosing the version that fits the reader and the occasion.
+
 ## Example: fifteen subject lines and a test
 <!-- type: example -->
 
 A marketing writer drafting a product launch email writes fifteen subject lines in ten minutes, each using a different move: a question ("Still exporting reports by hand?"), a number ("3 clicks instead of 12"), a benefit, a deadline, a customer's words, a contrast and so on. The writer then cuts to the two that fit the audience best and sends both to a test group of 500.
 
-The fifteen are copia, abundance of expression and of matter. The cut is decorum. The winning line, the customer's words, outperforms the writer's first instinct by a third. Erasmus taught copia so that students would have choices; the choosing was the skill.
+The fifteen are copia, abundance of expression and of matter. The cut is [decorum](../encompassing-terms/decorum.md). The winning line, the customer's words, outperforms the writer's first instinct by a third.
+
+Erasmus taught copia so that students would have choices. The choosing was the skill.
 
 ## Machine rhetorics: copia on demand
 <!-- type: machine-rhetorics -->

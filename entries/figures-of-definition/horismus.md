@@ -36,7 +36,9 @@ reviewed_on:
 ## What horismus is
 <!-- type: concept -->
 
-Horismus, Greek for "boundary," gives a clear, brief definition, especially by explaining how a term differs from related ones. Puttenham called it the "definer of difference." Silva's examples range from a philosophical definition of truth to a long, hostile definition of beauty.
+Horismus comes from the Greek for "boundary." It is also spelled orismus, and its Latin names are *definitio* and *finitio*. Puttenham called it the "definer of difference."
+
+It gives a clear, brief definition, especially by explaining how a term differs from related ones. Silva's examples range from a philosophical definition of truth to a long, hostile definition of beauty.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Horismus, Greek for "boundary," gives a clear, brief definition, especially by e
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Defining by difference is efficient: it tells the reader what category the term belongs to and what sets it apart. A definition that leaves out the difference ("a bug is a kind of problem") defines nothing.
+Defining by difference is efficient: it tells the reader what category the term belongs to and what sets it apart. A definition that leaves out the difference ("a bug is a kind of problem") defines nothing. Horismus also misfires when the boundary is drawn against a term nobody would confuse with this one, or when the difference it names is one readers cannot check.
+
+In professional writing it belongs wherever two terms sit close together, such as severity levels or user roles. Define each against its nearest neighbor and give the test a reader can apply to choose between them.
 
 ## Example: definitions by difference
 <!-- type: example -->

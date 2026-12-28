@@ -39,7 +39,9 @@ reviewed_on:
 ## What exordium is
 <!-- type: concept -->
 
-The exordium is the introduction. It announces the subject and purpose and usually builds [ethos](../persuasive-appeals/ethos.md), the speaker's credibility with the audience.
+Exordium is the Latin name for the introduction of a speech. Its Greek name is *prooimion*.
+
+It announces the subject and purpose and usually builds [ethos](../persuasive-appeals/ethos.md), the speaker's credibility with the audience.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -54,14 +56,16 @@ The exordium is the introduction. It announces the subject and purpose and usual
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A good opening tells readers what the text is about, why it matters to them and why they should trust it, quickly. Long warm-ups waste the reader's best attention.
+A good opening tells readers what the text is about, why it matters to them and why they should trust it, quickly. Long warm-ups waste the reader's best attention. An opening also misfires when it spends its credibility on credentials that have nothing to do with the matter at hand.
+
+In a proposal email or a report, put the subject and the purpose in the first sentence. Give only the experience that bears on this decision, in a sentence or two after it.
 
 ## Example: an opening that states the purpose and the credibility
 <!-- type: example -->
 
 A writer opens a proposal email: "I'm writing to propose moving our onboarding docs to the new platform before the spring hiring wave. I led the last migration, and I've checked the plan with IT." In two sentences, the reader knows the subject, the purpose, the timing and why to trust the writer.
 
-The exordium is the introduction, and it builds ethos. This one does it without throat-clearing or credentials beyond what matters. The recipient, a director with 200 unread emails, reads the rest because the first two sentences told them it was worth it.
+The exordium is the introduction, and it builds [ethos](../persuasive-appeals/ethos.md). This one does it without throat-clearing or credentials beyond what matters. The recipient, a director with 200 unread emails, reads the rest because the first two sentences told them it was worth it.
 
 ## Machine rhetorics: the throat-clearing opener
 <!-- type: machine-rhetorics -->

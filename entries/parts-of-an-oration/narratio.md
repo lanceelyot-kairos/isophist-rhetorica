@@ -38,7 +38,9 @@ reviewed_on:
 ## What narratio is
 <!-- type: concept -->
 
-The narratio follows the introduction. The speaker gives an account of what happened and explains the nature of the case. Quintilian adds that it is followed by a *propositio*, a summary of the issues or statement of the charge. Students practiced it in the [narrative](../progymnasmata/progymnasma-narrative.md) exercise.
+Narratio is the Latin name for the statement of facts. Its Greek name is *diegesis*.
+
+It follows the introduction ([exordium](exordium.md)). The speaker gives an account of what happened and explains the nature of the case. Quintilian adds that it is followed by a *propositio*, a summary of the issues or statement of the charge. Students practiced it in the [narrative](../progymnasmata/progymnasma-narrative.md) exercise.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ The narratio follows the introduction. The speaker gives an account of what happ
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The facts section persuades by selection and order even when every fact is true. It works when it gives readers exactly the background they need for the argument that follows.
+The facts section persuades by selection and order even when every fact is true. It works when it gives readers exactly the background they need for the argument that follows. It misfires when it buries the point under history readers do not need, or when its selection is so slanted that readers who know the facts stop trusting the rest.
+
+In a proposal or an incident report, the background section plays this role. Keep it to how things work now, where they break and what that costs, and move the rest to an appendix.
 
 ## Example: background in three sentences
 <!-- type: example -->

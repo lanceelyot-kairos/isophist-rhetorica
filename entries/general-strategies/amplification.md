@@ -36,7 +36,11 @@ reviewed_on:
 ## What amplification is
 <!-- type: concept -->
 
-As a general strategy, amplification names three things. It is a family of figures, gathered here as the [figures of amplification](../figures-of-amplification/figures-of-amplification.md). It is a basic method of [rhetorical pedagogy](../rhetorical-pedagogy/rhetorical-pedagogy.md), closely tied to [copia](../rhetorical-pedagogy/copia.md) and paired with its companion strategy, [abbreviation](abbreviation.md). And it is a general figure by which any subject is expanded. Amplification sometimes carried the narrower sense of heightening emotional appeal, but in the schools it more often meant composing variously on a theme taken from a model.
+Amplification, in Latin *amplificatio*, is also called expansion. Vives called it *dilatatio sermonis*.
+
+As a general strategy, amplification names three things. It is a family of figures, gathered here as the [figures of amplification](../figures-of-amplification/figures-of-amplification.md). It is a basic method of [rhetorical pedagogy](../rhetorical-pedagogy/rhetorical-pedagogy.md), closely tied to [copia](../rhetorical-pedagogy/copia.md) and paired with its companion strategy, [abbreviation](abbreviation.md). And it is a general figure by which any subject is expanded.
+
+Amplification sometimes carried the narrower sense of heightening emotional appeal, but in the schools it more often meant composing variously on a theme taken from a model.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -61,19 +65,21 @@ As a general strategy, amplification names three things. It is a family of figur
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Amplification gives a point the space and weight it deserves. It becomes padding when the expansion serves the writer's word count instead of the reader's understanding.
+Amplification gives a point the space and weight it deserves. It becomes padding when the expansion serves the writer's word count instead of the reader's understanding. Expansion that restates the claim in new words, rather than adding facts, makes a point feel weaker the longer it runs.
+
+In product updates and proposals, amplify the claims readers will act on. Each added sentence should answer a question the reader would ask next, such as how something was measured or who benefits.
 
 ## Example: one claim amplified into a paragraph
 <!-- type: example -->
 
 A product update says: "The new search is faster." A writer amplifies it: "We measured search response on 10,000 real queries. The median dropped from 1.8 seconds to 0.4. The biggest gain is for teams with more than 50,000 documents, who were waiting up to six seconds. Those teams can now search as they type."
 
-Amplification develops a claim so its weight is felt. Each added sentence answers a question the reader would have: how was it measured, how much faster, who benefits most and what can they do now. The amplified version persuades; the one-line version only informs.
+Amplification develops a claim so its weight is felt. Each added sentence answers a question the reader would have: how was it measured, how much faster, who benefits most and what can they do now. The amplified version persuades. The one-line version only informs.
 
 ## Machine rhetorics: amplification as default output
 <!-- type: machine-rhetorics -->
 
-Language models amplify by default, which makes abbreviation the more valuable instruction. But default amplification adds generic detail; real amplification adds the specific facts that answer the reader's next questions.
+Language models amplify by default, which makes [abbreviation](abbreviation.md) the more valuable instruction. But default amplification adds generic detail. Real amplification adds the specific facts that answer the reader's next questions.
 
 **Claim:** Language models amplify by default, which makes abbreviation the more valuable instruction.
 

@@ -29,9 +29,13 @@ reviewed_on:
 ## What the general rhetorical strategies are
 <!-- type: concept -->
 
-Addition, subtraction, transposition and substitution, Quintilian's *quadripartita ratio*, are the four categories of change: basic operations for manipulating and varying discourse at every scale, from letters in a word to whole speeches. The tradition has used them to classify changes to word forms as [stylistic vices](../figures-of-vice/figures-of-vice.md) or as [metaplasm](../metaplasm/metaplasm.md); as ways of generating material in [invention](../canons-of-rhetoric/invention.md); as a map of both tropes and schemes; as exercises for building [copia](../rhetorical-pedagogy/copia.md) (see [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md)); and as methods of [imitation](../rhetorical-pedagogy/imitation.md) that turn a model into something new.
+The general rhetorical strategies are also called the four categories of change, or quadripartite change. Quintilian's Latin name for the four is *quadripartita ratio*.
 
-Silva groups two further strategies with them. [Amplification](amplification.md) expands a subject and [abbreviation](abbreviation.md) condenses it; the pair was a standard exercise in rhetorical schooling. Taken together, these operations offer another way of mapping rhetoric: they show the same habit of mind at work in spelling, syntax, figures and composition.
+[Addition](addition.md), [subtraction](subtraction.md), [transposition](transposition.md) and [substitution](substitution.md) are basic operations for manipulating and varying discourse at every scale, from letters in a word to whole speeches.
+
+The tradition has used them in several ways. They classify changes to word forms as [stylistic vices](../figures-of-vice/figures-of-vice.md) or as [metaplasm](../metaplasm/metaplasm.md). They generate material in [invention](../canons-of-rhetoric/invention.md) and offer a map of both tropes and schemes. They also serve as exercises for building [copia](../rhetorical-pedagogy/copia.md) (see [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md)), and as methods of [imitation](../rhetorical-pedagogy/imitation.md) that turn a model into something new.
+
+Silva groups two further strategies with them. [Amplification](amplification.md) expands a subject and [abbreviation](abbreviation.md) condenses it. The pair was a standard exercise in rhetorical schooling. Taken together, these operations offer another way of mapping rhetoric: they show the same habit of mind at work in spelling, syntax, figures and composition.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -48,7 +52,9 @@ Silva groups two further strategies with them. [Amplification](amplification.md)
 ## Using the set today
 <!-- type: principle -->
 
-The four changes are a complete toolkit for revision: any edit to a sentence is some mix of adding, cutting, moving and swapping. Naming the operation makes revision deliberate. "This sentence needs a transposition" is a more useful note than "this sentence feels off."
+The four changes are a complete toolkit for revision: any edit to a sentence is some mix of adding, cutting, moving and swapping. Naming the operation makes revision deliberate. The scheme misfires when one operation is applied by habit, such as cutting every sentence that could go, without asking what the reader loses.
+
+"This sentence needs a transposition" is a more useful note than "this sentence feels off." In editing and peer review, name the operation each comment asks for, so the writer knows what kind of change to make.
 
 ## Example: four operations on one paragraph
 <!-- type: example -->

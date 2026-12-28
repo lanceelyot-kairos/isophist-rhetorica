@@ -33,7 +33,9 @@ reviewed_on:
 ## What substitution is
 <!-- type: concept -->
 
-Substitution is one of the four [general rhetorical strategies](general-strategies.md): putting one thing in place of another. Many tropes work this way, one word or idea standing in for another, and they are gathered in this collection's [tropes of substitution](../figures-of-substitution/figures-of-substitution.md). In [rhetorical pedagogy](../rhetorical-pedagogy/rhetorical-pedagogy.md) substitution was also a standard method for amplifying and varying a subject (see [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md)).
+Substitution, in Latin *immutatio*, is also called replacement.
+
+It is one of the four [general rhetorical strategies](general-strategies.md): putting one thing in place of another. Many tropes work this way, one word or idea standing in for another, and they are gathered in this collection's [tropes of substitution](../figures-of-substitution/figures-of-substitution.md). In [rhetorical pedagogy](../rhetorical-pedagogy/rhetorical-pedagogy.md) substitution was also a standard method for amplifying and varying a subject (see [rhetorical exercises](../rhetorical-pedagogy/rhetorical-exercises.md)).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Substitution is one of the four [general rhetorical strategies](general-strategi
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Substitution can sharpen (a concrete word for an abstract one) or soften (a [euphemismus](../figures-of-substitution/euphemismus.md) for a harsh word). It misleads when the substitute carries connotations the writer did not intend.
+Substitution can sharpen (a concrete word for an abstract one) or soften (a [euphemismus](../figures-of-substitution/euphemismus.md) for a harsh word). It misleads when the substitute carries connotations the writer did not intend. It also misfires when it swaps a precise term for a vaguer one, so the reader loses the very detail they needed.
+
+In reports and instructions, substitute toward the concrete: a measurement for a category, or a date for "recently." When a softer word stands in for a harsh one, check that the reader can still see what happened.
 
 ## Example: a measurement in place of a category
 <!-- type: example -->

@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[anacephalaeosis]]", "[[accumulatio]]", "[[progymnasma-proverb]]"]
+related: ["[[anacephalaeosis]]", "[[accumulatio]]", "[[progymnasma-proverb]]", "[[gnome]]"]
 domain: stable
 status: draft
 sources:
@@ -37,7 +37,9 @@ reviewed_on:
 ## What epiphonema is
 <!-- type: concept -->
 
-Epiphonema, from Greek for "to speak out upon," gathers what came before into one striking sentence: a pithy, summarizing reflection. It often takes the form of a maxim. Silva's example is the moral that closes Chaucer's Reeve's Tale.
+Epiphonema comes from the Greek for "to speak out upon." Its Latin name is *acclamatio*, and in English it is acclamation.
+
+It gathers what came before into one striking sentence: a pithy, summarizing reflection. It often takes the form of a [maxim](../figures-of-place/maxim.md). Silva's example is the moral that closes Chaucer's Reeve's Tale.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,12 +55,14 @@ Epiphonema, from Greek for "to speak out upon," gathers what came before into on
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A good epiphonema is earned by the passage before it and adds a turn the reader can carry away. Without the passage it is a slogan; repeated at the end of every paragraph it becomes a tic.
+A good epiphonema is earned by the passage before it and adds a turn the reader can carry away. Without the passage it is a slogan. Repeated at the end of every paragraph it becomes a tic.
+
+In a report or case study, save it for the end of a major section or of the whole document, where the evidence for it is already on the page. If the line would make sense without the section, cut it or rewrite it until it depends on what came before.
 
 ## Example: a closing line that holds the lesson
 <!-- type: example -->
 
-A case study about a failed content migration ends: "The tool was never the problem; the missing owner was." One sentence holds the lesson of four pages, which documented how three teams each assumed another was responsible for the migration's content model.
+A case study about a failed content migration ends: "The tool was never the problem. The missing owner was." One sentence holds the lesson of four pages, which documented how three teams each assumed another was responsible for the migration's content model.
 
 Epiphonema gathers what came before into one striking sentence. It works because the case study earned it: every section showed a decision falling between teams. Readers remember the line and repeat it in their own planning meetings. Without the four pages, the line would be an opinion.
 

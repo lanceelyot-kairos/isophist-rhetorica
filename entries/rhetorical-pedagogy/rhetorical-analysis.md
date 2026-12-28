@@ -35,9 +35,13 @@ reviewed_on:
 ## What rhetorical analysis is
 <!-- type: concept -->
 
-Within [rhetorical pedagogy](rhetorical-pedagogy.md), analysis of strong models made intelligent [imitation](imitation.md) possible; it is the counterpart of genesis, composing one's own work. It starts with choosing the model, with an eye to content and especially to style (see [content and form](../encompassing-terms/content-and-form.md)). Much ancient and Renaissance criticism was really an argument over which authors deserved imitating; Demosthenes in Greek and Cicero in Latin stayed at the center.
+Rhetorical analysis, in Latin *analysis*, is also called the analysis of models.
 
-A passage could be read three ways. Grammatically, students parsed it into parts of speech and checked agreement. Logically, they traced its arguments and [topics of invention](../topics-of-invention/topics-of-invention.md). Rhetorically, they named its tropes and figures, its arrangement, its rhythm and its style.
+Within [rhetorical pedagogy](rhetorical-pedagogy.md), analysis of strong models made intelligent [imitation](imitation.md) possible. It is the counterpart of genesis, composing one's own work. It starts with choosing the model, with an eye to content and especially to style (see [content and form](../encompassing-terms/content-and-form.md)).
+
+Much ancient and Renaissance criticism was really an argument over which authors deserved imitating. Demosthenes in Greek and Cicero in Latin stayed at the center.
+
+A passage could be read three ways. Grammatically, students parsed it into parts of speech and checked agreement. Logically, they traced its arguments and [topics of invention](../topics-of-invention/topics-of-invention.md). Rhetorically, they named its tropes and figures, its [arrangement](../canons-of-rhetoric/arrangement.md), its rhythm and its style.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -63,14 +67,16 @@ A passage could be read three ways. Grammatically, students parsed it into parts
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Analysis pays off only when it feeds composing. Naming a figure is useful because the name lets a student find and use it again, which is why the copybook mattered as much as the marked text.
+Analysis pays off only when it feeds composing. Naming a figure is useful because the name lets a student find and use it again, which is why the copybook mattered as much as the marked text. Analysis misfires when it becomes an end in itself, producing labels and lists that never reach the student's own drafts.
+
+In a workplace, studying strong documents pays off when the writer turns what they found into a pattern for the next draft. The order of information in a release note that readers praised is worth more as a template than as a set of observations.
 
 ## Example: marking up a strong model
 <!-- type: example -->
 
 A team lead hands a junior writer three release notes that the support team praised. The writer marks each one: a one-line summary first, the affected users named in the second sentence, the steps to take as a numbered list and no more than one sentence of background. The writer then drafts the next release note in the same pattern.
 
-Rhetorical analysis of strong models makes intelligent imitation possible. The junior writer could have copied the release notes; marking them shows why they work, which lets the writer handle a release that looks nothing like the models. The writer's first release note needs two edits instead of the usual ten.
+Rhetorical analysis of strong models makes intelligent [imitation](imitation.md) possible. The junior writer could have copied the release notes. Marking them shows why they work, which lets the writer handle a release that looks nothing like the models. The writer's first release note needs two edits instead of the usual ten.
 
 ## Machine rhetorics: models as analysts
 <!-- type: machine-rhetorics -->
@@ -79,7 +85,7 @@ Language models are useful rhetorical analysts as long as the writer supplies th
 
 **Claim:** Language models are useful rhetorical analysts as long as the writer supplies the vocabulary.
 
-**Grounds:** Asking a model to "analyze this text" yields generic praise; asking it to identify the figures, the topics of invention and the arrangement, using the names in this collection, yields an analysis the writer can check and reuse. The named terms work like the old copybook headings, giving the output a structure.
+**Grounds:** Asking a model to "analyze this text" yields generic praise. Asking it to identify the figures, the [topics of invention](../topics-of-invention/topics-of-invention.md) and the arrangement, using the names in this collection, yields an analysis the writer can check and reuse. The named terms work like the old copybook headings, giving the output a structure.
 
 The block below applies rhetorical analysis inside a larger prompt that already states the task.
 

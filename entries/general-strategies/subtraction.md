@@ -33,7 +33,11 @@ reviewed_on:
 ## What subtraction is
 <!-- type: concept -->
 
-Subtraction is one of the four [general rhetorical strategies](general-strategies.md) for changing discourse. It takes something out. In word forms it cuts letters or syllables; in phrasing it drops words or connectives; in thought it can reduce something by naming it with less than it deserves, as [meiosis](../figures-of-definition/meiosis.md) does, which Silva counts as semantic subtraction.
+Subtraction, in Latin *detractio* or *subtrahendo*, is also called cutting or omission.
+
+It is one of the four [general rhetorical strategies](general-strategies.md) for changing discourse. It takes something out.
+
+In word forms it cuts letters or syllables. In phrasing it drops words or connectives. In thought it can reduce something by naming it with less than it deserves, as [meiosis](../figures-of-definition/meiosis.md) does, which Silva counts as semantic subtraction.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -51,7 +55,9 @@ Subtraction is one of the four [general rhetorical strategies](general-strategie
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Subtraction sharpens and speeds a passage. It fails when it cuts what the reader needed, which produces obscurity, and when reduction belittles where respect was due.
+Subtraction sharpens and speeds a passage. It fails when it cuts what the reader needed, which produces obscurity, and when reduction belittles where respect was due. Cutting a condition or a warning can turn a correct instruction into a wrong one.
+
+In instructions and reports, cut the scaffolding first, such as "in order to" and "the process of." Then read the short version as the reader would, and restore anything they need to act.
 
 ## Example: cutting to the step
 <!-- type: example -->

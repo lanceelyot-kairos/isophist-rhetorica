@@ -16,7 +16,7 @@ follows: ["[[refutatio]]"]
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[pathos]]", "[[epanodos]]"]
+related: ["[[pathos]]", "[[epanodos]]", "[[figures-of-summary]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,9 @@ reviewed_on:
 ## What peroratio is
 <!-- type: concept -->
 
-The peroratio concludes the oration. It conventionally appeals through [pathos](../persuasive-appeals/pathos.md) and often includes a summing up, using the figures of summary.
+Peroratio is the Latin name for the conclusion of an oration. Its Greek name is *epilogos*.
+
+It conventionally appeals through [pathos](../persuasive-appeals/pathos.md) and often includes a summing up, using the [figures of summary](../figures-of-summary/figures-of-summary.md).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ The peroratio concludes the oration. It conventionally appeals through [pathos](
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A conclusion should leave readers knowing what to do or feel next. A recap alone rarely moves anyone; a recap with a clear ask does.
+A conclusion should leave readers knowing what to do or feel next. A recap alone rarely moves anyone. A recap with a clear ask does. The appeal to feeling misfires when it is out of scale with the matter, such as an urgent plea at the end of a routine request.
+
+In a proposal or a recommendation, end with the decision needed, its deadline and what happens if it waits. Keep any summary short enough that the ask is the last thing the reader sees.
 
 ## Example: a close that names the decision
 <!-- type: example -->

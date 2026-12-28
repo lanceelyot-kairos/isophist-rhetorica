@@ -37,7 +37,9 @@ reviewed_on:
 ## What synathroesmus is
 <!-- type: concept -->
 
-Synathroesmus, Greek for "a collection," has two senses in Silva Rhetoricae. It is a heaping up of many words or expressions, either alike in meaning (like [synonymia](../figures-of-repetition/synonymia.md)) or not (like [congeries](../figures-of-pathos/congeries.md)). It is also a gathering of points scattered through a speech (like [accumulatio](accumulatio.md)). Puttenham called it "the heaping figure."
+Synathroesmus comes from the Greek for "a collection." It is also spelled synathroismos. Its Latin name is *frequentatio*, and Puttenham called it "the heaping figure."
+
+It has two senses in Silva Rhetoricae. It is a heaping up of many words or expressions, either alike in meaning (like [synonymia](../figures-of-repetition/synonymia.md)) or not (like [congeries](../figures-of-pathos/congeries.md)). It is also a gathering of points scattered through a speech (like [accumulatio](accumulatio.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,12 +53,14 @@ Synathroesmus, Greek for "a collection," has two senses in Silva Rhetoricae. It 
 | Related | [Accumulatio](accumulatio.md), [synonymia](../figures-of-repetition/synonymia.md), [congeries](../figures-of-pathos/congeries.md), [anacephalaeosis](anacephalaeosis.md) |
 
 > [!note] For Lance
-> Synathroesmus overlaps with accumulatio (second sense) and with synonymia and congeries (first sense). It is kept as its own entry because Silva gives it two senses; say if you would rather merge it.
+> Synathroesmus overlaps with accumulatio (second sense) and with synonymia and congeries (first sense). It is kept as its own entry because Silva gives it two senses. Say if you would rather merge it.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Heaping works when the pile creates momentum or a sense of abundance. It fails when the reader stops distinguishing the items.
+Heaping works when the pile creates momentum or a sense of abundance. It fails when the reader stops distinguishing the items. A heap of near synonyms adds length without adding anything to see, and a heap with no point after it leaves the reader unsure why it was there.
+
+In a status report or a planning document, use a heap to make a scale felt, then follow it at once with the numbers. Make each item a different kind of thing, so the list shows variety as well as size.
 
 ## Example: a heap that makes the scale felt
 <!-- type: example -->

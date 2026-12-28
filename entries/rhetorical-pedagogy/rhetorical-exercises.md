@@ -35,6 +35,8 @@ reviewed_on:
 ## What rhetorical exercises is
 <!-- type: concept -->
 
+Rhetorical exercises go by the Latin *exercitatio*, and the kinds that rework a model are also called variation exercises.
+
 Rhetoric has always been practical, and since the Sophists it has supplied exercises to prepare students to speak and write. Practice speeches dominate: the [progymnasmata](../progymnasmata/progymnasmata.md), fourteen preliminary exercises in the skills a full speech needs, and [declamation](declamation.md), complete practice orations. Both rest on [imitation](imitation.md) and close [rhetorical analysis](rhetorical-analysis.md) of models, from which students gathered commonplaces, descriptions, maxims and figures to reuse.
 
 Alongside the speeches ran exercises in imitation, [amplification](../general-strategies/amplification.md) and variation, used both before practice speeches and to polish them. These draw on the four categories of change in [general rhetorical strategies](../general-strategies/general-strategies.md): change the content of a model while keeping its form, or change its form while keeping its content.
@@ -66,7 +68,11 @@ Alongside the speeches ran exercises in imitation, [amplification](../general-st
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Each exercise isolates one kind of control. Paraphrase trains saying the same thing differently; epitome trains finding what matters; metaphrasis trains genre awareness. Double translation is the oldest form of the round trip that tests whether meaning survives a change of form.
+Each exercise isolates one kind of control. Paraphrase trains saying the same thing differently. Epitome trains finding what matters, and metaphrasis trains genre awareness.
+
+Double translation is the oldest form of the round trip that tests whether meaning survives a change of form. The exercises misfire when they are done as drills with no reader in mind, so the versions differ in wording but not in what they do.
+
+In professional writing the same exercises turn up whenever one source has to serve several audiences. Condensing a report into an email or a banner shows which point matters most, and that point often belongs at the top of the original too.
 
 ## Example: one memo, three metaphrases
 <!-- type: example -->

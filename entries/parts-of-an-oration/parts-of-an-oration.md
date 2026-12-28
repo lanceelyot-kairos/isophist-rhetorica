@@ -30,7 +30,9 @@ reviewed_on:
 ## What the parts of an oration are
 <!-- type: concept -->
 
-The classical oration had six parts, the core of the canon of [arrangement](../canons-of-rhetoric/arrangement.md). Each had its job, and Cicero matched appeals to them: establish credibility in the introduction, argue through the middle, move the audience at the end.
+The parts of an oration, in Latin *partes orationis*, are also called the parts of a speech.
+
+The classical oration had six parts, the core of the canon of [arrangement](../canons-of-rhetoric/arrangement.md). Each had its job, and Cicero matched [appeals](../persuasive-appeals/persuasive-appeals.md) to them: establish credibility in the introduction, argue through the middle, move the audience at the end.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -47,12 +49,16 @@ The classical oration had six parts, the core of the canon of [arrangement](../c
 ## Using the set today
 <!-- type: principle -->
 
+The order works because each part answers the question a listener has at that point: what is this, what happened, what will you argue, why should I believe it, what about the other side, and what now. It misfires when it is followed by rote, so a short message carries six parts it does not need.
+
 Many professional genres still follow this order: a proposal's background, scope, justification, risks and call to action map closely onto it. The order is a default, not a rule, and documents for busy readers often move the conclusion to the top.
 
 ## Example: a proposal in six parts
 <!-- type: example -->
 
-A proposal for a new documentation platform follows the classical parts. The [exordium](exordium.md) states the purpose and the writer's credibility in two sentences. The [narratio](narratio.md) describes the current process and its cost. The [partitio](partitio.md) lists three findings. The [confirmatio](confirmatio.md) gives the evidence. The [refutatio](refutatio.md) answers the cost and disruption objections. The [peroratio](peroratio.md) names the decision and its deadline.
+A proposal for a new documentation platform follows the classical parts. The [exordium](exordium.md) states the purpose and the writer's credibility in two sentences. The [narratio](narratio.md) describes the current process and its cost. The [partitio](partitio.md) lists three findings.
+
+The [confirmatio](confirmatio.md) gives the evidence. The [refutatio](refutatio.md) answers the cost and disruption objections. The [peroratio](peroratio.md) names the decision and its deadline.
 
 The parts give a persuasive document its skeleton. Each has its own job, and a proposal that skips one leaves a question unanswered.
 

@@ -33,7 +33,9 @@ reviewed_on:
 ## What addition is
 <!-- type: concept -->
 
-Addition is one of the four [general rhetorical strategies](general-strategies.md) for changing discourse. It puts something in, at any level from a syllable to a whole section. It is closely related to [amplification](amplification.md) and often used as a synonym for it.
+Addition, in Latin *adiectio* or *addendo*, is also simply called adding.
+
+It is one of the four [general rhetorical strategies](general-strategies.md) for changing discourse. It puts something in, at any level from a syllable to a whole section. It is closely related to [amplification](amplification.md) and often used as a synonym for it.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Addition is one of the four [general rhetorical strategies](general-strategies.m
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Addition emphasizes, clarifies and slows a reader down. It misfires when it adds without purpose; the tradition's names for that are [pleonasm](../figures-of-repetition/pleonasm.md) and [periergia](../figures-of-vice/periergia.md).
+Addition emphasizes, clarifies and slows a reader down. It misfires when it adds without purpose. The tradition's names for that are [pleonasm](../figures-of-repetition/pleonasm.md) and [periergia](../figures-of-vice/periergia.md).
+
+In instructions and checklists, add the step or condition people skip, at the point where they will read it. Before adding a qualifier or an example, ask what the reader would miss without it.
 
 ## Example: adding the step people skip
 <!-- type: example -->
