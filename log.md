@@ -38,3 +38,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-22 | Claude | Added review-log/ with one file per review day (2026-12-21, 2026-12-22); rule in AGENTS.md; folder excluded from Pages.
 2026-12-22 | Claude | Deliberative oratory: applied Lance's review (expanded opening with five subjects and special-topics tables, suasoria link, release-weekend fix); marked reviewed; review-log updated.
 2026-12-23 | Claude | Epideictic oratory: applied Lance's review (Latin name, special-topics link, expanded principle, two sources); marked reviewed; review-log/2026-12-23.md added.
+2026-12-28 | Claude | Judicial oratory, Canons of rhetoric (set) and Arrangement: applied Lance's reviews from 2026-12-24, 12-25 and 12-28 with sources (O'Connell 2017; Holmes on Brooke 2010; Leon 2023); marked reviewed; review-log files added.
