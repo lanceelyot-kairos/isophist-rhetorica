@@ -34,7 +34,9 @@ reviewed_on:
 ## What amphibologia is
 <!-- type: concept -->
 
-Amphibologia, from the Greek for "thrown on both sides," is ambiguity of grammatical structure, often caused by mispunctuation. Silva gives no example; the classic one is a sentence that parses two ways, such as "Let's eat, Grandma" against "Let's eat Grandma." Where [acyrologia](acyrologia.md) is the wrong word, amphibologia is the right words in a structure that allows two readings.
+Amphibologia comes from the Greek for "thrown on both sides." It is also called *amphibology*, its Latin name is *ambiguitas*, and in English it is the ambiguous.
+
+It is ambiguity of grammatical structure, often caused by mispunctuation. Silva gives no example. The classic one is a sentence that parses two ways, such as "Let's eat, Grandma" against "Let's eat Grandma." Where [acyrologia](acyrologia.md) is the wrong word, amphibologia is the right words in a structure that allows two readings.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Amphibologia, from the Greek for "thrown on both sides," is ambiguity of grammat
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Structural ambiguity hides from the writer, who knows the intended reading, and trips the reader, who does not. It matters most where readers act on the text: instructions, policies, contracts.
+Structural ambiguity hides from the writer, who knows the intended reading, and trips the reader, who does not. It matters most where readers act on the text: instructions, policies, contracts. Rereading rarely catches it, because the writer's own reading comes first every time.
+
+In a procedure or policy, attach each condition to its own action, one sentence per condition. Asking someone who did not write the text to say what it tells them to do is a quick test.
 
 ## Example: a step that parses two ways
 <!-- type: example -->

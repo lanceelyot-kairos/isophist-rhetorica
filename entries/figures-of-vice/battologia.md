@@ -33,7 +33,9 @@ reviewed_on:
 ## What battologia is
 <!-- type: concept -->
 
-Battologia, Greek for "vain repetition," is the fault of repeating without purpose. Silva gives only the definition. The word is the one used in the Greek of Matthew 6:7, where the King James Version renders it "use not vain repetitions." It belongs with [tautologia](../figures-of-repetition/tautologia.md) and [homiologia](../figures-of-repetition/homiologia.md) among the repetition vices, and stands as the fault that the deliberate repetition figures avoid.
+Battologia comes from the Greek for "vain repetition," which is also its English name. The word is the one used in the Greek of Matthew 6:7, where the King James Version renders it "use not vain repetitions."
+
+It is the fault of repeating without purpose. Silva gives only the definition. It belongs with [tautologia](../figures-of-repetition/tautologia.md) and [homiologia](../figures-of-repetition/homiologia.md) among the repetition vices, and stands as the fault that the deliberate repetition figures avoid.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Battologia, Greek for "vain repetition," is the fault of repeating without purpo
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Repetition earns its place when each return adds emphasis, structure or a new angle. Battologia is repetition that adds nothing, and readers feel it as being talked at.
+Repetition earns its place when each return adds emphasis, structure or a new angle. Battologia is repetition that adds nothing, and readers feel it as being talked at. It shows most in short texts, where a repeated phrase is easy to spot and the reader starts to ask why it keeps coming back.
+
+In a status update or report, say each point once and attach the evidence to it. A point that seems to need repeating usually needs a fact instead.
 
 ## Example: "on track" three times
 <!-- type: example -->

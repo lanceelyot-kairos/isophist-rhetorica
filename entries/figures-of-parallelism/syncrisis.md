@@ -33,7 +33,9 @@ reviewed_on:
 ## What syncrisis is
 <!-- type: concept -->
 
-Syncrisis, from the Greek for "to compare," sets two things side by side in parallel clauses to compare and contrast them: "We support the victory; they decry the cost." It is the sentence-level form of the progymnasmata exercise in [comparison](../progymnasmata/progymnasma-comparison.md), whose Greek name is also syncrisis.
+Syncrisis comes from the Greek for "to compare." In English it is comparison.
+
+It sets two things side by side in parallel clauses to compare and contrast them: "We support the victory; they decry the cost." It is the sentence-level form of the [progymnasmata](../progymnasmata/progymnasmata.md) exercise in [comparison](../progymnasmata/progymnasma-comparison.md), whose Greek name is also syncrisis.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Syncrisis, from the Greek for "to compare," sets two things side by side in para
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Parallel clauses make a comparison easy to read, which helps a fair comparison and also makes an unfair one persuasive. The test is whether the two clauses compare the same kind of thing.
+Parallel clauses make a comparison easy to read, which helps a fair comparison and also makes an unfair one persuasive. The test is whether the two clauses compare the same kind of thing. Setting one side's strength against a weakness of a different kind on the other side looks balanced and is not.
+
+In a competitive brief, proposal or decision memo, syncrisis works best on the one difference that decides the case. Put that difference in parallel clauses and move the rest to a table.
 
 ## Example: one difference in parallel form
 <!-- type: example -->

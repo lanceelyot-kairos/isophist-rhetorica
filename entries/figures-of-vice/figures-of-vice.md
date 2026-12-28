@@ -31,7 +31,9 @@ reviewed_on:
 ## What the stylistic vices are
 <!-- type: concept -->
 
-The tradition built a large vocabulary for faults of style. Silva explains that these terms differ from most figures: they do not name a change in meaning or arrangement, but a judgment about one. Their accuracy depends on context and purpose. Every aspect of style has a vice and a matching virtue, and the same wording can count as one or the other. All figurative language departs from ordinary usage; when the departure fits the occasion it is eloquence, and when it does not it is a vice.
+The tradition built a large vocabulary for faults of style. Silva explains that these terms differ from most figures: they do not name a change in meaning or arrangement, but a judgment about one. Their accuracy depends on context and purpose.
+
+Every aspect of style has a vice and a matching [virtue](../canons-of-rhetoric/virtues-of-style.md), and the same wording can count as one or the other. All figurative language departs from ordinary usage. When the departure fits the occasion it is eloquence, and when it does not it is a vice.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -58,12 +60,14 @@ The tradition built a large vocabulary for faults of style. Silva explains that 
 | [Heterogenium](heterogenium.md) | Changing the subject to dodge an issue |
 | [Parrhesia](parrhesia.md) | Frank speech, sometimes counted a vice |
 
-Silva also lists these, filed in other sets here: [tautologia](../figures-of-repetition/tautologia.md), [pleonasm](../figures-of-repetition/pleonasm.md), [paroemion](../figures-of-repetition/paroemion.md) and [homiologia](../figures-of-repetition/homiologia.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)), with [homoeoprophoron](../figures-of-repetition/homoeoprophoron.md) as a stub; [hypallage](../figures-of-order/hypallage.md) and [cacosyntheton](../figures-of-order/cacosyntheton.md) ([figures of order](../figures-of-order/figures-of-order.md)); [solecism](../figures-of-grammar/solecism.md) ([figures of grammar](../figures-of-grammar/figures-of-grammar.md)); and [epenthesis](../metaplasm/epenthesis.md) ([metaplasm](../metaplasm/metaplasm.md)).
+Silva also lists vices that this collection files in other sets. [Tautologia](../figures-of-repetition/tautologia.md), [pleonasm](../figures-of-repetition/pleonasm.md), [paroemion](../figures-of-repetition/paroemion.md) and [homiologia](../figures-of-repetition/homiologia.md) are in the [figures of repetition](../figures-of-repetition/figures-of-repetition.md), with [homoeoprophoron](../figures-of-repetition/homoeoprophoron.md) as a stub. [Hypallage](../figures-of-order/hypallage.md) and [cacosyntheton](../figures-of-order/cacosyntheton.md) are in the [figures of order](../figures-of-order/figures-of-order.md). [Solecism](../figures-of-grammar/solecism.md) is in the [figures of grammar](../figures-of-grammar/figures-of-grammar.md), and [epenthesis](../metaplasm/epenthesis.md) is in [metaplasm](../metaplasm/metaplasm.md).
 
 ## Using the set today
 <!-- type: principle -->
 
-Naming a vice turns a vague sense that something reads badly into a diagnosis with a fix. Because a vice is a judgment relative to purpose, the same name can describe a deliberate effect in one text and a fault in another; the question is always whether the departure from ordinary usage served the reader.
+Naming a vice turns a vague sense that something reads badly into a diagnosis with a fix. Because a vice is a judgment relative to purpose, the same name can describe a deliberate effect in one text and a fault in another. The question is always whether the departure from ordinary usage served the reader.
+
+In an editing pass, the names give a reviewer and a writer a shared vocabulary. A comment that says "[perissologia](perissologia.md): cut the preamble" is quicker to act on than "this feels long."
 
 ## Example: a revision pass through the vices
 <!-- type: example -->

@@ -34,7 +34,11 @@ reviewed_on:
 ## What insinuatio is
 <!-- type: concept -->
 
-Insinuatio, Latin for "winning sympathy," is a method for securing goodwill in the [exordium](../parts-of-an-oration/exordium.md). Silva gives a brief definition citing Quintilian. Classical rhetoric distinguished two openings: the direct opening (principium) for an audience that is already receptive, and insinuatio for an audience that is hostile, tired or offended by the cause. Insinuatio approaches indirectly, by a story, a concession or a shared concern, and arrives at the speaker's position only once the audience is listening.
+Insinuatio comes from the Latin for "winning sympathy." In English it is the subtle approach.
+
+It is a method for securing goodwill in the [exordium](../parts-of-an-oration/exordium.md). Silva gives a brief definition citing Quintilian. Classical rhetoric distinguished two openings: the direct opening (principium) for an audience that is already receptive, and insinuatio for an audience that is hostile, tired or offended by the cause.
+
+Insinuatio approaches indirectly, by a story, a concession or a shared concern, and arrives at the speaker's position only once the audience is listening.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +54,9 @@ Insinuatio, Latin for "winning sympathy," is a method for securing goodwill in t
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A hostile audience resists a speaker who states their case at once. An indirect opening earns a hearing first, and it fails if the audience feels manipulated when the real point arrives.
+A hostile audience resists a speaker who states their case at once. An indirect opening earns a hearing first, and it fails if the audience feels manipulated when the real point arrives. The longer the approach runs before the point appears, the greater that risk.
+
+In a proposal or talk to a skeptical team, insinuatio often starts from a problem the audience already feels. Let them name the need, show how the proposal meets it, and state the proposal plainly once you reach it.
 
 ## Example: an indirect opening for a hostile room
 <!-- type: example -->

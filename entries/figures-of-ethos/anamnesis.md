@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[progymnasma-chreia]]", "[[apothegm]]", "[[gnome]]", "[[paroemia]]"]
+related: ["[[progymnasma-chreia]]", "[[apothegm]]", "[[gnome]]", "[[paroemia]]", "[[topic-testimony]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What anamnesis is
 <!-- type: concept -->
 
-Anamnesis, from the Greek for "to put in mind again," calls past matters to memory. More narrowly, it cites a past author from memory: "Was it not Socrates who said the unexamined life is not worth living?" Silva files it among the [figures of ethos](figures-of-ethos.md), since recalling received wisdom shows that the speaker knows the tradition. It connects to the topic of authorities and to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise built on a remembered saying or deed.
+Anamnesis comes from the Greek for "to put in mind again." Its Latin names are *recollectio* and *recordatio*, and in English it is remembrance.
+
+It calls past matters to memory. More narrowly, it cites a past author from memory: "Was it not Socrates who said the unexamined life is not worth living?" Silva files it among the [figures of ethos](figures-of-ethos.md), since recalling received wisdom shows that the speaker knows the tradition. It connects to the [topic of authorities](../topics-of-invention/topic-testimony.md) and to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise built on a remembered saying or deed.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ Anamnesis, from the Greek for "to put in mind again," calls past matters to memo
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Recalling an authority lends the speaker some of that authority, and doing it from memory suggests the knowledge is the speaker's own. It misfires when the quotation is wrong or misattributed, because then the same move exposes the gap it was meant to cover.
+Recalling an authority lends the speaker some of that authority, and doing it from memory suggests the knowledge is the speaker's own. It misfires when the quotation is wrong or misattributed, because then the same move exposes the gap it was meant to cover. It also misfires when the authority has no bearing on the question, so that a famous name stands in for an argument.
+
+In workplace writing anamnesis usually appears as a recalled study, standard or senior colleague offered to justify a practice. Readers accept it when they can trace the source and see how it applies to the case in front of them.
 
 ## Example: recalling an authority for a rule
 <!-- type: example -->

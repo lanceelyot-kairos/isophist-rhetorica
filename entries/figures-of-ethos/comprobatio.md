@@ -33,7 +33,9 @@ reviewed_on:
 ## What comprobatio is
 <!-- type: concept -->
 
-Comprobatio, Latin for "full approval," approves and commends a virtue, especially one the hearers have. Silva also gives the name conciliatio and points to [ethos](../persuasive-appeals/ethos.md). Praising the audience's virtue does two things at once. It wins goodwill, and it sets a standard the audience will want to keep meeting for the rest of the speech.
+Comprobatio comes from the Latin for "full approval." It is also called *conciliatio*, and in English approval or commendation.
+
+It approves and commends a virtue, especially one the hearers have, and it draws on [ethos](../persuasive-appeals/ethos.md). Praising the audience's virtue does two things at once. It wins goodwill, and it sets a standard the audience will want to keep meeting for the rest of the speech.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Comprobatio, Latin for "full approval," approves and commends a virtue, especial
 ## When it works and when it misfires
 <!-- type: principle -->
 
-People act to stay consistent with the virtues they have been credited with. Commendation that is specific and earned binds the audience to that virtue; commendation that is generic reads as flattery.
+People act to stay consistent with the virtues they have been credited with. Commendation that is specific and earned binds the audience to that virtue. Commendation that is generic reads as flattery. It also misfires when the praised virtue has nothing to do with what the speaker asks next, because the audience then hears the compliment as a setup.
+
+At work, comprobatio fits the opening of a meeting or memo that asks a team for something hard. Name a habit the team has actually shown, give one instance, and tie it to the request.
 
 ## Example: praise that sets a standard
 <!-- type: example -->

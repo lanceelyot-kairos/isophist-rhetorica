@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[insinuatio]]", "[[comprobatio]]", "[[exordium]]", "[[philophronesis]]"]
+related: ["[[insinuatio]]", "[[comprobatio]]", "[[exordium]]", "[[philophronesis]]", "[[epanorthosis]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What protherapeia is
 <!-- type: concept -->
 
-Protherapeia, from the Greek *pro*, "before," and *therapeia*, "service," prepares an audience for what is coming with conciliating words. If what is coming will shock, Silva calls the figure prodiorthosis. Silva's example is Paul on Mars Hill, who opens his speech to the Athenians with "Ye men of Athens, I perceive that in all things ye are very religious" (Acts 17:22) before telling them their altar to an unknown god points to the God he preaches. Securing goodwill was a standard part of the [exordium](../parts-of-an-oration/exordium.md).
+Protherapeia comes from the Greek *pro*, "before," and *therapeia*, "service." It is also called *proepiplexis*, and in English conciliation.
+
+It prepares an audience for what is coming with conciliating words. If what is coming will shock, the figure is called prodiorthosis (see [epanorthosis](../figures-of-pathos/epanorthosis.md)). Silva's example is Paul on Mars Hill, who opens his speech to the Athenians with "Ye men of Athens, I perceive that in all things ye are very religious" (Acts 17:22) before telling them their altar to an unknown god points to the God he preaches. Securing goodwill was a standard part of the [exordium](../parts-of-an-oration/exordium.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Protherapeia, from the Greek *pro*, "before," and *therapeia*, "service," prepar
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An audience that has just been treated fairly listens more charitably to what follows. Paul's opening works because it is true and because it becomes the bridge to his argument.
+An audience that has just been treated fairly listens more charitably to what follows. Paul's opening works because it is true and because it becomes the bridge to his argument. Conciliation that the argument never returns to is only a pleasantry, and an audience that senses flattery listens less charitably, not more.
+
+At work, protherapeia suits a proposal that replaces or criticizes something the audience built or still values. Credit what the old approach got right, then use that credit as the starting point for the change.
 
 ## Example: honoring the old work before replacing it
 <!-- type: example -->

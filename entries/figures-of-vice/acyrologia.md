@@ -37,7 +37,11 @@ reviewed_on:
 ## What acyrologia is
 <!-- type: concept -->
 
-Acyrologia, from the Greek for "speech without authority," is an incorrect use of words, especially a word that sounds like the intended one but means something far different. Malapropisms are a kind of acyrologia. Silva's example is a Gary Larson cartoon in which a dog brags that it is "going to get tutored," mistaking "tutored" for "neutered." Silva sets it beside [paronomasia](../figures-of-wordplay/paronomasia.md): both put sound-alike words in the wrong place, but the pun is deliberate and acyrologia is not. [Cacozelia](cacozelia.md) is a kind of acyrologia driven by the wish to sound learned.
+Acyrologia comes from the Greek for "speech without authority." It is also spelled *acirilogia*, its Latin name is *improprietas*, and in English it is malapropism.
+
+It is an incorrect use of words, especially a word that sounds like the intended one but means something far different. Malapropisms are a kind of acyrologia. Silva's example is a Gary Larson cartoon in which a dog brags that it is "going to get tutored," mistaking "tutored" for "neutered."
+
+Silva sets it beside [paronomasia](../figures-of-wordplay/paronomasia.md): both put sound-alike words in the wrong place, but the pun is deliberate and acyrologia is not. [Cacozelia](cacozelia.md) is a kind of acyrologia driven by the wish to sound learned.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +58,9 @@ Acyrologia, from the Greek for "speech without authority," is an incorrect use o
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A wrong word that sounds right slips past the writer and stops the reader, who now has to guess the intent. The cost rises with the stakes: in instructions or contracts, a malapropism can change what someone does.
+A wrong word that sounds right slips past the writer and stops the reader, who now has to guess the intent. The cost rises with the stakes: in instructions or contracts, a malapropism can change what someone does. Because the wrong word is a real word, spell check passes it, and a hurried reviewer may too.
+
+In workplace writing the usual culprits are pairs like affect and effect or principal and principle. A short list of known sound-alikes on a pre-publish checklist catches many of them.
 
 ## Example: a sound-alike that changes the meaning
 <!-- type: example -->

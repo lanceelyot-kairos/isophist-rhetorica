@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[charientismus]]", "[[protherapeia]]", "[[euche]]"]
+related: ["[[charientismus]]", "[[protherapeia]]", "[[euche]]", "[[ethos]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What philophronesis is
 <!-- type: concept -->
 
-Philophronesis, from the Greek *philophroneomai*, "to show kindness," pacifies an adversary with mild speech or promises. Silva gives only the definition. It is the ethos figure of de-escalation. The speaker answers hostility with gentleness, which lowers the temperature and shows the audience who is behaving reasonably.
+Philophronesis comes from the Greek *philophroneomai*, "to show kindness." In English it can be called kind pacification.
+
+It pacifies an adversary with mild speech or promises. Silva gives only the definition. It is the [ethos](../persuasive-appeals/ethos.md) figure of de-escalation. The speaker answers hostility with gentleness, which lowers the temperature and shows the audience who is behaving reasonably.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,16 @@ Philophronesis, from the Greek *philophroneomai*, "to show kindness," pacifies a
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Mild answers to anger make continued anger look unreasonable. Promises add substance to the mildness, and a promise that is not kept turns the figure into a stalling tactic.
+Mild answers to anger make continued anger look unreasonable. Promises add substance to the mildness, and a promise that is not kept turns the figure into a stalling tactic. Mildness with nothing behind it calms the moment and then reads as evasion.
+
+In a support reply or an answer to an angry colleague, philophronesis pairs an acknowledgment with a specific commitment. Say what has been done, what happens next and when the person will hear back.
 
 ## Example: mild words and a concrete promise
 <!-- type: example -->
 
 A customer has written three angry emails about a billing error that charged them twice. The support agent replies with philophronesis: "You're right to be frustrated, and I would be too. I've refunded the duplicate charge, which will show on your card in three to five days, and I've moved your account to our senior team. I'll write again by noon tomorrow to confirm the refund has gone through."
 
-The reply calms the customer with mild words and a concrete promise. The acknowledgment lowers the temperature; the refund and the deadline give the customer something to hold the company to. The customer's next email is a thank-you.
+The reply calms the customer with mild words and a concrete promise. The acknowledgment lowers the temperature. The refund and the deadline give the customer something to hold the company to. The customer's next email is a thank-you.
 
 ## Machine rhetorics: soothing without the promise
 <!-- type: machine-rhetorics -->

@@ -38,7 +38,11 @@ reviewed_on:
 ## What parrhesia is
 <!-- type: concept -->
 
-Parrhesia, from the Greek for "saying everything," is either speaking candidly or asking forgiveness for speaking so. The *Rhetorica ad Herennium* calls it *licentia* and describes the speaker who tells powerful listeners an unwelcome truth, sometimes softening it afterward. Silva's example is Jesus's answer to the Pharisees who warned him about Herod: "Go ye, and tell that fox." Silva notes it is sometimes considered a vice, and links it to [ethos](../persuasive-appeals/ethos.md). Puttenham called it "the licentious." Later thinkers, Foucault among them, made parrhesia a central idea about truth-telling at personal risk.
+Parrhesia comes from the Greek for "saying everything." It is also spelled *parresia* or *parisia*. The *Rhetorica ad Herennium* calls it *licentia*, and Puttenham called it "the licentious."
+
+It is either speaking candidly or asking forgiveness for speaking so. The *Rhetorica ad Herennium* describes the speaker who tells powerful listeners an unwelcome truth, sometimes softening it afterward. Silva's example is Jesus's answer to the Pharisees who warned him about Herod: "Go ye, and tell that fox."
+
+It is sometimes considered a vice, and it draws on [ethos](../persuasive-appeals/ethos.md). Later thinkers, Foucault among them, made parrhesia a central idea about truth-telling at personal risk.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +58,9 @@ Parrhesia, from the Greek for "saying everything," is either speaking candidly o
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Frank speech builds credibility when it costs the speaker something and serves the audience. It becomes a vice when bluntness is the point, or when the speaker uses "I'm just being honest" to license rudeness.
+Frank speech builds credibility when it costs the speaker something and serves the audience. It becomes a vice when bluntness is the point, or when the speaker uses "I'm just being honest" to license rudeness. It also misfires when the speaker risks nothing, because then the frankness costs nothing and proves nothing.
+
+In a project review or a hard conversation with a manager, parrhesia works best when the speaker names their own share of the problem. That makes it easier for others to be candid in turn.
 
 ## Example: candor that includes the speaker
 <!-- type: example -->

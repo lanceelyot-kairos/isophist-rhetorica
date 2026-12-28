@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[pleonasm]]", "[[macrologia]]", "[[periphrasis]]", "[[synonymia]]", "[[accumulatio]]"]
+related: ["[[pleonasm]]", "[[macrologia]]", "[[periphrasis]]", "[[synonymia]]", "[[accumulatio]]", "[[amplification]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,11 @@ reviewed_on:
 ## What perissologia is
 <!-- type: concept -->
 
-Perissologia, from the Greek for "redundant speech," is the general fault of wordiness. More specifically, Silva says, it is [periphrasis](../figures-of-definition/periphrasis.md), [synonymia](../figures-of-repetition/synonymia.md), [accumulatio](../figures-of-summary/accumulatio.md) or amplification in general carried to a fault by length or overelaboration. Each of those figures adds words for effect; perissologia is the point where the additions stop working. It sits beside [pleonasm](../figures-of-repetition/pleonasm.md), grammatical superfluity, and [macrologia](macrologia.md), longwindedness.
+Perissologia comes from the Greek for "redundant speech." Its Latin name is *sermo superfluus*, and in English it is perissology or wordiness.
+
+It is the general fault of wordiness. More specifically, Silva says, it is [periphrasis](../figures-of-definition/periphrasis.md), [synonymia](../figures-of-repetition/synonymia.md), [accumulatio](../figures-of-summary/accumulatio.md) or [amplification](../general-strategies/amplification.md) in general carried to a fault by length or overelaboration. Each of those figures adds words for effect.
+
+Perissologia is the point where the additions stop working. It sits beside [pleonasm](../figures-of-repetition/pleonasm.md), grammatical superfluity, and [macrologia](macrologia.md), longwindedness.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +56,9 @@ Perissologia, from the Greek for "redundant speech," is the general fault of wor
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Amplification and wordiness use the same tools. The difference is whether each added phrase moves the reader, and only the occasion and audience decide that.
+[Amplification](../general-strategies/amplification.md) and wordiness use the same tools. The difference is whether each added phrase moves the reader, and only the occasion and audience decide that. A phrase that only softens or delays, such as a long preamble before a request, moves no one.
+
+In email and reports, put the question or the main point in the first sentence and cut the preamble before it. If the message then seems short of courtesy, one plain clause usually covers it.
 
 ## Example: twenty words before the subject
 <!-- type: example -->

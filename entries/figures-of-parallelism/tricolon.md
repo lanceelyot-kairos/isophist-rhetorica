@@ -33,7 +33,9 @@ reviewed_on:
 ## What tricolon is
 <!-- type: concept -->
 
-A tricolon, from the Greek for "three clauses," is three parallel members of the same length in a series. Caesar's *Veni, vidi, vici* is the standard example. Silva notes that the English "I came, I saw, I conquered" is not a true tricolon, because its verbs are not all the same length, as the Latin ones are.
+Tricolon comes from the Greek for "three clauses." In English it is a three-part series.
+
+A tricolon is three parallel members of the same length in a series. Caesar's *Veni, vidi, vici* is the standard example. Silva notes that the English "I came, I saw, I conquered" is not a true tricolon, because its verbs are not all the same length, as the Latin ones are.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,12 +53,14 @@ A tricolon, from the Greek for "three clauses," is three parallel members of the
 
 Three items feel complete: enough to establish a pattern, few enough to remember. That is why tricolon closes speeches and why it is overused. A series of two or four often reads as more considered, because it does not fall into the expected rhythm.
 
+In a mission statement or a launch email, use three items only when there are three distinct facts. Three adjectives that any company could claim fill the rhythm without saying anything.
+
 ## Example: when three is the right number, and when it is not
 <!-- type: example -->
 
 A company's mission statement reads: "We build tools that are fast, reliable and secure." It is a tricolon, three parallel members of the same length, and it sounds like every other mission statement.
 
-The revision replaces the empty triple: "We build tools that stay up during your busiest hour." It names one promise customers can test. The company keeps a tricolon elsewhere, in a launch email, where it is earned: "We cut load time in half, added offline mode and fixed 200 bugs." Three facts, each different, each checkable. The figure was never the problem; the problem was three adjectives that said nothing.
+The revision replaces the empty triple: "We build tools that stay up during your busiest hour." It names one promise customers can test. The company keeps a tricolon elsewhere, in a launch email, where it is earned: "We cut load time in half, added offline mode and fixed 200 bugs." Three facts, each different, each checkable. The figure was never the problem. The problem was three adjectives that said nothing.
 
 ## Machine rhetorics: the rule of three
 <!-- type: machine-rhetorics -->

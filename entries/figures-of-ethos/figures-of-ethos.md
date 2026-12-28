@@ -29,7 +29,7 @@ reviewed_on:
 ## What the figures of ethos are
 <!-- type: concept -->
 
-Almost any figure can raise or lower an audience's trust in the speaker, Silva notes, but some figures are made for it. This set gathers the figures Silva names as building [ethos](../persuasive-appeals/ethos.md), such as remembering the received wisdom of the past or understating one's own merits, and the ones that damage it: stylistic vices and figures that sound contrived when overused.
+Almost any figure can raise or lower an audience's trust in the speaker, Silva notes, but some figures are made for it. This set gathers the figures Silva names as building [ethos](../persuasive-appeals/ethos.md), such as remembering the received wisdom of the past or understating one's own merits, and the ones that damage it: [stylistic vices](../figures-of-vice/figures-of-vice.md) and figures that sound contrived when overused.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -38,9 +38,11 @@ Almost any figure can raise or lower an audience's trust in the speaker, Silva n
 |---|---|
 | [Anamnesis](anamnesis.md) | Builds it: the speaker shows command of past authorities |
 
-Silva also lists these, filed in other sets here: [litotes](../figures-of-refutation/litotes.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)), which the *Rhetorica ad Herennium* recommends for modesty; [cacozelia](../figures-of-vice/cacozelia.md) ([stylistic vices](../figures-of-vice/figures-of-vice.md)), affected diction that costs credibility; and [paronomasia](../figures-of-wordplay/paronomasia.md) ([figures of wordplay](../figures-of-wordplay/figures-of-wordplay.md)), which can sound artificial when overused. Every vice in [stylistic vices](../figures-of-vice/figures-of-vice.md) damages ethos to some degree.
+Silva also lists three figures that this collection files in other sets. [Litotes](../figures-of-refutation/litotes.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)) is the one the *Rhetorica ad Herennium* recommends for modesty. [Cacozelia](../figures-of-vice/cacozelia.md) ([stylistic vices](../figures-of-vice/figures-of-vice.md)) is affected diction that costs credibility. [Paronomasia](../figures-of-wordplay/paronomasia.md) ([figures of wordplay](../figures-of-wordplay/figures-of-wordplay.md)) can sound artificial when overused.
 
-Silva does not group these figures; this collection files them here by function:
+Every vice in [stylistic vices](../figures-of-vice/figures-of-vice.md) damages [ethos](../persuasive-appeals/ethos.md) to some degree.
+
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -62,7 +64,9 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-A figure builds credibility when it shows the audience something true about the speaker: knowledge, modesty, judgment. It damages credibility when the audience notices the figure before the point, because then the speaker seems to be performing.
+A figure builds credibility when it shows the audience something true about the speaker: knowledge, modesty, judgment. It damages credibility when the audience notices the figure before the point, because then the speaker seems to be performing. The same figure can do either, depending on whether the speaker has the record to back it.
+
+In workplace writing these figures show up most in messages written after something has gone wrong, such as an apology to a client or a note to a team about a delay. Each one there needs a fact behind it that the reader could check.
 
 ## Example: building credibility in a hard email
 <!-- type: example -->
@@ -74,9 +78,9 @@ The figures of ethos build the speaker's credibility in the text. They work only
 ## Machine rhetorics: credibility signals in generated text
 <!-- type: machine-rhetorics -->
 
-A model drafting the same email produces assurances ("We remain fully committed to your success") and borrowed credibility ("Industry experience shows...") without a real record behind them. The writer has to supply the experience and the promise; the model can arrange them.
+A model drafting the same email produces assurances ("We remain fully committed to your success") and borrowed credibility ("Industry experience shows...") without a real record behind them. The writer has to supply the experience and the promise. The model can arrange them.
 
-**Claim:** Generated text often borrows the surface signals of ethos (citations, hedges, modest asides) without the knowledge behind them.
+**Claim:** Generated text often borrows the surface signals of [ethos](../persuasive-appeals/ethos.md) (citations, hedges, modest asides) without the knowledge behind them.
 
 **Grounds:** Readers increasingly treat these signals as a pattern rather than as evidence, so a figure of ethos in a generated draft works only when a human can stand behind it.
 

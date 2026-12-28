@@ -33,7 +33,9 @@ reviewed_on:
 ## What epicrisis is
 <!-- type: concept -->
 
-Epicrisis, from the Greek *epi*, "upon," and *krisis*, "decision, judgment," is quoting a passage and commenting on it. The Latin name is adjudicatio. Silva relates it to [anamnesis](anamnesis.md), recalling past matters, and to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise that expands on a saying. The quotation borrows authority and the comment claims it, so the figure shows the speaker as a judge of the source.
+Epicrisis comes from the Greek *epi*, "upon," and *krisis*, "decision, judgment." The Latin name is *adjudicatio*.
+
+It is quoting a passage and commenting on it. Silva relates it to [anamnesis](anamnesis.md), recalling past matters, and to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise that expands on a saying. The quotation borrows authority and the comment claims it, so the figure shows the speaker as a judge of the source.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,16 @@ Epicrisis, from the Greek *epi*, "upon," and *krisis*, "decision, judgment," is 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Comment on a quotation lets a speaker steer how the audience reads an authority. It persuades when the comment illuminates the passage and fails when the passage is bent to fit.
+Comment on a quotation lets a speaker steer how the audience reads an authority. It persuades when the comment illuminates the passage and fails when the passage is bent to fit. A comment that only repeats the passage in other words also wastes the move, since it adds nothing the source did not already say.
+
+In a style guide, report or review, epicrisis suits the moment when a familiar authority needs a limit or an application. Quote exactly, give the source, and make the comment say what the writer's own case adds.
 
 ## Example: quoting and then judging
 <!-- type: example -->
 
 A style guide's section on concision begins: "Strunk wrote, 'Omit needless words.' The hard part is the adjective. A word is needless only relative to a reader, which is why this guide defines its readers before it gives any rule about length."
 
-Epicrisis quotes a passage and comments on it, adding a judgment rather than restating. The comment turns a famous rule into a reason for the guide's own structure. Writers who know the quotation are reminded of it; writers who do not learn both the rule and its limit in two sentences.
+Epicrisis quotes a passage and comments on it, adding a judgment rather than restating. The comment turns a famous rule into a reason for the guide's own structure. Writers who know the quotation are reminded of it. Writers who do not learn both the rule and its limit in two sentences.
 
 ## Machine rhetorics: quote, then restate
 <!-- type: machine-rhetorics -->

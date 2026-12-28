@@ -33,7 +33,9 @@ reviewed_on:
 ## What bomphiologia is
 <!-- type: concept -->
 
-Bomphiologia, from the Greek for "booming speech," is exaggeration in a self-aggrandizing manner, the speech of a braggart. Sherry's Latin, *verborum bombus*, means "a booming of words." It is [hyperbole](../figures-of-amplification/hyperbole.md) turned on the speaker's own deeds, and Silva files it among the figures of excess.
+Bomphiologia comes from the Greek for "booming speech." Sherry's Latin, *verborum bombus*, means "a booming of words," and in English it is bragging or bombast.
+
+It is exaggeration in a self-aggrandizing manner, the speech of a braggart. It is [hyperbole](../figures-of-amplification/hyperbole.md) turned on the speaker's own deeds, and Silva files it among the figures of excess.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Bomphiologia, from the Greek for "booming speech," is exaggeration in a self-agg
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Self-praise invites the audience to discount it. A specific result stated plainly persuades more than the same result inflated, because the inflation tells the audience to doubt the rest.
+Self-praise invites the audience to discount it. A specific result stated plainly persuades more than the same result inflated, because the inflation tells the audience to doubt the rest. Words of greatness that anyone could claim give the reader nothing to check.
+
+In a bio, a cover letter or a proposal, replace each claim of greatness with a result the reader could verify. A number, a named project or a role says more about the person than an adjective does.
 
 ## Example: a bio that brags and one that shows
 <!-- type: example -->

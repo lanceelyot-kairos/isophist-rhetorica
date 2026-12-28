@@ -35,7 +35,9 @@ reviewed_on:
 ## What cacemphaton is
 <!-- type: concept -->
 
-Cacemphaton, Greek for "ill-sounding," names an expression that is either deliberately foul, such as crude language, or ugly in sound, such as from excessive alliteration ([paroemion](../figures-of-repetition/paroemion.md)). Quintilian's example is a Latin word whose last syllables could be heard as a crude word for breaking wind, so that an innocent phrase invites a laugh. Silva lists several alternate names, including aischrologia and cacophonia.
+Cacemphaton comes from the Greek for "ill-sounding." Its other Greek names include *aischrologia* and *cacophonia*, and its Latin names include *turpiloquium*. In English it is foul speech or an ill-sounding expression.
+
+It names an expression that is either deliberately foul, such as crude language, or ugly in sound, such as from excessive [alliteration](../figures-of-repetition/alliteration.md) ([paroemion](../figures-of-repetition/paroemion.md)). Quintilian's example is a Latin word whose last syllables could be heard as a crude word for breaking wind, so that an innocent phrase invites a laugh.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,14 +53,16 @@ Cacemphaton, Greek for "ill-sounding," names an expression that is either delibe
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An unintended double meaning or a harsh run of sounds takes the audience out of the message. Writers check for it by reading aloud, because the problem is in the ear more than on the page.
+An unintended double meaning or a harsh run of sounds takes the audience out of the message. Writers check for it by reading aloud, because the problem is in the ear more than on the page. The harm grows once others notice, since a phrase that invites a joke gets repeated.
+
+In workplace writing cacemphaton turns up most in product names, acronyms and slogans. Saying them aloud and spelling out their initials before they reach a slide catches many problems.
 
 ## Example: a name nobody said aloud
 <!-- type: example -->
 
 A product team proposes "Analytics Suite Service" for a new tool. It looks fine on the slide until someone in the review says the acronym aloud. The room goes quiet, then laughs, and the name is gone in one meeting.
 
-Cacemphaton is an expression that sounds ugly or crude. The fix took one meeting; the alternative would have been a product name that every customer and reporter made jokes about. The team adds a step to its naming checklist: say the name and its acronym aloud, and search for both.
+Cacemphaton is an expression that sounds ugly or crude. The fix took one meeting. The alternative would have been a product name that every customer and reporter made jokes about. The team adds a step to its naming checklist: say the name and its acronym aloud, and search for both.
 
 ## Machine rhetorics: acronyms and sound
 <!-- type: machine-rhetorics -->

@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[euche]]", "[[adhortatio]]", "[[orcos]]"]
+related: ["[[euche]]", "[[adhortatio]]", "[[orcos]]", "[[topic-testimony]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What eustathia is
 <!-- type: concept -->
 
-Eustathia, Greek for "stability, vigor," promises constancy of purpose and affection. Silva relates it to [euche](euche.md) and [adhortatio](../figures-of-pathos/adhortatio.md), and to oaths among the topics of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Where euche vows one act, eustathia promises a disposition that will last.
+Eustathia comes from the Greek for "stability, vigor." In English it is constancy.
+
+It promises constancy of purpose and affection. Silva relates it to [euche](euche.md) and [adhortatio](../figures-of-pathos/adhortatio.md), and to oaths under the [topic of testimony](../topics-of-invention/topic-testimony.md), one of the [topics of invention](../topics-of-invention/topics-of-invention.md). Where euche vows one act, eustathia promises a disposition that will last.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Eustathia, Greek for "stability, vigor," promises constancy of purpose and affec
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A promise of steadiness reassures an audience facing change. It is believed when the speaker has already shown that steadiness under strain.
+A promise of steadiness reassures an audience facing change. It is believed when the speaker has already shown that steadiness under strain. A promise of constancy that names nothing concrete gives the audience nothing to hold the speaker to, so it reassures no one for long.
+
+In workplace writing eustathia belongs in notes written during a reorganization, an acquisition or a change of leadership. Say which commitments will stay the same, in terms readers can check later.
 
 ## Example: a promise of constancy
 <!-- type: example -->

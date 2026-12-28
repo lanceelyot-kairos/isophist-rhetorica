@@ -34,7 +34,9 @@ reviewed_on:
 ## What periergia is
 <!-- type: concept -->
 
-Periergia, from the Greek for "excessive work," is the overuse of words or figures of speech. Silva says it can be treated as a synonym of [macrologia](macrologia.md), but Puttenham's term "over-labour" suggests a difference: periergia is language that sounds overworked, not merely long. Silva lists [aschematiston](aschematiston.md), plain unadorned speech, as its opposite.
+Periergia comes from the Greek for "excessive work." Its Latin name is *sedulitas superflua*, and Puttenham's English term is "over-labour."
+
+It is the overuse of words or figures of speech. Silva says it can be treated as a synonym of [macrologia](macrologia.md), but Puttenham's term suggests a difference: periergia is language that sounds overworked, not merely long. Silva lists [aschematiston](aschematiston.md), plain unadorned speech, as its opposite.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,12 +52,14 @@ Periergia, from the Greek for "excessive work," is the overuse of words or figur
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Figures work by contrast with plain statement. When every sentence carries one, none stands out, and the reader notices effort instead of meaning. The fix is usually to keep the best figure and let the sentences around it go plain.
+Figures work by contrast with plain statement. When every sentence carries one, none stands out, and the reader notices effort instead of meaning.
+
+The fix is usually to keep the best figure and let the sentences around it go plain. In a blog post or marketing page, that often means cutting a run of metaphors down to one and putting a fact beside it.
 
 ## Example: one metaphor too many, and then several more
 <!-- type: example -->
 
-A software company's blog post opens: "In the swirling ocean of content, where every brand fights to be the lighthouse, our tool is the compass, the map and the wind in your sails." Four metaphors in one sentence, from one domain, and none tells the reader what the tool does.
+A software company's blog post opens: "In the swirling ocean of content, where every brand fights to be the lighthouse, our tool is the compass, the map and the wind in your sails." Five metaphors in one sentence, from one domain, and none tells the reader what the tool does.
 
 Periergia is the overuse of words or figures. The editor cuts to one figure and a fact: "Your content library is growing faster than your team can track. Our tool shows you which pages are out of date." The opening now does what openings are for: it names the reader's problem and the product's answer.
 

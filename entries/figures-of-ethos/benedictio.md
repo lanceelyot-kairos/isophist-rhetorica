@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[eulogia]]", "[[euche]]"]
+related: ["[[eulogia]]", "[[euche]]", "[[antisagoge]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,11 @@ reviewed_on:
 ## What benedictio is
 <!-- type: concept -->
 
-Benedictio, from the Latin *bene*, "well," and *dico*, "to speak," is a blessing or the act of blessing. Silva's example is Genesis 1:28: "And God blessed them, and God said unto them, Be fruitful, and multiply." Silva relates it to [eulogia](eulogia.md) and to antisagoge. Silva gives no Greek name for benedictio itself; eulogia, its closest Greek relative, is narrower, so both are kept here.
+Benedictio comes from the Latin *bene*, "well," and *dico*, "to speak." In English it is benediction or blessing.
+
+It is a blessing or the act of blessing. Silva's example is Genesis 1:28: "And God blessed them, and God said unto them, Be fruitful, and multiply."
+
+Silva relates it to [eulogia](eulogia.md) and to [antisagoge](../figures-of-reasoning/antisagoge.md). Silva gives no Greek name for benedictio itself. Eulogia, its closest Greek relative, is narrower, so both are kept here.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +53,9 @@ Benedictio, from the Latin *bene*, "well," and *dico*, "to speak," is a blessing
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A blessing speaks a good future for its audience, which honors them and casts the speaker as one with standing to bless. It sits most naturally at endings and transitions.
+A blessing speaks a good future for its audience, which honors them and casts the speaker as one with standing to bless. It sits most naturally at endings and transitions. It misfires when the speaker lacks that standing, or when the wish is so general that it could close any message.
+
+At work, benedictio turns up in farewell notes, retirement remarks and the last line of a project wrap-up. A wish tied to the person's actual work reads as sincere. A stock wish reads as filler.
 
 ## Example: a blessing that fits the person
 <!-- type: example -->

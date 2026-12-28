@@ -33,7 +33,9 @@ reviewed_on:
 ## What parallelism is
 <!-- type: concept -->
 
-Parallelism, from the Greek *parallelos*, "side by side," is similarity of structure in a pair or series of related words, phrases or clauses. Silva gives examples at each level: words ("fluffy, sweet, and delicate"), phrases ("Singing a song or writing a poem"), and clauses ("Perch are inexpensive; cod are cheap; trout are abundant").
+Parallelism comes from the Greek *parallelos*, "side by side." Its Greek name is *parallelismus*, and in English it is parallel structure.
+
+It is similarity of structure in a pair or series of related words, phrases or clauses. Silva gives examples at each level: words ("fluffy, sweet, and delicate"), phrases ("Singing a song or writing a poem"), and clauses ("Perch are inexpensive; cod are cheap; trout are abundant").
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Parallelism, from the Greek *parallelos*, "side by side," is similarity of struc
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Matching form tells the reader the items are of the same kind, so they can compare them without effort. Breaking the pattern then signals a difference. Faulty parallelism, where items of the same kind take different forms, is one of the most common errors in instructions and lists.
+Matching form tells the reader the items are of the same kind, so they can compare them without effort. Breaking the pattern then signals a difference.
+
+Faulty parallelism, where items of the same kind take different forms, is one of the most common errors in instructions and lists. Giving each step or list item the same grammatical form is usually the quickest fix.
 
 ## Example: steps with the same structure
 <!-- type: example -->

@@ -41,7 +41,7 @@ Silva's rhythm group lists six figures without commentary. Taken together they d
 
 Silva also lists these, filed in other sets here: [isocolon](../figures-of-repetition/isocolon.md), [polysyndeton](../figures-of-repetition/polysyndeton.md) and [homoioteleuton](../figures-of-repetition/homoioteleuton.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)), and [asyndeton](../figures-of-omission/asyndeton.md) ([figures of omission](../figures-of-omission/figures-of-omission.md)).
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -50,7 +50,9 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-Rhythm tells the reader how fast to go. Long joined clauses slow the reader for weighing; short unjoined phrases speed the reader toward a conclusion. Matching the pace to the content is part of clarity, not decoration.
+Rhythm tells the reader how fast to go. Long joined clauses slow the reader for weighing. Short unjoined phrases speed the reader toward a conclusion. Matching the pace to the content is part of clarity, not decoration.
+
+In a report the pace can change from part to part. A timeline or status line can run fast, while the explanation of a cause needs clauses that take their time.
 
 ## Example: rhythm in one incident summary
 <!-- type: example -->
@@ -66,7 +68,7 @@ Generated prose often has a uniform rhythm: sentences of similar length, clauses
 
 **Claim:** Generated prose often has a uniform rhythm: sentences of similar length, clauses joined the same way.
 
-**Grounds:** Sentence-length variance is one of the signals readers and detectors use for machine text. Deliberate shifts between membrum and articulus are a revision move with a name.
+**Grounds:** Sentence-length variance is one of the signals readers and detectors use for machine text. Deliberate shifts between [membrum](membrum.md) and [articulus](articulus.md) are a revision move with a name.
 
 Each member page carries a prompt block that applies its term inside a larger prompt.
 

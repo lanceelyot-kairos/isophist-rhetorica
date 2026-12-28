@@ -33,7 +33,9 @@ reviewed_on:
 ## What eulogia is
 <!-- type: concept -->
 
-Eulogia, Greek for "a blessing," pronounces a blessing on a person for the goodness in them. Silva relates it to [benedictio](benedictio.md). The English word eulogy comes from it, though eulogia need not be about the dead. Benedictio wishes good on someone; eulogia blesses them because of a goodness they already have.
+Eulogia comes from the Greek for "a blessing." The English word eulogy comes from it, though eulogia need not be about the dead.
+
+It pronounces a blessing on a person for the goodness in them. Silva relates it to [benedictio](benedictio.md). Benedictio wishes good on someone. Eulogia blesses them because of a goodness they already have.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Eulogia, Greek for "a blessing," pronounces a blessing on a person for the goodn
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Blessing a person for a named virtue praises and honors at once. It persuades onlookers as well, since it holds up that virtue as worthy of blessing.
+Blessing a person for a named virtue praises and honors at once. It persuades onlookers as well, since it holds up that virtue as worthy of blessing. It misfires when the goodness named is vague or doubtful, because the blessing then sounds like flattery to everyone who knows the person.
+
+At work, eulogia fits a retirement toast, a farewell note or the close of an award citation. Name a habit the person showed and the people it helped, so others in the room can recognize it.
 
 ## Example: blessing a named goodness
 <!-- type: example -->

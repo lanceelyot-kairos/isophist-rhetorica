@@ -38,7 +38,11 @@ reviewed_on:
 ## What charientismus is
 <!-- type: concept -->
 
-Charientismus, Greek for "gracefulness of style," softens harsh words by answering them with a smooth, appeasing mock. Silva's examples are "Bite not my nose off I pray you" and "Don't have a cow." Puttenham calls it "the privy nippe." Silva relates it to [irony](../figures-of-semantic-inversion/irony.md), [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md), [meiosis](../figures-of-definition/meiosis.md) and [asteismus](../figures-of-wordplay/asteismus.md), and files it under the general strategy of subtraction. The mock takes the sting out of the other person's harshness without returning it.
+Charientismus comes from the Greek for "gracefulness of style." Its Latin name is *graciosa nugatio*, and Puttenham calls it "the privy nippe."
+
+It softens harsh words by answering them with a smooth, appeasing mock. Silva's examples are "Bite not my nose off I pray you" and "Don't have a cow." The mock takes the sting out of the other person's harshness without returning it.
+
+Silva relates it to [irony](../figures-of-semantic-inversion/irony.md), [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md), [meiosis](../figures-of-definition/meiosis.md) and [asteismus](../figures-of-wordplay/asteismus.md), and files it under the general strategy of [subtraction](../general-strategies/subtraction.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +58,9 @@ Charientismus, Greek for "gracefulness of style," softens harsh words by answeri
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A light answer to a heavy remark refuses the fight and shows composure. It fails when the other person's anger is justified, because the joke then reads as dismissal.
+A light answer to a heavy remark refuses the fight and shows composure. It fails when the other person's anger is justified, because the joke then reads as dismissal. It also fails between people who do not know each other well enough to tease.
+
+In a workplace reply the mock should be short and followed at once by the substance, whether that is an admission, an answer or a fix. Left on its own, the joke sounds like a dodge.
 
 ## Example: lowering the heat with a mock
 <!-- type: example -->

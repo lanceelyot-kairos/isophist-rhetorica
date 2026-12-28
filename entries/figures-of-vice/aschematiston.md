@@ -34,7 +34,9 @@ reviewed_on:
 ## What aschematiston is
 <!-- type: concept -->
 
-Aschematiston, Greek for "without form or figure," has two senses in Silva: plain, unadorned language, or the unskilled use of figurative language. Either way the tradition counted it a vice. Silva notes that it may be considered the opposite of [periergia](periergia.md), overworked language.
+Aschematiston comes from the Greek for "without form or figure." It is also called *aschematismus*, and its Latin name is *male figuratum*.
+
+It has two senses: plain, unadorned language, or the unskilled use of figurative language. Either way the tradition counted it a vice. Silva notes that it may be considered the opposite of [periergia](periergia.md), overworked language.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,16 @@ Aschematiston, Greek for "without form or figure," has two senses in Silva: plai
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Plainness was a fault for classical rhetoric when the occasion called for more: a ceremony, a moving appeal. Modern professional writing values plain style, so the first sense is now often a virtue. The second sense, figures used clumsily, is a vice in any period.
+Plainness was a fault for classical rhetoric when the occasion called for more: a ceremony, a moving appeal. The second sense, figures used clumsily, is a vice in any period.
+
+Modern professional writing values plain style, so the first sense is now often a virtue. The exceptions are occasions like a farewell or an award, where a list of facts leaves the audience cold.
 
 ## Example: a speech with no figure at all
 <!-- type: example -->
 
 At a retirement party, a manager reads a list of the retiree's projects and their dates, then sits down. Every fact is right. The room claps politely. The occasion wanted a story or an image, and the speech offered neither.
 
-Aschematiston, in its first sense, is plain language where the occasion calls for more. The next speaker, a colleague of twenty years, tells one story: the night the retiree drove to the data center in a snowstorm to swap a failed disk by hand. The room laughs and the retiree tears up. Plain style is a virtue in a procedure; at a farewell it reads as indifference.
+Aschematiston, in its first sense, is plain language where the occasion calls for more. The next speaker, a colleague of twenty years, tells one story: the night the retiree drove to the data center in a snowstorm to swap a failed disk by hand. The room laughs and the retiree tears up. Plain style is a virtue in a procedure. At a farewell it reads as indifference.
 
 ## Machine rhetorics: figures by habit
 <!-- type: machine-rhetorics -->

@@ -33,7 +33,11 @@ reviewed_on:
 ## What cacozelia is
 <!-- type: concept -->
 
-Cacozelia, from the Greek for "bad imitation" or "ill zeal," has two senses in Silva. The first is a stylistic affectation of diction, such as throwing in foreign words to appear learned. The second is bad taste in words or metaphor, used to make facts look worse or to disgust the audience; Silva's example from Seneca calls a crime "an adultery against the state." Silva lists it among the figures that damage ethos, and relates it to [soraismus](soraismus.md) and [graecismus](graecismus.md).
+Cacozelia comes from the Greek for "bad imitation" or "ill zeal." In English it is affected diction or bad taste in words.
+
+It has two senses. The first is a stylistic affectation of diction, such as throwing in foreign words to appear learned. The second is bad taste in words or metaphor, used to make facts look worse or to disgust the audience. Silva's example from Seneca calls a crime "an adultery against the state."
+
+Silva lists it among the [figures that damage ethos](../figures-of-ethos/figures-of-ethos.md), and relates it to [soraismus](soraismus.md) and [graecismus](graecismus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +53,9 @@ Cacozelia, from the Greek for "bad imitation" or "ill zeal," has two senses in S
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Affected diction draws attention to the speaker's wish to impress, and audiences read that wish as insecurity or condescension. The test is whether a plainer word would say the same thing; if it would, the fancy one is cacozelia.
+Affected diction draws attention to the speaker's wish to impress, and audiences read that wish as insecurity or condescension. The test is whether a plainer word would say the same thing. If it would, the fancy one is cacozelia.
+
+In proposals and vendor copy, cacozelia often takes the form of borrowed jargon that leaves the reader unsure what will actually be done. Rewriting each phrase as the action it stands for usually exposes it.
 
 ## Example: a proposal in borrowed jargon
 <!-- type: example -->

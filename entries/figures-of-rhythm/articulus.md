@@ -34,7 +34,11 @@ reviewed_on:
 ## What articulus is
 <!-- type: concept -->
 
-Articulus, Latin for "joint" or "small part," is roughly the English phrase, with the emphasis on joining several phrases or words in succession without conjunctions. In that use it is simply the Latin for [asyndeton](../figures-of-omission/asyndeton.md); see also [brachylogia](../figures-of-omission/brachylogia.md). The *Rhetorica ad Herennium* example: "Through your ill-will, your injuries, your might, your treachery you have destroyed the enemy." The short consecutive units make the sentence accelerate, against the slower pace of [membrum](membrum.md). The Greek name is comma; this collection keeps the Latin headword so the entry is not confused with the punctuation mark.
+Articulus is Latin for "joint" or "small part," and it corresponds roughly to the English phrase. Its Greek name is *comma*. This collection keeps the Latin headword so the entry is not confused with the punctuation mark.
+
+The term puts the emphasis on joining several phrases or words in succession without conjunctions. In that use it is simply the Latin for [asyndeton](../figures-of-omission/asyndeton.md). See also [brachylogia](../figures-of-omission/brachylogia.md).
+
+The *Rhetorica ad Herennium* example: "Through your ill-will, your injuries, your might, your treachery you have destroyed the enemy." The short consecutive units make the sentence accelerate, against the slower pace of [membrum](membrum.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +54,16 @@ Articulus, Latin for "joint" or "small part," is roughly the English phrase, wit
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Short unjoined units hit one after another, which reads as urgency or force. Used through a whole paragraph, the speed becomes breathlessness and the emphasis flattens.
+Short unjoined units hit one after another, which reads as urgency or force. Used through a whole paragraph, the speed becomes breathlessness and the emphasis flattens. It also misfires when the missing conjunctions hid a relation the reader needed, such as cause or sequence.
+
+In workplace writing articulus suits a status line, an incident timeline or the close of a summary where speed is the point. Use it once and give the explanation in full sentences around it.
 
 ## Example: phrases without conjunctions for a fast response
 <!-- type: example -->
 
 An incident summary reports a quick recovery: "The deploy failed at 2:14. Rollback, restart, verify: twelve minutes." The phrases are joined without conjunctions, and the pace of the sentence matches the pace of the response it describes.
 
-Articulus joins phrases in succession without conjunctions, the phrase-level relative of asyndeton. The summary uses it once, where speed is the point. The rest of the report uses full sentences to explain the cause and the fix. Readers get both the feel of the response and the facts.
+Articulus joins phrases in succession without conjunctions, the phrase-level relative of [asyndeton](../figures-of-omission/asyndeton.md). The summary uses it once, where speed is the point. The rest of the report uses full sentences to explain the cause and the fix. Readers get both the feel of the response and the facts.
 
 ## Machine rhetorics: dropping conjunctions in revision
 <!-- type: machine-rhetorics -->

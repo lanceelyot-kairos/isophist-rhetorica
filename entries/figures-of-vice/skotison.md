@@ -33,7 +33,9 @@ reviewed_on:
 ## What skotison is
 <!-- type: concept -->
 
-Skotison, Greek for "darkened," is purposeful obscurity. Quintilian (8.2.17) mentions it in discussing clarity, describing teachers who told students to make their speech obscure, with the word *skotison*, "darken it." Silva files it among the vices and also among the figures of obscuring, which this collection does not yet have as a set.
+Skotison comes from the Greek for "darkened." In English it is darkened speech or purposeful obscurity.
+
+It is purposeful obscurity. Quintilian (8.2.17) mentions it in discussing clarity, describing teachers who told students to make their speech obscure, with the word *skotison*, "darken it." Silva files it among the vices and also among the [figures of obscuring](../figures-of-obscuring/figures-of-obscuring.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Skotison, Greek for "darkened," is purposeful obscurity. Quintilian (8.2.17) men
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Obscurity can protect a speaker, mystify an audience or flatter insiders who can decode it. In professional writing it almost always fails the reader, and when it is deliberate it is a choice to exclude.
+Obscurity can protect a speaker, mystify an audience or flatter insiders who can decode it. It misfires once the audience sees it is being kept out, because the obscurity then reads as concealment.
+
+In professional writing it almost always fails the reader, and when it is deliberate it is a choice to exclude. A plain summary beside a dense clause or definition shows readers what it actually allows.
 
 ## Example: obscurity that is accurate and hidden
 <!-- type: example -->

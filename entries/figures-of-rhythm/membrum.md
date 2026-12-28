@@ -33,7 +33,11 @@ reviewed_on:
 ## What membrum is
 <!-- type: concept -->
 
-Membrum, Latin for "part" or "section," is roughly the English clause, with the emphasis on a clause as something that needs completing, either by a second membrum or by two others forming a [tricolon](../figures-of-parallelism/tricolon.md). Membra of equal length form [isocolon](../figures-of-repetition/isocolon.md). The *Rhetorica ad Herennium* gives three: "You have not considered the well-being of the country, nor have you seen to the welfare of your friends, nor have you resisted your enemies." Its author contrasts the slower pace of linked membra with the quicker pace of [articulus](articulus.md). The Greek name is colon; this collection keeps the Latin headword so the entry is not confused with the punctuation mark.
+Membrum is Latin for "part" or "section," and it corresponds roughly to the English clause. Its fuller Latin name is *membrum orationis*, and its Greek name is *colon*. This collection keeps the Latin headword so the entry is not confused with the punctuation mark.
+
+The term puts the emphasis on a clause as something that needs completing, either by a second membrum or by two others forming a [tricolon](../figures-of-parallelism/tricolon.md). Membra of equal length form [isocolon](../figures-of-repetition/isocolon.md).
+
+The *Rhetorica ad Herennium* gives three: "You have not considered the well-being of the country, nor have you seen to the welfare of your friends, nor have you resisted your enemies." Its author contrasts the slower pace of linked membra with the quicker pace of [articulus](articulus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +53,9 @@ Membrum, Latin for "part" or "section," is roughly the English clause, with the 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A membrum sets up an expectation that the next clause will answer, so a run of them creates suspense and weight. Too many, and the reader loses the thread before the sentence resolves.
+A membrum sets up an expectation that the next clause will answer, so a run of them creates suspense and weight. Too many, and the reader loses the thread before the sentence resolves. Clauses that only sit side by side, with none depending on the one before, give the weight without the suspense.
+
+In a policy, a mission statement or the close of a proposal, a short chain of membra can state linked rules in one sentence. Keep the chain to two or three clauses and let each one lean on the last.
 
 ## Example: clauses that complete each other
 <!-- type: example -->

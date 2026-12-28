@@ -36,7 +36,11 @@ reviewed_on:
 ## What period is
 <!-- type: concept -->
 
-A period, from the Greek *periodos*, "going around, course," is a sentence that holds back the completion of its sense until the end. Silva notes that the form suits Greek and Latin, which favor the verb at the end, and that English can only approximate it. Its example is the opening of *Paradise Lost*, where the main verb, "Sing," arrives only in the sixth line. Silva relates the period to [membrum](membrum.md) and [articulus](articulus.md), the units it is built from. Aristotle contrasts the periodic style with the loose, running style.
+Period comes from the Greek *periodos*, "going around, course." Its other Greek name is *hirmos*, and its Latin names are *ambitus*, *circumductum*, *continuatio* and *conclusio*. In English it is the periodic sentence.
+
+A period is a sentence that holds back the completion of its sense until the end. Silva notes that the form suits Greek and Latin, which favor the verb at the end, and that English can only approximate it. Silva's example is the opening of *Paradise Lost*, where the main verb, "Sing," arrives only in the sixth line.
+
+The period is built from [membrum](membrum.md) and [articulus](articulus.md). Aristotle contrasts the periodic style with the loose, running style.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +55,9 @@ A period, from the Greek *periodos*, "going around, course," is a sentence that 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Suspension holds attention, since the reader cannot rest until the sense completes. A period gives weight to its final words, and it taxes readers who need the main point early.
+Suspension holds attention, since the reader cannot rest until the sense completes. A period gives weight to its final words, and it taxes readers who need the main point early. It misfires when the suspended clauses run so long that the reader forgets what they are waiting for.
+
+In professional writing the period belongs in a speech, a keynote or a closing line, where the final words should land hardest. Reports and instructions usually do better with loose sentences that state the main point first.
 
 ## Example: a sentence that holds its point to the end
 <!-- type: example -->

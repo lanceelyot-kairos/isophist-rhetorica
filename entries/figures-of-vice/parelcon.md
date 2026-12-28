@@ -33,7 +33,11 @@ reviewed_on:
 ## What parelcon is
 <!-- type: concept -->
 
-Parelcon, from the Greek for "to draw along, spin out," is the use of redundant or superfluous terms, often two words in place of one. Silva also notes it as a synonym for [paragoge](../metaplasm/paragoge.md), adding a letter or syllable to the end of a word. Both senses describe something extra trailing along. English legal and bureaucratic doublets such as "cease and desist" and "null and void" began as parelcon of a useful kind, pairing a native and a borrowed word so every reader would understand.
+Parelcon comes from the Greek for "to draw along, spin out." In English it is the superfluous word.
+
+It is the use of redundant or superfluous terms, often two words in place of one. The name is also used as a synonym for [paragoge](../metaplasm/paragoge.md), adding a letter or syllable to the end of a word. Both senses describe something extra trailing along.
+
+English legal and bureaucratic doublets such as "cease and desist" and "null and void" began as parelcon of a useful kind, pairing a native and a borrowed word so every reader would understand.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,12 +53,14 @@ Parelcon, from the Greek for "to draw along, spin out," is the use of redundant 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A doublet can clarify, add rhythm or mark a formal register. When neither word adds anything the other lacks, the second one is parelcon and the sentence is heavier for it.
+A doublet can clarify, add rhythm or mark a formal register. When neither word adds anything the other lacks, the second one is parelcon and the sentence is heavier for it. Readers who notice the padding may also wonder whether the second word was meant to say something the first did not.
+
+In policies and contracts, check each doublet for a real distinction before cutting it, since some pairs carry legal meaning. Where neither word adds anything, keep the stronger one.
 
 ## Example: three doublets in one sentence
 <!-- type: example -->
 
-A policy draft says: "Each and every employee must review and approve the final and complete version." Three doublets: "each and every," "review and approve," "final and complete." The editor cuts them: "Every employee must approve the final version." Approving implies reviewing; final implies complete.
+A policy draft says: "Each and every employee must review and approve the final and complete version." Three doublets: "each and every," "review and approve," "final and complete." The editor cuts them: "Every employee must approve the final version." Approving implies reviewing. Final implies complete.
 
 Parelcon uses redundant terms, often two words where one would do. The legal team checks whether any doublet carries a legal distinction. "Review and approve" might, if review without approval counts for something, but in this policy it does not. The cut version is half the length and means the same.
 

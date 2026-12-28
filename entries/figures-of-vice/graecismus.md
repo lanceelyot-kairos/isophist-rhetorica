@@ -33,7 +33,9 @@ reviewed_on:
 ## What graecismus is
 <!-- type: concept -->
 
-Graecismus, Latin for "Greekism," is the use of Greek words, examples or grammatical structures in another language. Silva notes it is sometimes considered an affectation of erudition. In Latin and early English rhetoric it named a specific temptation for educated writers; in general terms it is a kind of [soraismus](soraismus.md) centered on one prestige language. Silva gives no Greek name, so this collection keeps the Latin headword.
+Graecismus comes from the Latin for "Greekism," which is also its English name. Silva gives no Greek name, so this collection keeps the Latin headword.
+
+It is the use of Greek words, examples or grammatical structures in another language. It is sometimes considered an affectation of erudition. In Latin and early English rhetoric it named a specific temptation for educated writers. In general terms it is a kind of [soraismus](soraismus.md) centered on one prestige language.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,12 +51,14 @@ Graecismus, Latin for "Greekism," is the use of Greek words, examples or grammat
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Every field has its own prestige vocabulary, and using it signals membership. The vice begins when the prestige terms replace plain ones the audience would understand.
+Every field has its own prestige vocabulary, and using it signals membership. The vice begins when the prestige terms replace plain ones the audience would understand. A borrowed term used loosely costs twice, since the general audience is lost and the experts notice the slip.
+
+In a workshop, a report or a client presentation, give the plain description first and the field's term second, if at all. A glossary or handout can carry the terms for readers who want them.
 
 ## Example: accurate terms for the wrong audience
 <!-- type: example -->
 
-A facilitator at a marketing workshop tells the room to "attend to the kairos of your epideictic content." The Greek terms are accurate and the audience is lost. Half the room stops listening.
+A facilitator at a marketing workshop tells the room to "attend to the [kairos](../encompassing-terms/kairos.md) of your [epideictic](../branches-of-oratory/epideictic.md) content." The Greek terms are accurate and the audience is lost. Half the room stops listening.
 
 Graecismus is the use of Greek words in another language, and it can read as an affectation of learning. The facilitator rephrases: "Think about timing: when your audience is ready to celebrate with you, and what they'd want to celebrate." The concepts survive in plain English. The Greek terms go in the handout's glossary for anyone who wants to look them up.
 

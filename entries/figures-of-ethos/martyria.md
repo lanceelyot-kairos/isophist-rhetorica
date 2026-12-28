@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[asphalia]]", "[[orcos]]", "[[ethos]]"]
+related: ["[[asphalia]]", "[[orcos]]", "[[ethos]]", "[[topic-testimony]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What martyria is
 <!-- type: concept -->
 
-Martyria, from the Greek *marturion*, "testimony," confirms something by appealing to the speaker's own experience. Silva's example: "During my 30 years experience in the company we have consistently maintained this policy." Silva relates it to the topic of testimony in [topics of invention](../topics-of-invention/topics-of-invention.md). The speaker becomes their own witness, so the figure borrows its strength entirely from the speaker's credibility.
+Martyria comes from the Greek *marturion*, "testimony." Its Latin name is *testatio*.
+
+It confirms something by appealing to the speaker's own experience. Silva's example: "During my 30 years experience in the company we have consistently maintained this policy." Silva relates it to the [topic of testimony](../topics-of-invention/topic-testimony.md) among the [topics of invention](../topics-of-invention/topics-of-invention.md). The speaker becomes their own witness, so the figure borrows its strength entirely from the speaker's credibility.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,16 @@ Martyria, from the Greek *marturion*, "testimony," confirms something by appeali
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Firsthand experience is hard to rebut, since only the speaker was there. It is also easy to discount if the audience suspects the experience is narrow or the speaker has a stake in the claim.
+Firsthand experience is hard to rebut, since only the speaker was there. It is also easy to discount if the audience suspects the experience is narrow or the speaker has a stake in the claim. Testimony that stays vague, such as "in my experience" with no instance, gives the audience nothing to weigh.
+
+In workplace writing martyria appears when a lead or specialist draws on past projects to support a rule or decision. It persuades when the experience is specific, relevant to the case and tied to a cost or outcome the writer actually saw.
 
 ## Example: experience that carries a rule
 <!-- type: example -->
 
 A localization lead explains a new style guide rule to a team of writers: no idioms in source text. The writers think it will make the docs stiff. The lead uses martyria: "I've localized documentation into eleven languages. Every time we used idioms in source text, translators flagged them, and each flag cost us a day. 'Out of the box' came back as a literal box in two languages."
 
-The testimony from experience carries the rule further than any argument would. The lead was there; the examples are specific; the writers can imagine the cost. Martyria works because the speaker's experience is real and relevant.
+The testimony from experience carries the rule further than any argument would. The lead was there. The examples are specific, and the writers can imagine the cost. Martyria works because the speaker's experience is real and relevant.
 
 ## Machine rhetorics: testimony without a witness
 <!-- type: machine-rhetorics -->

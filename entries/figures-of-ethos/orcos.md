@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[euche]]", "[[martyria]]", "[[asphalia]]"]
+related: ["[[euche]]", "[[martyria]]", "[[asphalia]]", "[[topic-testimony]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What orcos is
 <!-- type: concept -->
 
-Orcos, from the Greek *horkos*, "oath," is swearing that a statement is true. Silva points to oaths as a topic of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). The oath stakes the speaker's honor, or in religious settings their standing before God, on a present claim.
+Orcos comes from the Greek *horkos*, "oath," which is also used as its name. In English it is called the oath.
+
+It is swearing that a statement is true. Oaths belong to the [topic of testimony](../topics-of-invention/topic-testimony.md), one of the [topics of invention](../topics-of-invention/topics-of-invention.md). The oath stakes the speaker's honor, or in religious settings their standing before God, on a present claim.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Orcos, from the Greek *horkos*, "oath," is swearing that a statement is true. Si
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An oath adds the speaker's integrity to the claim's evidence. Frequent swearing cheapens it, and an audience may wonder why the claim needed an oath at all.
+An oath adds the speaker's integrity to the claim's evidence. Frequent swearing cheapens it, and an audience may wonder why the claim needed an oath at all. An oath on a claim the speaker cannot back also puts their integrity at risk when the claim fails.
+
+In professional writing orcos belongs in formal statements that carry consequences, such as a declaration or a signed certification. An emphatic "I swear" in an ordinary email works as a weak oath and invites the same question about why it was needed.
 
 ## Example: an oath that adds consequence
 <!-- type: example -->

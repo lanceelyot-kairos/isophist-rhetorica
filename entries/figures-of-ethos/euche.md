@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[eustathia]]", "[[orcos]]", "[[adhortatio]]", "[[deprecatio]]"]
+related: ["[[eustathia]]", "[[orcos]]", "[[adhortatio]]", "[[deprecatio]]", "[[topic-testimony]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What euche is
 <!-- type: concept -->
 
-Euche, Greek for "prayer, vow," is a vow to keep a promise. Its Latin names are precatio, promissio and votum. Silva relates it to [adhortatio](../figures-of-pathos/adhortatio.md) and [eustathia](eustathia.md), and to oaths as a topic of testimony (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Euche binds the speaker to a future act; [orcos](orcos.md) swears to a present truth.
+Euche comes from the Greek for "prayer, vow." Its Latin names are *precatio*, *promissio* and *votum*.
+
+It is a vow to keep a promise. Silva relates it to [adhortatio](../figures-of-pathos/adhortatio.md) and [eustathia](eustathia.md), and to oaths as a [topic of testimony](../topics-of-invention/topic-testimony.md), one of the [topics of invention](../topics-of-invention/topics-of-invention.md). Euche binds the speaker to a future act. [Orcos](orcos.md) swears to a present truth.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Euche, Greek for "prayer, vow," is a vow to keep a promise. Its Latin names are 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A public vow raises the cost of breaking a promise, which makes the promise more believable. Its value depends on the speaker's record of keeping vows.
+A public vow raises the cost of breaking a promise, which makes the promise more believable. Its value depends on the speaker's record of keeping vows. A vow too vague to check costs nothing to break, so it adds little.
+
+In workplace writing euche appears as a commitment from a lead to a team or from a company to its customers. State what will or will not happen and by when, and make sure the person who signs it means to keep it.
 
 ## Example: a vow specific enough to check
 <!-- type: example -->

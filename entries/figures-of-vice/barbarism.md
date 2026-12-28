@@ -34,7 +34,11 @@ reviewed_on:
 ## What barbarism is
 <!-- type: concept -->
 
-Barbarism, from the Greek *barbarizein*, "to act like a foreigner," names three faults in Silva: nonstandard or foreign speech (see [cacozelia](cacozelia.md)), a word awkwardly forced into a poem's meter, and unconventional pronunciation, such as "bur-goy'-zee" for "bourgeoisie." Silva's literary example is Thomas Nashe's Latin-stuffed preface to Greene's *Menaphon*. Like [solecism](../figures-of-grammar/solecism.md), a barbarism can be made by any of the four kinds of change: adding, omitting, transposing or substituting. A fault in a single word is a barbarism; a fault in how words combine is a solecism. When the same changes are made on purpose, the tradition calls them [metaplasm](../metaplasm/metaplasm.md).
+Barbarism comes from the Greek *barbarizein*, "to act like a foreigner." Its Greek name is *barbarismos*, and its Latin name is *barbarismus*.
+
+It names three faults: nonstandard or foreign speech (see [cacozelia](cacozelia.md)), a word awkwardly forced into a poem's meter, and unconventional pronunciation, such as "bur-goy'-zee" for "bourgeoisie." Silva's literary example is Thomas Nashe's Latin-stuffed preface to Greene's *Menaphon*.
+
+Like [solecism](../figures-of-grammar/solecism.md), a barbarism can be made by any of the [four kinds of change](../general-strategies/general-strategies.md): adding, omitting, transposing or substituting. A fault in a single word is a barbarism. A fault in how words combine is a solecism. When the same changes are made on purpose, the tradition calls them [metaplasm](../metaplasm/metaplasm.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,6 +56,8 @@ Barbarism, from the Greek *barbarizein*, "to act like a foreigner," names three 
 <!-- type: principle -->
 
 Barbarism is measured against a standard, so the judgment shifts with the audience. A regional or technical form that one audience hears as a fault is normal for another. The useful question is whether the form will distract this audience from the point.
+
+In a team style guide this means flagging forms by what they cost with the intended readers rather than by one list of banned words. A form careful readers notice as an error deserves a different note from one that is merely stiff.
 
 ## Example: a style guide that flags nonstandard forms
 <!-- type: example -->

@@ -33,7 +33,9 @@ reviewed_on:
 ## What asphalia is
 <!-- type: concept -->
 
-Asphalia, Greek for "assurance, security," offers the speaker as a guarantee, usually for someone else. Silva's example is Brutus after the assassination in *Julius Caesar*: "as I slew my best lover for the good of Rome, I have the same dagger for myself, when it shall please my country to need my death." Brutus pledges his own life as security for his motives.
+Asphalia comes from the Greek for "assurance, security." In English it is called assurance or the guarantee.
+
+It offers the speaker as a guarantee, usually for someone else. Silva's example is Brutus after the assassination in *Julius Caesar*: "as I slew my best lover for the good of Rome, I have the same dagger for myself, when it shall please my country to need my death." Brutus pledges his own life as security for his motives.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Asphalia, Greek for "assurance, security," offers the speaker as a guarantee, us
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A personal guarantee transfers risk to the speaker, which makes the claim more credible in proportion to what is pledged. Brutus pledges everything, and the crowd is briefly won.
+A personal guarantee transfers risk to the speaker, which makes the claim more credible in proportion to what is pledged. Brutus pledges everything, and the crowd is briefly won. The figure misfires when the stake is empty or too large to believe, because listeners discount a pledge no one expects to be collected.
+
+In professional writing asphalia shows up when someone puts their name or their review behind a recommendation. It carries weight only when the writer has standing to make the pledge and the reader can see that it would be kept.
 
 ## Example: staking one's own standing
 <!-- type: example -->

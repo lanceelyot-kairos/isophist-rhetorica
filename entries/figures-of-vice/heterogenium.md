@@ -33,7 +33,9 @@ reviewed_on:
 ## What heterogenium is
 <!-- type: concept -->
 
-Heterogenium, from the Greek for "of another kind," avoids an issue by changing the subject. Silva's example: asked whether a logging company endangered the spotted owl, a spokesperson answers, "I'll tell you what we've endangered: the unemployment rate in Oregon." Silva notes it is sometimes considered a vice. It is close to the modern red herring, and differs from a [digressio](../figures-of-amplification/digressio.md), which leaves the subject openly and returns.
+Heterogenium comes from the Greek for "of another kind." In English it is called changing the subject.
+
+It avoids an issue by changing the subject. Silva's example: asked whether a logging company endangered the spotted owl, a spokesperson answers, "I'll tell you what we've endangered: the unemployment rate in Oregon." It is sometimes considered a vice. It is close to the modern red herring, and differs from a [digressio](../figures-of-amplification/digressio.md), which leaves the subject openly and returns.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Heterogenium, from the Greek for "of another kind," avoids an issue by changing 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Changing the subject can work for a moment by giving the audience something easier to think about. It fails once the audience notices the original question was not answered, and then it reads as evasion.
+Changing the subject can work for a moment by giving the audience something easier to think about. It fails once the audience notices the original question was not answered, and then it reads as evasion. The more attentive the audience, the sooner that happens.
+
+In a client call or a written reply to a complaint, answer the question that was asked in the first sentence, even when the answer is uncomfortable. Other news can follow once the question has been answered.
 
 ## Example: answering a different question
 <!-- type: example -->

@@ -35,7 +35,9 @@ reviewed_on:
 ## What macrologia is
 <!-- type: concept -->
 
-Macrologia, from the Greek for "long speaking," is longwindedness: more words than necessary in an attempt to appear eloquent. Silva's example is Polonius in *Hamlet*, who announces "brevity is the soul of wit" in the middle of a speech that takes eight lines to say "your son is mad." Where [perissologia](perissologia.md) names wordiness in general, macrologia adds the motive: the speaker wants to sound impressive.
+Macrologia comes from the Greek for "long speaking." In English it is macrology or longwindedness.
+
+It is the use of more words than necessary in an attempt to appear eloquent. Silva's example is Polonius in *Hamlet*, who announces "brevity is the soul of wit" in the middle of a speech that takes eight lines to say "your son is mad." Where [perissologia](perissologia.md) names wordiness in general, macrologia adds the motive: the speaker wants to sound impressive.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,12 +53,14 @@ Macrologia, from the Greek for "long speaking," is longwindedness: more words th
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Length that tries to signal eloquence signals the opposite, because the audience waits for the point while the speaker admires the approach. Polonius is funny because he cannot hear it.
+Length that tries to signal eloquence signals the opposite, because the audience waits for the point while the speaker admires the approach. Polonius is funny because he cannot hear it. The padding also buries the answer, so a listener who tunes out may miss it.
+
+In a meeting or a status reply, give the answer first and add only the context the listener asked for. History and thanks can go in a written note afterward if they matter.
 
 ## Example: a two-minute answer to a yes-or-no question
 <!-- type: example -->
 
-In a release meeting, the director asks a team lead whether the release is ready. The lead spends two minutes on the history of the release process, the improvements made this quarter and the people who helped, before saying "yes, Thursday." The answer was two words; the rest delayed it.
+In a release meeting, the director asks a team lead whether the release is ready. The lead spends two minutes on the history of the release process, the improvements made this quarter and the people who helped, before saying "yes, Thursday." The answer was two words. The rest delayed it.
 
 Macrologia is longwindedness meant to appear eloquent. The director starts asking yes-or-no questions with "one word first." The lead adapts: "Yes. Thursday. One risk: the payment provider hasn't confirmed its maintenance window." Meetings get shorter.
 
