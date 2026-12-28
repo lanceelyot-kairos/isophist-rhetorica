@@ -41,3 +41,4 @@ Append-only. One line per operation, newest at the bottom: `YYYY-MM-DD | who | w
 2026-12-28 | Claude | Judicial oratory, Canons of rhetoric (set) and Arrangement: applied Lance's reviews from 2026-12-24, 12-25 and 12-28 with sources (O'Connell 2017; Holmes on Brooke 2010; Leon 2023); marked reviewed; review-log files added.
 2026-12-28 | Claude | Added STYLE.md (rules from Lance's review edits, Dec 21-28), linked from AGENTS.md; excluded from Pages; retired 'Our reading' wording in _models/term-entry.md and information-types.md.
 2026-12-28 | Claude | Style pass on Lance's reviewed entries (branches set, deliberative, epideictic): semicolons split, Greek and Latin names for deliberative, special-topics links. Review status unchanged.
+2026-12-28 | Claude | Style pass: STYLE.md applied to all entries in 10 batches (403 entries, 17 stubs); topic-* heading typo "topic of topic of" fixed; six example slips fixed; HANDOFF updated with open questions.

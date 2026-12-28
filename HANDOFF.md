@@ -2,7 +2,7 @@
 
 Current state, for whoever picks up the work next.
 
-## State (2026-12-17)
+## State (2026-12-28)
 - Repository structure and agent docs created.
 - Progymnasmata pilot drafted: the set entry plus all 14 exercise entries in `entries/progymnasmata/`, status draft. Lint passes with 0 errors; the 61 warnings are links to planned entries not yet written. home-page contents block built.
 - Home page `index.md` is now the table of contents plus context; progymnasmata has its own page (the set entry); `information-types.md` added; type labels removed from headings in favor of hidden markers (2026-12-16, Lance's request).
@@ -32,6 +32,8 @@ Current state, for whoever picks up the work next.
 - Link conversion (2026-12-18, Lance: "You can convert the double-bracket links"): 2,784 body links in 433 entry files converted to relative Markdown links by `_tools/wikilinks_to_md.py`; link text is the target's title. Frontmatter keeps `[[id]]`. The linter now rejects body wiki links and unresolved link paths. Lint 0 errors, 0 warnings.
 - Licenses (2026-12-18, Lance agreed): content under CC BY 4.0 (`LICENSE`, verbatim legal code), scripts under MIT (`_tools/LICENSE`, holder Lance Cummings). README, home page and AGENTS.md explain the split and the Silva CC BY 3.0 credit that travels with adapted material. Same day: fixed 10 doubled words left by the link conversion ("[deliberative oratory](...) oratory").
 - Review tracking (2026-12-18, Lance's ask): all 406 term and set entries now have `review_status: unreviewed` and an empty `reviewed_on`; the linter accepts only unreviewed (no date) or reviewed (with a YYYY-MM-DD date). A weekday routine in the channel brings Lance one unreviewed entry; his edits and the reviewed mark come back to this task's thread.
+- Review fixes (2026-12-28, Lance approved the weekday-review fixes and leads): judicial (O'Connell 2017), canons set page (Holmes on Brooke 2010, own prompt block) and arrangement (Leon 2023) revised and marked reviewed. review-log files for 2026-12-24, 12-25 and 12-28.
+- STYLE.md (2026-12-28, Lance's ask): rules extracted from his review edits, linked from AGENTS.md. Applied to all entries in 10 batches (403 entries and 17 stubs changed): semicolons split, names-only opening paragraphs, short principle sections developed into two paragraphs with a workplace paragraph, general-knowledge Silva mentions rewritten (Silva's own groupings, examples and readings kept), missing links added. Names added from Silva pages: epimone (commoratio), conduplicatio (ploce), evidentia (ekphrasis); symbouleutikos and genus deliberativum (deliberative), dikanikos (judicial). Clear arithmetic slips fixed in paromoiosis, periergia, progymnasma-refutation, diazeugma, enumeratio, pleonasm; gnome's names table now shows sententia. Review status unchanged on all other entries.
 - Every entry has `> [!note] For Lance` callouts where a decision or check is his. Search for "For Lance" to find them.
 
 ## Decisions so far
@@ -42,6 +44,7 @@ Current state, for whoever picks up the work next.
 
 ## Waiting on Lance
 - Entry pattern rolled out (2026-12-21, Lance's go): all 368 terms have a developed workplace example, a worked AI example and a prompt block (Principle + Reference); the 14 progymnasmata kept their existing worked examples. All 38 set pages have a cross-member example and point to the member blocks. "Our reading" removed everywhere; Silva cited inline only for clearly Silva ideas. None marked reviewed; Lance's daily review checks them.
+- From the 2026-12-28 style pass: whether stasis and the three style subterms stay in the canons set; possible new entries from Leon (kephalaia, ideai, modi positionum, figura rerum); dead silva_url links (abbreviation, addition, amplification, substitution, subtraction, transposition, rhetorical-ability, rhetorical-analysis, rhetorical-exercises, the general-strategies and rhetorical-pedagogy set pages, antilogy, antimetathesis); example slips left as they were (climax arithmetic, proslepsis quarter, topic-division's unintroduced director, subtraction's "four phrases", hysterologia's verb-object placement); name questions (appositio/epitheton, congeries/synonymia, simile/eikon, permutatio/allegoria, distributio, epimone's Latin, paraenesis sapientia, prolepsis "prolepsie", adhortatio note vs protrope, acrostic and hypozeugma spellings); semicolons left inside the collection's own quoted sample lines; deliberative's principle section is still two sentences (reviewed as is).
 - Review of the content model and the pilot entries.
 - Field names, and the `progymnasma-` id prefix used to avoid clashes with future figure entries (encomium, proverb, ekphrasis).
 - The relation set in `ontology/relations.yaml`.
