@@ -30,7 +30,7 @@ reviewed_on:
 
 Some rhetorical terms name one device. These name the frame around all of them: what rhetoric is, the working split between what is said and how it is said, and the three features of a situation that every choice answers to, namely the moment, the audience and fitness.
 
-Silva Rhetoricae places these at the top of its trees, before the appeals, the branches of oratory and the canons.
+Silva Rhetoricae places these at the top of its trees, before the [appeals](../persuasive-appeals/persuasive-appeals.md), the [branches of oratory](../branches-of-oratory/branches-of-oratory.md) and the [canons](../canons-of-rhetoric/canons-of-rhetoric.md).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -46,12 +46,18 @@ Silva Rhetoricae places these at the top of its trees, before the appeals, the b
 ## Using the set today
 <!-- type: principle -->
 
-These terms are where analysis starts. Before naming a figure or a structure, ask what the moment calls for, who is listening and what would fit. In professional writing they map closely to the questions of purpose, audience and context that style guides and content strategy already ask.
+These terms are where analysis starts. Before naming a figure or a structure, ask what the moment calls for, who is listening and what would fit.
+
+In professional writing they map closely to the questions of purpose, audience and context that style guides and content strategy already ask.
 
 ## Example: one announcement measured against all five
 <!-- type: example -->
 
-A company must tell customers that a free plan is ending. The writer checks the draft against each encompassing term. Audience: long-time free users, many of them small nonprofits. Kairos: three months before the change, not the week before. Decorum: plain and respectful, with no celebration of the new paid tiers. Content and form: the facts are stored once and rendered as an email, a help article and an in-app banner. Rhetoric itself: the announcement has to persuade free users to stay as paying customers, not just inform them.
+A company must tell customers that a free plan is ending. The writer checks the draft against each encompassing term.
+
+[Audience](audience.md): long-time free users, many of them small nonprofits. [Kairos](kairos.md): three months before the change, not the week before. [Decorum](decorum.md): plain and respectful, with no celebration of the new paid tiers.
+
+[Content and form](content-and-form.md): the facts are stored once and rendered as an email, a help article and an in-app banner. [Rhetoric](rhetoric.md) itself: the announcement has to persuade free users to stay as paying customers, not just inform them.
 
 The terms overlap, which is why they are grouped. A draft that gets the timing right and the tone wrong still fails. See [decorum](decorum.md) and [kairos](kairos.md) for the two most often missed.
 
@@ -60,9 +66,9 @@ The terms overlap, which is why they are grouped. A draft that gets the timing r
 
 A model asked for "an announcement that our free plan is ending" produces an upbeat email that frames the change as exciting news, sent with no sense of timing or audience. Supplying the audience, the moment and the required tone in the prompt is the only way the model can apply these terms, because none of them is in the text itself.
 
-**Claim:** A language model sees only what is in its prompt and its shaping data, so kairos, audience and decorum must be supplied, not assumed.
+**Claim:** A language model sees only what is in its prompt and its shaping data, so [kairos](kairos.md), [audience](audience.md) and [decorum](decorum.md) must be supplied, not assumed.
 
-**Grounds:** Prompts that name audience, occasion and register produce output fitted to them; prompts that omit them tend to produce a generic register.
+**Grounds:** Prompts that name audience, occasion and register produce output fitted to them. Prompts that omit them tend to produce a generic register.
 
 > [!task]
 > Prompt pattern: state the moment, the audience and the expected register in the first lines of any writing prompt.

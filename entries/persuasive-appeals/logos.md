@@ -33,9 +33,11 @@ reviewed_on:
 ## What logos is
 <!-- type: concept -->
 
-Logos is the appeal to reason: persuading through argument, evidence and clear reasoning. Aristotle wished communication could rely on it alone, but judged that human weakness makes the other appeals necessary. The Greek word carries many more senses than "reason" and was also the word for a speech.
+Logos is a Greek word that carries many more senses than "reason" and was also the word for a speech. In English it is called the appeal to reason.
 
-Silva links logos to the [topics of invention](../topics-of-invention/topics-of-invention.md), all of which supply logical support for arguments.
+It is the appeal to reason: persuading through argument, evidence and clear reasoning. Aristotle wished communication could rely on it alone, but judged that human weakness makes the other appeals necessary.
+
+The [topics of invention](../topics-of-invention/topics-of-invention.md) all supply logical support for arguments, so each of them serves logos.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Silva links logos to the [topics of invention](../topics-of-invention/topics-of-
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Logos persuades readers who are willing to follow an argument. It is weakest when the audience does not trust the speaker or does not care about the question; then the other appeals have to open the door.
+Logos persuades readers who are willing to follow an argument. It is weakest when the audience does not trust the speaker or does not care about the question. Then the other appeals have to open the door. It also misfires when the shape of an argument stands in for its substance, with connectives such as "therefore" carrying steps the evidence does not support.
+
+In workplace writing logos carries business cases, proposals and recommendations. Give each number its source, show each step of the calculation, and write for the most skeptical reader who will check the work.
 
 ## Example: a business case built on numbers
 <!-- type: example -->

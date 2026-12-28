@@ -34,7 +34,9 @@ reviewed_on:
 ## What appositio is
 <!-- type: concept -->
 
-Appositio, Latin for "placing near," adds an adjacent element that explains or describes a noun: "Albert Einstein, perhaps the greatest of scientists, seemed not to have mastered the physics of hair combing." The grammatical term "appositive" comes from it. Silva relates it to [epitheton](../figures-of-amplification/epitheton.md), the descriptive adjective, and to [parenthesis](parenthesis.md).
+Appositio is Latin for "placing near." It is also called *appositum*, and in English apposition.
+
+It adds an adjacent element that explains or describes a noun: "Albert Einstein, perhaps the greatest of scientists, seemed not to have mastered the physics of hair combing." The grammatical term "appositive" comes from it. It is related to [epitheton](../figures-of-amplification/epitheton.md), the descriptive adjective, and to [parenthesis](parenthesis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Appositio, Latin for "placing near," adds an adjacent element that explains or d
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An appositive identifies or characterizes without a new sentence. It is efficient for introducing people and terms, and it can carry a judgment past the reader in the guise of description.
+An appositive identifies or characterizes without a new sentence. It is efficient for introducing people and terms, and it can carry a judgment past the reader in the guise of description. It misfires when it grows long enough to bury the main clause, or when it praises where it should identify.
+
+In workplace writing appositives do steady work in introductions, bios and first mentions of a term. Choose the one fact that matters for this reader and this occasion, and leave the rest of the résumé out.
 
 ## Example: an appositive that tells the audience why to listen
 <!-- type: example -->
@@ -65,11 +69,11 @@ It is efficient: one clause, placed next to the name, does the work a separate i
 ## Machine rhetorics: appositive praise
 <!-- type: machine-rhetorics -->
 
-Generated bios and summaries often load appositives with praise: "Dana Ortiz, a visionary leader and passionate advocate for innovation." An appositive that identifies is useful; one that only praises costs credibility.
+Generated bios and summaries often load appositives with praise: "Dana Ortiz, a visionary leader and passionate advocate for innovation." An appositive that identifies is useful. One that only praises costs credibility.
 
 **Claim:** Generated bios and summaries often load appositives with praise.
 
-**Grounds:** An appositive that identifies is useful; one that only praises costs credibility.
+**Grounds:** An appositive that identifies is useful. One that only praises costs credibility.
 
 The block below applies appositio inside a larger prompt that already states the task.
 

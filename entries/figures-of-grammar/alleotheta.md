@@ -15,7 +15,7 @@ date_drafted: 2026-12-17
 
 # Alleotheta
 
-Alleotheta, from the Greek *allothen*, "from another place," substitutes one case, gender, mood, number, tense or person for another. Silva calls it synonymous with enallage, and notes that Peacham makes it the general category that includes antiptosis. Silva's example is the singular "their": "Each of the students should bring their notebook."
+Alleotheta, from the Greek *allothen*, "from another place," substitutes one case, gender, mood, number, tense or person for another. It is synonymous with enallage, and Peacham makes it the general category that includes [antiptosis](antiptosis.md). Silva's example is the singular "their": "Each of the students should bring their notebook."
 
 See **[enallage](enallage.md)** for the full entry.
 

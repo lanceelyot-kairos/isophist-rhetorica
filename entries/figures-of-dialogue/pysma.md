@@ -35,7 +35,9 @@ reviewed_on:
 ## What pysma is
 <!-- type: concept -->
 
-Pysma, Greek for "question," asks several questions in succession, which together would require a complex reply. Silva calls it a rhetorical use of the question and relates it to [erotema](../figures-of-refutation/erotema.md). Where erotema asks one question that implies its answer, pysma piles up questions so that the weight of them, more than any answer, makes the point.
+Pysma is Greek for "question." Its Latin names are *quaesitio* and *quaesitum*.
+
+It asks several questions in succession, which together would require a complex reply. It is a rhetorical use of the question, related to [erotema](../figures-of-refutation/erotema.md). Where erotema asks one question that implies its answer, pysma piles up questions so that the weight of them, more than any answer, makes the point.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Pysma, Greek for "question," asks several questions in succession, which togethe
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A run of questions creates pressure: the audience feels how much is unanswered. It works against an opponent who has no good answers and fails when the questions are answerable, because then the opponent simply answers them.
+A run of questions creates pressure: the audience feels how much is unanswered. It works against an opponent who has no good answers and fails when the questions are answerable, because then the opponent simply answers them. It also fails when the questions are piled up for effect and the speaker never returns to them.
+
+In workplace writing pysma works best as an agenda. A postmortem, a project review or a long report can open with the questions it will answer, in order, and then answer each one with evidence.
 
 ## Example: questions that map a failure
 <!-- type: example -->

@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[parenthesis]]", "[[tmesis]]", "[[hyperbaton]]", "[[anastrophe]]"]
+related: ["[[parenthesis]]", "[[tmesis]]", "[[hyperbaton]]", "[[anastrophe]]", "[[hysteron-proteron]]"]
 domain: stable
 status: draft
 sources:
@@ -34,7 +34,9 @@ reviewed_on:
 ## What hysterologia is
 <!-- type: concept -->
 
-Hysterologia, from the Greek for "later speech," is a kind of [hyperbaton](../figures-of-order/hyperbaton.md) or [parenthesis](parenthesis.md) that puts a phrase between a preposition and its object. Silva's example: "I jumped into, with as much enthusiasm as a teenager has hormones, my speech on abstinence." Silva notes that Sherry uses the term as a synonym for hysteron proteron, putting the later thing first.
+Hysterologia comes from the Greek for "later speech." Its Latin name is *prepostera loquutio*.
+
+It is a kind of [hyperbaton](../figures-of-order/hyperbaton.md) or [parenthesis](parenthesis.md) that puts a phrase between a preposition and its object. Silva's example: "I jumped into, with as much enthusiasm as a teenager has hormones, my speech on abstinence." Sherry uses the term as a synonym for [hysteron proteron](../figures-of-order/hysteron-proteron.md), putting the later thing first.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,16 @@ Hysterologia, from the Greek for "later speech," is a kind of [hyperbaton](../fi
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Splitting a preposition from its object is a strong disruption, so the figure reads as comic or mannered. Its use in professional writing is mostly as a warning: long insertions in the wrong place make sentences hard to parse.
+Splitting a preposition from its object is a strong disruption, so the figure reads as comic or mannered. A short insertion can build suspense while the reader waits for the object. A long one makes the reader lose the thread.
+
+Its use in professional writing is mostly as a warning: long insertions in the wrong place make sentences hard to parse. In instructions and policies, put the steps in the order the reader does them and give each qualification its own sentence.
 
 ## Example: an insertion that breaks the sentence
 <!-- type: example -->
 
 A policy writer reviews an instruction in an upload procedure: "Upload, after you have checked the file size and renamed it, the report." The insertion sits between the verb and its object, so a reader has to hold "upload" in mind through a whole clause before learning what to upload.
 
-The writer rewrites it in order: "Check the file size, rename the report, then upload it." Hysterologia names the fault well enough to fix it: something has been placed where the sentence's structure makes the reader wait. In literary prose the figure can create suspense or comedy; in instructions it adds a step the reader has to undo.
+The writer rewrites it in order: "Check the file size, rename the report, then upload it." Hysterologia names the fault well enough to fix it: something has been placed where the sentence's structure makes the reader wait. In literary prose the figure can create suspense or comedy. In instructions it adds a step the reader has to undo.
 
 ## Machine rhetorics: long insertions in policy prose
 <!-- type: machine-rhetorics -->

@@ -40,7 +40,11 @@ reviewed_on:
 ## What aporia is
 <!-- type: concept -->
 
-Aporia, from the Greek *aporos*, "without a passage," deliberates as though in doubt, asking oneself or the audience how best to approach something. Silva's example: "Where shall I begin to describe her wisdom? In her knowledge of facts? In her ability to synthesize diverse matters? In her capacity to articulate complex ideas simply?" The doubt is a vehicle: each option the speaker weighs gets said. Latin names include *dubitatio* and *addubitatio*; Puttenham called it "the doubtful." Silva relates it to correction ([epanorthosis](../figures-of-pathos/epanorthosis.md)) and [erotema](../figures-of-refutation/erotema.md). In philosophy, aporia also names a genuine impasse, as at the end of many Platonic dialogues.
+Aporia comes from the Greek *aporos*, "without a passage." It is also called *diaporesis*. Latin names include *dubitatio* and *addubitatio*, and Puttenham called it "the doubtful."
+
+It deliberates as though in doubt, asking oneself or the audience how best to approach something. Silva's example: "Where shall I begin to describe her wisdom? In her knowledge of facts? In her ability to synthesize diverse matters? In her capacity to articulate complex ideas simply?" The doubt is a vehicle: each option the speaker weighs gets said.
+
+Aporia is related to correction ([epanorthosis](../figures-of-pathos/epanorthosis.md)) and to [erotema](../figures-of-refutation/erotema.md). In philosophy, aporia also names a genuine impasse, as at the end of many Platonic dialogues.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -57,7 +61,9 @@ Aporia, from the Greek *aporos*, "without a passage," deliberates as though in d
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Feigned doubt makes a speaker look modest and careful while listing every point. It works in praise and in argument when the options are real; it reads as coy when the speaker plainly knows the answer.
+Feigned doubt makes a speaker look modest and careful while listing every point. It works in praise and in argument when the options are real. It reads as coy when the speaker plainly knows the answer, or when the doubt is announced and no options follow.
+
+In professional writing aporia suits the opening of a nomination, a recommendation or a review, where several strong points compete for first place. Name each point with one fact in the opening sentence, then pick one and develop it.
 
 ## Example: doubt that names the options
 <!-- type: example -->

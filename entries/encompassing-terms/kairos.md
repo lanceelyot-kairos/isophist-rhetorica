@@ -35,7 +35,9 @@ reviewed_on:
 ## What kairos is
 <!-- type: concept -->
 
-Kairos is the opportune moment for speech. Silva Rhetoricae describes it as the way a given context both calls for and constrains what one says. A writer alert to kairos weighs the place, the time and what this particular moment makes possible. Latin writers used *tempus speciale* and *occasio*.
+Kairos is the Greek word for the opportune moment. Latin writers used *tempus speciale* and *occasio*.
+
+It is the opportune moment for speech, the way a given context both calls for and constrains what one says. A writer alert to kairos weighs the place, the time and what this particular moment makes possible.
 
 It is closely tied to [audience](audience.md), the largest variable in any situation, and to [decorum](decorum.md), the principle of fitting speech.
 
@@ -53,14 +55,18 @@ It is closely tied to [audience](audience.md), the largest variable in any situa
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The same message can succeed or fail on timing alone. Kairos asks writers to judge not only what is true and well put but whether now is the moment, and what this moment allows.
+The same message can succeed or fail on timing alone. Kairos asks writers to judge not only what is true and well put but whether now is the moment, and what this moment allows. It misfires when a writer says too much too early, before the facts are known, or waits so long that a correct message reads as an excuse.
+
+In professional writing kairos often means splitting one message into several. A short update now tells readers what to do, and a fuller account follows once the team can write it accurately. Each piece should fit the moment it reaches the reader.
 
 ## Example: the right message at the right moment
 <!-- type: example -->
 
 A payment service goes down at 2:10 p.m. on a Friday. At 2:14 the status page shows: "Card payments are failing. We are investigating and will update by 2:45." At 2:45: "We have found the cause and are rolling out a fix. Payments queued since 2:10 will process automatically." At 3:20: "Resolved."
 
-None of these messages explains the cause, and none should. Customers in those minutes need to know whether to retry and when to check back. The full post-incident report, with the cause and the prevention plan, goes out on Tuesday, when customers can read it and the team knows enough to write it accurately. Posting the detailed report at 2:14 would have been impossible; posting a two-line update on Tuesday would have looked evasive. Each message fits the moment it meets.
+None of these messages explains the cause, and none should. Customers in those minutes need to know whether to retry and when to check back.
+
+The full post-incident report, with the cause and the prevention plan, goes out on Tuesday, when customers can read it and the team knows enough to write it accurately. Posting the detailed report at 2:14 would have been impossible. Posting a two-line update on Tuesday would have looked evasive. Each message fits the moment it meets.
 
 ## Machine rhetorics: no sense of now
 <!-- type: machine-rhetorics -->
@@ -71,7 +77,7 @@ A writer asks a model for "a status update about our payment outage." The draft 
 
 **Grounds:** A model's knowledge stops at a cutoff date, and it knows nothing of the reader's situation unless the prompt states it.
 
-**Qualifier:** The writer has to supply the moment each time; a template prompt carries yesterday's moment.
+**Qualifier:** The writer has to supply the moment each time. A template prompt carries yesterday's moment.
 
 The block below applies kairos inside a larger prompt that already states the task.
 

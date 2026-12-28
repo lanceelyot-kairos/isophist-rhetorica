@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[kairos]]", "[[audience]]", "[[style]]", "[[branches-of-oratory]]"]
+related: ["[[kairos]]", "[[audience]]", "[[style]]", "[[branches-of-oratory]]", "[[virtues-of-style]]", "[[figures-of-vice]]"]
 domain: stable
 status: draft
 sources:
@@ -34,9 +34,11 @@ reviewed_on:
 ## What decorum is
 <!-- type: concept -->
 
-Decorum requires that words and subject matter fit each other, the occasion, the [audience](audience.md) and the speaker. It began as one virtue of style (*aptum*) and grew into a governing concept for all of rhetoric: when ideas are fitly embodied and presented, speech is effective, and the rhetorical vices are all breaches of decorum of some kind.
+Decorum is the Latin name, also given as *aptum*. The Greek term is *to prepon*, and English calls it propriety or fitness.
 
-Decorum also linked genres to occasions, as when Aristotle matched each branch of oratory to its setting and its time.
+It requires that words and subject matter fit each other, the occasion, the [audience](audience.md) and the speaker. It began as one [virtue of style](../canons-of-rhetoric/virtues-of-style.md) (*aptum*) and grew into a governing concept for all of rhetoric: when ideas are fitly embodied and presented, speech is effective, and the rhetorical [vices](../figures-of-vice/figures-of-vice.md) are all breaches of decorum of some kind.
+
+Decorum also linked genres to occasions, as when Aristotle matched each [branch of oratory](../branches-of-oratory/branches-of-oratory.md) to its setting and its time.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Decorum also linked genres to occasions, as when Aristotle matched each branch o
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Decorum balances social, linguistic, aesthetic and ethical proprieties against one another. It is less a rule than a judgment, which is why it is hard to teach and easy to notice when it fails.
+Decorum balances social, linguistic, aesthetic and ethical proprieties against one another. It is less a rule than a judgment, which is why it is hard to teach and easy to notice when it fails. It misfires most often when a writer reuses a tone that suited one occasion for another, or when the effort to fit the occasion turns into stiffness that hides the news.
+
+In workplace writing decorum decides the first line. Bad news, apologies and condolences call for the plain fact up front and no promotional language. A launch or a milestone can carry more energy. Before sending, ask how the people most affected will feel when they read the opening.
 
 ## Example: a register mismatch
 <!-- type: example -->

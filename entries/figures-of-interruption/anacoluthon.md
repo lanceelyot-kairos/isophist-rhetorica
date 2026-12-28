@@ -33,7 +33,9 @@ reviewed_on:
 ## What anacoluthon is
 <!-- type: concept -->
 
-Anacoluthon, Greek for "lacking sequence," begins a sentence in a way that implies one grammatical resolution and ends it with another. Silva's example: "Athletes convicted of drug-related crimes: are they to be forgiven with just a slap on the wrist?" Silva notes it can be a fault or a stylistic virtue, and that it suggests speech or inner thought when it appears in writing. It is related to [anapodoton](../figures-of-grammar/anapodoton.md), which leaves the opening clause with no resolution at all.
+Anacoluthon is Greek for "lacking sequence."
+
+It begins a sentence in a way that implies one grammatical resolution and ends it with another. Silva's example: "Athletes convicted of drug-related crimes: are they to be forgiven with just a slap on the wrist?" It can be a fault or a stylistic virtue, and it suggests speech or inner thought when it appears in writing. It is related to [anapodoton](../figures-of-grammar/anapodoton.md), which leaves the opening clause with no resolution at all.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -56,7 +58,9 @@ Used on purpose, anacoluthon puts a topic up front and then asks about it, which
 
 A product manager titles a slide: "Onboarding drop-off in week two: what are we missing?" The sentence begins as a statement of topic and ends as a question, breaking its expected shape.
 
-The anacoluthon does two things at once. The first half names the data on the slide; the second invites the room to think before the presenter explains. It works because the break is deliberate and short. In body text, a sentence that starts one way and ends another would confuse readers; in a title, the break marks a turn from data to discussion.
+The anacoluthon does two things at once. The first half names the data on the slide. The second invites the room to think before the presenter explains.
+
+It works because the break is deliberate and short. In body text, a sentence that starts one way and ends another would confuse readers. In a title, the break marks a turn from data to discussion.
 
 ## Machine rhetorics: clean syntax
 <!-- type: machine-rhetorics -->

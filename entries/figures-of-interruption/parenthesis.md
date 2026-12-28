@@ -37,7 +37,9 @@ reviewed_on:
 ## What parenthesis is
 <!-- type: concept -->
 
-Parenthesis, Greek for "placing in beside," inserts a verbal unit that interrupts the normal flow of a sentence. Silva's example is Polonius in *Hamlet*, who interrupts himself and then interrupts the interruption. Puttenham called it the "insertor." The figure is about the insertion, whatever the punctuation; parentheses, dashes and commas all mark it.
+Parenthesis is Greek for "placing in beside." It is also called *parathesis*, in Latin *interpositio* and in English interposition. Puttenham called it the "insertor."
+
+It inserts a verbal unit that interrupts the normal flow of a sentence. Silva's example is Polonius in *Hamlet*, who interrupts himself and then interrupts the interruption. The figure is about the insertion, whatever the punctuation. Parentheses, dashes and commas all mark it.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -60,7 +62,9 @@ An aside can add a qualification, a confidence, or a voice, and it shows a mind 
 
 A training policy reads: "Employees (including contractors, though not interns, who have their own policy) must complete training by March 31." The nested parentheses make a reader hold three groups in mind before reaching the verb.
 
-The revision moves the asides out: "Employees and contractors must complete training by March 31. Interns follow the intern training policy." Parenthesis is a legitimate figure, useful for a quick aside the reader can skip. It becomes a fault when the inserted material is something the reader must know, or when insertions nest. Here the parenthesis held the policy's scope, which is too important for an aside.
+The revision moves the asides out: "Employees and contractors must complete training by March 31. Interns follow the intern training policy."
+
+Parenthesis is a legitimate figure, useful for a quick aside the reader can skip. It becomes a fault when the inserted material is something the reader must know, or when insertions nest. Here the parenthesis held the policy's scope, which is too important for an aside.
 
 ## Machine rhetorics: the aside habit
 <!-- type: machine-rhetorics -->

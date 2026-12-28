@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[kairos]]", "[[decorum]]", "[[pathos]]", "[[ethos]]"]
+related: ["[[kairos]]", "[[decorum]]", "[[pathos]]", "[[ethos]]", "[[rhetorical-analysis]]"]
 domain: stable
 status: draft
 sources:
@@ -33,9 +33,9 @@ reviewed_on:
 ## What audience is
 <!-- type: concept -->
 
-All rhetorical discourse is composed for those who will hear or read it. Rhetorical analysis always asks how an audience shapes a text and how it responds. In classical rhetoric, audience was tied to the settings of the [branches of oratory](../branches-of-oratory/branches-of-oratory.md): courts, assemblies, ceremonies.
+All rhetorical discourse is composed for those who will hear or read it. [Rhetorical analysis](../rhetorical-pedagogy/rhetorical-analysis.md) always asks how an audience shapes a text and how it responds. In classical rhetoric, audience was tied to the settings of the [branches of oratory](../branches-of-oratory/branches-of-oratory.md): courts, assemblies, ceremonies.
 
-Later theorists added multiple audiences: the secondary readers of a printed speech, or the onstage and offstage listeners in a play. Silva contrasts rhetoric's attention to audience with philosophy's preference for truth over public opinion (*doxa*).
+Later theorists added multiple audiences: the secondary readers of a printed speech, or the onstage and offstage listeners in a play. Rhetoric's attention to audience stands in contrast to philosophy's preference for truth over public opinion (*doxa*), a contrast Plato draws in the *Gorgias*.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -50,7 +50,9 @@ Later theorists added multiple audiences: the secondary readers of a printed spe
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Writers serve readers best when they name the primary audience and notice the secondary ones. A text that tries to suit everyone equally tends to suit no one.
+Writers serve readers best when they name the primary audience and notice the secondary ones. A text that tries to suit everyone equally tends to suit no one. Attention to audience misfires in two ways. The writer guesses the reader's needs without checking, or writes for the reader who is easiest to please, such as the boss, and loses the one who has to act on the text.
+
+In workplace writing the same document often reaches several readers with different jobs. Decide which reader the order of the document serves, then give the others a labeled section they can find without reading the rest.
 
 ## Example: one incident summary, three readers
 <!-- type: example -->
@@ -68,7 +70,7 @@ A writer prompts a model with "summarize incident log, impact, cause, next steps
 
 **Grounds:** Prompts written only for the model (terse, keyword-heavy) often produce output poorly fitted to the human reader, while prompts that describe the human reader yield better-fitted text.
 
-**Qualifier:** Describing the reader helps more than describing the format; give both when the format matters.
+**Qualifier:** Describing the reader helps more than describing the format. Give both when the format matters.
 
 The block below applies audience inside a larger prompt that already states the task.
 

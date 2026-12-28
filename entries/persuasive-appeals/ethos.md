@@ -33,7 +33,9 @@ reviewed_on:
 ## What ethos is
 <!-- type: concept -->
 
-Ethos is the persuasive appeal of the speaker's character, especially as the speech or text itself establishes it. Aristotle held that a speaker needs to appear knowledgeable and well disposed toward the audience. Cicero placed the work of building credibility in the introduction ([exordium](../parts-of-an-oration/exordium.md)).
+Ethos is a Greek term, rendered in English as the appeal of character or as credibility.
+
+It is the persuasive appeal of the speaker's character, especially as the speech or text itself establishes it. Aristotle held that a speaker needs to appear knowledgeable and well disposed toward the audience. Cicero placed the work of building credibility in the introduction ([exordium](../parts-of-an-oration/exordium.md)).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -48,7 +50,9 @@ Ethos is the persuasive appeal of the speaker's character, especially as the spe
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Ethos is built by what a text shows: accurate details, fair treatment of other views, and plain acknowledgment of limits. Claims about one's own expertise help only when the audience can verify them.
+Ethos is built by what a text shows: accurate details, fair treatment of other views, and plain acknowledgment of limits. Claims about one's own expertise help only when the audience can verify them. Ethos misfires when a text asserts authority it does not show, or hides a known problem that readers later find on their own.
+
+In workplace documents ethos often comes down to scope and candor. Say who wrote or reviewed the page, what it covers and what it cannot yet fix. Readers who see the limits stated tend to trust the rest.
 
 ## Example: a page that earns trust by admitting limits
 <!-- type: example -->

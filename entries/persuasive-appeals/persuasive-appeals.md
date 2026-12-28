@@ -28,7 +28,7 @@ reviewed_on:
 ## What the persuasive appeals are
 <!-- type: concept -->
 
-Following Aristotle, rhetoric names three kinds of proof (*pistis*, plural *pisteis*) or persuasive appeal: [logos](logos.md), the appeal to reason; [pathos](pathos.md), the appeal to emotion; and [ethos](ethos.md), the appeal of the speaker's character. They can be analyzed apart, but they work together.
+Following Aristotle, rhetoric names three kinds of proof (*pistis*, plural *pisteis*) or persuasive appeal. [Logos](logos.md) is the appeal to reason, [pathos](pathos.md) the appeal to emotion and [ethos](ethos.md) the appeal of the speaker's character. They can be analyzed apart, but they work together.
 
 Aristotle called these "artistic" proofs, found through the art of rhetoric, in contrast to "nonartistic" proofs such as witnesses or contracts, which a speaker uses but does not invent.
 
@@ -44,19 +44,21 @@ Aristotle called these "artistic" proofs, found through the art of rhetoric, in 
 ## Using the set today
 <!-- type: principle -->
 
-The appeals are a checklist for both analysis and drafting: what reasons does this text give, what feelings does it engage, and why should readers trust its author? Most weak professional writing fails on one appeal, often ethos, while the writer assumes the logos will carry it.
+The appeals are a checklist for both analysis and drafting: what reasons does this text give, what feelings does it engage, and why should readers trust its author? The appeals work together, each covering what the others cannot. A text that leans on one alone tends to read as cold, manipulative or self-promoting.
+
+Most weak professional writing fails on one appeal, often [ethos](ethos.md), while the writer assumes the [logos](logos.md) will carry it. Before a proposal or a fundraising page goes out, check that it gives readers a reason to believe the facts, a reason to care and a reason to trust the writer.
 
 ## Example: three appeals in one fundraising page
 <!-- type: example -->
 
 A library's fundraising page uses all three appeals. [Pathos](pathos.md): one student's account of finishing a degree on borrowed laptops. [Logos](logos.md): 300 laptops lent last year, 80 percent to students. [Ethos](ethos.md): the page names the program director and links to last year's spending report.
 
-Each appeal does a different job, and the page needs all three. Without the story, the numbers are cold; without the numbers, the story is an anecdote; without the director and the report, donors cannot trust either.
+Each appeal does a different job, and the page needs all three. Without the story, the numbers are cold. Without the numbers, the story is an anecdote. Without the director and the report, donors cannot trust either.
 
 ## Machine rhetorics: three appeals, unevenly supplied
 <!-- type: machine-rhetorics -->
 
-A model drafting the page supplies logos and stock pathos readily, "life-changing support for students in need," and has no ethos to offer, because ethos depends on a real person's record. The writer supplies the account, the numbers and the accountable name.
+A model drafting the page supplies [logos](logos.md) and stock [pathos](pathos.md) readily, "life-changing support for students in need," and has no [ethos](ethos.md) to offer, because ethos depends on a real person's record. The writer supplies the account, the numbers and the accountable name.
 
 **Claim:** Generated persuasive text supplies logos and generic pathos readily but struggles with ethos, which depends on a real speaker's record.
 

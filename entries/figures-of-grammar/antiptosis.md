@@ -34,7 +34,9 @@ reviewed_on:
 ## What antiptosis is
 <!-- type: concept -->
 
-Antiptosis, Greek for "case in exchange," is a kind of [enallage](enallage.md) that puts one grammatical case in place of another. Silva notes that in English this shows only in pronouns. Its example, "Me Jane, Tarzan," uses "me" for "I" (and also drops "am," an [ellipsis](../figures-of-omission/ellipsis.md)).
+Antiptosis is Greek for "case in exchange." Its Latin name is *casus pro casu*, "case for case."
+
+It is a kind of [enallage](enallage.md) that puts one grammatical case in place of another. In English this shows only in pronouns. Silva's example, "Me Jane, Tarzan," uses "me" for "I" (and also drops "am," an [ellipsis](../figures-of-omission/ellipsis.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,14 @@ Antiptosis, Greek for "case in exchange," is a kind of [enallage](enallage.md) t
 ## When it works and when it misfires
 <!-- type: principle -->
 
-In English, case swaps mostly signal voice: dialect, informality or character. "Me and her went" sounds casual; "It is I" sounds formal. Writers choose between them to match a register.
+In English, case swaps mostly signal voice: dialect, informality or character. "Me and her went" sounds casual. "It is I" sounds formal. Writers choose between them to match a register.
 
 ## Example: dialogue that keeps its register
 <!-- type: example -->
 
 A company writes training scripts for new support agents. In one script a customer says, "Me and my manager both tried that already." An editor wants to correct it to "My manager and I." The training lead keeps it.
 
-The case swap marks the speech as natural. New agents need to practice with customers who sound like real customers, and a corrected version would make the scenario feel staged. The agents' own replies in the script use standard grammar, so the contrast also teaches register: the customer can talk however they talk; the agent's reply should be clear and correct.
+The case swap marks the speech as natural. New agents need to practice with customers who sound like real customers, and a corrected version would make the scenario feel staged. The agents' own replies in the script use standard grammar, so the contrast also teaches register: the customer can talk however they talk. The agent's reply should be clear and correct.
 
 ## Machine rhetorics: correction by default
 <!-- type: machine-rhetorics -->

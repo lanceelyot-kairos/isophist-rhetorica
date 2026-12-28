@@ -35,7 +35,9 @@ reviewed_on:
 ## What enallage is
 <!-- type: concept -->
 
-Enallage, Greek for "change," substitutes one grammatical construction for another that means the same thing. Silva's example changes the active "I consumed the triple-decker pizza" to the passive "The triple-decker pizza was consumed by me." Puttenham called it the "figure of exchange." Silva notes that Erasmus described many specific methods of enallage as ways to vary expression and build [copia](../rhetorical-pedagogy/copia.md), abundance of style. [Antiptosis](antiptosis.md) and [anthimeria](../figures-of-substitution/anthimeria.md) are particular kinds.
+Enallage is Greek for "change." It is also spelled *allage*, and *alleotheta*, *allotheta* and *alloeosis* are other names for it. Puttenham called it the "figure of exchange."
+
+It substitutes one grammatical construction for another that means the same thing. Silva's example changes the active "I consumed the triple-decker pizza" to the passive "The triple-decker pizza was consumed by me." Erasmus described many specific methods of enallage as ways to vary expression and build [copia](../rhetorical-pedagogy/copia.md), abundance of style. [Antiptosis](antiptosis.md) and [anthimeria](../figures-of-substitution/anthimeria.md) are particular kinds.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,7 @@ Enallage, Greek for "change," substitutes one grammatical construction for anoth
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Each construction puts weight in a different place. The passive voice moves the doer to the end or drops it; a noun phrase can replace a clause. Enallage is the exercise of choosing among them on purpose.
+Each construction puts weight in a different place. The passive voice moves the doer to the end or drops it. A noun phrase can replace a clause. Enallage is the exercise of choosing among them on purpose.
 
 ## Example: choosing the construction that does not blame
 <!-- type: example -->
@@ -63,7 +65,7 @@ The new construction moves the subject from the user to the date and adds what t
 ## Machine rhetorics: variation on request
 <!-- type: machine-rhetorics -->
 
-Asking a model to rewrite a sentence several ways is an enallage exercise, and models do it well. It is one of the strongest classroom uses of generative tools, close to Erasmus's copia drills: the writer sees the options and chooses.
+Asking a model to rewrite a sentence several ways is an enallage exercise, and models do it well. It is one of the strongest classroom uses of generative tools, close to Erasmus's [copia](../rhetorical-pedagogy/copia.md) drills: the writer sees the options and chooses.
 
 **Claim:** Asking a model to rewrite a sentence several ways is an enallage exercise, and models do it well.
 

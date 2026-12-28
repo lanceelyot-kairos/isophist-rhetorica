@@ -34,7 +34,9 @@ reviewed_on:
 ## What solecism is
 <!-- type: concept -->
 
-A solecism is a grammatical error. The Greek name refers to the people of Soloi, whose Greek was considered imperfect. Silva notes that, like barbarisms (errors in individual words), solecisms can occur through any of the four categories of change: adding, subtracting, transposing or substituting. Silva lists it among the vices.
+Solecism comes from the Greek *soloecismus*, also spelled *solecismos*, a name that refers to the people of Soloi, whose Greek was considered imperfect. Its Latin name is *inconveniens structura*.
+
+A solecism is a grammatical error. Like [barbarisms](../figures-of-vice/barbarism.md) (errors in individual words), solecisms can occur through any of the [four categories of change](../general-strategies/general-strategies.md): adding, subtracting, transposing or substituting. It is one of the [vices](../figures-of-vice/figures-of-vice.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,12 +50,14 @@ A solecism is a grammatical error. The Greek name refers to the people of Soloi,
 | Related | [Barbarism](../figures-of-vice/barbarism.md), [enallage](enallage.md), [antiptosis](antiptosis.md) |
 
 > [!note] For Lance
-> The id uses the common English form, solecism, which is also Silva's page title; the Latin and Greek forms are listed as names.
+> The id uses the common English form, solecism, which is also Silva's page title. The Latin and Greek forms are listed as names.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The difference between a solecism and a figure of grammar is intent and effect. The same "me" for "I" is antiptosis in a character's mouth and a solecism in a cover letter.
+The difference between a solecism and a figure of grammar is intent and effect. The same "me" for "I" is [antiptosis](antiptosis.md) in a character's mouth and a solecism in a cover letter. A solecism costs the writer most where the reader is judging the writing itself, and least in speech or casual chat, where many readers never notice it.
+
+In professional writing the test is the reader and the document. Fix conversational forms in cover letters, reports and anything that stands as a writing sample. In a chat message or a quoted customer line, the same form may be the right one.
 
 ## Example: the error a reader will notice
 <!-- type: example -->
@@ -69,7 +73,7 @@ Generated text almost never contains solecisms, which is one reason it can sound
 
 **Claim:** Generated text almost never contains solecisms, which is one reason it can sound unlike any particular speaker.
 
-**Grounds:** Correctness is not the same as voice; a writer revising for voice may restore conversational forms where the context allows.
+**Grounds:** Correctness is not the same as voice. A writer revising for voice may restore conversational forms where the context allows.
 
 The block below applies solecism inside a larger prompt that already states the task.
 

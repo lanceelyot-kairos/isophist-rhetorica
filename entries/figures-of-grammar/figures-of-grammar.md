@@ -28,7 +28,7 @@ reviewed_on:
 ## What the figures of grammar are
 <!-- type: concept -->
 
-A grammatical figure (*figura constructionis*) manipulates grammatical elements or bends grammatical conventions for effect. Silva notes that such figures are often the deliberate, artful use of grammatical vices, and that its list is a synthesis, since the classification has varied over time. Many of them are syntactic schemes filed in other groups.
+A grammatical figure (*figura constructionis*) manipulates grammatical elements or bends grammatical conventions for effect. Such figures are often the deliberate, artful use of grammatical [vices](../figures-of-vice/figures-of-vice.md). Silva's list of them is a synthesis, since the classification has varied over time. Many of them are syntactic schemes filed in other groups.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -40,12 +40,14 @@ A grammatical figure (*figura constructionis*) manipulates grammatical elements 
 | [Antiptosis](antiptosis.md) | One grammatical case swapped for another |
 | [Solecism](solecism.md) | Vice: a grammatical error |
 
-Silva also lists these figures of grammar, filed in other sets here: [anacoluthon](../figures-of-interruption/anacoluthon.md) and [appositio](../figures-of-interruption/appositio.md) ([figures of interruption](../figures-of-interruption/figures-of-interruption.md)); [asyndeton](../figures-of-omission/asyndeton.md) ([figures of omission](../figures-of-omission/figures-of-omission.md)); [polysyndeton](../figures-of-repetition/polysyndeton.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); [hyperbaton](../figures-of-order/hyperbaton.md) and [synchysis](../figures-of-order/synchysis.md) ([figures of order](../figures-of-order/figures-of-order.md)); [zeugma](../figures-of-division/zeugma.md) and [syllepsis](../figures-of-division/syllepsis.md) ([figures of division](../figures-of-division/figures-of-division.md)).
+Silva also lists other figures of grammar that are filed in other sets here. [Anacoluthon](../figures-of-interruption/anacoluthon.md) and [appositio](../figures-of-interruption/appositio.md) sit with the [figures of interruption](../figures-of-interruption/figures-of-interruption.md), and [asyndeton](../figures-of-omission/asyndeton.md) with the [figures of omission](../figures-of-omission/figures-of-omission.md). [Polysyndeton](../figures-of-repetition/polysyndeton.md) sits with the [figures of repetition](../figures-of-repetition/figures-of-repetition.md). [Hyperbaton](../figures-of-order/hyperbaton.md) and [synchysis](../figures-of-order/synchysis.md) are [figures of order](../figures-of-order/figures-of-order.md), and [zeugma](../figures-of-division/zeugma.md) and [syllepsis](../figures-of-division/syllepsis.md) are [figures of division](../figures-of-division/figures-of-division.md).
 
 ## Using the set today
 <!-- type: principle -->
 
-The same move can be a figure or an error. Whether readers take a grammatical oddity as deliberate depends on context and on the writer's credibility, which is why bending grammar is riskier in workplace prose than in a speech.
+The same move can be a figure or an error. Whether readers take a grammatical oddity as deliberate depends on context and on the writer's credibility. A bent construction works when the reader can see why it was chosen, and it misfires when it looks like a slip.
+
+That is why bending grammar is riskier in workplace prose than in a speech. Use these figures where the reason is plain, such as dialogue in a training script or an error message reworded to avoid blame, and keep standard grammar in documents that serve as writing samples or carry legal weight.
 
 ## Example: grammar bent on purpose and by accident
 <!-- type: example -->

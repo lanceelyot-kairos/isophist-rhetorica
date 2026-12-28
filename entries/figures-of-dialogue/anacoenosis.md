@@ -36,7 +36,9 @@ reviewed_on:
 ## What anacoenosis is
 <!-- type: concept -->
 
-Anacoenosis, from the Greek for "to communicate," asks the opinion or judgment of the judges or audience, usually implying their common interest with the speaker. Silva's examples: Isaiah's "judge, I pray you, betwixt me and my vineyard. What could I have done more?" and a lawyer's "Given the persecution my client has undergone, does he not deserve to have some justifiable anger?" Puttenham called it "the impartener." It is the specific form of [communicatio](communicatio.md), and Silva lists it among the [figures of ethos](../figures-of-ethos/figures-of-ethos.md) as well.
+Anacoenosis comes from the Greek for "to communicate." It is also spelled *anachinosis*, and Puttenham called it "the impartener."
+
+It asks the opinion or judgment of the judges or audience, usually implying their common interest with the speaker. Silva's examples: Isaiah's "judge, I pray you, betwixt me and my vineyard. What could I have done more?" and a lawyer's "Given the persecution my client has undergone, does he not deserve to have some justifiable anger?" It is the specific form of [communicatio](communicatio.md), and Silva lists it among the [figures of ethos](../figures-of-ethos/figures-of-ethos.md) as well.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Anacoenosis, from the Greek for "to communicate," asks the opinion or judgment o
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Asking an audience to judge flatters their fairness and commits them to an answer before they notice they have given one. It works when the answer the speaker wants is the one a fair person would give, and backfires when the audience feels cornered.
+Asking an audience to judge flatters their fairness and commits them to an answer before they notice they have given one. It works when the answer the speaker wants is the one a fair person would give, and backfires when the audience feels cornered. Timing decides which. A question asked before the evidence sounds like a trap, while the same question asked after it lets the audience reach the answer on their own.
+
+In workplace writing anacoenosis fits a proposal or a request that a group has already turned down. Lay out the facts, then ask the readers what they would do in your place. Keep the question open, so a reader who disagrees can still answer it honestly.
 
 ## Example: asking the committee to take the speaker's seat
 <!-- type: example -->

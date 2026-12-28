@@ -33,7 +33,11 @@ reviewed_on:
 ## What anapodoton is
 <!-- type: concept -->
 
-Anapodoton, Greek for "without the apodosis" (the main clause), opens with a subordinate clause that implies a main clause, and the main clause never comes: "If you think I'm going to sit here and take your insults..." Silva calls it a kind of [anacoluthon](../figures-of-interruption/anacoluthon.md). When the sentence simply trails off, the narrower name is anantapodoton. Silva also notes a second use: the speaker breaks off to revise, leaving the first clause unresolved but recasting its content in a new, complete sentence.
+Anapodoton is Greek for "without the apodosis," the main clause.
+
+It opens with a subordinate clause that implies a main clause, and the main clause never comes: "If you think I'm going to sit here and take your insults..." It is a kind of [anacoluthon](../figures-of-interruption/anacoluthon.md). When the sentence simply trails off, the narrower name is anantapodoton.
+
+The name also covers a second use: the speaker breaks off to revise, leaving the first clause unresolved but recasting its content in a new, complete sentence.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +53,9 @@ Anapodoton, Greek for "without the apodosis" (the main clause), opens with a sub
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The reader supplies the missing consequence, and the one they supply is often stronger than any the speaker could state. That makes anapodoton a figure of threat and of restraint, close to [aposiopesis](../figures-of-pathos/aposiopesis.md).
+The reader supplies the missing consequence, and the one they supply is often stronger than any the speaker could state. That makes anapodoton a figure of threat and of restraint, close to [aposiopesis](../figures-of-pathos/aposiopesis.md). It misfires when readers do not share enough context to finish the sentence the same way, or when the unfinished clause looks like a typing error.
+
+In workplace writing anapodoton belongs in informal channels among people who know the situation, such as a team chat. In a formal memo or anything an outside party may read, finish the sentence.
 
 ## Example: a conditional left unfinished
 <!-- type: example -->
@@ -61,11 +67,11 @@ Anapodoton opens a conditional and withholds the main clause, letting the audien
 ## Machine rhetorics: finished sentences
 <!-- type: machine-rhetorics -->
 
-Models nearly always complete their conditional clauses. Anapodoton is a human move; in generated drafts, an unfinished conditional more often signals a truncated output than a figure. A writer who wants the figure has to add it.
+Models nearly always complete their conditional clauses. Anapodoton is a human move. In generated drafts, an unfinished conditional more often signals a truncated output than a figure. A writer who wants the figure has to add it.
 
 **Claim:** Models nearly always complete their conditional clauses.
 
-**Grounds:** Anapodoton is a human move; in generated drafts, an unfinished conditional more often signals a truncated output than a figure.
+**Grounds:** Anapodoton is a human move. In generated drafts, an unfinished conditional more often signals a truncated output than a figure.
 
 The block below applies anapodoton inside a larger prompt that already states the task.
 

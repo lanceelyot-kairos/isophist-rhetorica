@@ -34,7 +34,9 @@ reviewed_on:
 ## What communicatio is
 <!-- type: concept -->
 
-Communicatio, Latin for "sharing" or "deliberating with the audience," is the general term for including one's audience overtly in a discourse. It may mean addressing an opponent, the judges of a case or the general audience. Silva lists the more specific figures it covers: [anacoenosis](anacoenosis.md) (asking their judgment), [anthypophora](../figures-of-refutation/anthypophora.md) (asking and answering one's own questions), [apostrophe](../figures-of-pathos/apostrophe.md) (turning to address someone else), [epitrope](../figures-of-pathos/epitrope.md) (turning the decision over to the hearers), [inter se pugnantia](../figures-of-pathos/inter-se-pugnantia.md) (reproving someone directly before others) and [sermocinatio](../figures-of-amplification/sermocinatio.md). Silva gives no Greek equivalent beyond anacoenosis, so this collection keeps the Latin headword for the general term.
+Communicatio is Latin for "sharing" or "deliberating with the audience." Silva gives no Greek equivalent beyond [anacoenosis](anacoenosis.md), so this collection keeps the Latin headword for the general term.
+
+It is the general term for including one's audience overtly in a discourse. It may mean addressing an opponent, the judges of a case or the general audience. Silva lists the more specific figures it covers: [anacoenosis](anacoenosis.md) (asking their judgment), [anthypophora](../figures-of-refutation/anthypophora.md) (asking and answering one's own questions), [apostrophe](../figures-of-pathos/apostrophe.md) (turning to address someone else), [epitrope](../figures-of-pathos/epitrope.md) (turning the decision over to the hearers), [inter se pugnantia](../figures-of-pathos/inter-se-pugnantia.md) (reproving someone directly before others) and [sermocinatio](../figures-of-amplification/sermocinatio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ Communicatio, Latin for "sharing" or "deliberating with the audience," is the ge
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Speaking with an audience rather than at it changes their role from receivers to participants. It works when the speaker genuinely leaves room for their response, and reads as manipulation when the inclusion is a pose.
+Speaking with an audience rather than at it changes their role from receivers to participants. It works when the speaker genuinely leaves room for their response, and reads as manipulation when the inclusion is a pose. A question whose answer the speaker ignores tells the audience that their part was decoration.
+
+In workplace settings communicatio suits workshops, retrospectives and proposals to a group that has to carry out the result. Ask for the audience's input where it will change what happens next, then show that it did.
 
 ## Example: including the room in the problem
 <!-- type: example -->

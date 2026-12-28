@@ -36,7 +36,9 @@ reviewed_on:
 ## What tmesis is
 <!-- type: concept -->
 
-Tmesis, Greek for "a cutting," inserts a word or phrase inside a compound word or between a word's syllables. Silva's examples split "hereafter" ("as will here appear after"), "whatsoever" ("what man soever offendeth"), and, from *Richard II*, "howe'er" ("how heinous e'er it be"). Modern English keeps the figure mostly in informal infixes such as "abso-bloody-lutely." Silva lists it among the figures of interruption and links it to division.
+Tmesis is Greek for "a cutting." Its Latin name is *dissectio*.
+
+It inserts a word or phrase inside a compound word or between a word's syllables. Silva's examples split "hereafter" ("as will here appear after"), "whatsoever" ("what man soever offendeth"), and, from *Richard II*, "howe'er" ("how heinous e'er it be"). Modern English keeps the figure mostly in informal infixes such as "abso-bloody-lutely." Silva lists it among the [figures of interruption](figures-of-interruption.md) and links it to division.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,14 +54,16 @@ Tmesis, Greek for "a cutting," inserts a word or phrase inside a compound word o
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Cutting a word open stresses both the word and the insert. It reads as playful or archaic, so its uses in workplace prose are mostly in voice-driven marketing copy.
+Cutting a word open stresses both the word and the insert. It reads as playful or archaic, and used more than once in a piece it starts to sound forced.
+
+Its uses in workplace prose are mostly in voice-driven marketing copy. One split phrase can give an email or a product page a spoken tone, while the facts around it stay plain.
 
 ## Example: a playful split for a spoken voice
 <!-- type: example -->
 
 A product marketing email for a faster app version says: "It's a whole other level of fast." The phrase splits "another" into "a whole other," a common spoken tmesis.
 
-The split gives the line a spoken voice, playful and informal, which suits an email to existing users who already like the product. The rest of the email is plain: the version number, the speed improvements in seconds, the download link. Tmesis works as a single voice marker; spread across a whole email, it would read as forced.
+The split gives the line a spoken voice, playful and informal, which suits an email to existing users who already like the product. The rest of the email is plain: the version number, the speed improvements in seconds, the download link. Tmesis works as a single voice marker. Spread across a whole email, it would read as forced.
 
 ## Machine rhetorics: a marker of human voice
 <!-- type: machine-rhetorics -->

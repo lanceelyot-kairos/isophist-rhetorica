@@ -33,7 +33,9 @@ reviewed_on:
 ## What dianoea is
 <!-- type: concept -->
 
-Dianoea, Greek for "a revolving in the mind," develops an argument through animated questions and answers. Silva notes it is sometimes simply the equivalent of [anthypophora](../figures-of-refutation/anthypophora.md), asking and answering one's own questions. The difference, where there is one, is scale and liveliness: dianoea carries a whole stretch of argument as a dialogue, often with changes of voice in [delivery](../canons-of-rhetoric/delivery.md).
+Dianoea is Greek for "a revolving in the mind." In English it is called animated dialogue.
+
+It develops an argument through animated questions and answers. It is sometimes treated as simply the equivalent of [anthypophora](../figures-of-refutation/anthypophora.md), asking and answering one's own questions. The difference, where there is one, is scale and liveliness: dianoea carries a whole stretch of argument as a dialogue, often with changes of voice in [delivery](../canons-of-rhetoric/delivery.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ Dianoea, Greek for "a revolving in the mind," develops an argument through anima
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Arguing in questions and answers anticipates what the audience is thinking and makes the reasoning easy to follow. It becomes tiresome when every point is staged as a question no one asked.
+Arguing in questions and answers anticipates what the audience is thinking and makes the reasoning easy to follow. It becomes tiresome when every point is staged as a question no one asked. The questions also have to come in an order that builds, or the exchange turns into a list with question marks.
+
+In professional writing dianoea fits FAQ pages, help articles and sales pages. Take the questions from what readers actually ask, put them in the order a reader would reach a decision, and answer each one directly.
 
 ## Example: an FAQ that builds an argument
 <!-- type: example -->

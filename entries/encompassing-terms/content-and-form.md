@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[rhetoric]]", "[[imitation]]", "[[style]]", "[[invention]]"]
+related: ["[[rhetoric]]", "[[imitation]]", "[[style]]", "[[invention]]", "[[copia]]"]
 domain: stable
 status: draft
 sources:
@@ -33,9 +33,9 @@ reviewed_on:
 ## What content and form is
 <!-- type: concept -->
 
-Rhetoric rests on a working split between what is said and how it is said. Aristotle put it as *logos* (the reasoned content) and *lexis* (style and delivery); Roman writers such as Quintilian spoke of *res* (things) and *verba* (words). Erasmus kept the pair in the title of his textbook on abundance, *De copia verborum ac rerum*.
+Content and form is also called matter and words. Aristotle's Greek pair is *logos* (the reasoned content) and *lexis* ([style](../canons-of-rhetoric/style.md) and [delivery](../canons-of-rhetoric/delivery.md)). Roman writers such as Quintilian spoke of *res* (things) and *verba* (words), and Erasmus kept the pair in the title of his textbook on abundance, *De copia verborum ac rerum* (see [copia](../rhetorical-pedagogy/copia.md)).
 
-Silva Rhetoricae stresses that the split is artificial: content and form never fully separate. It is a tool for analysis and practice, especially in imitation, where students kept a model's form and supplied new content, or kept the content and found a new form.
+Rhetoric rests on a working split between what is said and how it is said. The split is artificial, since content and form never fully separate. It is a tool for analysis and practice, especially in [imitation](../rhetorical-pedagogy/imitation.md), where students kept a model's form and supplied new content, or kept the content and found a new form.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -50,14 +50,18 @@ Silva Rhetoricae stresses that the split is artificial: content and form never f
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Separating content from form helps writers see what each part of a text is doing. Treating them as truly separate misleads: changing the form of a sentence often changes what it claims.
+Separating content from form helps writers see what each part of a text is doing. Treating them as truly separate misleads: changing the form of a sentence often changes what it claims. A shift from "may" to "will," or a fact moved from the first line to a footnote, alters the content even when every fact survives.
+
+In professional writing the split works best when the facts are stored once and each document renders them for its own reader. Each rendered version still needs a check against the stored source, because a new form can add or drop a claim without anyone meaning it to.
 
 ## Example: one fact, several forms
 <!-- type: example -->
 
 A release note for engineers says: "Fixed an issue where CSV exports over 100 MB failed silently." Support needs the same content for customers, and the documentation team stores it once in a structured entry: the symptom (large exports stopped without an error), the cause (a timeout), the fix (exports now complete), the date (version 4.2, May 6) and who is affected (customers with reports over 100 MB).
 
-From that single entry come three forms. The changelog line for developers. A support article for customers: "If your export stopped partway, try again now; large files export normally." A sentence in the monthly newsletter. When legal asks a month later whether any data was lost, the answer comes from the stored entry, not from comparing three documents. The content stayed put while the form changed.
+From that single entry come three forms. The changelog line for developers. A support article for customers: "If your export stopped partway, try again now. Large files export normally." A sentence in the monthly newsletter.
+
+When legal asks a month later whether any data was lost, the answer comes from the stored entry, not from comparing three documents. The content stayed put while the form changed.
 
 ## Machine rhetorics: separating content from rendering
 <!-- type: machine-rhetorics -->
