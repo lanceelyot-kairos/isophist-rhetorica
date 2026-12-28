@@ -33,7 +33,11 @@ reviewed_on:
 ## What anacoloutha is
 <!-- type: concept -->
 
-Anacoloutha replaces one word with another of close meaning, in a way that does not reverse. Silva's example is from the Benedictbeuern manuscript: "When Diana lighteth late her crystal lamp, her pale glory kindleth from her brother's fire." "Glory" stands for "light," but "light" would not stand for "glory." It is the opposite of [acoloutha](acoloutha.md). Anacoloutha is closer to [metaphor](../figures-of-comparison/metaphor.md), since the substitute adds meaning the original did not have. It should not be confused with anacoluthon, the broken sentence.
+Anacoloutha is also called non-reciprocal substitution.
+
+It replaces one word with another of close meaning, in a way that does not reverse. Silva's example is from the Benedictbeuern manuscript: "When Diana lighteth late her crystal lamp, her pale glory kindleth from her brother's fire." "Glory" stands for "light," but "light" would not stand for "glory."
+
+It is the opposite of [acoloutha](acoloutha.md). Anacoloutha is closer to [metaphor](../figures-of-comparison/metaphor.md), since the substitute adds meaning the original did not have. It should not be confused with [anacoluthon](../figures-of-interruption/anacoluthon.md), the broken sentence.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +53,9 @@ Anacoloutha replaces one word with another of close meaning, in a way that does 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A one-way substitution elevates or colors the original word; "glory" makes the moonlight grand. The effect depends on the substitute adding something the reader welcomes.
+A one-way substitution elevates or colors the original word. "Glory" makes the moonlight grand. The effect depends on the substitute adding something the reader welcomes. It misfires when the added color is one the reader does not accept, or when the reader can no longer tell which plain word the substitute stands for.
+
+In professional writing the figure belongs in a headline or a tagline, where one warm word can carry the message. Instructions, contracts and specifications need the plain word, because a substitute that does not reverse cannot be checked against the thing it names.
 
 ## Example: a substitution that adds warmth
 <!-- type: example -->

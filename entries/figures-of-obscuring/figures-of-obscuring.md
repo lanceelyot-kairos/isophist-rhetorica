@@ -28,6 +28,8 @@ reviewed_on:
 ## What the figures of obscuring are
 <!-- type: concept -->
 
+The figures of obscuring are also called figures of concealment.
+
 Any figure obscures meaning a little, Silva notes, since every figure departs from plain statement. Some figures are meant to make understanding difficult or impossible. Silva's group names the riddle, concealment through figures, subtle speech, allegory and purposeful obscurity. This collection adds two figures Silva relates to them, the double-meaning [adianoeta](adianoeta.md) and the hinting [ennoia](ennoia.md), and [permutatio](permutatio.md), the *Rhetorica ad Herennium*'s term for allegory and related comparisons.
 
 ## The terms in this set
@@ -48,7 +50,9 @@ Silva also lists [skotison](../figures-of-vice/skotison.md), purposeful obscurit
 ## Using the set today
 <!-- type: principle -->
 
-Obscurity has uses: it protects a speaker who cannot speak openly, rewards an audience that decodes it, and makes a point stick through the effort of understanding. It fails whenever the audience needed the plain meaning, which in professional writing is most of the time.
+Obscurity has uses: it protects a speaker who cannot speak openly, rewards an audience that decodes it, and makes a point stick through the effort of understanding. It fails whenever the audience needed the plain meaning, which in professional writing is most of the time. Every figure here depends on a reader who holds the key, so the same line can be clear to one group and empty to another.
+
+In the workplace these figures belong in toasts, farewells, teasers and tactful corrections, where little depends on the hidden sense. Instructions, policies and reports need the plain statement.
 
 ## Example: veiling a message for a known audience
 <!-- type: example -->
@@ -60,7 +64,7 @@ Each figure in this set hides meaning on purpose, and each depends on an audienc
 ## Machine rhetorics: decoding and encoding
 <!-- type: machine-rhetorics -->
 
-Models decode familiar allegory and riddles well and encode new ones poorly, because a fresh veil depends on what this audience already knows. A writer has to supply the shared knowledge; the model can only arrange it.
+Models decode familiar allegory and riddles well and encode new ones poorly, because a fresh veil depends on what this audience already knows. A writer has to supply the shared knowledge. The model can only arrange it.
 
 **Claim:** Models decode familiar allegory and riddles well and encode new ones poorly.
 

@@ -32,10 +32,14 @@ reviewed_on:
 
 # Topic of comparison
 
-## What the topic of topic of comparison is
+## What the topic of comparison is
 <!-- type: concept -->
 
-The topic of comparison has two parts. Similarity and difference asks how something compares and contrasts with other things; it supports argument by analogy (if two things are alike in some ways, they are likely alike in another) and argument from a single example. Silva's example is Martin Luther King's *Letter from Birmingham Jail*, which asks whether condemning peaceful protest for provoking violence is like condemning a robbed man because his money provoked the robbery. Degree asks about more and less. Silva lists Aristotle's criteria: more is better than fewer, an end is better than a means, the scarce is greater than the abundant, what the learned or the majority would choose is better, and if a thing is absent where it is more likely, it is absent where it is less likely. That last is the argument *a fortiori*, "from the stronger."
+The topic of comparison is called comparatio or similitudo in Latin. Its two parts are similarity and difference, and degree.
+
+Similarity and difference asks how something compares and contrasts with other things. It supports argument by analogy (if two things are alike in some ways, they are likely alike in another) and argument from a single example. Silva's example is Martin Luther King's *Letter from Birmingham Jail*, which asks whether condemning peaceful protest for provoking violence is like condemning a robbed man because his money provoked the robbery.
+
+Degree asks about more and less. Aristotle gives its criteria: more is better than fewer, an end is better than a means, the scarce is greater than the abundant, what the learned or the majority would choose is better, and if a thing is absent where it is more likely, it is absent where it is less likely. That last is the argument *a fortiori*, "from the stronger."
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -60,7 +64,9 @@ The topic of comparison has two parts. Similarity and difference asks how someth
 ## When the topic helps and when it misleads
 <!-- type: principle -->
 
-Comparison carries a judgment from a familiar case to an unfamiliar one, which is why King's analogies persuade. It fails when the differences matter more than the likeness, and audiences are quick to point them out.
+Comparison carries a judgment from a familiar case to an unfamiliar one, which is why King's analogies persuade. It fails when the differences matter more than the likeness, and audiences are quick to point them out. Degree has its own trap, since a claim that one thing is greater needs a measure both sides accept.
+
+In workplace writing comparison turns up in business cases, priority calls and arguments that a neglected problem deserves the care already given to a familiar one. State the likeness, then name the differences an opponent would raise and show why they do not break it.
 
 ## Example: arguing from the lesser to the greater
 <!-- type: example -->

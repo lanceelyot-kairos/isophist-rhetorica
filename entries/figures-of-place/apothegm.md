@@ -33,7 +33,9 @@ reviewed_on:
 ## What apothegm is
 <!-- type: concept -->
 
-Apothegm, from the Greek for "something clearly spoken," is another of Silva's terms for a short, pithy saying, along with adage, [gnome](../figures-of-amplification/gnome.md), maxim, [paroemia](paroemia.md), proverb and sententia. Silva does not separate them sharply. This entry follows the classical collections of apothegms, such as Plutarch's sayings of kings and commanders, which attach each saying to a speaker. That attachment links the apothegm to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise built on a remembered saying or deed of a known person.
+Apothegm comes from the Greek for "something clearly spoken." It is also spelled apophthegm, and its Latin name is apothegma.
+
+It is one of several terms for a short, pithy saying, along with [adage](adage.md), [gnome](../figures-of-amplification/gnome.md), [maxim](maxim.md), [paroemia](paroemia.md), [proverb](proverb.md) and [sententia](sententia.md). Silva does not separate them sharply. This entry follows the classical collections of apothegms, such as Plutarch's sayings of kings and commanders, which attach each saying to a speaker. That attachment links the apothegm to the [chreia](../progymnasmata/progymnasma-chreia.md), the exercise built on a remembered saying or deed of a known person.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Apothegm, from the Greek for "something clearly spoken," is another of Silva's t
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An attributed saying borrows the speaker's authority as well as the saying's wit, so the apothegm suits audiences who know and respect the source. With an audience that does not, it reduces to an unsupported claim.
+An attributed saying borrows the speaker's authority as well as the saying's wit, so the apothegm suits audiences who know and respect the source. With an audience that does not, it reduces to an unsupported claim. It also misfires when the attribution is wrong, since a misquoted saying costs the speaker the very authority it was meant to borrow.
+
+In workplace writing an apothegm suits a talk, a keynote or the opening of an essay, where a named voice can frame the point. Check the source before using it, and name the speaker and the work so readers can check it too.
 
 ## Example: a saying with its speaker
 <!-- type: example -->
@@ -62,7 +66,7 @@ An apothegm is a pithy saying attached to a known speaker, as in Plutarch's coll
 ## Machine rhetorics: attributed sayings
 <!-- type: machine-rhetorics -->
 
-Apothegms carry the same risk as anamnesis in generated text: the attribution may be invented or wrong. Famous sayings attract misattribution, and a model will produce the popular version with confidence.
+Apothegms carry the same risk as [anamnesis](../figures-of-ethos/anamnesis.md) in generated text: the attribution may be invented or wrong. Famous sayings attract misattribution, and a model will produce the popular version with confidence.
 
 **Claim:** Apothegms carry the same risk as anamnesis in generated text: the attribution may be invented or wrong.
 

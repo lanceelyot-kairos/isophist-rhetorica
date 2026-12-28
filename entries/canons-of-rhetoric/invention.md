@@ -34,7 +34,9 @@ reviewed_on:
 ## What invention is
 <!-- type: concept -->
 
-Invention is finding something to say; the name comes from the Latin *invenire*, "to find." Rhetoricians used common categories of thought, the [topics of invention](../topics-of-invention/topics-of-invention.md) (Greek *topoi*, "places"), to generate material: cause and effect, comparison and other relationships. [Stasis](stasis.md) was another finding procedure.
+Invention, Latin *inventio*, comes from *invenire*, "to find." Its Greek name is *heuresis*, and it is also called discovery.
+
+Invention is finding something to say. Rhetoricians used common categories of thought, the [topics of invention](../topics-of-invention/topics-of-invention.md) (Greek *topoi*, "places"), to generate material: cause and effect, comparison and other relationships. [Stasis](stasis.md) was another finding procedure.
 
 Invention is tied to [logos](../persuasive-appeals/logos.md) and concerns what is said rather than how. Aristotle defined rhetoric largely as invention: discovering the available means of persuasion.
 
@@ -51,14 +53,20 @@ Invention is tied to [logos](../persuasive-appeals/logos.md) and concerns what i
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Invention works best as a systematic search rather than waiting for inspiration: run the topics, ask the stasis questions, list what the audience already believes. It fails when writers stop at the first idea.
+Invention works best as a systematic search rather than waiting for inspiration: run the topics, ask the stasis questions, list what the audience already believes. It fails when writers stop at the first idea. It can also fail the other way, when a writer keeps every idea the search turns up and the main argument gets lost.
+
+In workplace writing invention is the stage before the draft of a proposal, report or pitch. An hour spent running the topics against the record often turns up the figure or fact the document should lead with.
 
 ## Example: finding material for a proposal
 <!-- type: example -->
 
 A training coordinator has to propose a new onboarding course and has one idea: new hires feel lost. Instead of drafting from that alone, the coordinator works through the topics of invention one at a time.
 
-Cause: why do new hires struggle? Exit interviews point to tools nobody explains. Comparison: what do peer companies do? Two run a week of supervised practice; one assigns a buddy. Consequence: what happens if nothing changes? Turnover in the first 90 days costs about $12,000 per hire. Definition: what counts as "onboarded"? The managers disagree, which is itself a finding. Testimony: three recent hires agree to be quoted. In an hour the coordinator has five lines of argument, and the proposal now leads with the cost figure instead of the feeling.
+Cause: why do new hires struggle? Exit interviews point to tools nobody explains. Comparison: what do peer companies do? Two run a week of supervised practice, and one assigns a buddy.
+
+Consequence: what happens if nothing changes? Turnover in the first 90 days costs about $12,000 per hire. Definition: what counts as "onboarded"? The managers disagree, which is itself a finding.
+
+Testimony: three recent hires agree to be quoted. In an hour the coordinator has five lines of argument, and the proposal now leads with the cost figure instead of the feeling.
 
 ## Machine rhetorics: a structured brainstorm
 <!-- type: machine-rhetorics -->
@@ -69,7 +77,7 @@ Ask a model for "ideas for an onboarding proposal" and the list comes back gener
 
 **Grounds:** Brainstorming is one of the most common uses of generative AI in writing, and running prompts through classical topics gives the brainstorm structure.
 
-**Qualifier:** The topics shape the search; the writer still checks every idea against the facts.
+**Qualifier:** The topics shape the search. The writer still checks every idea against the facts.
 
 The block below applies invention inside a larger prompt that already states the task.
 

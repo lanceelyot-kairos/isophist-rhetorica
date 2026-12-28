@@ -16,7 +16,7 @@ follows: ["[[memory]]"]
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[style]]", "[[pathos]]", "[[ethos]]"]
+related: ["[[style]]", "[[pathos]]", "[[ethos]]", "[[invention]]"]
 domain: stable
 status: draft
 sources:
@@ -36,9 +36,11 @@ reviewed_on:
 ## What delivery is
 <!-- type: concept -->
 
-Delivery concerns how something is presented. The Greek word, *hypokrisis*, means "acting," and rhetoric borrowed from acting its attention to voice and gesture. In antiquity delivery was thought to shape a speech's meaning and effect, especially through [pathos](../persuasive-appeals/pathos.md).
+Delivery is *hypokrisis* in Greek, a word that means "acting," and *actio* or *pronuntiatio* in Latin.
 
-Delivery originally meant oral performance in public, but Silva notes it can be read more broadly as the public presentation of discourse, oral or written. It bears on [ethos](../persuasive-appeals/ethos.md) and pathos as invention bears on logos.
+It concerns how something is presented. Rhetoric borrowed from acting its attention to voice and gesture. In antiquity delivery was thought to shape a speech's meaning and effect, especially through [pathos](../persuasive-appeals/pathos.md).
+
+Delivery originally meant oral performance in public, but Silva notes it can be read more broadly as the public presentation of discourse, oral or written. It bears on [ethos](../persuasive-appeals/ethos.md) and pathos as [invention](invention.md) bears on logos.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Delivery originally meant oral performance in public, but Silva notes it can be 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Delivery decides whether a well-made text reaches its audience as intended. For written and digital texts it covers format, channel, timing and design.
+Delivery decides whether a well-made text reaches its audience as intended. It misfires when a message reaches the right people in the wrong place or at the wrong moment, or when the format hides the one detail they need.
+
+For written and digital texts it covers format, channel, timing and design. In the workplace that means choosing, for each audience, where and when it will meet the message, and putting the key fact where it will be seen first.
 
 ## Example: one policy change, three deliveries
 <!-- type: example -->
@@ -71,7 +75,7 @@ An employee asks an AI assistant, "Do I need a receipt for a $40 lunch?" The ass
 
 **Grounds:** Clear headings, consistent terms and structured data make content easier for search and answer engines to parse, which is the premise of answer engine optimization.
 
-**Qualifier:** Structure helps a system find the right passage; retiring the outdated page matters just as much.
+**Qualifier:** Structure helps a system find the right passage. Retiring the outdated page matters just as much.
 
 The block below applies delivery inside a larger prompt that already states the task.
 

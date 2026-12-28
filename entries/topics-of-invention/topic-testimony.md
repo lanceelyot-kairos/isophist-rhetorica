@@ -30,10 +30,18 @@ reviewed_on:
 
 # Topic of testimony
 
-## What the topic of topic of testimony is
+## What the topic of testimony is
 <!-- type: concept -->
 
-The topic of testimony draws on sources outside the speaker's own reasoning. Silva lists nine kinds. Authorities lend credibility, and appealing to them is a main way to build [ethos](../persuasive-appeals/ethos.md). Witnesses have seen or experienced the matter. Maxims or proverbs, such as [gnome](../figures-of-amplification/gnome.md) and [paroemia](../figures-of-place/paroemia.md), open or support an argument with a saying. Rumors suggest what cannot or will not be proved, often to discredit. Oaths, more forceful in cultures that prized keeping one's word, still matter in law (see [orcos](../figures-of-ethos/orcos.md) and [euche](../figures-of-ethos/euche.md)). Documents provide written proof. Law draws on statutes, contracts and records. Precedent refers to a past decision or to past events in general. The supernatural appeals to omens, prophecy or divine signs (see [paraenesis](../figures-of-pathos/paraenesis.md)). Aristotle called these "inartistic" proofs, since the speaker finds rather than invents them.
+The topic of testimony is called testimonium in Latin and is also known as external proof. Aristotle called such proofs "inartistic," since the speaker finds rather than invents them.
+
+It draws on sources outside the speaker's own reasoning. Silva lists nine kinds.
+
+Authorities lend credibility, and appealing to them is a main way to build [ethos](../persuasive-appeals/ethos.md). Witnesses have seen or experienced the matter. Maxims or proverbs, such as [gnome](../figures-of-amplification/gnome.md) and [paroemia](../figures-of-place/paroemia.md), open or support an argument with a saying.
+
+Rumors suggest what cannot or will not be proved, often to discredit. Oaths, more forceful in cultures that prized keeping one's word, still matter in law (see [orcos](../figures-of-ethos/orcos.md) and [euche](../figures-of-ethos/euche.md)). Documents provide written proof.
+
+Law draws on statutes, contracts and records. Precedent refers to a past decision or to past events in general. The supernatural appeals to omens, prophecy or divine signs (see [paraenesis](../figures-of-pathos/paraenesis.md)).
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -58,12 +66,16 @@ The topic of testimony draws on sources outside the speaker's own reasoning. Sil
 ## When the topic helps and when it misleads
 <!-- type: principle -->
 
-Testimony persuades through the credibility of its source, so it is only as strong as the audience's trust in that source. A single strong witness or document often outweighs a chain of reasoning.
+Testimony persuades through the credibility of its source, so it is only as strong as the audience's trust in that source. A single strong witness or document often outweighs a chain of reasoning. Testimony misleads when the source is weak, unnamed or invented, or when one witness is made to stand for a pattern.
+
+In workplace writing testimony means logs, records, interviews and expert opinion. Name each source so readers can check it, and match the kind of testimony to what the audience trusts.
 
 ## Example: three kinds of testimony behind one proposal
 <!-- type: example -->
 
-A writer proposes shorter release notes. The proposal cites three kinds of testimony: the company's support logs, showing that 60 percent of tickets after a release ask questions the notes already answered (documents); a quote from the head of support, who says agents stopped linking to the notes because they are too long (authority); and three customer interviews in which customers say they read only the first paragraph (witnesses).
+A writer proposes shorter release notes. The proposal cites three kinds of testimony.
+
+The company's support logs show that 60 percent of tickets after a release ask questions the notes already answered (documents). The head of support, quoted in the proposal, says agents stopped linking to the notes because they are too long (authority). In three customer interviews, customers say they read only the first paragraph (witnesses).
 
 The topic of testimony draws on sources outside the speaker's reasoning. Each kind supports the claim differently, and together they are hard to dismiss. The proposal is adopted for the next release.
 

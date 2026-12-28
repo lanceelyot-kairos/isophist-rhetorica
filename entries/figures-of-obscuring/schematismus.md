@@ -33,7 +33,9 @@ reviewed_on:
 ## What schematismus is
 <!-- type: concept -->
 
-Schematismus, from the Greek *schematizein*, "to give form," conceals a meaning by using figurative language, either out of necessity or for humor. Silva gives only the definition. The necessity case is the classical one: speakers who cannot say something openly, because of power or danger, say it through figures the knowing part of the audience will read. Quintilian discusses such "figured" speech at length in book 9 of the *Institutio Oratoria*.
+Schematismus comes from the Greek *schematizein*, "to give form." In English it is called veiled speech.
+
+It conceals a meaning by using figurative language, either out of necessity or for humor. Silva gives only the definition. The necessity case is the classical one: speakers who cannot say something openly, because of power or danger, say it through figures the knowing part of the audience will read. Quintilian discusses such "figured" speech at length in book 9 of the *Institutio Oratoria*.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Schematismus, from the Greek *schematizein*, "to give form," conceals a meaning 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Veiled speech lets a speaker say what cannot be said and keep deniability. It works when the intended audience shares the key and the unintended one does not, and it fails if either group guesses wrong.
+Veiled speech lets a speaker say what cannot be said and keep deniability. It works when the intended audience shares the key and the unintended one does not, and it fails if either group guesses wrong. The veil has to be thin enough that the intended readers see through it without effort.
+
+In workplace writing a thin veil can carry a correction to a whole team without singling anyone out. It is a poor choice when someone must act on the message, since a reader who misses the key will not know what to change.
 
 ## Example: a veiled message the team reads clearly
 <!-- type: example -->

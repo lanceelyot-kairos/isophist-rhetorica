@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[contrarium]]", "[[syncrisis]]", "[[parallelism]]", "[[chiasmus]]"]
+related: ["[[contrarium]]", "[[syncrisis]]", "[[parallelism]]", "[[chiasmus]]", "[[topic-relationship]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,9 @@ reviewed_on:
 ## What antithesis is
 <!-- type: concept -->
 
-Antithesis, from the Greek for "setting against," juxtaposes contrasting words or ideas, often in parallel structure. Silva quotes Lincoln: "folks who have no vices have very few virtues." It is close to the topic of contraries and to [contrarium](../figures-of-reasoning/contrarium.md), which uses the contrast to prove one side from the other.
+Antithesis comes from the Greek for "setting against." Its Latin names are contentio, comparatio and contrarium, and in English it is called contrast.
+
+It juxtaposes contrasting words or ideas, often in [parallel structure](../figures-of-parallelism/parallelism.md). Silva quotes Lincoln: "folks who have no vices have very few virtues." It is close to the topic of contraries (see [topic of relationship](../topics-of-invention/topic-relationship.md)) and to [contrarium](../figures-of-reasoning/contrarium.md), which uses the contrast to prove one side from the other.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,14 +54,16 @@ Antithesis, from the Greek for "setting against," juxtaposes contrasting words o
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Antithesis is memorable because the parallel form makes the contrast easy to hold, and the contrast makes each half sharper. It persuades when the opposition is real; a manufactured contrast is easy to see through.
+Antithesis is memorable because the parallel form makes the contrast easy to hold, and the contrast makes each half sharper. It persuades when the opposition is real. A manufactured contrast is easy to see through.
+
+In workplace writing antithesis suits design principles, decision records and slide titles, where two priorities have to be held at once. Both halves should be concrete, and the tension between them should be one the team actually faces.
 
 ## Example: a principle in one balanced line
 <!-- type: example -->
 
 A product team writing its design principles keeps arguing about edge cases. The lead proposes one line: "Make the common task fast and the rare task possible." The antithesis sets two priorities against each other in parallel clauses, common against rare, fast against possible.
 
-The line settles arguments. When someone proposes a setting that adds a click to the main export flow in order to support a format three customers use, the team can point to the principle: the rare task can live behind a menu, but it cannot slow the common one. The contrast does the work because each half is concrete and because the two halves really are in tension; it is not a slogan that sets up a claim no one made.
+The line settles arguments. When someone proposes a setting that adds a click to the main export flow in order to support a format three customers use, the team can point to the principle: the rare task can live behind a menu, but it cannot slow the common one. The contrast does the work because each half is concrete and because the two halves really are in tension. It is not a slogan that sets up a claim no one made.
 
 ## Machine rhetorics: the not-this-but-that habit
 <!-- type: machine-rhetorics -->

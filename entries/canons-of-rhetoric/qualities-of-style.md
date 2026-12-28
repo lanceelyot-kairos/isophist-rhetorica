@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[style]]", "[[virtues-of-style]]", "[[levels-of-style]]", "[[figures-of-vice]]", "[[copia]]", "[[enargia]]"]
+related: ["[[style]]", "[[virtues-of-style]]", "[[levels-of-style]]", "[[figures-of-vice]]", "[[copia]]", "[[enargia]]", "[[decorum]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,9 @@ reviewed_on:
 ## What the qualities of style are
 <!-- type: concept -->
 
-Alongside the virtues and levels, the tradition built a large vocabulary for the general qualities of a style. Many of these terms describe virtues or vices; others name aspects of a style too diffuse to pin to a single figure. Some overlap with figures of speech or with [general rhetorical strategies](../general-strategies/general-strategies.md) such as [copia](../rhetorical-pedagogy/copia.md).
+The qualities of style are called *genera elocutionis* in Latin. In English they are also called the descriptive terms of style.
+
+Alongside the [virtues of style](virtues-of-style.md) and the [levels of style](levels-of-style.md), the tradition built a large vocabulary for the general qualities of a style. Many of these terms describe virtues or vices. Others name aspects of a style too diffuse to pin to a single figure. Some overlap with figures of speech or with [general rhetorical strategies](../general-strategies/general-strategies.md) such as [copia](../rhetorical-pedagogy/copia.md).
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Alongside the virtues and levels, the tradition built a large vocabulary for the
 ## Using the vocabulary
 <!-- type: principle -->
 
-These terms are most useful as a shared language for feedback. "This section lacks gravitas" or "the brevity here costs clarity" names a quality the writer can work toward. The same quality can be a virtue in one setting and a vice in another, so the terms need [decorum](../encompassing-terms/decorum.md) to apply them.
+Each term names one quality, so it gives a writer a target that a broad adjective like "professional" does not. The same quality can be a virtue in one setting and a vice in another, so the terms need [decorum](../encompassing-terms/decorum.md) to apply them.
+
+These terms are most useful as a shared language for feedback. "This section lacks gravitas" or "the brevity here costs clarity" names a quality the writer can work toward.
 
 ## Example: style feedback with precise terms
 <!-- type: example -->
@@ -71,7 +75,7 @@ A writer asks a model to "make this policy better." The revision adds adjectives
 
 **Grounds:** Asking for "brevity without losing the conditions" or "gravity, no ornament" describes a target a model can approximate, while "make it better" or "more professional" leaves the model to its defaults.
 
-**Qualifier:** Gloss the Latin term in plain words in the prompt; a model may not apply it the way the tradition does.
+**Qualifier:** Gloss the Latin term in plain words in the prompt. A model may not apply it the way the tradition does.
 
 The block below applies qualities of style inside a larger prompt that already states the task.
 

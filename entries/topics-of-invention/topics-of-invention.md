@@ -29,7 +29,11 @@ reviewed_on:
 ## What the topics of invention are
 <!-- type: concept -->
 
-The topics of invention, Greek *topoi* and Latin *loci*, are basic categories of relationship among ideas. Each works as a template for discovering what to say about a subject; "topic" means "place," so the topics are places to look for arguments. Aristotle divided them into common topics, usable on any subject, and special topics, tied to each of the three [branches of oratory](../branches-of-oratory/branches-of-oratory.md). Silva adds a caution worth keeping: from antiquity to the seventeenth century, [imitation](../rhetorical-pedagogy/imitation.md) was at least as important a source of material and models as the topics, and may better explain how rhetorical composition actually happened.
+The topics of invention are called *topoi* in Greek and *loci* or *loci communes* in Latin. In English they are also called commonplaces or places of argument, since "topic" means "place."
+
+They are basic categories of relationship among ideas. Each works as a template for discovering what to say about a subject, so the topics are places to look for arguments. Aristotle divided them into common topics, usable on any subject, and special topics, tied to each of the three [branches of oratory](../branches-of-oratory/branches-of-oratory.md).
+
+Silva adds a caution worth keeping: from antiquity to the seventeenth century, [imitation](../rhetorical-pedagogy/imitation.md) was at least as important a source of material and models as the topics, and may better explain how rhetorical composition actually happened.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -47,17 +51,21 @@ The topics of invention, Greek *topoi* and Latin *loci*, are basic categories of
 | [Special topics of deliberative oratory](special-topics-deliberative.md) | Is it good and advantageous, or unworthy and harmful? |
 | [Special topics of epideictic oratory](special-topics-epideictic.md) | Is it virtuous or base? |
 
-Silva notes that some figures of thought match particular topics; [antitheton](../figures-of-reasoning/antitheton.md), for example, is the topic of contraries working as a figure.
+Silva notes that some figures of thought match particular topics. [Antitheton](../figures-of-reasoning/antitheton.md), for example, is the topic of contraries working as a figure.
 
 ## Using the set today
 <!-- type: principle -->
 
-The topics turn "I have nothing to say" into a checklist of questions. They are most useful early, when a writer is generating material, and least useful as a template for the finished text, which should keep only the arguments that fit the audience.
+The topics turn "I have nothing to say" into a checklist of questions. They work because each one asks a concrete question, and a concrete question is easier to answer than a blank page. They are most useful early, when a writer is generating material, and least useful as a template for the finished text, which should keep only the arguments that fit the audience.
+
+In workplace writing the topics help at the drafting stage of a proposal, a business case or a recommendation. Run through them to gather material, then cut to the arguments this audience will weigh.
 
 ## Example: finding arguments for one proposal
 <!-- type: example -->
 
-A writer proposing shorter release notes runs through several topics. [Testimony](topic-testimony.md): support logs, the head of support and three customer interviews. [Relationship](topic-relationship.md): long notes cause tickets because readers skip them. [Comparison](topic-comparison.md): the support team cut reply length and satisfaction held. [Circumstances](topic-circumstances.md): the team has shortened two other document types already, so this is possible.
+A writer proposing shorter release notes runs through several topics. [Testimony](topic-testimony.md): support logs, the head of support and three customer interviews. [Relationship](topic-relationship.md): long notes cause tickets because readers skip them.
+
+[Comparison](topic-comparison.md): the support team cut reply length and satisfaction held. [Circumstances](topic-circumstances.md): the team has shortened two other document types already, so this is possible.
 
 Each topic is a place to look for arguments. Running through them turns one idea into a case with several kinds of support.
 

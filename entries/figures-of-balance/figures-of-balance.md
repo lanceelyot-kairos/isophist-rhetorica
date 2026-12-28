@@ -38,9 +38,9 @@ Figures of balance weigh one thing against another. Silva notes that some are sc
 | [Antithesis](antithesis.md) | Contrasting words or ideas, often in parallel form |
 | [In utramque partem](in-utramque-partem.md) | Both sides of a question, argued in turn |
 
-Silva also lists these figures of balance, filed in other sets here: [climax](../figures-of-amplification/climax.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [parallelism](../figures-of-parallelism/parallelism.md) and [tricolon](../figures-of-parallelism/tricolon.md) ([figures of parallelism](../figures-of-parallelism/figures-of-parallelism.md)); [isocolon](../figures-of-repetition/isocolon.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); and [dirimens copulatio](../figures-of-reasoning/dirimens-copulatio.md) ([figures of reasoning](../figures-of-reasoning/figures-of-reasoning.md)).
+Silva also lists these figures of balance, filed in other sets here. [Climax](../figures-of-amplification/climax.md) is in [figures of amplification](../figures-of-amplification/figures-of-amplification.md), and [parallelism](../figures-of-parallelism/parallelism.md) and [tricolon](../figures-of-parallelism/tricolon.md) are in [figures of parallelism](../figures-of-parallelism/figures-of-parallelism.md). [Isocolon](../figures-of-repetition/isocolon.md) is in [figures of repetition](../figures-of-repetition/figures-of-repetition.md), and [dirimens copulatio](../figures-of-reasoning/dirimens-copulatio.md) is in [figures of reasoning](../figures-of-reasoning/figures-of-reasoning.md).
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -49,7 +49,9 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-Balance reads as fairness and control. In workplace writing it shows up in comparisons, pros and cons, and options papers. It turns into false balance when two sides are weighed as equal that are not.
+Balance reads as fairness and control. Setting two things side by side invites the reader to weigh them, and the parallel form suggests the writer has weighed them fairly.
+
+In workplace writing it shows up in comparisons, pros and cons, and options papers. It turns into false balance when two sides are weighed as equal that are not.
 
 ## Example: balance where the evidence is balanced
 <!-- type: example -->

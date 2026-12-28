@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[anthimeria]]", "[[aphorismus]]"]
+related: ["[[anthimeria]]", "[[aphorismus]]", "[[topic-notation]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What metallage is
 <!-- type: concept -->
 
-Metallage, from the Greek *meta*, "across," and *allage*, "change," treats a word or phrase as an object inside another expression. Silva's examples include *The Winter's Tale*'s "A lady's 'verily' is as potent as a lord's" and "I don't want to hear another 'I'll do it later.' Do it now." The Latin *suppositio materialis* comes from medieval logic, where it names a word used to refer to itself. Silva relates it to [anthimeria](anthimeria.md) and to the topic of notation and conjugates.
+Metallage comes from the Greek *meta*, "across," and *allage*, "change." Its Latin name, *suppositio materialis*, comes from medieval logic, where it names a word used to refer to itself.
+
+It treats a word or phrase as an object inside another expression. Silva's examples include *The Winter's Tale*'s "A lady's 'verily' is as potent as a lord's" and "I don't want to hear another 'I'll do it later.' Do it now." It is related to [anthimeria](anthimeria.md) and to the topic of [notation and conjugates](../topics-of-invention/topic-notation.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Metallage, from the Greek *meta*, "across," and *allage*, "change," treats a wor
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Quoting someone's phrase back as an object puts that phrase on trial. It is a compact way to characterize a habit of speech, and it can sting.
+Quoting someone's phrase back as an object puts that phrase on trial. It is a compact way to characterize a habit of speech, and it can sting. It misfires when the phrase belongs to one person in the room, so the quotation reads as mockery of them rather than of the habit.
+
+In workplace writing metallage works best on a phrase a whole group uses, such as a stock excuse in tickets or a slogan that has outlived its meaning. Follow the quoted phrase with the facts, so the criticism rests on evidence.
 
 ## Example: a phrase treated as an object
 <!-- type: example -->

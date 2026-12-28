@@ -33,7 +33,13 @@ reviewed_on:
 ## What permutatio is
 <!-- type: concept -->
 
-Permutatio, Latin for "exchange" or "substitution," is sometimes simply the Latin term for [allegory](allegory.md). The *Rhetorica ad Herennium* defines three kinds. Permutatio by comparison uses several metaphors from the same domain together, as in a sentence about "the dogs of war" barking up the wrong tree. Permutatio by argument draws a comparison to magnify or lessen: "Senator, you're no Jack Kennedy." Permutatio by contrast makes a mocking comparison, as when a penny-pincher is thanked for "your philanthropy." The second relates to [auxesis](../figures-of-amplification/auxesis.md) and [meiosis](../figures-of-definition/meiosis.md), the third to [irony](../figures-of-semantic-inversion/irony.md). This collection keeps the Latin headword because the second and third senses go beyond allegoria.
+Permutatio is Latin for "exchange" or "substitution."
+
+It is sometimes simply the Latin term for [allegory](allegory.md). The *Rhetorica ad Herennium* defines three kinds.
+
+Permutatio by comparison uses several [metaphors](../figures-of-comparison/metaphor.md) from the same domain together, as in a sentence about "the dogs of war" barking up the wrong tree. Permutatio by argument draws a comparison to magnify or lessen: "Senator, you're no Jack Kennedy." Permutatio by contrast makes a mocking comparison, as when a penny-pincher is thanked for "your philanthropy."
+
+The second relates to [auxesis](../figures-of-amplification/auxesis.md) and [meiosis](../figures-of-definition/meiosis.md), the third to [irony](../figures-of-semantic-inversion/irony.md). This collection keeps the Latin headword because the second and third senses go beyond allegoria.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +55,18 @@ Permutatio, Latin for "exchange" or "substitution," is sometimes simply the Lati
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The three kinds share one move: saying one thing through another. Comparison builds a picture, argument ranks the subject against a known figure, and contrast mocks by naming the opposite. The second is the most persuasive in debate because one name carries the whole comparison.
+The three kinds share one move: saying one thing through another. Comparison builds a picture, argument ranks the subject against a known figure, and contrast mocks by naming the opposite. The second is the most persuasive in debate because one name carries the whole comparison. All three misfire when the audience does not know the thing named, or when the comparison stands in for evidence.
+
+In workplace writing permutatio by argument turns up in reviews and recommendations that sum up a product by naming something plainer. Follow the comparison with the facts that support it.
 
 ## Example: lowering a product by naming something plainer
 <!-- type: example -->
 
 A consultant writes a review of a content management system for a client. One paragraph says: "This is a filing cabinet with a login screen." The comparison lowers the product by naming something plainer, which is permutatio by argument.
 
-The line works because the client already uses filing cabinets and knows what they can and cannot do: store things, not connect, reuse or publish them. The review then lists the features the client needs that the product lacks: structured fields, reuse and version history. The comparison makes the judgment memorable; the list makes it defensible. Without the list, the line would be a sneer.
+The line works because the client already uses filing cabinets and knows what they can and cannot do: store things, not connect, reuse or publish them. The review then lists the features the client needs that the product lacks: structured fields, reuse and version history.
+
+The comparison makes the judgment memorable. The list makes it defensible. Without the list, the line would be a sneer.
 
 ## Machine rhetorics: referents the audience must know
 <!-- type: machine-rhetorics -->

@@ -34,7 +34,9 @@ reviewed_on:
 ## What noema is
 <!-- type: concept -->
 
-Noema, Greek for "thought," is obscure and subtle speech. Puttenham called it "the figure of close conceit," meaning a thought kept close, not spelled out. Silva gives only the definition and files it with the [figures of obscuring](figures-of-obscuring.md). Where [enigma](enigma.md) sets a puzzle to be solved, noema simply says something in a way that rewards a careful listener and passes a careless one by.
+Noema is Greek for "thought." Puttenham called it "the figure of close conceit," meaning a thought kept close, not spelled out.
+
+It is obscure and subtle speech. Silva gives only the definition and files it with the [figures of obscuring](figures-of-obscuring.md). Where [enigma](enigma.md) sets a puzzle to be solved, noema simply says something in a way that rewards a careful listener and passes a careless one by.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Noema, Greek for "thought," is obscure and subtle speech. Puttenham called it "t
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Subtle speech flatters an attentive audience and costs nothing with an inattentive one, as long as nothing depends on the subtle meaning. When action depends on it, subtlety becomes a risk.
+Subtle speech flatters an attentive audience and costs nothing with an inattentive one, as long as nothing depends on the subtle meaning. When action depends on it, subtlety becomes a risk. It can also misfire when insiders enjoy the hidden meaning so openly that outsiders feel shut out.
+
+In workplace writing noema suits a farewell note, a toast or a light aside in a team update. A plan, a policy or a decision record should state its meaning outright.
 
 ## Example: a farewell with a joke kept close
 <!-- type: example -->

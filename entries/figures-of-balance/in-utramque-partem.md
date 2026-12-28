@@ -34,7 +34,9 @@ reviewed_on:
 ## What in utramque partem is
 <!-- type: concept -->
 
-In utramque partem, Latin for "on either side," means arguing both sides of an issue. Aristotle explains that doing so is how a speaker finds the true state of the case ([stasis](../canons-of-rhetoric/stasis.md)) and anticipates the other side's arguments ([procatalepsis](../figures-of-refutation/procatalepsis.md)). Silva notes that it is less a figure of speech than a general approach to rhetoric, though it can appear locally in a speech as a show of fairness, which builds [ethos](../persuasive-appeals/ethos.md).
+In utramque partem is Latin for "on either side." It is also spelled in utrumque partes, and in English it is called arguing both sides.
+
+It means arguing both sides of an issue. Aristotle explains that doing so is how a speaker finds the true state of the case ([stasis](../canons-of-rhetoric/stasis.md)) and anticipates the other side's arguments ([procatalepsis](../figures-of-refutation/procatalepsis.md)). Silva notes that it is less a figure of speech than a general approach to rhetoric, though it can appear locally in a speech as a show of fairness, which builds [ethos](../persuasive-appeals/ethos.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,7 +50,7 @@ In utramque partem, Latin for "on either side," means arguing both sides of an i
 | Related | [Stasis](../canons-of-rhetoric/stasis.md), [procatalepsis](../figures-of-refutation/procatalepsis.md), [ethos](../persuasive-appeals/ethos.md), [dirimens copulatio](../figures-of-reasoning/dirimens-copulatio.md), [refutation](../progymnasmata/progymnasma-refutation.md), [confirmation](../progymnasmata/progymnasma-confirmation.md) |
 
 > [!note] For Lance
-> The id uses the standard Latin form in utramque partem, which the progymnasmata entries already linked; Silva's page title spells it in utrumque partes.
+> The id uses the standard Latin form in utramque partem, which the progymnasmata entries already linked. Silva's page title spells it in utrumque partes.
 
 ## How to argue both sides before writing one
 <!-- type: task -->
@@ -61,7 +63,9 @@ In utramque partem, Latin for "on either side," means arguing both sides of an i
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Arguing both sides is training as much as technique: it is how the progymnasmata's refutation and confirmation exercises taught students to find arguments. A writer who has argued the other side knows which objection must be answered.
+Arguing both sides is training as much as technique: it is how the progymnasmata's [refutation](../progymnasmata/progymnasma-refutation.md) and [confirmation](../progymnasmata/progymnasma-confirmation.md) exercises taught students to find arguments. A writer who has argued the other side knows which objection must be answered. It misfires when the exercise becomes the product, and a document lays out both sides at equal length without deciding.
+
+In workplace writing the method fits a decision record or a recommendation. Argue the other side in a draft, then answer its best point in the final version. A reader trusts a recommendation more when it shows the strongest objection was heard.
 
 ## Example: arguing both sides before deciding
 <!-- type: example -->
@@ -73,13 +77,13 @@ The recommendation that follows chooses to move but answers the best point on th
 ## Machine rhetorics: a sparring partner on request
 <!-- type: machine-rhetorics -->
 
-A writer drafting the recommendation asks a model to argue against it as strongly as possible, given the facts. The model produces a fluent case for staying, including a risk the writer had not considered: two integrations depend on the old URLs. The writer still decides; the model supplied the other side.
+A writer drafting the recommendation asks a model to argue against it as strongly as possible, given the facts. The model produces a fluent case for staying, including a risk the writer had not considered: two integrations depend on the old URLs. The writer still decides. The model supplied the other side.
 
 **Claim:** Asking a model to argue the side you disagree with is one of its most useful applications in drafting.
 
 **Grounds:** Models argue either side fluently, which makes them good sparring partners for in utramque partem, as long as the writer still decides.
 
-**Qualifier:** A model may argue both sides with equal confidence; weigh the arguments against the facts, not their fluency.
+**Qualifier:** A model may argue both sides with equal confidence. Weigh the arguments against the facts, not their fluency.
 
 The block below applies in utramque partem inside a larger prompt that already states the task.
 

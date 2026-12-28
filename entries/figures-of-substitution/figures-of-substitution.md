@@ -29,7 +29,9 @@ reviewed_on:
 ## What the tropes of substitution are
 <!-- type: concept -->
 
-Silva's tropes of substitution put one thing in another's place: a different part of speech ([anthimeria](anthimeria.md)) or a description for a name ([periphrasis](../figures-of-definition/periphrasis.md)). Its separate grouping of figures of naming adds [antonomasia](antonomasia.md), which swaps a proper name and a quality, and [metonymy](../figures-of-comparison/metonymy.md) and [onomatopoeia](../figures-of-sound/onomatopoeia.md). Substitution is also one of the four categories of change.
+The tropes of substitution are also called figures of naming.
+
+Silva's tropes of substitution put one thing in another's place: a different part of speech ([anthimeria](anthimeria.md)) or a description for a name ([periphrasis](../figures-of-definition/periphrasis.md)). Its separate grouping of figures of naming adds [antonomasia](antonomasia.md), which swaps a proper name and a quality, and [metonymy](../figures-of-comparison/metonymy.md) and [onomatopoeia](../figures-of-sound/onomatopoeia.md). [Substitution](../general-strategies/substitution.md) is also one of the four categories of change.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -39,9 +41,9 @@ Silva's tropes of substitution put one thing in another's place: a different par
 | [Anthimeria](anthimeria.md) | One part of speech for another |
 | [Antonomasia](antonomasia.md) | A description for a proper name, or a name for a quality |
 
-Silva also lists these, filed in other sets here: [periphrasis](../figures-of-definition/periphrasis.md) ([figures of definition](../figures-of-definition/figures-of-definition.md)); [metonymy](../figures-of-comparison/metonymy.md) ([tropes of comparison](../figures-of-comparison/figures-of-comparison.md)); [onomatopoeia](../figures-of-sound/onomatopoeia.md) ([figures of sound](../figures-of-sound/figures-of-sound.md)); and [enallage](../figures-of-grammar/enallage.md) and [antiptosis](../figures-of-grammar/antiptosis.md) ([figures of grammar](../figures-of-grammar/figures-of-grammar.md)), which substitute grammatical forms.
+Silva also lists these, filed in other sets here. [Periphrasis](../figures-of-definition/periphrasis.md) is in [figures of definition](../figures-of-definition/figures-of-definition.md), [metonymy](../figures-of-comparison/metonymy.md) in [tropes of comparison](../figures-of-comparison/figures-of-comparison.md) and [onomatopoeia](../figures-of-sound/onomatopoeia.md) in [figures of sound](../figures-of-sound/figures-of-sound.md). [Enallage](../figures-of-grammar/enallage.md) and [antiptosis](../figures-of-grammar/antiptosis.md), which substitute grammatical forms, are in [figures of grammar](../figures-of-grammar/figures-of-grammar.md).
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -56,7 +58,9 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-Substitution is how language grows: nouns become verbs, names become words for qualities. Workplace jargon is mostly substitution ("let's action that," "she's our Swiss Army knife"), which is why it is efficient inside a group and opaque outside it.
+Substitution is how language grows: nouns become verbs, names become words for qualities. A substitution works when the new word adds something the plain word lacks, such as warmth, speed or a shared reference. It misfires when it hides what the plain word would have said.
+
+Workplace jargon is mostly substitution ("let's action that," "she's our Swiss Army knife"), which is why it is efficient inside a group and opaque outside it. Before a document leaves the team, each substitution is worth checking against the plain word.
 
 ## Example: substitutions that clarify and that hide
 <!-- type: example -->

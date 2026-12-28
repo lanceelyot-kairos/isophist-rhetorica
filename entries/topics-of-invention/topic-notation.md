@@ -30,10 +30,14 @@ reviewed_on:
 
 # Topic of notation and conjugates
 
-## What the topic of topic of notation and conjugates is
+## What the topic of notation and conjugates is
 <!-- type: concept -->
 
-The topic of notation and conjugates argues from the relationship between language and what language refers to. "Notation" recognizes that a word is a label; "conjugates" recognizes that words and things can be brought together, directly (as in "hum," which sounds like what it means) or suggestively (as in the unpleasant sound of "Scrooge"). Silva's examples include Cicero's argument that a common field (*compascuus*) may be used for common pasture (*compascere*), Juliet's "What's in a name?" and a long passage from Swift mocking the idea that banning words would ban vices. Silva says the topic corresponds to the [figures of wordplay](../figures-of-wordplay/figures-of-wordplay.md).
+The topic of notation and conjugates is called notatio and conjugata in Latin. In English it also goes by etymology, or words and things.
+
+It argues from the relationship between language and what language refers to. "Notation" recognizes that a word is a label. "Conjugates" recognizes that words and things can be brought together, directly (as in "hum," which sounds like what it means) or suggestively (as in the unpleasant sound of "Scrooge").
+
+Silva's examples include Cicero's argument that a common field (*compascuus*) may be used for common pasture (*compascere*), Juliet's "What's in a name?" and a long passage from Swift mocking the idea that banning words would ban vices. Silva says the topic corresponds to the [figures of wordplay](../figures-of-wordplay/figures-of-wordplay.md).
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -57,6 +61,8 @@ The topic of notation and conjugates argues from the relationship between langua
 <!-- type: principle -->
 
 Arguments from words persuade through apparent naturalness: the name seems to confirm the claim. They are weak logically, as Juliet and Swift both point out, and work best as support for a point already made on other grounds.
+
+In workplace writing the topic matters most in naming products, features, projects and job titles. A name makes a promise, so check that the thing it names keeps it.
 
 ## Example: an argument from a feature's name
 <!-- type: example -->

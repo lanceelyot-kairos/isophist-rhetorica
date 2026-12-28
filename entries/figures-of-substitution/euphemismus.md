@@ -33,7 +33,9 @@ reviewed_on:
 ## What euphemismus is
 <!-- type: concept -->
 
-Euphemismus, from the Greek *euphemizein*, "to speak fair," substitutes a more favorable term for a pejorative or socially delicate one. Silva's example is from *Richard II*, where Northumberland reports John of Gaunt's death: "His tongue is now a stringless instrument." Silva files it among the figures of substitution and points to [decorum](../encompassing-terms/decorum.md). Following the Greek-first rule, the entry uses Silva's euphemismus rather than the English euphemism.
+Euphemismus comes from the Greek *euphemizein*, "to speak fair." It is also spelled euphemismos, and in English it is called euphemism.
+
+It substitutes a more favorable term for a pejorative or socially delicate one. Silva's example is from *Richard II*, where Northumberland reports John of Gaunt's death: "His tongue is now a stringless instrument." Silva files it among the [figures of substitution](figures-of-substitution.md) and points to [decorum](../encompassing-terms/decorum.md). Following the Greek-first rule, the entry uses Silva's euphemismus rather than the English euphemism.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Euphemismus, from the Greek *euphemizein*, "to speak fair," substitutes a more f
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A euphemism spares the audience, or the subject, a harsh word, which is a matter of decorum at a deathbed. It becomes deception when it hides a fact the audience needs, as in "workforce reduction" for layoffs.
+A euphemism spares the audience, or the subject, a harsh word, which is a matter of decorum at a deathbed. It becomes deception when it hides a fact the audience needs, as in "workforce reduction" for layoffs. The test is whether the gentler word still lets the reader know what happened.
+
+In workplace writing a euphemism suits condolences and personal news, where a blunt word would wound without informing. Incident reports, financial disclosures and notices of layoffs or price changes need the plain term, because readers act on them.
 
 ## Example: a fair euphemism and an unfair one
 <!-- type: example -->

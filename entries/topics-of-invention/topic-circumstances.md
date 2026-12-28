@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[adynaton]]", "[[anamnesis]]", "[[chronographia]]", "[[progymnasma-confirmation]]", "[[progymnasma-refutation]]"]
+related: ["[[adynaton]]", "[[anamnesis]]", "[[chronographia]]", "[[progymnasma-confirmation]]", "[[progymnasma-refutation]]", "[[judicial]]", "[[deliberative]]"]
 domain: stable
 status: draft
 sources:
@@ -30,10 +30,14 @@ reviewed_on:
 
 # Topic of circumstances
 
-## What the topic of topic of circumstances is
+## What the topic of circumstances is
 <!-- type: concept -->
 
-The topic of circumstances has two parts. The possible and impossible examines the feasibility of a proposed action, to encourage or discourage it: "However much we may desire to travel to other worlds beyond our solar system, we are not able to do so now or in the foreseeable future." Past fact and future fact refers back to past events, or to what can safely be supposed about the future on the record of the past. Silva notes that judicial oratory argues mostly about the past and deliberative oratory about the future, and that past fact overlaps with precedent in [topic of testimony](topic-testimony.md). The confirmation and refutation exercises in the progymnasmata use the possible and impossible.
+The topic of circumstances is called circumstantiae in Latin. Its two parts are the possible and impossible, and past fact and future fact.
+
+The possible and impossible examines the feasibility of a proposed action, to encourage or discourage it: "However much we may desire to travel to other worlds beyond our solar system, we are not able to do so now or in the foreseeable future." Past fact and future fact refers back to past events, or to what can safely be supposed about the future on the record of the past.
+
+[Judicial oratory](../branches-of-oratory/judicial.md) argues mostly about the past and [deliberative oratory](../branches-of-oratory/deliberative.md) about the future. Silva notes that past fact overlaps with precedent in [topic of testimony](topic-testimony.md). The [confirmation](../progymnasmata/progymnasma-confirmation.md) and [refutation](../progymnasmata/progymnasma-refutation.md) exercises in the progymnasmata use the possible and impossible.
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -57,7 +61,9 @@ The topic of circumstances has two parts. The possible and impossible examines t
 ## When the topic helps and when it misleads
 <!-- type: principle -->
 
-Feasibility settles many arguments before value enters: an impossible plan needs no further refutation. Arguments from the past persuade when the situation has not changed in a way that matters.
+Feasibility settles many arguments before value enters: an impossible plan needs no further refutation. Arguments from the past persuade when the situation has not changed in a way that matters. They mislead when the record is thin or selective, or when a projection is stated with more confidence than the past supports.
+
+In workplace writing the topic shapes roadmaps, estimates and project proposals. Put the team's actual record next to the plan, and say how far the projection reaches.
 
 ## Example: past fact as a test of feasibility
 <!-- type: example -->

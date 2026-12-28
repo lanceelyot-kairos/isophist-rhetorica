@@ -33,7 +33,9 @@ reviewed_on:
 ## What antiprosopopoeia is
 <!-- type: concept -->
 
-Antiprosopopoeia, from the Greek *anti*, "opposite," *prosopon*, "face, person," and *poiein*, "to make," represents persons as inanimate objects. It inverts [prosopopoeia](../figures-of-comparison/prosopopoeia.md), and it can be as simple as a [metaphor](../figures-of-comparison/metaphor.md) that describes a person as a thing. Silva's example: "She was a doormat upon which the tread of too many boots had scraped."
+Antiprosopopoeia comes from the Greek *anti*, "opposite," *prosopon*, "face, person," and *poiein*, "to make." In English it is called antipersonification.
+
+It represents persons as inanimate objects. It inverts [prosopopoeia](../figures-of-comparison/prosopopoeia.md), and it can be as simple as a [metaphor](../figures-of-comparison/metaphor.md) that describes a person as a thing. Silva's example: "She was a doormat upon which the tread of too many boots had scraped."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Antiprosopopoeia, from the Greek *anti*, "opposite," *prosopon*, "face, person,"
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Turning a person into a thing can express how they are treated or how they behave. It also diminishes them, which is the point when the speaker means to criticize and a risk when they do not.
+Turning a person into a thing can express how they are treated or how they behave. It also diminishes them, which is the point when the speaker means to criticize and a risk when they do not. It misfires when the object image sticks to the person rather than to the situation the speaker meant to criticize.
+
+In workplace writing the figure is most useful in a retrospective or a critique of process, aimed at how a role was treated. Aimed at one person in a performance review or an email, it reads as contempt.
 
 ## Example: a person described as an object
 <!-- type: example -->
@@ -61,7 +65,7 @@ The figure is critical, and it is aimed at the team's practice, not the person. 
 ## Machine rhetorics: people as resources
 <!-- type: machine-rhetorics -->
 
-Generated workplace prose often reduces people to resources ("bandwidth," "headcount") without noticing. That is antiprosopopoeia by default. Used on purpose, the figure can show how people are being treated; used by habit, it hides them.
+Generated workplace prose often reduces people to resources ("bandwidth," "headcount") without noticing. That is antiprosopopoeia by default. Used on purpose, the figure can show how people are being treated. Used by habit, it hides them.
 
 **Claim:** Generated workplace prose often reduces people to resources without noticing.
 

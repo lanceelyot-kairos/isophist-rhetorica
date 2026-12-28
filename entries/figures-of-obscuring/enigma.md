@@ -39,7 +39,11 @@ reviewed_on:
 ## What enigma is
 <!-- type: concept -->
 
-Enigma, from the Greek *ainos*, "fable," hides meaning in a riddle or in metaphors that dare the audience to understand. Silva describes three forms. It can be a paradox: "Those hunger most who are most full." It can list attributes and leave the audience to guess what has them, as in a short poem whose answer is a rainbow. Or it can stack tropes that are each clear alone but obscure together, as in "Elizabeth Taylor, twice Cleopatra to her Anthony, never quite reconciled her Marilyn Monroe with her Scarlett O'Hara," where [periphrasis](../figures-of-definition/periphrasis.md) repeats until the sentence teases.
+Enigma comes from the Greek *ainos*, "fable." It is also spelled aenigma. Its Latin names are aenigma and sermo obscurus, and in English it is called the riddle or the dark saying.
+
+It hides meaning in a riddle or in [metaphors](../figures-of-comparison/metaphor.md) that dare the audience to understand. Silva describes three forms.
+
+It can be a [paradox](../figures-of-semantic-inversion/paradox.md): "Those hunger most who are most full." It can list attributes and leave the audience to guess what has them, as in a short poem whose answer is a rainbow. Or it can stack tropes that are each clear alone but obscure together, as in "Elizabeth Taylor, twice Cleopatra to her Anthony, never quite reconciled her Marilyn Monroe with her Scarlett O'Hara," where [periphrasis](../figures-of-definition/periphrasis.md) repeats until the sentence teases.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -55,19 +59,23 @@ Enigma, from the Greek *ainos*, "fable," hides meaning in a riddle or in metapho
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A riddle makes the audience a participant: solving it is a small win, and the answer sticks because they found it. It fails when the audience cannot solve it or does not care to, and when the plain meaning was urgent.
+A riddle makes the audience a participant: solving it is a small win, and the answer sticks because they found it. It fails when the audience cannot solve it or does not care to, and when the plain meaning was urgent. The difficulty has to match what the audience knows.
+
+In professional writing enigma suits a teaser, a talk title or the opening of a presentation, where curiosity is the goal and the answer follows soon. It has no place in instructions, alerts or anything a reader must act on quickly.
 
 ## Example: a riddle in a conference teaser
 <!-- type: example -->
 
 A documentation conference posts a teaser for a session: "It has no pages, no index and no table of contents, and it is still the documentation most of your users read first. What is it?" The answer, the error message, arrives with the talk title a day later.
 
-The enigma lists attributes that seem impossible together and dares the audience to solve it. It works because the difficulty is calibrated to the audience: technical writers can solve it in a minute or two, and solving it makes the point of the talk. The session fills. A riddle too easy would have been a slogan; one too hard would have been ignored.
+The enigma lists attributes that seem impossible together and dares the audience to solve it. It works because the difficulty is calibrated to the audience: technical writers can solve it in a minute or two, and solving it makes the point of the talk. The session fills.
+
+A riddle too easy would have been a slogan. One too hard would have been ignored.
 
 ## Machine rhetorics: calibrating difficulty
 <!-- type: machine-rhetorics -->
 
-Generated riddles tend to be either too easy or unsolvable for a given audience. Calibrating difficulty to an audience is the skill in enigma, and it requires knowing what that audience knows. A model can draft options; the writer tests them on someone from the audience.
+Generated riddles tend to be either too easy or unsolvable for a given audience. Calibrating difficulty to an audience is the skill in enigma, and it requires knowing what that audience knows. A model can draft options. The writer tests them on someone from the audience.
 
 **Claim:** Generated riddles tend to be either too easy or unsolvable.
 

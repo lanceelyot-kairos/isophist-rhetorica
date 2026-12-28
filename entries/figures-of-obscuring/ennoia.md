@@ -33,7 +33,9 @@ reviewed_on:
 ## What ennoia is
 <!-- type: concept -->
 
-Ennoia, Greek for "a thought in the mind" or "intention," purposefully holds back information while hinting at what is meant. Silva calls it a kind of circuitous speaking and relates it to [circumlocution](../figures-of-definition/circumlocution.md) and [paralipsis](../figures-of-semantic-inversion/paralipsis.md). Where paralipsis names the thing while claiming to pass over it, ennoia does not name it at all; it points.
+Ennoia is Greek for "a thought in the mind" or "intention." Its Latin name is invitio, and in English it is called intimation.
+
+It purposefully holds back information while hinting at what is meant. It is a kind of circuitous speaking, related to [circumlocution](../figures-of-definition/circumlocution.md) and [paralipsis](../figures-of-semantic-inversion/paralipsis.md). Where paralipsis names the thing while claiming to pass over it, ennoia does not name it at all. It points.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Ennoia, Greek for "a thought in the mind" or "intention," purposefully holds bac
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A hint lets the audience complete the thought, which can feel more convincing than being told. It also lets the speaker avoid saying something outright, which audiences may read as tact or as evasion.
+A hint lets the audience complete the thought, which can feel more convincing than being told. It also lets the speaker avoid saying something outright, which audiences may read as tact or as evasion. It misfires when the listener misses the hint, or finds one that was never meant.
+
+In workplace writing ennoia turns up in references, feedback and delicate negotiations, where policy or courtesy rules out a plain statement. It is safer in speech than in writing, because a written hint can be read later by someone who does not know how to hear it.
 
 ## Example: a hint that says enough
 <!-- type: example -->

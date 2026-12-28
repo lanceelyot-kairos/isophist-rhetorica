@@ -16,7 +16,7 @@ follows: ["[[arrangement]]"]
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[decorum]]", "[[content-and-form]]", "[[figures-of-repetition]]", "[[virtues-of-style]]", "[[levels-of-style]]", "[[qualities-of-style]]"]
+related: ["[[decorum]]", "[[content-and-form]]", "[[figures-of-repetition]]", "[[virtues-of-style]]", "[[levels-of-style]]", "[[qualities-of-style]]", "[[invention]]"]
 domain: stable
 status: draft
 sources:
@@ -36,9 +36,11 @@ reviewed_on:
 ## What style is
 <!-- type: concept -->
 
-Style (*elocutio*) concerns how ideas are expressed. If invention decides what to say, style decides how. Silva insists that style is not superficial: it is how ideas take shape in language and fit a context. To ornament (*ornare*, "to equip") meant to equip thoughts with suitable words, not to decorate them.
+Style is *lexis* in Greek and *elocutio* in Latin, and it is also called expression.
 
-The tradition organizes style in four groupings: the virtues of style, the three levels of style, the qualities of style and the figures of speech.
+It concerns how ideas are expressed. If [invention](invention.md) decides what to say, style decides how. Silva insists that style is not superficial: it is how ideas take shape in language and fit a context. To ornament (*ornare*, "to equip") meant to equip thoughts with suitable words, not to decorate them.
+
+The tradition organizes style in four groupings: the [virtues of style](virtues-of-style.md), the three [levels of style](levels-of-style.md), the [qualities of style](qualities-of-style.md) and the figures of speech.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -53,14 +55,18 @@ The tradition organizes style in four groupings: the virtues of style, the three
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Style serves purpose and audience; the same idea needs different language for a specialist and a newcomer. Style fails when it calls attention to itself at the expense of the reader, or when one register is used for everything.
+Style serves purpose and audience. The same idea needs different language for a specialist and a newcomer. Style fails when it calls attention to itself at the expense of the reader, or when one register is used for everything.
+
+In workplace writing one fact often goes out in several styles at once, to engineers, customers and managers. Decide for each reader what they will do with the fact, and keep the details that serve that action.
 
 ## Example: one fact in two styles
 <!-- type: example -->
 
 A storage service changes how it handles large uploads: requests over 10 MB now time out after 30 seconds. Two documents have to report the same fact.
 
-For the engineering changelog: "Requests over 10 MB now time out after 30 seconds (previously 120). Clients should use the chunked upload endpoint for large files." For the customer status page: "Very large uploads may stop partway. If that happens, try a smaller file or a faster connection; our app now splits large files automatically." Both are accurate and both are complete for their readers. The engineering version keeps the numbers and the endpoint, because developers will act on them. The customer version keeps the symptom and the remedy, because that is what a customer will see and do. Style here is the shape the fact takes to fit each reader.
+For the engineering changelog: "Requests over 10 MB now time out after 30 seconds (previously 120). Clients should use the chunked upload endpoint for large files." For the customer status page: "Very large uploads may stop partway. If that happens, try a smaller file or a faster connection; our app now splits large files automatically."
+
+Both are accurate and both are complete for their readers. The engineering version keeps the numbers and the endpoint, because developers will act on them. The customer version keeps the symptom and the remedy, because that is what a customer will see and do. Style here is the shape the fact takes to fit each reader.
 
 ## Machine rhetorics: moving away from the default
 <!-- type: machine-rhetorics -->

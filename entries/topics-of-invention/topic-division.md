@@ -30,10 +30,14 @@ reviewed_on:
 
 # Topic of division
 
-## What the topic of topic of division is
+## What the topic of division is
 <!-- type: concept -->
 
-The topic of division has two forms in Silva. Whole and parts amplifies or clarifies by describing a whole and its parts, or the parts that make it up; Thomas Wilson's example divides living creatures into those with reason and those without. It differs from [topic of definition](topic-definition.md) in that it does not classify the thing as a species in a genus. Subject and adjuncts considers what is essential to a thing (the subject) and what is accidental or characteristic (its adjuncts), as when the signs of spring, greening grass and singing birds, are used to argue that spring has come. Speeches of praise and blame used subject and adjuncts to list a person's characteristics (see [encomium](../progymnasmata/progymnasma-encomium.md)).
+The topic of division is called divisio or partitio in Latin. In Silva it has two forms, whole and parts, and subject and adjuncts.
+
+Whole and parts amplifies or clarifies by describing a whole and its parts, or the parts that make it up. Thomas Wilson's example divides living creatures into those with reason and those without. It differs from [topic of definition](topic-definition.md) in that it does not classify the thing as a species in a genus.
+
+Subject and adjuncts considers what is essential to a thing (the subject) and what is accidental or characteristic (its adjuncts), as when the signs of spring, greening grass and singing birds, are used to argue that spring has come. Speeches of praise and blame used subject and adjuncts to list a person's characteristics (see [encomium](../progymnasmata/progymnasma-encomium.md)).
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -58,7 +62,9 @@ The topic of division has two forms in Silva. Whole and parts amplifies or clari
 ## When the topic helps and when it misleads
 <!-- type: principle -->
 
-Division makes a large claim manageable by showing its parts, and it persuades through apparent completeness. It misleads when the division leaves out a part, or when an adjunct is treated as proof of a subject it does not always accompany.
+Division makes a large claim manageable by showing its parts, and it persuades through apparent completeness. It misleads when the division leaves out a part, or when an adjunct is treated as proof of a subject it does not always accompany. A division can also be chosen to bury the one part that matters.
+
+In workplace writing division turns a vague status report, budget or plan into parts a reader can check. List the parts completely, and say which one carries the risk.
 
 ## Example: dividing a vague status into parts
 <!-- type: example -->

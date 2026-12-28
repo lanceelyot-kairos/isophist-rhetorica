@@ -31,10 +31,14 @@ reviewed_on:
 
 # Topic of definition
 
-## What the topic of topic of definition is
+## What the topic of definition is
 <!-- type: concept -->
 
-The topic of definition invites a speaker to consider the larger group a thing belongs to, often to bring out its likeness to or difference from other members. Silva treats genus and species as part of this topic, or sometimes as a synonym for it: identifying a thing as one of a class (the genus) that shares the class's properties. Definition is closely related to [topic of division](topic-division.md) and is used in [stasis](../canons-of-rhetoric/stasis.md) to settle what kind of act is in dispute. Silva's examples: a woman accused of not being Christian answers that she believes in and follows the teachings of Jesus, and asks what Christian means if not that; and "Like other crimes against society, littering should be strongly punished."
+The topic of definition is called definitio in Latin. Genus and species, *genus et species*, is sometimes treated as part of it and sometimes as another name for it.
+
+It invites a speaker to consider the larger group a thing belongs to, often to bring out its likeness to or difference from other members. Genus and species identifies a thing as one of a class (the genus) that shares the class's properties. Definition is closely related to [topic of division](topic-division.md) and is used in [stasis](../canons-of-rhetoric/stasis.md) to settle what kind of act is in dispute.
+
+Silva gives two examples. In one, a woman accused of not being Christian answers that she believes in and follows the teachings of Jesus, and asks what Christian means if not that. The other is "Like other crimes against society, littering should be strongly punished."
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -59,14 +63,18 @@ The topic of definition invites a speaker to consider the larger group a thing b
 ## When the topic helps and when it misleads
 <!-- type: principle -->
 
-Whoever sets the definition often wins the argument, since the conclusion follows from the class. Definitions persuade when the audience accepts the class and fail when the subject's differences from the class matter more than its likeness.
+Whoever sets the definition often wins the argument, since the conclusion follows from the class. Definitions persuade when the audience accepts the class and fail when the subject's differences from the class matter more than its likeness. The topic misfires when a speaker stretches a class to fit the case and the audience sees the stretch.
+
+In workplace writing definitions decide versioning rules, policy coverage and what counts as an incident. When a definition is in dispute, settle it in writing before arguing from it.
 
 ## Example: arguing from the class
 <!-- type: example -->
 
 In an API review, an engineer argues: "This is a breaking change, like every change that removes a public field, so it needs a major version." The argument moves from the class, changes that remove public fields, to the case, and the class carries a rule: breaking changes need major versions.
 
-The topic of definition considers the larger group a thing belongs to. Here the definition does the work. Once the change is classified, the versioning rule follows without further debate. Someone asks whether the field was really public; the docs show it was, and the major version is approved.
+The topic of definition considers the larger group a thing belongs to. Here the definition does the work. Once the change is classified, the versioning rule follows without further debate.
+
+Someone asks whether the field was really public. The docs show it was, and the major version is approved.
 
 ## Machine rhetorics: definitions in prompts
 <!-- type: machine-rhetorics -->
@@ -75,7 +83,7 @@ Definitions supplied in a prompt shape a model's output more than almost any oth
 
 **Claim:** Definitions supplied in a prompt shape a model's output more than almost any other instruction.
 
-**Grounds:** If the prompt defines a key term, the model classifies by that definition; otherwise it uses a general sense.
+**Grounds:** If the prompt defines a key term, the model classifies by that definition. Otherwise it uses a general sense.
 
 The block below applies topic of definition inside a larger prompt that already states the task.
 

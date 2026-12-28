@@ -37,7 +37,9 @@ reviewed_on:
 ## What stasis is
 <!-- type: concept -->
 
-Stasis, Greek for both "strife" and "standstill," is a procedure within [invention](invention.md). By asking set questions, a speaker finds the point at issue, the place where the dispute actually stands. The Greeks and Romans named four kinds of stasis.
+Stasis is Greek for both "strife" and "standstill." It is also called *amphisbetesis* in Greek and *constitutio* or *status* in Latin, and in English the point at issue.
+
+It is a procedure within [invention](invention.md). By asking set questions, a speaker finds the point at issue, the place where the dispute actually stands. The Greeks and Romans named four kinds of stasis.
 
 Which stasis a case turns on decides the arguments to develop and how to arrange the speech. Quintilian shows a case moving from one stasis to another as each point is conceded.
 
@@ -64,14 +66,20 @@ Which stasis a case turns on decides the arguments to develop and how to arrange
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Stasis saves effort by showing where disagreement actually lies. Teams often argue about quality (should we?) when they still disagree about facts (what happened?).
+Stasis saves effort by showing where disagreement actually lies. Each question has to be settled before the next can be argued well, so the procedure also sets the order of the argument. It misfires when several issues are tangled together and the group treats them as one.
+
+Teams often argue about quality (should we?) when they still disagree about facts (what happened?). Walking the questions in order, in a meeting or at the top of a decision memo, shows which question is actually open.
 
 ## Example: finding the real disagreement
 <!-- type: example -->
 
-Two teams have argued for three meetings about the March release. Engineering says it shipped late because of quality work; product says the delay cost a customer renewal. A facilitator walks the stasis questions in order before anyone argues again.
+Two teams have argued for three meetings about the March release. Engineering says it shipped late because of quality work. Product says the delay cost a customer renewal. A facilitator walks the stasis questions in order before anyone argues again.
 
-Fact: did the release ship late? Both agree it shipped on April 9, two weeks after the March 26 target. Definition: was that "late"? Both agree; the target date was committed to the customer in writing. Quality: was the delay justified? Here they split. Engineering points to four critical bugs fixed in those two weeks; product points to the lost renewal worth $180,000. Jurisdiction: is this the right group to decide? Yes, but the release policy itself belongs to the steering committee. The fourth meeting takes twenty minutes, because it starts at the quality question and ends by sending a policy question to the right group.
+Fact: did the release ship late? Both agree it shipped on April 9, two weeks after the March 26 target. Definition: was that "late"? Both agree, because the target date was committed to the customer in writing.
+
+Quality: was the delay justified? Here they split. Engineering points to four critical bugs fixed in those two weeks. Product points to the lost renewal worth $180,000.
+
+Jurisdiction: is this the right group to decide? Yes, but the release policy itself belongs to the steering committee. The fourth meeting takes twenty minutes, because it starts at the quality question and ends by sending a policy question to the right group.
 
 ## Machine rhetorics: finding the issue in a thread
 <!-- type: machine-rhetorics -->
@@ -80,9 +88,9 @@ A manager pastes a 60-message thread into a model and asks for a summary. The su
 
 **Claim:** The stasis questions make a usable prompt for summarizing long disputes, because they ask where the disagreement sits rather than what everyone said.
 
-**Grounds:** Summaries organized by speaker or chronology often miss the point at issue; a stasis frame forces the summary to locate it.
+**Grounds:** Summaries organized by speaker or chronology often miss the point at issue. A stasis frame forces the summary to locate it.
 
-**Qualifier:** The model can misplace the stasis if a thread argues several issues at once; check its quotations.
+**Qualifier:** The model can misplace the stasis if a thread argues several issues at once. Check its quotations.
 
 The block below applies stasis inside a larger prompt that already states the task.
 

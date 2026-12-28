@@ -33,7 +33,9 @@ reviewed_on:
 ## What adianoeta is
 <!-- type: concept -->
 
-Adianoeta carries an obvious meaning and a second, subtle one, often at odds with the first. Silva's example comes from Quintilian: "The man laid upon himself," which only hints that a man tore at his own limbs. Silva calls it a kind of [irony](../figures-of-semantic-inversion/irony.md), with a difference: irony usually wants one meaning understood, while adianoeta counts on both, playing on how different audiences will hear the same words. In that it resembles [allegory](allegory.md), which also keeps a literal and a symbolic sense.
+Adianoeta is also called double meaning.
+
+It carries an obvious meaning and a second, subtle one, often at odds with the first. Silva's example comes from Quintilian: "The man laid upon himself," which only hints that a man tore at his own limbs. Silva calls it a kind of [irony](../figures-of-semantic-inversion/irony.md), with a difference: irony usually wants one meaning understood, while adianoeta counts on both, playing on how different audiences will hear the same words. In that it resembles [allegory](allegory.md), which also keeps a literal and a symbolic sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,18 @@ Adianoeta carries an obvious meaning and a second, subtle one, often at odds wit
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A double meaning lets a speaker address two audiences at once. It works when each audience gets the meaning meant for it, and backfires when the wrong group catches the second sense.
+A double meaning lets a speaker address two audiences at once. It works when each audience gets the meaning meant for it, and backfires when the wrong group catches the second sense. It also depends on shared history, so a line that is affectionate in the room can read as a dig on the page.
+
+In workplace writing adianoeta belongs in speech among people who know each other, such as a toast or a team meeting. A written record such as a review, a reference or a report should carry one meaning, because its later readers lack the context to choose.
 
 ## Example: a toast with two meanings
 <!-- type: example -->
 
 At a retirement party for a long-serving engineering director, a colleague raises a glass: "No one has ever doubted that Pat says exactly what Pat thinks." The room laughs, and the laugh has two parts.
 
-Colleagues who admired Pat's candor hear praise: a leader who never hid bad news. Colleagues who were on the other end of a blunt design review hear something drier: Pat was not always easy to work for. Adianoeta carries an obvious meaning and a subtle second one at odds with it. The toast works because both meanings are true and affectionate, and because Pat, who is laughing hardest, knows it. In a written performance review, the same sentence would be a problem, because a reader without the shared history could not tell which meaning was intended.
+Colleagues who admired Pat's candor hear praise: a leader who never hid bad news. Colleagues who were on the other end of a blunt design review hear something drier: Pat was not always easy to work for. Adianoeta carries an obvious meaning and a subtle second one at odds with it.
+
+The toast works because both meanings are true and affectionate, and because Pat, who is laughing hardest, knows it. In a written performance review, the same sentence would be a problem, because a reader without the shared history could not tell which meaning was intended.
 
 ## Machine rhetorics: meanings that depend on the group
 <!-- type: machine-rhetorics -->

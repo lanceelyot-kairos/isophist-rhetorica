@@ -30,10 +30,14 @@ reviewed_on:
 
 # Topic of relationship
 
-## What the topic of topic of relationship is
+## What the topic of relationship is
 <!-- type: concept -->
 
-The topic of relationship gathers four kinds of argument. Cause and effect considers the effects of a cause or the causes of an effect; it serves [deliberative oratory](../branches-of-oratory/deliberative.md), which weighs the effects of proposals, and [judicial oratory](../branches-of-oratory/judicial.md), which investigates the causes of a present effect such as a crime. Antecedent and consequence considers what follows from a condition, whether or not the condition causes it; it often takes an "if...then" form and is close to the [enthymeme](../figures-of-reasoning/enthymeme.md). Contraries considers opposites of the same kind, so that one can prove a claim by discrediting its contrary ("Self-control is beneficial because licentiousness is harmful"); as a figure of thought this is [antitheton](../figures-of-reasoning/antitheton.md). Contradictions deals with denial rather than opposition, often as an either/or, and helps set up the issue in [stasis](../canons-of-rhetoric/stasis.md).
+The topic of relationship is called relatio in Latin. It gathers four kinds of argument: cause and effect, antecedent and consequence, contraries, and contradictions.
+
+Cause and effect considers the effects of a cause or the causes of an effect. It serves [deliberative oratory](../branches-of-oratory/deliberative.md), which weighs the effects of proposals, and [judicial oratory](../branches-of-oratory/judicial.md), which investigates the causes of a present effect such as a crime. Antecedent and consequence considers what follows from a condition, whether or not the condition causes it. It often takes an "if...then" form and is close to the [enthymeme](../figures-of-reasoning/enthymeme.md).
+
+Contraries considers opposites of the same kind, so that one can prove a claim by discrediting its contrary ("Self-control is beneficial because licentiousness is harmful"). As a figure of thought this is [antitheton](../figures-of-reasoning/antitheton.md). Contradictions deals with denial rather than opposition, often as an either/or, and helps set up the issue in [stasis](../canons-of-rhetoric/stasis.md).
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -58,7 +62,9 @@ The topic of relationship gathers four kinds of argument. Cause and effect consi
 ## When the topic helps and when it misleads
 <!-- type: principle -->
 
-Causal and conditional arguments are the backbone of persuasion about the future. They fail through the familiar fallacies: mistaking sequence for cause, ignoring other causes, and treating contraries as if no middle ground existed.
+Causal and conditional arguments are the backbone of persuasion about the future. They fail through the familiar fallacies: mistaking sequence for cause, ignoring other causes, and treating contraries as if no middle ground existed. A conditional argument is only as good as its condition, so the reader needs to know when the "if" actually holds.
+
+In workplace writing these arguments carry business cases, incident reviews and proposals for new process. Back each causal claim with the team's own data, and name the other causes a skeptic would raise.
 
 ## Example: an argument from cause and effect
 <!-- type: example -->

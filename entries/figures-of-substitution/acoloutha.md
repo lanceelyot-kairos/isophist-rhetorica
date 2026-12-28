@@ -15,7 +15,7 @@ follows: []
 opposes: ["[[anacoloutha]]"]
 prepares_for: []
 employs: []
-related: ["[[metaphor]]", "[[anthimeria]]"]
+related: ["[[metaphor]]", "[[anthimeria]]", "[[substitution]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What acoloutha is
 <!-- type: concept -->
 
-Acoloutha, from the Greek *acolouthos*, "following, attending upon," replaces one word with another whose meaning is close enough that the first could in turn replace the second. Silva says it is best understood against its opposite, [anacoloutha](anacoloutha.md), the non-reciprocal substitution. Silva files both under figures of substitution and the general strategy of substitution.
+Acoloutha comes from the Greek *acolouthos*, "following, attending upon." In English it is called reciprocal substitution.
+
+It replaces one word with another whose meaning is close enough that the first could in turn replace the second. Silva says it is best understood against its opposite, [anacoloutha](anacoloutha.md), the non-reciprocal substitution. Silva files both under [figures of substitution](figures-of-substitution.md) and the general strategy of [substitution](../general-strategies/substitution.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,7 +50,9 @@ Acoloutha, from the Greek *acolouthos*, "following, attending upon," replaces on
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A reciprocal substitution varies the wording without changing the claim, which can relieve repetition. In technical writing it can also confuse readers who assume a new word means a new thing.
+A reciprocal substitution varies the wording without changing the claim, which can relieve repetition. It misfires when the two words are not quite interchangeable, so the claim shifts a little with each swap.
+
+In technical writing it can also confuse readers who assume a new word means a new thing. A style guide or term list settles which words may trade places and which must stay fixed.
 
 ## Example: a style rule on reciprocal substitutes
 <!-- type: example -->

@@ -33,7 +33,9 @@ reviewed_on:
 ## What antimetathesis is
 <!-- type: concept -->
 
-Antimetathesis, from the Greek *anti*, "against," and *metatithenai*, "to transpose," inverts the members of an [antithesis](antithesis.md). Silva gives only the definition. After stating a contrast, the speaker reverses its terms, which brings it close to [antimetabole](../figures-of-order/antimetabole.md), the repetition of words in reverse order; the difference is that antimetathesis works on the opposed members of a contrast.
+Antimetathesis comes from the Greek *anti*, "against," and *metatithenai*, "to transpose." In English it is called counterchange.
+
+It inverts the members of an [antithesis](antithesis.md). Silva gives only the definition. After stating a contrast, the speaker reverses its terms, which brings it close to [antimetabole](../figures-of-order/antimetabole.md), the repetition of words in reverse order. The difference is that antimetathesis works on the opposed members of a contrast.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Antimetathesis, from the Greek *anti*, "against," and *metatithenai*, "to transp
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Reversing a contrast tests it from the other side and often reveals that both halves were true. The reversal has to add meaning; otherwise it is wordplay.
+Reversing a contrast tests it from the other side and often reveals that both halves were true. The reversal has to add meaning. Otherwise it is wordplay.
+
+In workplace writing the figure is useful for answering a view the audience already holds, by turning its own terms around. It needs evidence right after it, so the reversal reads as a finding rather than a clever line.
 
 ## Example: inverting a contrast to move the blame
 <!-- type: example -->

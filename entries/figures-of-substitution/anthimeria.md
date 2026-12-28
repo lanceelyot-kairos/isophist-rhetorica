@@ -33,7 +33,9 @@ reviewed_on:
 ## What anthimeria is
 <!-- type: concept -->
 
-Anthimeria, from the Greek for "one part instead of another," uses one part of speech as another. Silva's examples turn nouns into verbs ("I've been Republicaned all I care to be"; blockers who "defenced") and a verb into a noun ("have a good sing"). It is a kind of [enallage](../figures-of-grammar/enallage.md), and Silva notes [hendiadys](../figures-of-division/hendiadys.md) can be seen as a special case.
+Anthimeria comes from the Greek for "one part instead of another." It is also spelled antimereia, and in English it is called part for part.
+
+It uses one part of speech as another. Silva's examples turn nouns into verbs ("I've been Republicaned all I care to be" and blockers who "defenced") and a verb into a noun ("have a good sing"). It is a kind of [enallage](../figures-of-grammar/enallage.md), and Silva notes [hendiadys](../figures-of-division/hendiadys.md) can be seen as a special case.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Anthimeria, from the Greek for "one part instead of another," uses one part of s
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Anthimeria is fast and vivid, and it is how English gets many new words ("to google," "an ask"). Inside an organization it builds shared shorthand; to outsiders the same words read as jargon. The audience decides which.
+Anthimeria is fast and vivid, and it is how English gets many new words ("to google," "an ask"). It misfires when the coined word is new to its readers, or when a plain verb already existed and the coinage only sounds busy.
+
+Inside an organization it builds shared shorthand. To outsiders the same words read as jargon. The audience decides which.
 
 ## Example: verbing nouns, internally and externally
 <!-- type: example -->

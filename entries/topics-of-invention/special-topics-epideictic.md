@@ -33,7 +33,9 @@ reviewed_on:
 ## What the epideictic topics are
 <!-- type: concept -->
 
-Virtue (the noble) and vice (the base) are the topics special to [epideictic oratory](../branches-of-oratory/epideictic.md), the oratory of praise and blame. Virtue refers to generally accepted ideas of what is noble; vice to what is evil or base. Silva points to the encomium exercise ([encomium](../progymnasmata/progymnasma-encomium.md)) for virtue and to the commonplace and vituperation exercises for vice. Aristotle's *Rhetoric* 1.9 lists the virtues a speaker of praise can draw on, including justice, courage, temperance, magnanimity and wisdom.
+Virtue (the noble) and vice (the base) are the topics special to [epideictic oratory](../branches-of-oratory/epideictic.md), the oratory of praise and blame.
+
+Virtue refers to generally accepted ideas of what is noble. Vice refers to what is evil or base. The [encomium](../progymnasmata/progymnasma-encomium.md) exercise draws on virtue, and the [commonplace](../progymnasmata/progymnasma-commonplace.md) and [vituperation](../progymnasmata/progymnasma-vituperation.md) exercises draw on vice. Aristotle's *Rhetoric* 1.9 lists the virtues a speaker of praise can draw on, including justice, courage, temperance, magnanimity and wisdom.
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -55,14 +57,16 @@ Virtue (the noble) and vice (the base) are the topics special to [epideictic ora
 ## When the topic helps and when it misleads
 <!-- type: principle -->
 
-Praise and blame persuade by reinforcing values the audience already holds. The topics work when the virtues are shared, and sound hollow when the speaker's virtues are not the audience's.
+Praise and blame persuade by reinforcing values the audience already holds. The topics work when the virtues are shared, and sound hollow when the speaker's virtues are not the audience's. They also mislead when praise names a virtue without a deed to show it.
+
+In workplace writing these topics shape award citations, recognition posts and farewell notes, and on the other side, reviews that name a failing. Tie each virtue to a specific act, and choose virtues the team has said it wants.
 
 ## Example: praise that teaches a value
 <!-- type: example -->
 
 A team gives an annual award to an engineer. The citation praises two things: patience with new hires, shown in forty hours of pairing sessions over the year, and honesty about mistakes, shown in a post-incident review where the engineer described their own error first. The team has said for two years that it wants more of both.
 
-The special topics of epideictic oratory are virtue and vice. Praise in their terms does more than honor one person; it tells everyone else what the group values. New hires read the citation in their first week and understand what the team rewards.
+The special topics of epideictic oratory are virtue and vice. Praise in their terms does more than honor one person. It tells everyone else what the group values. New hires read the citation in their first week and understand what the team rewards.
 
 ## Machine rhetorics: generic virtues
 <!-- type: machine-rhetorics -->

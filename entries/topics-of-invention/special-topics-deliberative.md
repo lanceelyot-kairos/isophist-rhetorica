@@ -33,7 +33,9 @@ reviewed_on:
 ## What the deliberative topics are
 <!-- type: concept -->
 
-The topics special to [deliberative oratory](../branches-of-oratory/deliberative.md) come in two pairs. The good and the unworthy asks what is good for the public, in a practical sense and also an ethical one, which its pairing with "the unworthy" brings out. The advantageous and the disadvantageous asks what benefits or harms a society, or anyone weighing a proposal; Silva calls it a more specific form of cause and effect or antecedent and consequence ([topic of relationship](topic-relationship.md)). Silva lists Aristotle's catalogue of conventional goods a deliberative speaker can draw on, among them wealth, reputation, honor, health, friendship, justice, courage, the ability to speak and act, and knowledge.
+The topics special to [deliberative oratory](../branches-of-oratory/deliberative.md) come in two pairs: the good and the unworthy, and the advantageous and the disadvantageous.
+
+The good and the unworthy asks what is good for the public, in a practical sense and also an ethical one, which its pairing with "the unworthy" brings out. The advantageous and the disadvantageous asks what benefits or harms a society, or anyone weighing a proposal. It is a more specific form of cause and effect or antecedent and consequence ([topic of relationship](topic-relationship.md)). Aristotle catalogues the conventional goods a deliberative speaker can draw on, among them wealth, reputation, honor, health, friendship, justice, courage, the ability to speak and act, and knowledge.
 
 ## Names, subtopics and related terms
 <!-- type: reference; part: names -->
@@ -55,7 +57,9 @@ The topics special to [deliberative oratory](../branches-of-oratory/deliberative
 ## When the topic helps and when it misleads
 <!-- type: principle -->
 
-Deliberative audiences decide between futures, so arguments from advantage persuade most directly. The good and the unworthy matter when advantage alone would lead somewhere the audience would be ashamed of.
+Deliberative audiences decide between futures, so arguments from advantage persuade most directly. The good and the unworthy matter when advantage alone would lead somewhere the audience would be ashamed of. The topics mislead when advantage is counted only in money or speed, or when the people who bear the cost are left out of the count.
+
+In workplace writing these topics shape recommendations, proposals and vendor comparisons. Name the advantage in concrete terms, and raise the question of worth openly when a cheaper option would cut against a stated commitment.
 
 ## Example: the good and the advantageous in a vendor choice
 <!-- type: example -->

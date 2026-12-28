@@ -42,7 +42,9 @@ reviewed_on:
 ## What antonomasia is
 <!-- type: concept -->
 
-Antonomasia, from the Greek for "naming instead," substitutes a descriptive phrase for a proper name ("heaven's guardian") or a proper name for a quality associated with it ("He proved a Judas to the cause"). Puttenham called it "the surnamer." Silva marks it as equivalent to [periphrasis](../figures-of-definition/periphrasis.md); its examples lean toward names, which is how the term is usually used today.
+Antonomasia comes from the Greek for "naming instead." Its Latin name is pronominatio, and Puttenham called it "the surnamer."
+
+It substitutes a descriptive phrase for a proper name ("heaven's guardian") or a proper name for a quality associated with it ("He proved a Judas to the cause"). Silva marks it as equivalent to [periphrasis](../figures-of-definition/periphrasis.md). Silva's examples lean toward names, which is how the term is usually used today.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -57,12 +59,14 @@ Antonomasia, from the Greek for "naming instead," substitutes a descriptive phra
 | Related | [Periphrasis](../figures-of-definition/periphrasis.md), [metonymy](../figures-of-comparison/metonymy.md), [paronomasia](../figures-of-wordplay/paronomasia.md) |
 
 > [!note] For Lance
-> Silva gives antonomasia as equal to periphrasis. It is kept as its own entry because common usage limits it to proper names; it could become a stub under periphrasis if you prefer.
+> Silva gives antonomasia as equal to periphrasis. It is kept as its own entry because common usage limits it to proper names. It could become a stub under periphrasis if you prefer.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Using a famous name for a quality ("a Picasso," "a Judas") borrows everything the audience knows about that person in one word. It works only if the audience shares the reference.
+Using a famous name for a quality ("a Picasso," "a Judas") borrows everything the audience knows about that person in one word. It works only if the audience shares the reference. It can also misfire when the name carries more than the one quality the speaker wants, since "a Judas" brings a whole story of betrayal with it.
+
+In workplace writing a shared name can sum up a method or a warning in a meeting or a retrospective. In a document for readers outside the team, a short gloss keeps the reference from shutting them out.
 
 ## Example: a name that carries a method
 <!-- type: example -->

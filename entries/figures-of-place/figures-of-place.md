@@ -28,7 +28,11 @@ reviewed_on:
 ## What the figures of place are
 <!-- type: concept -->
 
-Silva treats place as a concern of rhetoric both literally and figuratively. Literally, several figures describe places vividly, all of them kinds of [enargia](../figures-of-description/enargia.md). Figuratively, the *topoi* or "places" of invention are the commonplaces a speaker draws arguments from, and short pithy sayings are commonplaces in compact form. Aristotle also tied each of the [branches of oratory](../branches-of-oratory/branches-of-oratory.md) to a place: the law court, the assembly, the ceremony. This set files the sayings; the description figures live in [figures of description](../figures-of-description/figures-of-description.md).
+The figures of place are also called commonplaces and sayings.
+
+Silva treats place as a concern of rhetoric both literally and figuratively. Literally, several figures describe places vividly, all of them kinds of [enargia](../figures-of-description/enargia.md). Figuratively, the [*topoi*](../topics-of-invention/topics-of-invention.md) or "places" of invention are the commonplaces a speaker draws arguments from, and short pithy sayings are commonplaces in compact form.
+
+Aristotle also tied each of the [branches of oratory](../branches-of-oratory/branches-of-oratory.md) to a place: the law court, the assembly, the ceremony. This set files the sayings. The description figures live in [figures of description](../figures-of-description/figures-of-description.md).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -42,24 +46,26 @@ Silva treats place as a concern of rhetoric both literally and figuratively. Lit
 | [Maxim](maxim.md) | Stub: points to [gnome](../figures-of-amplification/gnome.md) |
 | [Sententia](sententia.md) | Stub: points to [gnome](../figures-of-amplification/gnome.md) |
 
-Silva also lists these, filed in other sets here: [topographia](../figures-of-description/topographia.md), [topothesia](../figures-of-description/topothesia.md), [chorographia](../figures-of-description/chorographia.md) and [geographia](../figures-of-description/geographia.md) ([figures of description](../figures-of-description/figures-of-description.md)); [gnome](../figures-of-amplification/gnome.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [kairos](../encompassing-terms/kairos.md); and the progymnasmata [commonplace](../progymnasmata/progymnasma-commonplace.md), [proverb](../progymnasmata/progymnasma-proverb.md), [description](../progymnasmata/progymnasma-description.md), [encomium](../progymnasmata/progymnasma-encomium.md) and [vituperation](../progymnasmata/progymnasma-vituperation.md).
+Silva also lists these, filed in other sets here. [Topographia](../figures-of-description/topographia.md), [topothesia](../figures-of-description/topothesia.md), [chorographia](../figures-of-description/chorographia.md) and [geographia](../figures-of-description/geographia.md) are in [figures of description](../figures-of-description/figures-of-description.md). [Gnome](../figures-of-amplification/gnome.md) is in [figures of amplification](../figures-of-amplification/figures-of-amplification.md), and [kairos](../encompassing-terms/kairos.md) is among the [encompassing terms](../encompassing-terms/encompassing-terms.md). The [commonplace](../progymnasmata/progymnasma-commonplace.md), [proverb](../progymnasmata/progymnasma-proverb.md), [description](../progymnasmata/progymnasma-description.md), [encomium](../progymnasmata/progymnasma-encomium.md) and [vituperation](../progymnasmata/progymnasma-vituperation.md) are among the [progymnasmata](../progymnasmata/progymnasmata.md).
 
 ## Using the set today
 <!-- type: principle -->
 
 Silva gives seven names for the short saying and says they are close to synonyms. This collection keeps two full entries: [paroemia](paroemia.md) for the anonymous traditional saying and [apothegm](apothegm.md) for the attributed one, with [gnome](../figures-of-amplification/gnome.md) as the general term. The distinction that matters in practice is whether the saying's force comes from tradition or from a named speaker.
 
+A traditional saying works with an audience that shares the tradition, and a named one works only if the attribution holds. In workplace writing that means placing a proverb where the argument starts and checking the source of every quotation before it goes out.
+
 ## Example: a saying at the start, attributed correctly
 <!-- type: example -->
 
 A content manager opens a migration kickoff with [paroemia](paroemia.md), "Measure twice, cut once," and states the audit plan it frames. A conference speaker uses an [apothegm](apothegm.md), a saying attached to a named writer, after checking the source, because the popular version of the quotation is wrong.
 
-Both figures use short sayings. The proverb borrows the audience's acceptance; the apothegm borrows a speaker's authority, which is why its attribution has to be right.
+Both figures use short sayings. The proverb borrows the audience's acceptance. The apothegm borrows a speaker's authority, which is why its attribution has to be right.
 
 ## Machine rhetorics: sayings as compressed arguments
 <!-- type: machine-rhetorics -->
 
-Models reach for familiar sayings and often attribute them to the wrong person. A proverb needs no source; an apothegm needs a verified one. A prompt that supplies the saying and its source keeps both honest.
+Models reach for familiar sayings and often attribute them to the wrong person. A proverb needs no source. An apothegm needs a verified one. A prompt that supplies the saying and its source keeps both honest.
 
 **Claim:** A proverb is a commonplace compressed into one line, which makes it attractive to generated text.
 

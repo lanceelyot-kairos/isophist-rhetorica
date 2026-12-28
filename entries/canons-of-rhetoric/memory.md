@@ -36,9 +36,11 @@ reviewed_on:
 ## What memory is
 <!-- type: concept -->
 
-Memory seems at first to be about mnemonics for memorizing a speech. The *Rhetorica ad Herennium* calls it the "treasury of things invented," which links it to [invention](invention.md): orators stored up commonplaces and material to draw on when an occasion called for it. Memory therefore served improvisation as much as recitation, and connects to [kairos](../encompassing-terms/kairos.md) and copia.
+Memory is *mneme* in Greek and *memoria* in Latin.
 
-Silva adds that memory invites attention to the audience's memory too, served by figures such as vivid description and enumeration. Along with delivery, memory has often been left out of rhetoric.
+It seems at first to be about mnemonics for memorizing a speech. The *Rhetorica ad Herennium* calls it the "treasury of things invented," which links it to [invention](invention.md): orators stored up commonplaces and material to draw on when an occasion called for it. Memory therefore served improvisation as much as recitation, and connects to [kairos](../encompassing-terms/kairos.md) and [copia](../rhetorical-pedagogy/copia.md).
+
+Silva adds that memory invites attention to the audience's memory too, served by figures such as vivid description and enumeration ([enumeratio](../figures-of-amplification/enumeratio.md)). Along with [delivery](delivery.md), memory has often been left out of rhetoric.
 
 ## Names and related terms
 <!-- type: reference; part: names -->
@@ -53,14 +55,18 @@ Silva adds that memory invites attention to the audience's memory too, served by
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A speaker or writer can only use what they have stored and can find. Memory is the canon of preparation over time, not just before one speech.
+A speaker or writer can only use what they have stored and can find. Memory misfires when the store grows stale, or when nobody can find what is in it.
+
+Memory is the canon of preparation over time, not just before one speech. In workplace writing it takes the form of answer libraries, style guides and reusable content that a team keeps current.
 
 ## Example: a support team's answer library
 <!-- type: example -->
 
 A support team handles 200 tickets a day about a billing product. Early on, each agent wrote every reply from scratch, and customers got five different explanations of the same proration rule. The team lead starts a shared library: tested answers to the twenty most common questions, a few paragraphs explaining proration with a worked example, approved phrasings for refunds and a list of what never to promise.
 
-Six months later a new kind of question arrives when the company changes tax rules in one region. An agent assembles a reply in minutes from stored pieces: the proration example, the refund phrasing and a new paragraph that then goes back into the library. The library is the team's canon of memory. It does not just help agents recite; it lets them improvise well when something new comes in.
+Six months later a new kind of question arrives when the company changes tax rules in one region. An agent assembles a reply in minutes from stored pieces: the proration example, the refund phrasing and a new paragraph that then goes back into the library.
+
+The library is the team's canon of memory. It does not just help agents recite. It lets them improvise well when something new comes in.
 
 ## Machine rhetorics: memory outside the writer
 <!-- type: machine-rhetorics -->
@@ -69,7 +75,7 @@ A company connects its support assistant to the answer library. A customer asks 
 
 **Claim:** Retrieval-based AI systems externalize the canon of memory: what the system has stored and can retrieve sets what it can say.
 
-**Grounds:** Retrieval-augmented generation pulls stored documents into a prompt at the moment of writing, much as an orator drew on stored commonplaces; the quality of the store limits the output.
+**Grounds:** Retrieval-augmented generation pulls stored documents into a prompt at the moment of writing, much as an orator drew on stored commonplaces. The quality of the store limits the output.
 
 **Qualifier:** A good store limits errors only if someone keeps it current.
 

@@ -37,7 +37,9 @@ reviewed_on:
 ## What paradiastole is
 <!-- type: concept -->
 
-Paradiastole, from the Greek *para*, "beside," and *stole*, "a sending," extenuates something to flatter or soothe, or refers to a vice as a virtue. Silva's example, said of a proud man: "He is confident." Puttenham calls it "curry favell," currying favor. Silva relates it to [meiosis](../figures-of-definition/meiosis.md). Quintilian discusses the reverse as well: calling a virtue a vice, as when frugality is renamed meanness.
+Paradiastole comes from the Greek *para*, "beside," and *stole*, "a sending." Puttenham calls it "curry favell," currying favor.
+
+It extenuates something to flatter or soothe, or refers to a vice as a virtue. Silva's example, said of a proud man: "He is confident." It is related to [meiosis](../figures-of-definition/meiosis.md). Quintilian discusses the reverse as well: calling a virtue a vice, as when frugality is renamed meanness.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Paradiastole, from the Greek *para*, "beside," and *stole*, "a sending," extenua
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Redescribing a trait changes the judgment of it without changing the facts. Because every vice sits next to a virtue, the move is always available, and audiences who notice it trust the speaker less.
+Redescribing a trait changes the judgment of it without changing the facts. Because every vice sits next to a virtue, the move is always available, and audiences who notice it trust the speaker less. The kinder name is fair only when it is also accurate.
+
+In workplace writing the move turns up in performance reviews, references and retrospectives, where a flattering word can stand in for a problem. A reader who has to act on the document needs the behavior and its effect. A real strength can still be named beside it.
 
 ## Example: a vice described as a virtue
 <!-- type: example -->
