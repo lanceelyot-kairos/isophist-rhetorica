@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[synaloepha]]", "[[synaeresis]]", "[[syncope]]", "[[ecthlipsis]]"]
+related: ["[[synaloepha]]", "[[synaeresis]]", "[[syncope]]", "[[ecthlipsis]]", "[[diaeresis]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What episynaloephe is
 <!-- type: concept -->
 
-Episynaloephe, from the Greek *synaleiphein*, "to smear or melt together," blends two syllables into one, rather than simply omitting one of two neighboring vowels, which is [synaloepha](synaloepha.md). Silva calls it the opposite of diaeresis, the division of one syllable into two, and a kind of metaplasm. Its example is from Vergil's *Georgics*, where a word is pronounced with one fewer syllable to fit the meter. In English verse it overlaps with [synaeresis](synaeresis.md).
+Episynaloephe comes from the Greek *synaleiphein*, "to smear or melt together." It is also spelled episynaloepha, and its Latin name is *conglutinatio*.
+
+It blends two syllables into one, rather than simply omitting one of two neighboring vowels, which is [synaloepha](synaloepha.md). It is the opposite of [diaeresis](../figures-of-division/diaeresis.md), the division of one syllable into two, and a kind of [metaplasm](metaplasm.md). One example comes from Vergil's *Georgics*, where a word is pronounced with one fewer syllable to fit the meter. In English verse it overlaps with [synaeresis](synaeresis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Episynaloephe, from the Greek *synaleiphein*, "to smear or melt together," blend
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Merging syllables tightens rhythm to fit a meter or a speaking pace. In prose it shows up as natural contraction, which signals register as much as rhythm.
+Merging syllables tightens rhythm to fit a meter or a speaking pace. It misfires when the blend makes a word hard to recognize, or when a casual sound lands in a formal document.
+
+In prose it shows up as natural contraction, which signals register as much as rhythm. Voice scripts and help text can use contractions for a conversational tone, while contracts and policies usually keep the full forms.
 
 ## Example: contractions for a conversational voice
 <!-- type: example -->

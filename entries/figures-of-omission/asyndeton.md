@@ -39,7 +39,9 @@ reviewed_on:
 ## What asyndeton is
 <!-- type: concept -->
 
-Asyndeton, Greek for "unconnected," omits the conjunctions between clauses, which gives a hurried or vehement rhythm. Caesar's *Veni, vidi, vici* is Silva's example. Puttenham called it "the loose language." Its opposite is [polysyndeton](../figures-of-repetition/polysyndeton.md), which adds conjunctions; its word-level counterpart is [brachylogia](brachylogia.md).
+Asyndeton comes from the Greek for "unconnected." It is also called dialyton or brachiepia in Greek and *dissolutio*, *dissolutum* or *articulus* in Latin, and Puttenham called it "the loose language."
+
+It omits the conjunctions between clauses, which gives a hurried or vehement rhythm. Caesar's *Veni, vidi, vici* is Silva's example. Its opposite is [polysyndeton](../figures-of-repetition/polysyndeton.md), which adds conjunctions. Its word-level counterpart is [brachylogia](brachylogia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -55,7 +57,9 @@ Asyndeton, Greek for "unconnected," omits the conjunctions between clauses, whic
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Dropping "and" makes a series feel fast and complete, as if the list could go on but needn't. It suits endings and emphatic claims. It can also make a list feel abrupt where readers need the relationships spelled out.
+Dropping "and" makes a series feel fast and complete, as if the list could go on but needn't. It can also make a list feel abrupt where readers need the relationships spelled out. And it goes hollow when the clauses are bare fragments with no facts in them.
+
+It suits endings and emphatic claims. In a launch email or the close of a proposal, a few short clauses that each state a fact can carry the point. In instructions, where readers need to know what causes what, put the conjunctions back.
 
 ## Example: three clauses with no conjunctions
 <!-- type: example -->
@@ -71,7 +75,7 @@ Asyndetic triples ("Fast. Simple. Secure.") are a familiar pattern in generated 
 
 **Claim:** Asyndetic triples are a familiar pattern in generated marketing copy.
 
-**Grounds:** Asyndeton works when each clause carries a distinct claim the reader can check; three adjectives in a row carry none.
+**Grounds:** Asyndeton works when each clause carries a distinct claim the reader can check. Three adjectives in a row carry none.
 
 The block below applies asyndeton inside a larger prompt that already states the task.
 

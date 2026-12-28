@@ -35,7 +35,9 @@ reviewed_on:
 ## What brachylogia is
 <!-- type: concept -->
 
-Brachylogia, Greek for "short speech," omits conjunctions between single words, where [asyndeton](asyndeton.md) omits them between clauses. The effect is a broken, hurried delivery: "Phillip! Rise! Eat! Leave!" or Angel Day's "Love, hate, jealousy, frenzy, fury drew him from pity." Puttenham called it "the cutted comma." Silva's group page also cites Lincoln's "of the people, by the people, for the people" as brachylogia between phrases.
+Brachylogia comes from the Greek for "short speech." Its Latin name is *articulus*, and Puttenham called it "the cutted comma," also given as "the cut comma."
+
+It omits conjunctions between single words, where [asyndeton](asyndeton.md) omits them between clauses. The effect is a broken, hurried delivery: "Phillip! Rise! Eat! Leave!" or Angel Day's "Love, hate, jealousy, frenzy, fury drew him from pity." Silva's group page also cites Lincoln's "of the people, by the people, for the people" as brachylogia between phrases.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,14 +53,18 @@ Brachylogia, Greek for "short speech," omits conjunctions between single words, 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A run of single words with no conjunctions forces the reader to take each one as a separate stroke. It suits urgency and lists of tags or labels; in sentences it reads as breathless.
+A run of single words with no conjunctions forces the reader to take each one as a separate stroke. In sentences it reads as breathless. In an explanation it also hides how the items relate to each other.
+
+It suits urgency and lists of tags or labels. In workplace writing that means form labels, status banners and keyword lists, where readers scan rather than read.
 
 ## Example: words without conjunctions where the reader scans
 <!-- type: example -->
 
 A web form's field label reads: "Name, email, phone (optional)." An outage banner on the same site reads: "Login, payments, search: down." Both drop every conjunction between single words.
 
-Brachylogia gives a broken, hurried delivery, and in interface text that is what readers need. Someone scanning a form needs the fields; someone hitting an outage needs to know what is broken. Writing "Please enter your name and email, and optionally your phone number" adds words a user has to read past. Brachylogia here is not a figure of feeling but of efficiency, and it shows why interface writing borrows the clipped forms rhetoric once used for passion.
+Brachylogia gives a broken, hurried delivery, and in interface text that is what readers need. Someone scanning a form needs the fields. Someone hitting an outage needs to know what is broken. Writing "Please enter your name and email, and optionally your phone number" adds words a user has to read past.
+
+Brachylogia here is not a figure of feeling but of efficiency, and it shows why interface writing borrows the clipped forms rhetoric once used for passion.
 
 ## Machine rhetorics: tag lists
 <!-- type: machine-rhetorics -->

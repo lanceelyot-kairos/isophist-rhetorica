@@ -30,7 +30,11 @@ reviewed_on:
 ## What the metaplasm are
 <!-- type: concept -->
 
-Metaplasm, from the Greek *metaplasso*, "to mold differently," is Silva's general term for orthographical figures: changes to the letters or syllables of a single word. They follow the four categories of change the tradition used for all figures: addition, omission, transposition and substitution. Rhetoricians treated metaplasms as conscious choices made for eloquence or meter. Grammarians discussed the same changes, made by accident, as faults (see [barbarism](../figures-of-vice/barbarism.md)). The difference is intent and effect, not the change itself.
+Metaplasm comes from the Greek *metaplasso*, "to mold differently." Its Greek form is *metaplasmos*, and its Latin form is *metaplasmus*.
+
+It is the general term for orthographical figures: changes to the letters or syllables of a single word. They follow the four categories of change the tradition used for all figures: [addition](../general-strategies/addition.md), omission, [transposition](../general-strategies/transposition.md) and [substitution](../general-strategies/substitution.md).
+
+Rhetoricians treated metaplasms as conscious choices made for eloquence or meter. Grammarians discussed the same changes, made by accident, as faults (see [barbarism](../figures-of-vice/barbarism.md)). The difference is intent and effect, not the change itself.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -52,7 +56,7 @@ Metaplasm, from the Greek *metaplasso*, "to mold differently," is Silva's genera
 
 Silva also lists these, filed in other sets here: [diaeresis](../figures-of-division/diaeresis.md) ([figures of division](../figures-of-division/figures-of-division.md)), [ellipsis](../figures-of-omission/ellipsis.md) ([figures of omission](../figures-of-omission/figures-of-omission.md)) and [metathesis](../figures-of-order/metathesis.md) ([figures of order](../figures-of-order/figures-of-order.md)), the metaplasm by transposition.
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -61,7 +65,9 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-The metaplasms come in pairs of opposites by position: [prothesis](prothesis.md) and [aphaeresis](aphaeresis.md) at the beginning, [epenthesis](epenthesis.md) and [syncope](syncope.md) in the middle, [paragoge](paragoge.md) and [apocope](apocope.md) at the end, [diastole](diastole.md) and [systole](systole.md) for length. Seeing them as a grid makes them easy to learn and shows that the same tool serves verse, dialect, wordplay and, by accident, error.
+The metaplasms come in pairs of opposites by position: [prothesis](prothesis.md) and [aphaeresis](aphaeresis.md) at the beginning, [epenthesis](epenthesis.md) and [syncope](syncope.md) in the middle, [paragoge](paragoge.md) and [apocope](apocope.md) at the end, [diastole](diastole.md) and [systole](systole.md) for length. Seeing them as a grid makes them easy to learn and shows that the same tool serves verse, dialect, wordplay and, by accident, error. A metaplasm works when readers recognize the standard word inside the changed one. It misfires when the change is too large to recognize, or when readers take a deliberate change for a mistake.
+
+In workplace writing metaplasms turn up in brand names, interface labels, voice scripts and quoted speech. Keep the standard form in titles and metadata so readers and search tools can still find the word.
 
 ## Example: changed words and the reader who searches
 <!-- type: example -->
@@ -77,7 +83,7 @@ A metaplasm turns a word into a different string, which search and retrieval sys
 
 **Claim:** Metaplasms matter to machine readers because they change the word a system sees.
 
-**Grounds:** A metaplasm turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point; in structured content, standard forms keep text findable.
+**Grounds:** A metaplasm turns a word into a different string, and search, tokenizing and spell-checking can treat it as a different word or an error. In poetry or dialogue that is the point. In structured content, standard forms keep text findable.
 
 **Qualifier:** Brand names and informal registers use metaplasm on purpose ("Flickr," "gonna"), and models reproduce those forms well when they appear in their sources.
 

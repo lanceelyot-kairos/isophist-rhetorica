@@ -38,7 +38,9 @@ reviewed_on:
 ## What syncope is
 <!-- type: concept -->
 
-Syncope, from the Greek for "striking off together," cuts letters or syllables from the middle of a word. Silva's examples: "libary" for "library," and Shakespeare's "o'er" for "over" (*The Winter's Tale* 2.3.128) and "O'ermaster't" (*Hamlet* 1.5.140). Its opposite is [epenthesis](epenthesis.md).
+Syncope comes from the Greek for "striking off together." Its Latin name is *concisio*, and in English it is "cutting from the midst."
+
+It cuts letters or syllables from the middle of a word. Silva's examples: "libary" for "library," and Shakespeare's "o'er" for "over" (*The Winter's Tale* 2.3.128) and "O'ermaster't" (*Hamlet* 1.5.140). Its opposite is [epenthesis](epenthesis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +56,9 @@ Syncope, from the Greek for "striking off together," cuts letters or syllables f
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Syncope compresses a word to fit a meter or to match how people talk. Poets use it for rhythm; in formal prose the shortened form reads as either archaic ("o'er") or careless ("libary").
+Syncope compresses a word to fit a meter or to match how people talk. Poets use it for rhythm. In formal prose the shortened form reads as either archaic ("o'er") or careless ("libary").
+
+In lyrics, jingles and scripts for performers, an apostrophe shows where the cut falls and tells readers it is deliberate. Copy meant to be read or searched spells the word in full.
 
 ## Example: a cut syllable marked for the singer
 <!-- type: example -->
@@ -66,7 +70,7 @@ Syncope removes letters or syllables from the middle of a word. In lyrics and ve
 ## Machine rhetorics: syncope and pronunciation guides
 <!-- type: machine-rhetorics -->
 
-Text-to-speech systems read syncopated spellings unpredictably; some pronounce "ev'ry" correctly and some do not. Scripts for synthesized speech should use the system's pronunciation markup rather than apostrophes.
+Text-to-speech systems read syncopated spellings unpredictably. Some pronounce "ev'ry" correctly and some do not. Scripts for synthesized speech should use the system's pronunciation markup rather than apostrophes.
 
 **Claim:** Text-to-speech systems read syncopated spellings unpredictably.
 

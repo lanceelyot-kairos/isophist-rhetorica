@@ -40,7 +40,9 @@ reviewed_on:
 ## What metonymy is
 <!-- type: concept -->
 
-Metonymy, Greek for "change of name," refers to something by naming an attribute or associated thing: "The pen is mightier than the sword," where the pen stands for writing and the sword for war. Other examples from Silva: "word from the crown," and the IRS sending "a couple of suits." Puttenham called it "the misnamer." Silva also lists it among the figures of naming, with [antonomasia](../figures-of-substitution/antonomasia.md).
+Metonymy comes from the Greek for "change of name." Its Latin names are *denominatio* and *transnominatio*, and Puttenham called it "the misnamer."
+
+It refers to something by naming an attribute or associated thing: "The pen is mightier than the sword," where the pen stands for writing and the sword for war. Other examples from Silva: "word from the crown," and the IRS sending "a couple of suits." Silva also lists it among the figures of naming, with [antonomasia](../figures-of-substitution/antonomasia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -57,7 +59,9 @@ Metonymy, Greek for "change of name," refers to something by naming an attribute
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Metonymy compresses: "the White House said" is shorter than naming the press secretary. It can also hide agency, since an institution or object becomes the speaker and no person is responsible.
+Metonymy compresses: "the White House said" is shorter than naming the press secretary. It can also hide agency, since an institution or object becomes the speaker and no person is responsible. The shorthand works when readers know who stands behind the name and nothing turns on it.
+
+In professional writing the test is whether the sentence assigns responsibility. "The office will be closed Monday" needs no person behind it. An apology or a commitment usually does, and readers will look for one.
 
 ## Example: who, specifically, regrets it
 <!-- type: example -->

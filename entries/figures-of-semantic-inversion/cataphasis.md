@@ -33,7 +33,9 @@ reviewed_on:
 ## What cataphasis is
 <!-- type: concept -->
 
-Cataphasis, Greek for "an affirmation," is a kind of [paralipsis](paralipsis.md) in which the speaker explicitly names the negative qualities they then pass over. Silva's example: "I will say nothing here of his fraudulent practices." Where [proslepsis](proslepsis.md) gives full details, cataphasis names the fault in a single stroke and leaves it there.
+Cataphasis comes from the Greek for "an affirmation." Its English name is affirmation.
+
+It is a kind of [paralipsis](paralipsis.md) in which the speaker explicitly names the negative qualities they then pass over. Silva's example: "I will say nothing here of his fraudulent practices." Where [proslepsis](proslepsis.md) gives full details, cataphasis names the fault in a single stroke and leaves it there.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Cataphasis, Greek for "an affirmation," is a kind of [paralipsis](paralipsis.md)
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Naming a charge while declining to argue it plants the charge without the burden of proof. That economy is also its weakness, since an alert audience notices the unsupported accusation.
+Naming a charge while declining to argue it plants the charge without the burden of proof. That economy is also its weakness, since an alert audience notices the unsupported accusation. It works best when the fact named is true and easy to check, so the audience can confirm it without the speaker arguing it.
+
+In evaluations and reviews, cataphasis lets a writer put a known problem on the record without making it the formal basis of a decision. A reader who notices the move will ask about the named fault, so the writer should be ready to discuss it.
 
 ## Example: naming what is passed over
 <!-- type: example -->

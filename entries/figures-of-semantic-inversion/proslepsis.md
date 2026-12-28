@@ -33,7 +33,9 @@ reviewed_on:
 ## What proslepsis is
 <!-- type: concept -->
 
-Proslepsis, from the Greek *pros*, "toward," and *lepsis*, "a taking," is [paralipsis](paralipsis.md) taken to its extreme: the speaker claims to pass over a matter and then supplies the full details. The Latin names are assumptio and circumductio. Silva's example is a political attack that says it "would be unseemly" to dwell on an opponent's scandals and then dwells on each of them. Silva's assumptio page also describes introducing an extraneous argument.
+Proslepsis comes from the Greek *pros*, "toward," and *lepsis*, "a taking." The Latin names are *assumptio* and *circumductio*, and its English name is assumption.
+
+It is [paralipsis](paralipsis.md) taken to its extreme: the speaker claims to pass over a matter and then supplies the full details. Silva's example is a political attack that says it "would be unseemly" to dwell on an opponent's scandals and then dwells on each of them. Silva's assumptio page also describes introducing an extraneous argument.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,16 @@ Proslepsis, from the Greek *pros*, "toward," and *lepsis*, "a taking," is [paral
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The pretense of restraint lets a speaker say everything while appearing to say nothing. Audiences see through the full version quickly, so proslepsis tends to discredit the speaker unless the audience is already hostile to the target.
+The pretense of restraint lets a speaker say everything while appearing to say nothing. Audiences see through the full version quickly, so proslepsis tends to discredit the speaker unless the audience is already hostile to the target. The longer the list of details, the thinner the pretense becomes.
+
+In sales decks, competitive comparisons and internal memos, proslepsis usually costs more than it gains. Careful readers start asking what the writer is leaving out about their own side. A neutral statement of the same facts carries the comparison without the pretense.
 
 ## Example: passing over a matter while giving every detail
 <!-- type: example -->
 
 A sales deck includes this line: "We won't mention the competitor's three outages this quarter, or the eleven hours of downtime in March, or the fact that customers learned about it from social media before the status page." The speaker claims to pass over the matter and then supplies the full details.
 
-Proslepsis takes paralipsis to its extreme. The audience laughs, and the point lands, but a careful buyer notices the move and wonders what the presenter is not saying about their own record. The sales director cuts the line from the next version and replaces it with a neutral comparison of uptime numbers.
+Proslepsis takes [paralipsis](paralipsis.md) to its extreme. The audience laughs, and the point lands, but a careful buyer notices the move and wonders what the presenter is not saying about their own record. The sales director cuts the line from the next version and replaces it with a neutral comparison of uptime numbers.
 
 ## Machine rhetorics: thin veils
 <!-- type: machine-rhetorics -->

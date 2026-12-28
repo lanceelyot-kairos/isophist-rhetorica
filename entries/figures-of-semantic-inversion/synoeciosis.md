@@ -33,7 +33,9 @@ reviewed_on:
 ## What synoeciosis is
 <!-- type: concept -->
 
-Synoeciosis, from the Greek for "making to dwell together," couples contraries without setting them against each other, as [antithesis](../figures-of-balance/antithesis.md) does. Puttenham's lines ("Thus for your sake I daily die / And do but seem to live indeed") pair dying and living, bliss and misery, gain and loss as simultaneous states. Puttenham called it "cross-coupling," and Silva lists [oxymoron](oxymoron.md) as a related name.
+Synoeciosis comes from the Greek for "making to dwell together." Its Latin name is *contrapositum*, and Puttenham called it "cross-coupling."
+
+It couples contraries without setting them against each other, as [antithesis](../figures-of-balance/antithesis.md) does. Puttenham's lines ("Thus for your sake I daily die / And do but seem to live indeed") pair dying and living, bliss and misery, gain and loss as simultaneous states. [Oxymoron](oxymoron.md) is a closely related name.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Synoeciosis, from the Greek for "making to dwell together," couples contraries w
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Antithesis says "this, not that"; synoeciosis says "both, at once." It suits honest descriptions of trade-offs, where a change is a gain and a loss together.
+[Antithesis](../figures-of-balance/antithesis.md) says "this, not that." Synoeciosis says "both, at once." It works when both qualities are true of the same thing at the same time. It misfires when the pairing hides which quality matters more and leaves the reader to guess.
+
+It suits honest descriptions of trade-offs, where a change is a gain and a loss together. In a change announcement or a project proposal, state both qualities and give the evidence for each, so readers can judge whether the trade is worth it.
 
 ## Example: two contraries in one process
 <!-- type: example -->

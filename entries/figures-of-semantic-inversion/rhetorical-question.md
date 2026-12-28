@@ -14,7 +14,7 @@ date_drafted: 2026-12-17
 
 # Rhetorical question
 
-A rhetorical question is asked for some purpose other than getting the information it asks for: to accuse, to lament, or to state an opinion. Silva Rhetoricae's overview page gives erotema as the technical term and lists related questioning figures, including anacoenosis, anthypophora, aporia, epiplexis, exuscitatio, pysma and ratiocinatio. This collection files the full entry under [erotema](../figures-of-refutation/erotema.md).
+A rhetorical question is asked for some purpose other than getting the information it asks for: to accuse, to lament, or to state an opinion. Its technical term is erotema. Silva Rhetoricae's overview page lists related questioning figures, including anacoenosis, anthypophora, aporia, epiplexis, exuscitatio, pysma and ratiocinatio. This collection files the full entry under [erotema](../figures-of-refutation/erotema.md).
 
 See **[erotema](../figures-of-refutation/erotema.md)** for the full entry.
 

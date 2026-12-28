@@ -33,7 +33,9 @@ reviewed_on:
 ## What oxymoron is
 <!-- type: concept -->
 
-Oxymoron, Greek for "sharp-dull" and itself an example, puts two ordinarily opposing words side by side: Milton's "darkness visible," "the sound of silence," *festina lente* ("make haste slowly"). Silva calls it a compressed [paradox](paradox.md).
+Oxymoron comes from the Greek for "sharp-dull," and the name is itself an example. Its Latin name is *acutifatuum*, and in English it is also called wise folly.
+
+It puts two ordinarily opposing words side by side: Milton's "darkness visible," "the sound of silence," *festina lente* ("make haste slowly"). It is a compressed [paradox](paradox.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Oxymoron, Greek for "sharp-dull" and itself an example, puts two ordinarily oppo
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A good oxymoron names something that ordinary words cannot: a state that really is both. "Bittersweet" survives because the feeling is real. Many business phrases called oxymorons ("planned spontaneity") are jokes about a contradiction rather than figures that resolve one.
+A good oxymoron names something that ordinary words cannot: a state that really is both. "Bittersweet" survives because the feeling is real. It misfires when only one of the two words is true, and the pairing turns into a slogan.
+
+Many business phrases called oxymorons ("planned spontaneity") are jokes about a contradiction rather than figures that resolve one. In a design principle or a strategy document, an oxymoron earns its place when the next sentence says where each word applies.
 
 ## Example: a balance named in two opposing words
 <!-- type: example -->

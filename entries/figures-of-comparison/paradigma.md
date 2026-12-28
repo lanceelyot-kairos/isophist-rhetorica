@@ -37,7 +37,9 @@ reviewed_on:
 ## What paradigma is
 <!-- type: concept -->
 
-Paradigma, Greek for "a showing side by side," is an argument from example, used to exhort or dissuade. Bede counts it with [parabola](parabola.md) and [icon](../figures-of-description/icon.md) as a kind of [homoeosis](homoeosis.md), and Silva points to [deliberative oratory](../branches-of-oratory/deliberative.md), where examples from the past guide decisions about the future. Silva's separate page for "example" (Latin *exemplum*) describes amplifying a point with a true or feigned example. Aristotle treats the example as rhetoric's form of induction.
+Paradigma comes from the Greek for "a showing side by side." Its Latin name is *exemplum*, and its English name is example.
+
+It is an argument from example, used to exhort or dissuade. Bede counts it with [parabola](parabola.md) and [icon](../figures-of-description/icon.md) as a kind of [homoeosis](homoeosis.md), and Silva points to [deliberative oratory](../branches-of-oratory/deliberative.md), where examples from the past guide decisions about the future. Silva's separate page for "example" (Latin *exemplum*) describes amplifying a point with a true or feigned example. Aristotle treats the example as rhetoric's form of induction.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Paradigma, Greek for "a showing side by side," is an argument from example, used
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An example shows that something has happened, which makes it seem likely to happen again. The argument is as strong as the likeness between the example's situation and the audience's.
+An example shows that something has happened, which makes it seem likely to happen again. The argument is as strong as the likeness between the example's situation and the audience's. It misfires when the example is distant or cannot be checked, because one visible difference between the two situations undoes the argument.
+
+In a proposal or business case, the strongest example is a nearby one with numbers the reader can verify. A case from another industry needs a sentence that says why it applies here.
 
 ## Example: an argument from a real example
 <!-- type: example -->
@@ -65,11 +69,11 @@ Paradigma argues by showing a result elsewhere and claiming the situations are a
 ## Machine rhetorics: examples that never happened
 <!-- type: machine-rhetorics -->
 
-Asked to support a proposal with an example, a model can produce a plausible case study complete with percentages, none of it real. In the classroom a feigned example was acceptable; in professional writing a feigned example presented as real is a false claim. Examples should come from the writer's sources.
+Asked to support a proposal with an example, a model can produce a plausible case study complete with percentages, none of it real. In the classroom a feigned example was acceptable. In professional writing a feigned example presented as real is a false claim. Examples should come from the writer's sources.
 
 **Claim:** Models can fabricate plausible examples, which turns paradigma into its most dangerous form.
 
-**Grounds:** A "true or feigned" example was acceptable in the classroom; in professional writing a feigned example presented as real is a false claim.
+**Grounds:** A "true or feigned" example was acceptable in the classroom. In professional writing a feigned example presented as real is a false claim.
 
 The block below applies paradigma inside a larger prompt that already states the task.
 

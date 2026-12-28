@@ -38,7 +38,9 @@ reviewed_on:
 ## What paralipsis is
 <!-- type: concept -->
 
-Paralipsis, Greek for "leaving to one side," mentions something in the act of claiming not to mention it, a kind of irony. Silva's literary example is Ishmael in *Moby-Dick*: "We will not speak of all Queequeg's peculiarities here; how he eschewed coffee and hot rolls, and applied his undivided attention to beefsteaks, done rare." Its Latin names are *occultatio* and *praeteritio*. Today the modern sense of "apophasis" often means the same thing; this collection's [apophasis](../figures-of-refutation/apophasis.md) entry follows Silva's older sense.
+Paralipsis comes from the Greek for "leaving to one side." It is also spelled paraleipsis. Its Latin names are *occultatio*, *praeteritio* and *occupatio*, and in English it is called preterition or "the passager."
+
+It mentions something in the act of claiming not to mention it, a kind of [irony](irony.md). Silva's literary example is Ishmael in *Moby-Dick*: "We will not speak of all Queequeg's peculiarities here; how he eschewed coffee and hot rolls, and applied his undivided attention to beefsteaks, done rare." Today the modern sense of "apophasis" often means the same thing. This collection's [apophasis](../figures-of-refutation/apophasis.md) entry follows Silva's older sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -55,7 +57,9 @@ Paralipsis, Greek for "leaving to one side," mentions something in the act of cl
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Paralipsis lets a speaker raise a point while seeming above raising it, which is why it appears so often in attack ads and debates. Readers who notice it may count the pretense against the speaker.
+Paralipsis lets a speaker raise a point while seeming above raising it, which is why it appears so often in attack ads and debates. Readers who notice it may count the pretense against the speaker. It works only while the pretense goes unremarked, which is why one use per document is usually the limit.
+
+In a report or recommendation, paralipsis can put a fact in front of readers without making it the stated basis for a decision. Used more than once, it reads as a habit of insinuation, and readers start to distrust the rest.
 
 ## Example: dwelling on what is not dwelt on
 <!-- type: example -->

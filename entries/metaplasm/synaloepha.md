@@ -37,7 +37,9 @@ reviewed_on:
 ## What synaloepha is
 <!-- type: concept -->
 
-Synaloepha, from the Greek for "to smear or melt together," omits one of two vowels that meet at the end of one word and the beginning of the next, contracting the syllables. Silva's examples: "you take th'other" and "t'illume that part of heaven" (*Hamlet* 1.1.37). Standard English contractions such as "I'm" work differently, but they share the effect of running two words into one.
+Synaloepha comes from the Greek for "to smear or melt together." It is also spelled synalepha, its Latin name is *deletio*, and in English it is contraction.
+
+It omits one of two vowels that meet at the end of one word and the beginning of the next, contracting the syllables. Silva's examples: "you take th'other" and "t'illume that part of heaven" (*Hamlet* 1.1.37). Standard English contractions such as "I'm" work differently, but they share the effect of running two words into one.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Synaloepha, from the Greek for "to smear or melt together," omits one of two vow
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Merging words across a vowel smooths the sound and speeds the line. Written out with an apostrophe, it also tells the reader exactly how to pronounce the line.
+Merging words across a vowel smooths the sound and speeds the line. Written out with an apostrophe, it also tells the reader exactly how to pronounce the line. Overused, or applied to words that people do not run together in speech, the apostrophes make the line look fussy.
+
+In scripts and dialogue, spoken contractions across words help a character sound like a real speaker. Keep them to the lines meant to sound spoken, and write instructions and narration in standard form.
 
 ## Example: natural speech in a training script
 <!-- type: example -->

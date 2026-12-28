@@ -41,7 +41,9 @@ reviewed_on:
 ## What irony is
 <!-- type: concept -->
 
-Irony, from the Greek *eironeia*, "feigned ignorance," says something that implies its contrary, often to mock or jest. Silva's example is Dogberry in *Much Ado About Nothing* condemning a villain to "everlasting redemption," a malapropism whose meaning is exactly reversed. Puttenham called irony "the dry mock." Silva lists its kinds: [antiphrasis](antiphrasis.md), [paralipsis](paralipsis.md), [epitrope](../figures-of-pathos/epitrope.md), [sarcasmus](sarcasmus.md) and [mycterismus](mycterismus.md).
+Irony comes from the Greek *eironeia*, "feigned ignorance." Its Latin names include *illusio*, *dissimulatio* and *simulatio*, and Puttenham called it "the dry mock."
+
+It says something that implies its contrary, often to mock or jest. Silva's example is Dogberry in *Much Ado About Nothing* condemning a villain to "everlasting redemption," a malapropism whose meaning is exactly reversed. Silva lists its kinds: [antiphrasis](antiphrasis.md), [paralipsis](paralipsis.md), [epitrope](../figures-of-pathos/epitrope.md), [sarcasmus](sarcasmus.md) and [mycterismus](mycterismus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -61,7 +63,9 @@ Irony, from the Greek *eironeia*, "feigned ignorance," says something that impli
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Irony depends on a shared understanding of what the speaker really means. With an audience that shares it, irony builds solidarity; without, it reads as sincere or as contempt. Written irony lacks the voice cues that signal it in speech.
+Irony depends on a shared understanding of what the speaker really means. With an audience that shares it, irony builds solidarity. Without that understanding, it reads as sincere or as contempt.
+
+Written irony lacks the voice cues that signal it in speech. In a team channel or an email that may be forwarded, assume some readers will miss it, and say the plain thing where it matters.
 
 ## Example: irony that does not travel
 <!-- type: example -->

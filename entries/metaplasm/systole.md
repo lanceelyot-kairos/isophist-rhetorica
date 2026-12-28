@@ -35,7 +35,9 @@ reviewed_on:
 ## What systole is
 <!-- type: concept -->
 
-Systole, from the Greek for "placing together," shortens a naturally long vowel. Silva's example is a couplet that rhymes "bill" with "feel" only if "feel" is shortened to sound like "fill." Its opposite is [diastole](diastole.md).
+Systole comes from the Greek for "placing together." Its Latin name is *contractio*, and in English it is shortening.
+
+It shortens a naturally long vowel. Silva's example is a couplet that rhymes "bill" with "feel" only if "feel" is shortened to sound like "fill." Its opposite is [diastole](diastole.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ Systole, from the Greek for "placing together," shortens a naturally long vowel.
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Shortening a vowel to force a rhyme or meter is a poet's license that readers notice. Used rarely, it can be playful; used to rescue a weak rhyme, it shows the strain.
+Shortening a vowel to force a rhyme or meter is a poet's license that readers notice. Used rarely, it can be playful. Used to rescue a weak rhyme, it shows the strain.
+
+In jingles and other sung copy, the tune can carry a clipped vowel that print cannot. When the same line appears in written copy, drop the forced rhyme rather than ask the reader to hear it.
 
 ## Example: a clipped vowel for a rhyme
 <!-- type: example -->

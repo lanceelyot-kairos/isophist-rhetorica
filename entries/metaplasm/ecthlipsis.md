@@ -35,7 +35,9 @@ reviewed_on:
 ## What ecthlipsis is
 <!-- type: concept -->
 
-Ecthlipsis, from the Greek for "squeezing out," omits or elides letters or syllables for the sake of meter, often a final "m" and the vowel before it. Silva calls it a metaplasm specific to Latin. Mosellanus's example scans "Multum ille et terris" as "Mult'ill'et terris." It is close to [synaloepha](synaloepha.md), which elides a vowel before another vowel.
+Ecthlipsis comes from the Greek for "squeezing out." Its Latin name is *elisio*, and its English name is elision.
+
+It omits or elides letters or syllables for the sake of meter, often a final "m" and the vowel before it. It is a [metaplasm](metaplasm.md) specific to Latin. Mosellanus's example scans "Multum ille et terris" as "Mult'ill'et terris." It is close to [synaloepha](synaloepha.md), which elides a vowel before another vowel.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,14 +53,18 @@ Ecthlipsis, from the Greek for "squeezing out," omits or elides letters or sylla
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Ecthlipsis is a rule of Latin scansion more than a choice of style. Its value for modern writers is as a name for any elision that fits words to a fixed pattern.
+Ecthlipsis is a rule of Latin scansion more than a choice of style. Its value for modern writers is as a name for any elision that fits words to a fixed pattern. Such elision works only when readers can restore what was cut at a glance.
+
+In workplace writing the fixed pattern is usually a character limit, such as a notification or a table column. Cut only letters whose loss leaves a familiar abbreviation, and keep the full form wherever space allows.
 
 ## Example: compression for a fixed field
 <!-- type: example -->
 
 A meeting reminder must fit a 40-character notification field. The full message, "Your meeting has been moved to Thursday at 3 p.m. in Room 204," becomes "Mtg moved: Thu 3pm, Rm 204." The compression follows the field's limit the way ecthlipsis followed meter.
 
-Ecthlipsis elides letters or syllables for meter in Latin verse. The modern equivalent is compression for a fixed field: notifications, labels, table columns. Every elision has to be one readers will decode at a glance. "Mtg" and "Rm" pass; "Mvd" for "moved" would not.
+Ecthlipsis elides letters or syllables for meter in Latin verse. The modern equivalent is compression for a fixed field: notifications, labels, table columns.
+
+Every elision has to be one readers will decode at a glance. "Mtg" and "Rm" pass. "Mvd" for "moved" would not.
 
 ## Machine rhetorics: compression readers can decode
 <!-- type: machine-rhetorics -->

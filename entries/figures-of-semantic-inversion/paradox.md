@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[oxymoron]]", "[[irony]]", "[[erotema]]", "[[aporia]]"]
+related: ["[[oxymoron]]", "[[irony]]", "[[erotema]]", "[[aporia]]", "[[inopinatum]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,9 @@ reviewed_on:
 ## What paradox is
 <!-- type: concept -->
 
-A paradox, from the Greek for "contrary to opinion," contradicts itself on the surface and still seems to state a truth: "Whosoever loses his life shall find it." Silva gives a second sense, *inopinatum*: professing that one cannot believe or conceive of something ("It seems impossible that this administration could so quickly reverse itself"), which works like a rhetorical question. Puttenham called it "the wonderer." [oxymoron](oxymoron.md) is the compressed form.
+Paradox comes from the Greek for "contrary to opinion." Its Greek form is *paradoxon*, its Latin names are *paradoxum* and *inopinatum*, and Puttenham called it "the wonderer."
+
+A paradox contradicts itself on the surface and still seems to state a truth: "Whosoever loses his life shall find it." Silva gives a second sense, [inopinatum](../figures-of-pathos/inopinatum.md): professing that one cannot believe or conceive of something ("It seems impossible that this administration could so quickly reverse itself"), which works like a [rhetorical question](../figures-of-refutation/erotema.md). [Oxymoron](oxymoron.md) is the compressed form.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ A paradox, from the Greek for "contrary to opinion," contradicts itself on the s
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A paradox stops the reader, who has to work out how both halves can be true, and the working out makes the point stick. That effort is the risk too: a paradox the reader cannot resolve reads as nonsense.
+A paradox stops the reader, who has to work out how both halves can be true, and the working out makes the point stick. That effort is the risk too: a paradox the reader cannot resolve reads as nonsense. One that resolves to something obvious feels like a trick.
+
+In guidelines and principles, a paradox works when the writer resolves it at once with a concrete example. Left alone on a slide or in a mission statement, it sounds wise and says little.
 
 ## Example: a contradiction that resolves
 <!-- type: example -->

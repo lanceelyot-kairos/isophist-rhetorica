@@ -35,7 +35,9 @@ reviewed_on:
 ## What parabola is
 <!-- type: concept -->
 
-Parabola, from the Greek *para*, "beside," and *ballein*, "to throw," explicitly draws a parallel between two essentially unlike things, especially for a moral or teaching purpose. It is the parable. Silva notes that it can be treated as a kind of [metaphor](metaphor.md), [simile](simile.md) or, in a narrow sense, [allegory](../figures-of-obscuring/allegory.md). Bede counts it with [paradigma](paradigma.md) and [icon](../figures-of-description/icon.md) as a kind of [homoeosis](homoeosis.md). Aristotle distinguishes the parable, an invented comparison, from the historical example.
+Parabola comes from the Greek *para*, "beside," and *ballein*, "to throw." It is the parable, called *similitudo* in Latin and also known in English as similitude or "resemblance mystical."
+
+It explicitly draws a parallel between two essentially unlike things, especially for a moral or teaching purpose. Silva notes that it can be treated as a kind of [metaphor](metaphor.md), [simile](simile.md) or, in a narrow sense, [allegory](../figures-of-obscuring/allegory.md). Bede counts it with [paradigma](paradigma.md) and [icon](../figures-of-description/icon.md) as a kind of [homoeosis](homoeosis.md). Aristotle distinguishes the parable, an invented comparison, from the historical example.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ Parabola, from the Greek *para*, "beside," and *ballein*, "to throw," explicitly
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A parable lets an audience reach a conclusion about something close to them by first judging something distant. By the time they see the parallel, they have already agreed.
+A parable lets an audience reach a conclusion about something close to them by first judging something distant. By the time they see the parallel, they have already agreed. The figure misfires when the parallel is announced before the story ends. It also fails when the distant case differs from the near one in a way the audience spots, because then they can reject both.
+
+At work a parable suits a talk or a kickoff where the audience is likely to resist a direct point. Keep the story short, and let it finish before you turn to the team's own situation.
 
 ## Example: a parable told before the point
 <!-- type: example -->

@@ -36,7 +36,9 @@ reviewed_on:
 ## What diastole is
 <!-- type: concept -->
 
-Diastole, from the Greek for "placing apart," lengthens a vowel or syllable beyond its usual length. It is often done for meter and in English can shift the stress. Silva's example is "serviceable" in *King Lear* (4.6.251), where the normally short third syllable takes the beat of the line. Its opposite is [systole](systole.md).
+Diastole comes from the Greek for "placing apart." It is also called ectasis in Greek and *extensio* in Latin, and in English it is lengthening.
+
+It lengthens a vowel or syllable beyond its usual length. It is often done for meter and in English can shift the stress. Silva's example is "serviceable" in *King Lear* (4.6.251), where the normally short third syllable takes the beat of the line. Its opposite is [systole](systole.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Diastole, from the Greek for "placing apart," lengthens a vowel or syllable beyo
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Lengthening a syllable slows the line and puts weight on it. In speech and voice work, a stretched word ("so-o-o close") does the same thing for emphasis.
+Lengthening a syllable slows the line and puts weight on it. Used too often, or on a word that carries no weight, the stretch sounds mannered.
+
+In speech and voice work, a stretched word ("so-o-o close") does the same thing for emphasis. A voice script has to mark the lengthening, because whoever reads the script will not add it unless the script says so.
 
 ## Example: a lengthened syllable in a voice script
 <!-- type: example -->

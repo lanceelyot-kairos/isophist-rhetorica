@@ -43,7 +43,9 @@ reviewed_on:
 ## What synecdoche is
 <!-- type: concept -->
 
-Synecdoche, Greek for "taking together," names a part for the whole ("five hundred head" of cattle, "a new set of wheels") or the whole for a part, and also genus for species or the reverse ("the point of my steel" for a sword). Puttenham called it the "figure of quick conceit." Its nearest relative is [metonymy](metonymy.md); the usual line is that synecdoche stays inside the thing (its parts or kinds) while metonymy reaches to things associated with it.
+Synecdoche comes from the Greek for "taking together." Its Latin names are *intellectio* and *pars pro toto*, and Puttenham called it the "figure of quick conceit."
+
+It names a part for the whole ("five hundred head" of cattle, "a new set of wheels") or the whole for a part, and also genus for species or the reverse ("the point of my steel" for a sword). Its nearest relative is [metonymy](metonymy.md). The usual line is that synecdoche stays inside the thing (its parts or kinds) while metonymy reaches to things associated with it.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -60,7 +62,9 @@ Synecdoche, Greek for "taking together," names a part for the whole ("five hundr
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Synecdoche chooses which part stands for the whole, and that choice directs attention. "Hands" for workers stresses labor; "heads" for people stresses counting. In workplace writing, "headcount" and "seats" are synecdoches that shape how people are discussed.
+Synecdoche chooses which part stands for the whole, and that choice directs attention. "Hands" for workers stresses labor. "Heads" for people stresses counting. The figure misfires when the part chosen says something about people that the writer did not mean.
+
+In workplace writing, "headcount" and "seats" are synecdoches that shape how people are discussed. Naming people by the work they do keeps the purpose of a request in view.
 
 ## Example: the part that says what people are for
 <!-- type: example -->

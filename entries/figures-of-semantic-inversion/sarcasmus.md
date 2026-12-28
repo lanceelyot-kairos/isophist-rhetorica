@@ -38,7 +38,9 @@ reviewed_on:
 ## What sarcasmus is
 <!-- type: concept -->
 
-Sarcasmus, from the Greek for "tearing flesh," is mockery, taunting or bitter irony. Silva's examples are the taunt at the cross ("If you be the son of God, descend from the cross") and Cleopatra mocking Antony's messages from Rome. Puttenham called it "the bitter taunt." The difference from plain [irony](irony.md) is the intent to wound.
+Sarcasmus comes from the Greek for "tearing flesh." It is also spelled sarkasmos. Its Latin name is *amara irrisio*, its English name is sarcasm, and Puttenham called it "the bitter taunt."
+
+It is mockery, taunting or bitter irony. Silva's examples are the taunt at the cross ("If you be the son of God, descend from the cross") and Cleopatra mocking Antony's messages from Rome. The difference from plain [irony](irony.md) is the intent to wound.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,12 +55,14 @@ Sarcasmus, from the Greek for "tearing flesh," is mockery, taunting or bitter ir
 | Related | [Irony](irony.md), [mycterismus](mycterismus.md), [asteismus](../figures-of-wordplay/asteismus.md), [epiplexis](../figures-of-pathos/epiplexis.md) |
 
 > [!note] For Lance
-> Silva's page is titled sarcasm; the entry uses the classical name, with sarcasm as its English name.
+> Silva's page is titled sarcasm. The entry uses the classical name, with sarcasm as its English name.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Sarcasm can bond a group against an outsider, which is part of its pull. In written workplace communication it is the figure most likely to be read as hostile and least likely to be read as intended.
+Sarcasm can bond a group against an outsider, which is part of its pull. Among people who know each other well, it can even read as affection. The same line misfires as soon as it reaches someone without that history.
+
+In written workplace communication it is the figure most likely to be read as hostile and least likely to be read as intended. The cost falls hardest on readers with less power, such as a junior colleague reading a review comment, so a plain request is the safer form.
 
 ## Example: a nudge read as contempt
 <!-- type: example -->
@@ -70,7 +74,7 @@ Sarcasmus is mockery or bitter irony. In speech, among people who know each othe
 ## Machine rhetorics: tone detection
 <!-- type: machine-rhetorics -->
 
-Models flag obvious sarcasm in text but miss it when it depends on shared history. Tone-checking tools are a useful first pass on review comments and messages to junior colleagues; the writer still decides.
+Models flag obvious sarcasm in text but miss it when it depends on shared history. Tone-checking tools are a useful first pass on review comments and messages to junior colleagues. The writer still decides.
 
 **Claim:** Models flag obvious sarcasm in text but miss it when it depends on shared history.
 

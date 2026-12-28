@@ -38,7 +38,9 @@ reviewed_on:
 ## What apocope is
 <!-- type: concept -->
 
-Apocope, from the Greek for "a cutting off," omits a letter or syllable at the end of a word. Silva's examples: Pope's "What oft was thought, but ne'er so well expressed," with "oft" for "often," and Shakespeare's "an attent ear" for "attentive" (*Hamlet* 1.2.192). Its opposite is [paragoge](paragoge.md). Modern English is full of settled apocopes: "info," "demo," "app."
+Apocope comes from the Greek for "a cutting off." Its Latin names are *abscissio* and *abcisio*, and in English it is "cutting from the end."
+
+It omits a letter or syllable at the end of a word. Silva's examples: Pope's "What oft was thought, but ne'er so well expressed," with "oft" for "often," and Shakespeare's "an attent ear" for "attentive" (*Hamlet* 1.2.192). Its opposite is [paragoge](paragoge.md). Modern English is full of settled apocopes: "info," "demo," "app."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +56,9 @@ Apocope, from the Greek for "a cutting off," omits a letter or syllable at the e
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Cutting the end of a word makes it quick and casual. Settled clippings are ordinary vocabulary; new ones signal an informal or insider register.
+Cutting the end of a word makes it quick and casual. Settled clippings are ordinary vocabulary. New ones signal an informal or insider register, and readers outside the group may not recognize them.
+
+In documentation and interfaces, a settled clipping such as "docs" or "app" suits navigation, where space is short. Titles and metadata should keep the full word too, so searches for either form find the page.
 
 ## Example: a shortened word that became standard
 <!-- type: example -->

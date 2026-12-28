@@ -37,7 +37,9 @@ reviewed_on:
 ## What prosopopoeia is
 <!-- type: concept -->
 
-Prosopopoeia, from the Greek for "making a face" or "making a person," gives human qualities or speech to an abstraction or object. Silva files the figure under its English name, personification, and gives Iago's "jealousy... the green-ey'd monster which doth mock / The meat it feeds on." Puttenham called it "the counterfeit in personation." Silva notes the term also names the progymnasmata exercise of impersonation ([impersonation](../progymnasmata/progymnasma-impersonation.md)), and that personification overlaps with [ethopoeia](../figures-of-description/ethopoeia.md).
+Prosopopoeia comes from the Greek for "making a face" or "making a person." It is also spelled prosopeia. Its English name is personification, its Latin names are *conformatio* and *personae confictio*, and Puttenham called it "the counterfeit in personation."
+
+It gives human qualities or speech to an abstraction or object. Silva files the figure under its English name, personification, and gives Iago's "jealousy... the green-ey'd monster which doth mock / The meat it feeds on." The term also names the [progymnasmata](../progymnasmata/progymnasmata.md) exercise of impersonation ([impersonation](../progymnasmata/progymnasma-impersonation.md)), and personification overlaps with [ethopoeia](../figures-of-description/ethopoeia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,12 +53,14 @@ Prosopopoeia, from the Greek for "making a face" or "making a person," gives hum
 | Related | [Ethopoeia](../figures-of-description/ethopoeia.md), [prosopographia](../figures-of-description/prosopographia.md), [apostrophe](../figures-of-pathos/apostrophe.md), [enargia](../figures-of-description/enargia.md), [impersonation](../progymnasmata/progymnasma-impersonation.md), [sermocinatio](../figures-of-amplification/sermocinatio.md) |
 
 > [!note] For Lance
-> Silva files the figure at personification and calls prosopopoeia its synonym, so under the Greek-first rule the entry is prosopopoeia and personification is a stub. The Silva link points to the prosopopoeia page; the personification page has the examples.
+> Silva files the figure at personification and calls prosopopoeia its synonym, so under the Greek-first rule the entry is prosopopoeia and personification is a stub. The Silva link points to the prosopopoeia page. The personification page has the examples.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Giving a thing a voice makes it easier to care about and easier to blame. Interfaces do this constantly ("Your phone wants to update"). Done well, it makes systems approachable; overdone, it makes them seem to have intentions they do not.
+Giving a thing a voice makes it easier to care about and easier to blame. Done well, it makes systems approachable. Overdone, it makes them seem to have intentions they do not, and readers then expect more than the thing can deliver.
+
+Interfaces do this constantly ("Your phone wants to update"). In product and help text, match the strength of the figure to what the system actually does. A light verb that describes real behavior sets fair expectations.
 
 ## Example: personification that sets expectations
 <!-- type: example -->
@@ -74,7 +78,7 @@ Writing about AI systems is full of prosopopoeia: models "think," "understand," 
 
 **Grounds:** Personifying a model is a rhetorical choice with consequences for trust and responsibility, and writing about AI should make it on purpose.
 
-**Qualifier:** Some personification is unavoidable in ordinary speech; the point is to choose it deliberately.
+**Qualifier:** Some personification is unavoidable in ordinary speech. The point is to choose it deliberately.
 
 The block below applies prosopopoeia inside a larger prompt that already states the task.
 

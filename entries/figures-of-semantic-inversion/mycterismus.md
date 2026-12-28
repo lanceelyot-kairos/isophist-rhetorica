@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[irony]]", "[[sarcasmus]]", "[[epitrope]]"]
+related: ["[[irony]]", "[[sarcasmus]]", "[[epitrope]]", "[[delivery]]"]
 domain: stable
 status: draft
 sources:
@@ -36,7 +36,9 @@ reviewed_on:
 ## What mycterismus is
 <!-- type: concept -->
 
-Mycterismus, from the Greek for "to sneer," is mockery delivered with a gesture: a scornful look, a twisted lip, a wrinkled nose. Puttenham's example is someone who says "No doubt, sir, of that" while looking aside to show they believe nothing of it. Puttenham called it "the fleering frump." Silva connects it to delivery, the fifth canon, since the gesture carries the meaning.
+Mycterismus comes from the Greek for "to sneer." Its Latin name is *subsannatio*, and Puttenham called it "the fleering frump."
+
+It is mockery delivered with a gesture: a scornful look, a twisted lip, a wrinkled nose. Puttenham's example is someone who says "No doubt, sir, of that" while looking aside to show they believe nothing of it. Silva connects it to [delivery](../canons-of-rhetoric/delivery.md), the fifth canon, since the gesture carries the meaning.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Mycterismus, from the Greek for "to sneer," is mockery delivered with a gesture:
 ## When it works and when it misfires
 <!-- type: principle -->
 
-In mycterismus the words are polite and the body says the opposite. Writing loses the gesture, so its written equivalents (scare quotes, "sure," an eye-roll emoji) carry the mockery instead, less precisely.
+In mycterismus the words are polite and the body says the opposite. Writing loses the gesture, so its written equivalents (scare quotes, "sure," an eye-roll emoji) carry the mockery instead, less precisely. A reader who did not see the speaker can take the words at face value, or read contempt where there was only teasing.
+
+In workplace writing the risk lies in the record. A chat log, a transcript or a set of meeting notes keeps the words and loses the look, so anyone reading later may draw the wrong conclusion about what was agreed.
 
 ## Example: the written stand-in for a look
 <!-- type: example -->

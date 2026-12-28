@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[simile]]", "[[catachresis]]", "[[allegory]]", "[[metonymy]]", "[[synecdoche]]"]
+related: ["[[simile]]", "[[catachresis]]", "[[allegory]]", "[[metonymy]]", "[[synecdoche]]", "[[topic-comparison]]"]
 domain: stable
 status: draft
 sources:
@@ -41,7 +41,9 @@ reviewed_on:
 ## What metaphor is
 <!-- type: concept -->
 
-Metaphor, from the Greek for "carrying over," compares two things by referring to one as the other: "No man is an island." The Latin name, *translatio*, and Puttenham's "figure of transport" keep the same image of moving a word to a new place. Silva links it to the topic of comparison, since a metaphor is an implied analogy, and to pathos, since concrete images move feeling. An extended metaphor carried through a narrative is an allegory.
+Metaphor comes from the Greek for "carrying over." The Latin name, *translatio*, and Puttenham's "figure of transport" keep the same image of moving a word to a new place.
+
+It compares two things by referring to one as the other: "No man is an island." Silva links it to the [topic of comparison](../topics-of-invention/topic-comparison.md), since a metaphor is an implied analogy, and to [pathos](../persuasive-appeals/pathos.md), since concrete images move feeling. An extended metaphor carried through a narrative is an [allegory](../figures-of-obscuring/allegory.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -58,14 +60,18 @@ Metaphor, from the Greek for "carrying over," compares two things by referring t
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A metaphor argues by framing: it carries the logic of one domain into another. "Technical debt" implies interest, repayment and default; once the team accepts the term, those inferences follow. Good metaphors make a hard idea graspable. Mixed or stock ones make prose feel careless.
+A metaphor argues by framing: it carries the logic of one domain into another. Good metaphors make a hard idea graspable. Mixed or stock ones make prose feel careless, and a strong one can carry inferences the writer never meant.
+
+In workplace writing those inferences shape budgets and priorities. "Technical debt" implies interest, repayment and default. Once the team accepts the term, those inferences follow.
 
 ## Example: two metaphors, two arguments
 <!-- type: example -->
 
 A documentation lead is asking for budget. In one draft of the proposal, documentation is "the product's front door." In another, it is "a safety net." The subject is the same, but each metaphor carries an argument.
 
-"Front door" says that documentation is where customers first meet the product, so it deserves the same design attention and research as the interface. "Safety net" says documentation matters only when something goes wrong, which supports a maintenance budget and nothing more. The lead chooses the first and backs it with data: 40 percent of trial users visit the docs before they open the product. The metaphor makes the claim; the data makes it believable.
+"Front door" says that documentation is where customers first meet the product, so it deserves the same design attention and research as the interface. "Safety net" says documentation matters only when something goes wrong, which supports a maintenance budget and nothing more.
+
+The lead chooses the first and backs it with data: 40 percent of trial users visit the docs before they open the product. The metaphor makes the claim. The data makes it believable.
 
 ## Machine rhetorics: stock metaphors
 <!-- type: machine-rhetorics -->

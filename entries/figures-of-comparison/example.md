@@ -15,7 +15,7 @@ date_drafted: 2026-12-17
 
 # Example
 
-Example, from the Latin *exemplum*, "specimen, sample," amplifies a point by providing a true or feigned example. Silva gives paradigma as its Greek name.
+Example, from the Latin *exemplum*, "specimen, sample," amplifies a point by providing a true or feigned example. Its Greek name is paradigma.
 
 See **[paradigma](paradigma.md)** for the full entry.
 

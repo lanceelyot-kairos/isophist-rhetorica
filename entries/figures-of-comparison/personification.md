@@ -14,7 +14,7 @@ date_drafted: 2026-12-17
 
 # Personification
 
-Personification gives human qualities or abilities to abstractions or objects. Silva Rhetoricae calls it the English term for prosopopoeia (and for ethopoeia in some uses). Under this collection's Greek-first rule, the full entry is [prosopopoeia](prosopopoeia.md).
+Personification gives human qualities or abilities to abstractions or objects. It is the English term for prosopopoeia (and for ethopoeia in some uses). Under this collection's Greek-first rule, the full entry is [prosopopoeia](prosopopoeia.md).
 
 See **[prosopopoeia](prosopopoeia.md)** for the full entry.
 

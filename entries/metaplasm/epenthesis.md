@@ -38,7 +38,9 @@ reviewed_on:
 ## What epenthesis is
 <!-- type: concept -->
 
-Epenthesis, from the Greek for "placing in addition," adds a letter, sound or syllable to the middle of a word. Silva's examples: "sherbert" for "sherbet," "realator" for "realtor," and Shakespeare's "cursorary" for "cursory" (*Henry V* 5.2.77). It can serve meter or ease pronunciation, and it can be an accident, which is why Silva also lists it among the [stylistic vices](../figures-of-vice/figures-of-vice.md). Its opposite is [syncope](syncope.md).
+Epenthesis comes from the Greek for "placing in addition." Its Latin name is *interpositio*, and in English it is "interlacing in the midst."
+
+It adds a letter, sound or syllable to the middle of a word. Silva's examples: "sherbert" for "sherbet," "realator" for "realtor," and Shakespeare's "cursorary" for "cursory" (*Henry V* 5.2.77). It can serve meter or ease pronunciation, and it can be an accident, which is why Silva also lists it among the [stylistic vices](../figures-of-vice/figures-of-vice.md). Its opposite is [syncope](syncope.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,14 +56,18 @@ Epenthesis, from the Greek for "placing in addition," adds a letter, sound or sy
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Inserted sounds often reflect how people actually speak, which makes epenthesis useful for voice in dialogue. In formal text an inserted letter reads as misspelling.
+Inserted sounds often reflect how people actually speak, which makes epenthesis useful for voice in dialogue. In formal text an inserted letter reads as misspelling. Readers accept the extra sound in quoted speech and notice it everywhere else.
+
+In transcripts and interview write-ups, a style note can settle where pronunciation is kept. Dialogue keeps it for voice, while summaries, titles and show notes use standard spelling so they can be searched.
 
 ## Example: a pronunciation kept in a transcript
 <!-- type: example -->
 
-A podcast transcript keeps a guest's pronunciation "athalete" for "athlete" to preserve the guest's voice. The style note says: dialogue keeps pronunciation; narration and show notes use standard spelling.
+A podcast transcript keeps a guest's pronunciation "athalete" for "athlete" to preserve the guest's voice. The style note says: dialogue keeps pronunciation, and narration and show notes use standard spelling.
 
-Epenthesis adds a sound to the middle of a word. In a transcript, keeping it can be a choice for authenticity. The style note keeps the choice from spreading: the show notes, which are searched and quoted, spell "athlete" normally. Listeners who read the transcript hear the guest's voice; listeners who search find the episode.
+Epenthesis adds a sound to the middle of a word. In a transcript, keeping it can be a choice for authenticity. The style note keeps the choice from spreading: the show notes, which are searched and quoted, spell "athlete" normally.
+
+Listeners who read the transcript hear the guest's voice. Listeners who search find the episode.
 
 ## Machine rhetorics: transcription choices
 <!-- type: machine-rhetorics -->

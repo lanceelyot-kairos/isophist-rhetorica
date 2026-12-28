@@ -28,7 +28,9 @@ reviewed_on:
 ## What the figures of omission are
 <!-- type: concept -->
 
-Silva's schemes of omission leave something out that the reader can restore: a word implied by context ([ellipsis](ellipsis.md)), the conjunctions between clauses ([asyndeton](asyndeton.md)), or the conjunctions between single words ([brachylogia](brachylogia.md)). Silva sets [polysyndeton](../figures-of-repetition/polysyndeton.md), the excess of conjunctions, beside them as their opposite. Omission is also one of the four categories of change, subtraction.
+The figures of omission are also called the schemes of omission, which is Silva's name for the group.
+
+They leave something out that the reader can restore: a word implied by context ([ellipsis](ellipsis.md)), the conjunctions between clauses ([asyndeton](asyndeton.md)), or the conjunctions between single words ([brachylogia](brachylogia.md)). Silva sets [polysyndeton](../figures-of-repetition/polysyndeton.md), the excess of conjunctions, beside them as their opposite. Omission is also one of the four categories of change, [subtraction](../general-strategies/subtraction.md).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -39,19 +41,21 @@ Silva's schemes of omission leave something out that the reader can restore: a w
 | [Asyndeton](asyndeton.md) | Conjunctions between clauses |
 | [Brachylogia](brachylogia.md) | Conjunctions between single words |
 
-Silva lists [polysyndeton](../figures-of-repetition/polysyndeton.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)) here as the opposite of asyndeton. Other figures in this collection also omit: [aposiopesis](../figures-of-pathos/aposiopesis.md) breaks off a sentence, [anapodoton](../figures-of-grammar/anapodoton.md) drops a main clause, and the zeugma figures ([figures of division](../figures-of-division/figures-of-division.md)) leave a verb to be supplied.
+Silva lists [polysyndeton](../figures-of-repetition/polysyndeton.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)) here as the opposite of asyndeton. Other figures in this collection also omit: [aposiopesis](../figures-of-pathos/aposiopesis.md) breaks off a sentence, [anapodoton](../figures-of-grammar/anapodoton.md) drops a main clause, and the [zeugma](../figures-of-division/zeugma.md) figures ([figures of division](../figures-of-division/figures-of-division.md)) leave a verb to be supplied.
 
 ## Using the set today
 <!-- type: principle -->
 
-What is left out speeds a sentence up and trusts the reader. Headlines, slide titles and interface labels run almost entirely on omission. The limit is the reader's ability to restore what is missing; past that, omission becomes obscurity.
+What is left out speeds a sentence up and trusts the reader. The limit is the reader's ability to restore what is missing. Past that, omission becomes obscurity, and different readers restore different words.
+
+Headlines, slide titles and interface labels run almost entirely on omission. Requirements, instructions and contracts are where a missing word does the most damage, so a reviser restores words there first.
 
 ## Example: leaving out words where readers scan
 <!-- type: example -->
 
 An interface team writes an outage banner with [brachylogia](brachylogia.md): "Login, payments, search: down." The launch email uses [asyndeton](asyndeton.md): "We listened. We rebuilt the editor. We cut load time in half." A requirements document uses [ellipsis](ellipsis.md) by accident, "The user can export reports and the admin, settings," and two engineers build different things.
 
-Omission speeds reading where context fills the gap and causes errors where it does not. The banner and the email work; the requirement is rewritten in full sentences.
+Omission speeds reading where context fills the gap and causes errors where it does not. The banner and the email work. The requirement is rewritten in full sentences.
 
 ## Machine rhetorics: filling every gap
 <!-- type: machine-rhetorics -->

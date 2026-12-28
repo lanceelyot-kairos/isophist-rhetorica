@@ -38,7 +38,9 @@ reviewed_on:
 ## What prothesis is
 <!-- type: concept -->
 
-Prothesis, from the Greek for "placing before," adds a letter or syllable to the beginning of a word. Silva's examples include "Adown we tumbled" and Shakespeare's "to enlard his fat-already pride" (*Troilus and Cressida* 2.3.194-195), where "enlard" adds a syllable to "lard." Its opposite is [aphaeresis](aphaeresis.md), which removes from the beginning.
+Prothesis comes from the Greek for "placing before." It is also spelled prosthesis, its Latin name is *appositio*, and in English it is apposition or "addition at the first."
+
+It adds a letter or syllable to the beginning of a word. Silva's examples include "Adown we tumbled" and Shakespeare's "to enlard his fat-already pride" (*Troilus and Cressida* 2.3.194-195), where "enlard" adds a syllable to "lard." Its opposite is [aphaeresis](aphaeresis.md), which removes from the beginning.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +56,9 @@ Prothesis, from the Greek for "placing before," adds a letter or syllable to the
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An added syllable at the front can fit a meter, mark an archaic or regional voice, or intensify a word. Out of those settings it reads as a mistake or an affectation.
+An added syllable at the front can fit a meter, mark an archaic or regional voice, or intensify a word. Out of those settings it reads as a mistake or an affectation. The same prefix that sounds charming in a story sounds careless in an instruction.
+
+In product writing, prothesis belongs to brand voice on screens where play fits, such as a welcome message. Error messages, billing and legal text need plain forms, and a brand guide can list which screens are which.
 
 ## Example: an added prefix for a storybook tone
 <!-- type: example -->

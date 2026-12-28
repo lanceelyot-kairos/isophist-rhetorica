@@ -34,7 +34,9 @@ reviewed_on:
 ## What metalepsis is
 <!-- type: concept -->
 
-Metalepsis, from the Greek *meta*, "change," and *lambanein*, "to take," refers to something through another thing that is only remotely related to it, either by a farfetched causal chain or by an implied intermediate substitution. Silva calls it a metonymic substitution of one word for another that is itself figurative, often comic in its exaggeration. Its examples include "pallid death," which credits death with the paleness it causes in the body, and "He is such a lead foot," which means "he drives fast" only through the chain of heavy lead, heavy foot, pressed accelerator. Puttenham calls it "the farfet." Silva relates it to [metonymy](metonymy.md).
+Metalepsis comes from the Greek *meta*, "change," and *lambanein*, "to take." Its Latin name is *transumptio*, its English name is transumption, and Puttenham calls it "the farfet."
+
+It refers to something through another thing that is only remotely related to it, either by a farfetched causal chain or by an implied intermediate substitution. It works as a metonymic substitution of one word for another that is itself figurative, often comic in its exaggeration. Its examples include "pallid death," which credits death with the paleness it causes in the body, and "He is such a lead foot," which means "he drives fast" only through the chain of heavy lead, heavy foot, pressed accelerator. It is closely related to [metonymy](metonymy.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,12 +52,16 @@ Metalepsis, from the Greek *meta*, "change," and *lambanein*, "to take," refers 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Metalepsis makes the audience walk the chain, and the walk is the pleasure. When the chain is too long or too obscure, the audience gives up and the figure fails.
+Metalepsis makes the audience walk the chain, and the walk is the pleasure. When the chain is too long or too obscure, the audience gives up and the figure fails. It also fails when only part of the audience knows the links, because anyone who misses one hears nonsense.
+
+In workplace writing, metalepsis belongs in team channels and informal notes, where shared context keeps the chain short. In anything that travels beyond the group, such as a status report or a customer email, say the thing plainly.
 
 ## Example: a chain the team can follow
 <!-- type: example -->
 
-In a team chat, someone posts: "Who fed the build server after midnight?" Everyone knows what it means: who merged code that broke the overnight build. The phrase runs through a chain. Feeding leads to eating, eating something bad leads to sickness, and a sick build server is a failed build. No one has to spell out the links, because the team has said "the build server is sick" for months.
+In a team chat, someone posts: "Who fed the build server after midnight?" Everyone knows what it means: who merged code that broke the overnight build.
+
+The phrase runs through a chain. Feeding leads to eating, eating something bad leads to sickness, and a sick build server is a failed build. No one has to spell out the links, because the team has said "the build server is sick" for months.
 
 Metalepsis like this works because the audience can reconstruct the chain from shared context. Posted in a company-wide channel, the same question would confuse most readers. Inside the team it is quick, a little funny, and pointed without being an accusation.
 

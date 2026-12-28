@@ -28,7 +28,11 @@ reviewed_on:
 ## What the tropes of comparison are
 <!-- type: concept -->
 
-A trope, in Silva's definition, is an artful deviation from the ordinary meaning of a word, where a scheme deviates from ordinary arrangement. Silva's first category of tropes is "reference to one thing as another." It holds the figures later rhetoricians, following Kenneth Burke, called master tropes: [metaphor](metaphor.md) (by likeness), [metonymy](metonymy.md) (by attribute) and [synecdoche](synecdoche.md) (by part and whole); Burke's fourth, [irony](../figures-of-semantic-inversion/irony.md), is filed with the semantic inversions. The category also holds [simile](simile.md), the explicit comparison, and personification ([prosopopoeia](prosopopoeia.md)).
+The tropes of comparison make up Silva's first category of tropes, which Silva names "reference to one thing as another."
+
+A trope is an artful deviation from the ordinary meaning of a word, where a scheme deviates from ordinary arrangement. This category holds the figures later rhetoricians, following Kenneth Burke, called master tropes: [metaphor](metaphor.md) (by likeness), [metonymy](metonymy.md) (by attribute) and [synecdoche](synecdoche.md) (by part and whole). Burke's fourth, [irony](../figures-of-semantic-inversion/irony.md), is filed with the semantic inversions.
+
+The category also holds [simile](simile.md), the explicit comparison, and personification ([prosopopoeia](prosopopoeia.md)).
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -42,7 +46,7 @@ A trope, in Silva's definition, is an artful deviation from the ordinary meaning
 | [Prosopopoeia](prosopopoeia.md) | By giving a thing or idea human qualities |
 | [Personification](personification.md) | Stub: the English name for prosopopoeia |
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -56,7 +60,9 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-These tropes are not decoration: they shape how readers understand abstract things. Calling a codebase "legacy" or "debt," or a team "a family," frames every decision that follows. Choosing the comparison is choosing the argument.
+These tropes are not decoration: they shape how readers understand abstract things. Choosing the comparison is choosing the argument. A comparison works when the quality it carries over is the one the point depends on. It misfires when readers take on the image's other qualities too, or when a stock comparison is so familiar that nobody notices the frame it sets.
+
+In professional writing the frame often arrives unchosen. Calling a codebase "legacy" or "debt," or a team "a family," frames every decision that follows. Before a comparison goes into a proposal or a slide title, ask what it would let a reader conclude.
 
 ## Example: choosing the comparison for the reader
 <!-- type: example -->
@@ -68,7 +74,7 @@ Each figure in this set compares, and they differ in how explicit and how extend
 ## Machine rhetorics: metaphors that steer
 <!-- type: machine-rhetorics -->
 
-A model asked to explain caching "with a comparison" reaches for the most common analogy, often a library or a fridge, for every audience. Naming the figure (simile, metaphor or extended conceit) and the reader's field in the prompt produces a comparison fitted to each audience.
+A model asked to explain caching "with a comparison" reaches for the most common analogy, often a library or a fridge, for every audience. Naming the figure ([simile](simile.md), [metaphor](metaphor.md) or extended [conceit](conceit.md)) and the reader's field in the prompt produces a comparison fitted to each audience.
 
 **Claim:** Generated prose reaches for a small set of stock metaphors (journeys, landscapes, tapestries, toolkits) that steer meaning without being noticed.
 

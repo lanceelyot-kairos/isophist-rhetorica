@@ -33,7 +33,9 @@ reviewed_on:
 ## What conceit is
 <!-- type: concept -->
 
-A conceit is an extended metaphor, popular in the Renaissance and typical of John Donne and John Milton. Silva contrasts it with [allegory](../figures-of-obscuring/allegory.md): an allegory tends to set up one-to-one correspondences, while a conceit takes one subject and explores the metaphorical possibilities in its qualities. Silva points to Robert Herrick's "The Vine" and to the topic of subject and adjuncts (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Silva gives no Greek or Latin name; the English word comes from "concept."
+The English word conceit comes from "concept." Silva gives no Greek or Latin name.
+
+A conceit is an extended [metaphor](metaphor.md), popular in the Renaissance and typical of John Donne and John Milton. Silva contrasts it with [allegory](../figures-of-obscuring/allegory.md): an allegory tends to set up one-to-one correspondences, while a conceit takes one subject and explores the metaphorical possibilities in its qualities. Silva points to Robert Herrick's "The Vine" and to the topic of subject and adjuncts (see [topics of invention](../topics-of-invention/topics-of-invention.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,12 +50,16 @@ A conceit is an extended metaphor, popular in the Renaissance and typical of Joh
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A conceit rewards attention: each new quality of the vehicle reveals something new about the subject. It wears out when the comparison is pushed past the point where it illuminates.
+A conceit rewards attention: each new quality of the vehicle reveals something new about the subject. It wears out when the comparison is pushed past the point where it illuminates. The risk grows with length, because a writer who enjoys the image keeps finding new mappings that teach nothing.
+
+In documentation and training, a conceit works best as a teaching frame with a fixed set of mappings. Each mapping should carry a rule the reader needs. Once those rules are covered, the writer drops the image.
 
 ## Example: an extended metaphor that teaches
 <!-- type: example -->
 
-An onboarding guide for engineers joining a large codebase treats the code as a city. The old core is the historic district, where nothing gets torn down without a permit, meaning an architecture review. The services are suburbs, each with its own zoning rules and its own owner. The build system is the transit network: everyone complains about it, and no one can get anywhere without it. The shared libraries are utilities, and you do not dig near them without calling first.
+An onboarding guide for engineers joining a large codebase treats the code as a city. The old core is the historic district, where nothing gets torn down without a permit, meaning an architecture review.
+
+The services are suburbs, each with its own zoning rules and its own owner. The build system is the transit network: everyone complains about it, and no one can get anywhere without it. The shared libraries are utilities, and you do not dig near them without calling first.
 
 Each extension of the metaphor carries a working rule a new engineer needs. The guide stops there. It does not describe the city's parks or its mayor, because those qualities of the vehicle would teach nothing about the subject.
 

@@ -35,7 +35,9 @@ reviewed_on:
 ## What homoeosis is
 <!-- type: concept -->
 
-Homoeosis, Greek for "a becoming like," beautifies, strengthens and enlarges language through comparison. Bede names three figures that do this: [icon](../figures-of-description/icon.md), the comparison of persons by image; [parabola](parabola.md), the parallel between unlike things; and [paradigma](paradigma.md), the argument from example. Puttenham calls it "resemblance." Homoeosis is a family name, and its three kinds differ by what is compared and for what purpose.
+Homoeosis comes from the Greek for "a becoming like." It is also spelled omiosis, and Puttenham calls it "resemblance."
+
+It beautifies, strengthens and enlarges language through comparison. Bede names three figures that do this. An [icon](../figures-of-description/icon.md) compares persons by image, a [parabola](parabola.md) draws a parallel between unlike things, and a [paradigma](paradigma.md) argues from example. Homoeosis is a family name, and its three kinds differ by what is compared and for what purpose.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,19 +53,23 @@ Homoeosis, Greek for "a becoming like," beautifies, strengthens and enlarges lan
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Comparison carries the known over to the unknown. It persuades when the shared quality is the one that matters for the point, and misleads when the likeness is real but beside the point.
+Comparison carries the known over to the unknown. It persuades when the shared quality is the one that matters for the point, and misleads when the likeness is real but beside the point. Each of Bede's kinds can fail on its own terms. An image can be vivid and still show the wrong feature, and an example can be the one case that happens to fit.
+
+In a proposal or a training session, choose the comparison by what the reader has to do next. A reader who must recognize something needs the image. A reader who must be persuaded that an approach works needs a real example, preferably from their own organization.
 
 ## Example: three kinds of comparison in one session
 <!-- type: example -->
 
-A trainer has an hour to explain structured content to a group of marketing writers who have never heard the term. The trainer uses all three kinds of homoeosis Bede names. First an icon, an image of the thing: a recipe card, where ingredients and steps always sit in the same places. Then a parabola, a parallel between unlike things: a library with no catalog, where every book is good and nothing can be found. Then a paradigma, an argument from a real example: the product team down the hall, which cut translation costs by 30 percent by reusing approved topics.
+A trainer has an hour to explain structured content to a group of marketing writers who have never heard the term. The trainer uses all three kinds of homoeosis Bede names.
+
+First an [icon](../figures-of-description/icon.md), an image of the thing: a recipe card, where ingredients and steps always sit in the same places. Then a [parabola](parabola.md), a parallel between unlike things: a library with no catalog, where every book is good and nothing can be found. Then a [paradigma](paradigma.md), an argument from a real example: the product team down the hall, which cut translation costs by 30 percent by reusing approved topics.
 
 Each comparison does a different job. The image makes the idea visible, the parable makes the problem felt, and the example proves it works here.
 
 ## Machine rhetorics: simile by default
 <!-- type: machine-rhetorics -->
 
-Asked to "explain structured content with comparisons," a model tends to give three similes of the same kind. Bede's three kinds give the writer more options, especially the argument from a real example, which a model can only supply if the example is in what it was given.
+Asked to "explain structured content with comparisons," a model tends to give three [similes](simile.md) of the same kind. Bede's three kinds give the writer more options, especially the argument from a real example, which a model can only supply if the example is in what it was given.
 
 **Claim:** Models default to simile among comparison figures.
 

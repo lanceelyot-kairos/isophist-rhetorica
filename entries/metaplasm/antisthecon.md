@@ -36,7 +36,9 @@ reviewed_on:
 ## What antisthecon is
 <!-- type: concept -->
 
-Antisthecon, from the Greek for "against the letter order," substitutes one sound, syllable or letter for another within a word. Silva's example is the pun "A pun is its own reword," which depends on swapping "a" for "o" in "reward." It is the metaplasm by substitution, and it is often the mechanism behind [paronomasia](../figures-of-wordplay/paronomasia.md). Silva also files it among the figures of substitution.
+Antisthecon comes from the Greek for "against the letter order." It is also spelled antistoechon, its Latin name is *littera pro littera*, and in English it is "letter for letter."
+
+It substitutes one sound, syllable or letter for another within a word. Silva's example is the pun "A pun is its own reword," which depends on swapping "a" for "o" in "reward." It is the [metaplasm](metaplasm.md) by substitution, and it is often the mechanism behind [paronomasia](../figures-of-wordplay/paronomasia.md). Silva also files it among the [figures of substitution](../figures-of-substitution/figures-of-substitution.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Antisthecon, from the Greek for "against the letter order," substitutes one soun
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A one-letter swap keeps the old word audible inside the new one, which is why it drives so many puns and brand names. When it is accidental, it is a typo.
+A one-letter swap keeps the old word audible inside the new one, which is why it drives so many puns and brand names. When it is accidental, it is a typo. A deliberate swap fails when readers cannot hear the original, or when they assume the writer made a mistake.
+
+In product names, newsletter titles and campaign lines, antisthecon makes a name memorable. Put the plain subject term in a subtitle or description nearby, so people who search for the plain words still find it.
 
 ## Example: a swapped sound in a newsletter name
 <!-- type: example -->

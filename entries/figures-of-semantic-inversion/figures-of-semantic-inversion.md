@@ -28,7 +28,11 @@ reviewed_on:
 ## What the semantic inversions are
 <!-- type: concept -->
 
-Silva's semantic inversions are tropes in which the words say one thing and the meaning runs another way: the rhetorical question ([erotema](../figures-of-refutation/erotema.md)), which asks without asking; [irony](irony.md), which says the contrary of what it means; [oxymoron](oxymoron.md), which joins opposites; and [paradox](paradox.md), which contradicts itself to reach a truth. Silva's irony page lists the figures of irony, and this set gathers them: [antiphrasis](antiphrasis.md), [paralipsis](paralipsis.md), [sarcasmus](sarcasmus.md), [mycterismus](mycterismus.md) and [epitrope](../figures-of-pathos/epitrope.md). Most connect to the topic of contraries and contradictions.
+The semantic inversions take their name from Silva's grouping of tropes. Several of them are also known as the figures of irony.
+
+They are tropes in which the words say one thing and the meaning runs another way. Silva's group holds the rhetorical question ([erotema](../figures-of-refutation/erotema.md)), which asks without asking, and [irony](irony.md), which says the contrary of what it means. It also holds [oxymoron](oxymoron.md), which joins opposites, and [paradox](paradox.md), which contradicts itself to reach a truth.
+
+Silva's irony page lists the figures of irony, and this set gathers them: [antiphrasis](antiphrasis.md), [paralipsis](paralipsis.md), [sarcasmus](sarcasmus.md), [mycterismus](mycterismus.md) and [epitrope](../figures-of-pathos/epitrope.md). Most connect to the topic of contraries and contradictions.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -47,7 +51,7 @@ Silva's semantic inversions are tropes in which the words say one thing and the 
 
 Silva also lists [erotema](../figures-of-refutation/erotema.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)) and [epitrope](../figures-of-pathos/epitrope.md) ([figures of pathos](../figures-of-pathos/figures-of-pathos.md)) here.
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -57,7 +61,9 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-Inversion asks the reader to see past the literal words, which flatters readers who get it and misleads those who don't. In workplace writing, especially across cultures or in text without tone of voice, irony is among the riskiest figures to use.
+Inversion asks the reader to see past the literal words, which flatters readers who get it and misleads those who don't. It works when writer and reader share enough context to know what is meant. Without that context the literal words are all the reader has, and they say the opposite.
+
+In workplace writing, especially across cultures or in text without tone of voice, irony is among the riskiest figures to use. A document that leaves the team, such as a status report or a customer email, is safer with the plain statement.
 
 ## Example: inversion that does not travel
 <!-- type: example -->

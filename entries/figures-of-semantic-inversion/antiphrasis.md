@@ -39,7 +39,9 @@ reviewed_on:
 ## What antiphrasis is
 <!-- type: concept -->
 
-Antiphrasis, Greek for "expressing by the opposite," is irony packed into one word, usually an obvious contradiction: calling a tall person "a midget." Puttenham called it "the broad flout." Silva notes Quintilian also used the term for [paralipsis](paralipsis.md).
+Antiphrasis comes from the Greek for "expressing by the opposite." Its Latin name is *dictio contrarium significans*, and Puttenham called it "the broad flout."
+
+It is [irony](irony.md) packed into one word, usually an obvious contradiction: calling a tall person "a midget." Quintilian also used the term for [paralipsis](paralipsis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -56,7 +58,9 @@ Antiphrasis, Greek for "expressing by the opposite," is irony packed into one wo
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Because the contradiction is plain, antiphrasis rarely misleads; it reads as teasing. Nicknames often work this way ("Tiny" for a big man). In professional writing it is mostly a hazard for readers who take words literally.
+Because the contradiction is plain, antiphrasis rarely misleads. It reads as teasing. Nicknames often work this way ("Tiny" for a big man). It misfires when the reader does not know the real facts, because then the word looks like a description.
+
+In professional writing it is mostly a hazard for readers who take words literally. An ironic name that works inside a team can mislead anyone who meets it in a document outside the team.
 
 ## Example: an ironic project name
 <!-- type: example -->

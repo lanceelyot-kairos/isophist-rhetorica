@@ -33,7 +33,9 @@ reviewed_on:
 ## What apologue is
 <!-- type: concept -->
 
-Apologue, Greek for "story, tale, fable," persuades through a comparison made in the form of a fable. Silva's definition, from the older sources, speaks of "appeasing and persuading the rude and ignorant," and points to the fable exercise in the progymnasmata ([fable](../progymnasmata/progymnasma-fable.md)). The condescension in that definition is dated; fables persuade educated audiences too, because they let a hard point arrive in a form no one feels attacked by.
+Apologue comes from the Greek for "story, tale, fable." Its English name is fable.
+
+It persuades through a comparison made in the form of a fable. Silva's definition, from the older sources, speaks of "appeasing and persuading the rude and ignorant," and points to the fable exercise in the [progymnasmata](../progymnasmata/progymnasmata.md) ([fable](../progymnasmata/progymnasma-fable.md)). The condescension in that definition is dated. Fables persuade educated audiences too, because they let a hard point arrive in a form no one feels attacked by.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Apologue, Greek for "story, tale, fable," persuades through a comparison made in
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A fable distances the audience from the point by moving it to animals or invented characters, which lowers defenses. The moral then lands on a listener who has already accepted it about someone else.
+A fable distances the audience from the point by moving it to animals or invented characters, which lowers defenses. The moral then lands on a listener who has already accepted it about someone else. It misfires when the disguise is so thin that listeners feel handled, or so loose that they miss the point. Spelling out the moral for adults can also sound patronizing.
+
+At work a short fable suits a retrospective, a kickoff or a talk to a group that is tired of hearing what went wrong. Build it from the team's own field and keep it brief. Let the room state the moral.
 
 ## Example: a fable from the team's own world
 <!-- type: example -->

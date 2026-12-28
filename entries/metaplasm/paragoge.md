@@ -38,7 +38,9 @@ reviewed_on:
 ## What paragoge is
 <!-- type: concept -->
 
-Paragoge, from the Greek for "carrying beyond," adds a letter or syllable to the end of a word. Silva's examples: "slack" becoming "slacken" with no change of meaning, and Holofernes in *Love's Labour's Lost* adding an L (Roman fifty) to "sore" to make "sorel." Its opposite is [apocope](apocope.md). Silva notes that [parelcon](../figures-of-vice/parelcon.md) is sometimes used as a synonym.
+Paragoge comes from the Greek for "carrying beyond." It is also called proparalepsis in Greek and *diductio* or *preassumpcio* in Latin, and in English it is "adding at the end."
+
+It adds a letter or syllable to the end of a word. Silva's examples: "slack" becoming "slacken" with no change of meaning, and Holofernes in *Love's Labour's Lost* adding an L (Roman fifty) to "sore" to make "sorel." Its opposite is [apocope](apocope.md). [Parelcon](../figures-of-vice/parelcon.md) is sometimes used as a synonym.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +56,9 @@ Paragoge, from the Greek for "carrying beyond," adds a letter or syllable to the
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An added ending can fit a rhythm or make a word feel more complete or emphatic. When it changes nothing, readers hear it as padding or dialect.
+An added ending can fit a rhythm or make a word feel more complete or emphatic. When it changes nothing, readers hear it as padding or dialect. A form that is standard in one region can read as marked in another, so the same ending suits some readers and grates on others.
+
+In brand and product writing, decide which regional standard each channel follows. Marked forms can carry tone in a campaign, while help content and instructions keep the plain standard form.
 
 ## Example: added endings that carry tone
 <!-- type: example -->
