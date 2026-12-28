@@ -76,7 +76,7 @@ Ask a model to "write a thank-you post for Priya for fixing the install guide" a
 
 **Grounds:** Without specific deeds in the prompt, a model can only produce praise that fits anyone, which readers recognize as generic.
 
-**Qualifier:** Supplying the deeds fixes most of this; the value still has to come from the writer.
+**Qualifier:** Supplying the deeds fixes most of this. The value still has to come from the writer.
 
 The prompt block below applies the branch. Drop it into a larger prompt that already states the task.
 

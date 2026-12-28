@@ -30,7 +30,9 @@ reviewed_on:
 ## What the branches of oratory are
 <!-- type: concept -->
 
-Classical rhetoric divided oratory into three branches or kinds of causes (*genera causarum*). Aristotle tied each to a time, a purpose and its own special topics of invention. Students learned to recognize the right branch both to analyze speeches and to compose them. The three do not cover every kind of discourse; Quintilian listed many other divisions.
+The branches of oratory are the three kinds of causes that classical rhetoric recognized. Latin writers called them the *genera causarum*.
+
+Aristotle tied each branch to a time, a purpose and its own [special topics of invention](../topics-of-invention/topics-of-invention.md). Students learned to recognize the right branch both to analyze speeches and to compose them. The three do not cover every kind of discourse. Quintilian listed many other divisions.
 
 The branches persist because they map onto common social situations where persuasion matters.
 
@@ -39,9 +41,9 @@ The branches persist because they map onto common social situations where persua
 
 | Branch | Time | Purpose | Special topics |
 |---|---|---|---|
-| [Judicial oratory](judicial.md) | Past | Accuse or defend | Justice and injustice |
-| [Deliberative oratory](deliberative.md) | Future | Urge or dissuade | The good and the unworthy; the advantageous and the disadvantageous |
-| [Epideictic oratory](epideictic.md) | Present | Praise or blame | Virtue and vice |
+| [Judicial oratory](judicial.md) | Past | Accuse or defend | [Justice and injustice](../topics-of-invention/special-topics-judicial.md) |
+| [Deliberative oratory](deliberative.md) | Future | Urge or dissuade | [The good and the unworthy, the advantageous and the disadvantageous](../topics-of-invention/special-topics-deliberative.md) |
+| [Epideictic oratory](epideictic.md) | Present | Praise or blame | [Virtue and vice](../topics-of-invention/special-topics-epideictic.md) |
 
 ## Using the set today
 <!-- type: principle -->
