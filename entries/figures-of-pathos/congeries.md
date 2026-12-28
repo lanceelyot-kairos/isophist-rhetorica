@@ -35,7 +35,9 @@ reviewed_on:
 ## What congeries is
 <!-- type: concept -->
 
-Congeries, Latin for "heap," piles up words of differing meaning toward one emotional effect. Silva notes that it is often simply the Latin name for [synathroesmus](../figures-of-summary/synathroesmus.md), but that the Latin term stresses emotional amplification, which puts it near [climax](../figures-of-amplification/climax.md) and among the figures of both pathos and amplification. Melanchthon treats climax as a kind of congeries, and some authorities equate congeries with [synonymia](../figures-of-repetition/synonymia.md).
+Congeries is Latin for "heap." Its other Latin name is *interpretatio*, and in English it is a heap or pile.
+
+It piles up words of differing meaning toward one emotional effect. Silva notes that it is often simply the Latin name for [synathroesmus](../figures-of-summary/synathroesmus.md), but that the Latin term stresses emotional amplification, which puts it near [climax](../figures-of-amplification/climax.md) and among the figures of both pathos and amplification. Melanchthon treats climax as a kind of congeries, and some authorities equate congeries with [synonymia](../figures-of-repetition/synonymia.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -55,6 +57,8 @@ Congeries, Latin for "heap," piles up words of differing meaning toward one emot
 <!-- type: principle -->
 
 A heap of words builds pressure. It persuades when each word adds a new aspect of the thing, and the pile feels like it could go on. It tires the reader when the words are near-synonyms adding nothing.
+
+In workplace writing, a short heap can open a case for change, such as the separate costs of a slow approval process laid side by side. Give each item its own concrete detail, and stop before the list starts to repeat itself.
 
 ## Example: a heap of failures
 <!-- type: example -->

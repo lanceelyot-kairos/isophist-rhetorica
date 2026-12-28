@@ -33,7 +33,9 @@ reviewed_on:
 ## What tasis is
 <!-- type: concept -->
 
-Tasis, Latin extensio, sustains the pronunciation of a word or phrase because of its pleasant sound. Silva calls it a figure of [delivery](../canons-of-rhetoric/delivery.md) and gives a playful example: "I have no idea what 'mellifluous' means, but just saying it does me a world of good: 'mel-li-flu-ous.' Mmmm." Silva contrasts it with [onomatopoeia](onomatopoeia.md), which matches sound to meaning, while tasis cares only for the pleasure of the sound.
+Tasis is the Greek name. Its Latin name is *extensio*, and in English it is called sustained sound.
+
+It sustains the pronunciation of a word or phrase because of its pleasant sound. It is a figure of [delivery](../canons-of-rhetoric/delivery.md), and Silva gives a playful example: "I have no idea what 'mellifluous' means, but just saying it does me a world of good: 'mel-li-flu-ous.' Mmmm." Silva contrasts it with [onomatopoeia](onomatopoeia.md), which matches sound to meaning, while tasis cares only for the pleasure of the sound.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Tasis, Latin extensio, sustains the pronunciation of a word or phrase because of
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Lingering on a word in speech marks it as important and lets its sound do some of the work. In writing, the same effect needs spacing, italics or hyphenation.
+Lingering on a word in speech marks it as important and lets its sound do some of the work. It misfires when the speaker lingers on too many words, or on a word that does not matter, and the delivery starts to sound mannered.
+
+In writing, the same effect needs spacing, italics or hyphenation. In a podcast script or a recorded product name, a note to slow down on one word helps listeners catch it and remember it.
 
 ## Example: stretching a name to make it stick
 <!-- type: example -->

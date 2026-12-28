@@ -33,7 +33,9 @@ reviewed_on:
 ## What cataplexis is
 <!-- type: concept -->
 
-Cataplexis, Greek for "a striking down" or "terrifying menace," threatens or prophesies payback for wrongdoing. Silva's example is Prospero answering Caliban's curse with a promise of cramps and pinches through the night. It differs from [perclusio](perclusio.md), a plain threat, by tying the menace to an offense already committed.
+Cataplexis is Greek for "a striking down" or "terrifying menace." In English it is menace or threat of retribution.
+
+It threatens or prophesies payback for wrongdoing. Silva's example is Prospero answering Caliban's curse with a promise of cramps and pinches through the night. It differs from [perclusio](perclusio.md), a plain threat, by tying the menace to an offense already committed.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Cataplexis, Greek for "a striking down" or "terrifying menace," threatens or pro
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A threat of consequences can deter, but it hardens the person threatened. In professional settings the useful form is the neutral statement of what will follow, without menace.
+A threat of consequences can deter, but it hardens the person threatened. Tied to a real offense, it can look like justice to onlookers. Delivered in anger, it moves attention from the offense to the speaker's temper.
+
+In professional settings the useful form is the neutral statement of what will follow, without menace. A contract notice or a policy reminder says what happens next and when, and leaves the feeling out.
 
 ## Example: a consequence stated as a fact of the agreement
 <!-- type: example -->

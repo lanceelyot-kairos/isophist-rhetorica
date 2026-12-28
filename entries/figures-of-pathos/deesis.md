@@ -33,7 +33,9 @@ reviewed_on:
 ## What deesis is
 <!-- type: concept -->
 
-Deesis, Greek for "an entreating" or "a calling to witness," is an earnest plea, often framed "for someone's sake" or "for God's sake." Silva's example is Donne's "For God's sake hold your tongue, and let me love." It connects to the topic of oaths, since it calls something sacred to witness.
+Deesis is Greek for "an entreating" or "a calling to witness." It is also spelled *deasis*. Its Latin names are *obsecratio* and *obtestatio*, and in English it is adjuration or entreaty.
+
+It is an earnest plea, often framed "for someone's sake" or "for God's sake." Silva's example is Donne's "For God's sake hold your tongue, and let me love." It connects to the topic of oaths, under [testimony](../topics-of-invention/topic-testimony.md), since it calls something sacred to witness.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Deesis, Greek for "an entreating" or "a calling to witness," is an earnest plea,
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A plea in someone's name borrows that person's weight. It moves an audience that honors the name invoked and sounds hollow to one that does not.
+A plea in someone's name borrows that person's weight. It moves an audience that honors the name invoked and sounds hollow to one that does not. Invoked too often, the name wears thin and the plea starts to sound like pressure.
+
+In workplace writing the sacred name gives way to a shared stake, such as the customers a team serves or a colleague who will carry the cost. Name that stake once, plainly, and let the request follow from it.
 
 ## Example: a plea that names who benefits
 <!-- type: example -->

@@ -15,7 +15,7 @@ date_drafted: 2026-12-17
 
 # Optatio
 
-Optatio is the Latin name for expressing a wish, often ardently. Silva files the full entry under optatio; this collection files it under the Greek name.
+Optatio is the Latin name for expressing a wish, often ardently. Silva files the full entry under optatio. This collection files it under the Greek name.
 
 See **[oeonismus](oeonismus.md)** for the full entry.
 

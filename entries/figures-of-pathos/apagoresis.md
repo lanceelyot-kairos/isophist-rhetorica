@@ -33,7 +33,9 @@ reviewed_on:
 ## What apagoresis is
 <!-- type: concept -->
 
-Apagoresis, from the Greek *apagoreuo*, "to dissuade," tries to stop someone from acting, usually by naming unattractive consequences. Silva notes that it often combines a cause-and-effect structure with [hyperbole](../figures-of-amplification/hyperbole.md), since exaggerated consequences are more persuasive: "If you return to Florence, you will be entering the lion's den." Silva files it with the figures of reasoning as well as pathos.
+Apagoresis comes from the Greek *apagoreuo*, "to dissuade." In English it is called dissuasion or warning.
+
+It tries to stop someone from acting, usually by naming unattractive consequences. Silva notes that it often combines a cause-and-effect structure with [hyperbole](../figures-of-amplification/hyperbole.md), since exaggerated consequences are more persuasive: "If you return to Florence, you will be entering the lion's den." Silva files it with the [figures of reasoning](../figures-of-reasoning/figures-of-reasoning.md) as well as the figures of pathos.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Apagoresis, from the Greek *apagoreuo*, "to dissuade," tries to stop someone fro
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Warnings work when the consequence is credible and close. Exaggeration raises the emotional pressure and lowers credibility, so the balance between them decides whether a warning is heeded or dismissed.
+Warnings work when the consequence is credible and close. Exaggeration raises the emotional pressure and lowers credibility, so the balance between them decides whether a warning is heeded or dismissed. An overstated warning also weakens the next one, because readers remember who raised the alarm last time.
+
+In workplace writing, apagoresis shows up in risk sections, change-freeze notices and replies to proposals. State the consequence at the size the evidence supports, and say when it would arrive.
 
 ## Example: a warning with concrete consequences
 <!-- type: example -->

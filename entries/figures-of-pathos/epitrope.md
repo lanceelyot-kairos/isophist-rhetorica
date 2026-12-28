@@ -36,7 +36,9 @@ reviewed_on:
 ## What epitrope is
 <!-- type: concept -->
 
-Epitrope, from the Greek for "to yield," turns things over to the hearers. It can grant permission (hence the Latin *permissio*), submit a matter for their judgment, or refer to their ability to fill in what the speaker passes over (Puttenham's "figure of reference"). Silva notes it can be biting or deferential. "Go ahead, make my day" is epitrope as a dare.
+Epitrope comes from the Greek for "to yield." It is also called *epitropis*. Its Latin names are *permissio* and *concessio*, and its English names include admission, the figure of reference and the figure of submission.
+
+It turns things over to the hearers. It can grant permission (hence the Latin *permissio*), submit a matter for their judgment, or refer to their ability to fill in what the speaker passes over (Puttenham's "figure of reference"). It can be biting or deferential. "Go ahead, make my day" is epitrope as a dare.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Epitrope, from the Greek for "to yield," turns things over to the hearers. It ca
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Handing the decision to the audience flatters their judgment, or, ironically, exposes what will happen if they choose badly. The ironic version is a threat in polite form, and audiences hear it that way.
+Handing the decision to the audience flatters their judgment, or, ironically, exposes what will happen if they choose badly. The ironic version is a threat in polite form, and audiences hear it that way. The sincere version misfires when the audience has no real way to judge, because the handover then looks like the speaker dodging the decision.
+
+At work, the deferential form shows up when a writer lays out the options and asks the reader to choose. It respects the reader's authority when the options are fairly stated. The ironic form, which invites a colleague to go ahead with a plan the writer expects to fail, reads as a threat in email.
 
 ## Example: deferring to a reader's knowledge
 <!-- type: example -->

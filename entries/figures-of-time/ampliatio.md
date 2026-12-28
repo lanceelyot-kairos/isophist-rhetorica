@@ -33,7 +33,9 @@ reviewed_on:
 ## What ampliatio is
 <!-- type: concept -->
 
-Ampliatio, from the Latin *amplio*, "to extend," uses the name of something or someone before it has obtained that name or after the reason for the name has ceased. Silva's example: even after Jesus healed him, the man was still called "Simon the leper." Silva calls it a form of [epitheton](../figures-of-amplification/epitheton.md) and pairs it with [prolepsis](prolepsis.md), since both name things out of their time. Silva gives no Greek name, so this collection keeps the Latin headword.
+Ampliatio comes from the Latin *amplio*, "to extend." Its English names are adjournment and "an old name for a new thing."
+
+It uses the name of something or someone before it has obtained that name or after the reason for the name has ceased. Silva's example: even after Jesus healed him, the man was still called "Simon the leper." It is a form of [epitheton](../figures-of-amplification/epitheton.md), and Silva pairs it with [prolepsis](prolepsis.md), since both name things out of their time. Silva gives no Greek name, so this collection keeps the Latin headword.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,12 +54,14 @@ Ampliatio, from the Latin *amplio*, "to extend," uses the name of something or s
 
 A name that outlives its reason keeps the old identity in view. That can honor a history ("the old mill district") or trap someone in a past they have left behind. Choosing the name is a choice about which part of the story the audience should remember.
 
+In workplace writing, ampliatio turns up in product and team names that outlast what they first described. Keep the old name when readers rely on it, and add a line that says what it means now.
+
 ## Example: an old name kept on purpose
 <!-- type: example -->
 
 A company still calls its rewritten import tool "the Legacy Importer," two years after rebuilding it from scratch. Ampliatio uses a name after the reason for it has ceased.
 
-The name is kept on purpose: longtime customers know it, and changing it would break their documentation and scripts. The product page explains in one line: "The Legacy Importer was rebuilt in 2024; the name stays for compatibility." New customers are briefly confused, and the line clears it up.
+The name is kept on purpose: longtime customers know it, and changing it would break their documentation and scripts. The product page explains in one line: "The Legacy Importer was rebuilt in 2024. The name stays for compatibility." New customers are briefly confused, and the line clears it up.
 
 ## Machine rhetorics: names in generated text
 <!-- type: machine-rhetorics -->

@@ -33,7 +33,11 @@ reviewed_on:
 ## What apocarteresis is
 <!-- type: concept -->
 
-Apocarteresis, from the Greek *apo*, "away from," and *karteresis*, "patient endurance," is casting all hope away from one thing and placing it on another source altogether. Silva gives only the definition. The figure has two movements, giving up on one source of help and turning to another, and the force comes from the first; the audience hears how complete the despair is before it hears where hope now lies.
+Apocarteresis comes from the Greek *apo*, "away from," and *karteresis*, "patient endurance." Its English gloss is "turning hope elsewhere."
+
+It is casting all hope away from one thing and placing it on another source altogether. Silva gives only the definition.
+
+The figure has two movements, giving up on one source of help and turning to another, and the force comes from the first. The audience hears how complete the despair is before it hears where hope now lies.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +53,18 @@ Apocarteresis, from the Greek *apo*, "away from," and *karteresis*, "patient end
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Giving up publicly on one option makes the remaining option look necessary. Speakers use it to force a choice, and it is honest only when the first option really has failed.
+Giving up publicly on one option makes the remaining option look necessary. Speakers use it to force a choice, and it is honest only when the first option really has failed. It misfires when the audience can see that the abandoned option still has some life in it. The move then looks like a way to steer them.
+
+In a proposal or decision memo, apocarteresis means saying plainly that the first route is closed and why, then putting the whole request behind the second. Show the evidence of failure before asking for anything.
 
 ## Example: giving up one hope for another
 <!-- type: example -->
 
 An accessibility team has waited eighteen months for a vendor to fix bugs in its document viewer. The team's funding proposal opens with apocarteresis: "We have stopped waiting for the vendor to fix the accessibility bugs. Our hope now is the open-source fork, which already fixes four of the six, and this proposal asks for two developers to support it."
 
-The figure has two moves: casting hope away from one source and placing it on another. Both moves persuade. Abandoning the vendor shows the team has tried and failed through no fault of its own; placing hope on the fork gives the committee something concrete to fund. A proposal that kept both options open would have asked for money with no clear direction.
+The figure has two moves: casting hope away from one source and placing it on another. Both moves persuade.
+
+Abandoning the vendor shows the team has tried and failed through no fault of its own. Placing hope on the fork gives the committee something concrete to fund. A proposal that kept both options open would have asked for money with no clear direction.
 
 ## Machine rhetorics: keeping every option open
 <!-- type: machine-rhetorics -->

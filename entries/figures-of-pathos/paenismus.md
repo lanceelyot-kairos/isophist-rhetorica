@@ -33,7 +33,9 @@ reviewed_on:
 ## What paenismus is
 <!-- type: concept -->
 
-Paenismus, from the Greek *paian*, "hymn," expresses joy for a blessing received or for a harm avoided. Silva's example is a comic one: relief that a toupee was self-adhesive. It is the glad counterpart of [aganactesis](aganactesis.md).
+Paenismus comes from the Greek *paian*, "hymn." In English it is the expression of joy.
+
+It expresses joy for a blessing received or for a harm avoided. Silva's example is a comic one: relief that a toupee was self-adhesive. It is the glad counterpart of [aganactesis](aganactesis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Paenismus, from the Greek *paian*, "hymn," expresses joy for a blessing received
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Shared relief or gratitude builds goodwill. It persuades when the blessing is real and specific; general cheer reads as filler.
+Shared relief or gratitude builds goodwill. It persuades when the blessing is real and specific. General cheer reads as filler. Joy also misfires when it ignores the people for whom the outcome was no blessing.
+
+In workplace writing, paenismus is the short note after a near miss or a hard launch, such as an outage that never happened or a deadline that held. Name what was avoided and who did the work that avoided it.
 
 ## Example: joy for a harm avoided
 <!-- type: example -->

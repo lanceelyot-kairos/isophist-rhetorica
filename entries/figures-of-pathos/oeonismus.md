@@ -34,7 +34,9 @@ reviewed_on:
 ## What oeonismus is
 <!-- type: concept -->
 
-Oeonismus is the Greek name for optatio, the expression of a wish, often an ardent one. The Greek root means "a divining by the flight of birds," a looking toward what might come. Silva files the full entry under the Latin optatio, with examples from Isaiah ("O that thou hadst hearkened to my commandments! then had thy peace been as a river") and from Shylock in *The Merchant of Venice*: "I would be friends with you, and have your love." Following the Greek-first rule, this collection files the entry under oeonismus, with a stub at [optatio](optatio.md).
+Oeonismus, also spelled *oeonismos*, is the Greek name for the figure whose Latin name is *optatio*. The Greek root means "a divining by the flight of birds," a looking toward what might come. In English it is wishing.
+
+It is the expression of a wish, often an ardent one. Silva files the full entry under the Latin optatio, with examples from Isaiah ("O that thou hadst hearkened to my commandments! then had thy peace been as a river") and from Shylock in *The Merchant of Venice*: "I would be friends with you, and have your love." Following the Greek-first rule, this collection files the entry under oeonismus, with a stub at [optatio](optatio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,6 +53,8 @@ Oeonismus is the Greek name for optatio, the expression of a wish, often an arde
 <!-- type: principle -->
 
 A wish shows what the speaker values without arguing for it, and a wish about the past ("O that thou hadst") turns into reproach. Shylock's line shows the risk: a wish that the audience suspects is false reads as manipulation.
+
+In workplace writing, a wish that the team had caught a bug in testing can own a mistake without a long apology. Aimed at someone else's past choices, the same wish becomes blame.
 
 ## Example: a wish that states the lesson
 <!-- type: example -->

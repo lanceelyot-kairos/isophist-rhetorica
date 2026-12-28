@@ -38,7 +38,9 @@ reviewed_on:
 ## What onomatopoeia is
 <!-- type: concept -->
 
-Onomatopoeia, from the Greek for "name making," uses or invents a word whose sound imitates what it names, a union of sound and sense. Silva's example is "the buzzing of innumerable bees," where the *z* and *m* sounds imitate the bees. Puttenham called it "the new namer," because the figure includes coining words.
+Onomatopoeia comes from the Greek for "name making." Its Latin names are *nominatio* and *nominis confictio*. Puttenham called it "the new namer," because the figure includes coining words.
+
+It uses or invents a word whose sound imitates what it names, a union of sound and sense. Silva's example is "the buzzing of innumerable bees," where the *z* and *m* sounds imitate the bees.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -55,7 +57,9 @@ Onomatopoeia, from the Greek for "name making," uses or invents a word whose sou
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Imitative words make a description immediate and are easy to remember, which is why they fill product names and interface sounds. In formal writing they read as informal.
+Imitative words make a description immediate and are easy to remember, which is why they fill product names and interface sounds. They misfire when the sound is the only thing doing the work, so readers hear a noise but learn nothing about the thing. In formal writing they read as informal.
+
+In workplace writing, imitative words suit names, alerts and short marketing lines. In a report or a policy, describe the sound plainly instead.
 
 ## Example: naming sounds by their sound
 <!-- type: example -->

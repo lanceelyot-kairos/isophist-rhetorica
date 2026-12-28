@@ -34,7 +34,11 @@ reviewed_on:
 ## What prolepsis is
 <!-- type: concept -->
 
-Prolepsis, from the Greek for "a preconception," is a figure of anticipation. Silva gives it two senses. The first is a synonym for [procatalepsis](../figures-of-refutation/procatalepsis.md), anticipating and answering an objection, which this collection files under that name. The second, filed here, speaks of something future as already done or existing: "Oh, I am a dead man!" refers less to the present moment than to what is about to happen. Silva's scriptural example says of Christ's final victory, "Thou hast put all things in subjection under his feet" (Hebrews 2:8).
+Prolepsis comes from the Greek for "a preconception." Its Latin name is *prolepsie*, and its English names are anticipation and the propounder.
+
+It is a figure of anticipation. Silva gives it two senses. The first is a synonym for [procatalepsis](../figures-of-refutation/procatalepsis.md), anticipating and answering an objection, which this collection files under that name.
+
+The second, filed here, speaks of something future as already done or existing: "Oh, I am a dead man!" refers less to the present moment than to what is about to happen. Silva's scriptural example says of Christ's final victory, "Thou hast put all things in subjection under his feet" (Hebrews 2:8).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,12 +54,14 @@ Prolepsis, from the Greek for "a preconception," is a figure of anticipation. Si
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Speaking of the future as present makes an outcome feel certain, which can rally an audience or overstate a plan. The figure is honest when the speaker has grounds for that certainty and misleading when the past tense hides a forecast.
+Speaking of the future as present makes an outcome feel certain, which can rally an audience or overstate a plan. The figure is honest when the speaker has grounds for that certainty and misleading when the past tense hides a forecast. Readers act on tense, so a plan described as finished can lead them to rely on something that does not exist yet.
+
+In launch memos, roadmaps and proposals, state the goal in the future tense with its date first. After that, a short present-tense picture of the finished state can help readers commit to it.
 
 ## Example: describing the future as if present
 <!-- type: example -->
 
-A documentation lead writes a launch memo for a new content governance program: "By March, every support article will have an owner and a review date." Then the memo shifts tense: "Customers find current answers; agents stop sending outdated links."
+A documentation lead writes a launch memo for a new content governance program: "By March, every support article will have an owner and a review date." Then the memo shifts tense: "Customers find current answers. Agents stop sending outdated links."
 
 Prolepsis, in this sense, describes a future state as if it were already present. The shift helps readers picture the goal and commit to it. It works here because the memo first states the goal in the future tense with a date, so no reader mistakes the vision for a description of today.
 

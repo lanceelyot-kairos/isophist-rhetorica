@@ -33,7 +33,9 @@ reviewed_on:
 ## What exouthenismos is
 <!-- type: concept -->
 
-Exouthenismos, Greek for "scorn, contempt, disparagement," is an expression of contempt. Silva's example comes from Jeremiah 22:23, which mocks the inhabitant of Lebanon "that makest thy nest in the cedars" by asking how gracious they will be "when pangs come upon thee." The contempt there is ironic: mock praise that the coming pain will undo. Silva relates the figure to [bdelygmia](bdelygmia.md) and [irony](../figures-of-semantic-inversion/irony.md).
+Exouthenismos is Greek for "scorn, contempt, disparagement." In English it is contempt.
+
+It is an expression of contempt. Silva's example comes from Jeremiah 22:23, which mocks the inhabitant of Lebanon "that makest thy nest in the cedars" by asking how gracious they will be "when pangs come upon thee." The contempt there is ironic: mock praise that the coming pain will undo. Silva relates the figure to [bdelygmia](bdelygmia.md) and [irony](../figures-of-semantic-inversion/irony.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Exouthenismos, Greek for "scorn, contempt, disparagement," is an expression of c
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Contempt lowers its target's standing with the audience, but it also lowers the speaker's if the audience thinks the target deserves better. It works best against pretension, where the audience already wants to see someone brought down a level.
+Contempt lowers its target's standing with the audience, but it also lowers the speaker's if the audience thinks the target deserves better. It works best against pretension, where the audience already wants to see someone brought down a level. Aimed at someone with less power than the speaker, it reads as cruelty.
+
+In professional writing, open contempt almost always costs more than it gains. When a claim or a product deserves scorn, show the concrete gap between what it promised and what it did, and let readers reach the verdict themselves.
 
 ## Example: contempt through mock admiration
 <!-- type: example -->
@@ -65,7 +69,7 @@ Generated contempt tends toward the generic sneer: "a laughable attempt." The Je
 
 **Claim:** Generated contempt tends toward the generic sneer.
 
-**Grounds:** The classical examples work because the scorn rests on a concrete reversal; without it, contempt reads as bias.
+**Grounds:** The classical examples work because the scorn rests on a concrete reversal. Without it, contempt reads as bias.
 
 The block below applies exouthenismos inside a larger prompt that already states the task.
 

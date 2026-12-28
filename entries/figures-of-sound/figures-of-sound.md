@@ -28,7 +28,9 @@ reviewed_on:
 ## What the figures of sound are
 <!-- type: concept -->
 
-Many figures rely on the aural qualities of language. Most of Silva's figures of sound repeat sounds, and they are filed here with the [figures of repetition](../figures-of-repetition/figures-of-repetition.md). The one that does not, [onomatopoeia](onomatopoeia.md), imitates a sound instead.
+The figures of sound are named for what they rely on: the aural qualities of language.
+
+Most of Silva's figures of sound repeat sounds, and they are filed here with the [figures of repetition](../figures-of-repetition/figures-of-repetition.md). The one that does not, [onomatopoeia](onomatopoeia.md), imitates a sound instead.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -39,7 +41,7 @@ Many figures rely on the aural qualities of language. Most of Silva's figures of
 
 Silva also lists these figures of sound, filed in [figures of repetition](../figures-of-repetition/figures-of-repetition.md): [alliteration](../figures-of-repetition/alliteration.md), [assonance](../figures-of-repetition/assonance.md), [consonance](../figures-of-repetition/consonance.md), [paroemion](../figures-of-repetition/paroemion.md) and [paromoiosis](../figures-of-repetition/paromoiosis.md).
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -48,14 +50,16 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-Sound matters even in silent reading; readers hear prose. In professional writing, sound figures appear mostly in names, slogans and headlines, where memorability counts.
+Sound matters even in silent reading. Readers hear prose. A phrase that is easy to say is easier to remember, while a clumsy run of sounds can trip a reader who is not reading aloud. Sound figures misfire when the play on sound draws more attention than the meaning.
+
+In professional writing, sound figures appear mostly in names, slogans and headlines, where memorability counts. Text meant to be heard, such as a podcast script or a recorded announcement, gives them more room.
 
 ## Example: sound for listeners
 <!-- type: example -->
 
 A design spec names interface sounds by [onomatopoeia](onomatopoeia.md): "the ping," "the thunk." A podcast host uses [tasis](tasis.md), stretching a product name so listeners remember it. Both figures serve readers and listeners who hear the words, not just see them.
 
-Sound figures matter most where text is spoken or where sound is the subject. In silent reading, they are a small pleasure; in audio, they carry meaning.
+Sound figures matter most where text is spoken or where sound is the subject. In silent reading, they are a small pleasure. In audio, they carry meaning.
 
 ## Machine rhetorics: reading aloud
 <!-- type: machine-rhetorics -->

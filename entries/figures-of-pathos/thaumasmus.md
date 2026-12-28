@@ -33,7 +33,9 @@ reviewed_on:
 ## What thaumasmus is
 <!-- type: concept -->
 
-Thaumasmus, Greek for "a marvelling," presents a fact as something to wonder at rather than stating it plainly. Silva's example is Galatians 1:6: "I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel." Paul's marvelling is a rebuke in disguise. The wonder can be genuine admiration or, as here, a way to register surprise that a reasonable audience would not have done what it did.
+Thaumasmus is Greek for "a marvelling." In English it is wondering or marvelling.
+
+It presents a fact as something to wonder at rather than stating it plainly. Silva's example is Galatians 1:6: "I marvel that ye are so soon removed from him that called you into the grace of Christ unto another gospel." Paul's marvelling is a rebuke in disguise. The wonder can be genuine admiration or, as here, a way to register surprise that a reasonable audience would not have done what it did.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Thaumasmus, Greek for "a marvelling," presents a fact as something to wonder at 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Wonder frames a fact as exceptional and invites the audience to share the reaction. Turned toward the audience's own conduct, it rebukes without accusing, since the speaker only claims to be surprised.
+Wonder frames a fact as exceptional and invites the audience to share the reaction. Turned toward the audience's own conduct, it rebukes without accusing, since the speaker only claims to be surprised. Overused, the surprise sounds put on, and the rebuke underneath turns sour.
+
+In workplace writing, genuine wonder at a result, such as a fix that cut load times sharply, can carry praise without flattery. The disguised rebuke, marvelling that a team missed something obvious, does more damage in email than a direct statement would.
 
 ## Example: marvelling that names a habit
 <!-- type: example -->

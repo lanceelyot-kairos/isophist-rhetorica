@@ -33,7 +33,9 @@ reviewed_on:
 ## What aposiopesis is
 <!-- type: concept -->
 
-Aposiopesis, from the Greek for "to fall silent after speaking," breaks off mid-speech, usually to show the speaker overcome by feeling. Silva's example is Antony at Caesar's funeral: "My heart is in the coffin there with Caesar, / And I must pause till it come back to me." Silva also files it with the figures of interruption.
+Aposiopesis comes from the Greek for "to fall silent after speaking." Its Latin names include *praecisio*, *reticentia*, *obticentia* and *interruptio*, and in English it is the figure of silence.
+
+It breaks off mid-speech, usually to show the speaker overcome by feeling. Silva's example is Antony at Caesar's funeral: "My heart is in the coffin there with Caesar, / And I must pause till it come back to me." Silva also files it with the [figures of interruption](../figures-of-interruption/figures-of-interruption.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Aposiopesis, from the Greek for "to fall silent after speaking," breaks off mid-
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Silence lets the audience fill in what was not said, which can say more than any completion. On the page, the figure depends on the reader being able to guess what was coming.
+Silence lets the audience fill in what was not said, which can say more than any completion. On the page, the figure depends on the reader being able to guess what was coming. When readers cannot guess, the break looks like a slip or an evasion, and the feeling it was meant to carry is lost.
+
+In workplace writing the figure is rare and best kept for moments of real feeling, such as a memorial note or a farewell message. In a report or an email that asks for action, finish the sentence.
 
 ## Example: a sentence the writer cannot finish
 <!-- type: example -->
@@ -73,7 +77,7 @@ The block below applies aposiopesis inside a larger prompt that already states t
 ## Principle: aposiopesis
 Write the message in plain, short sentences. Leave the place marked in
 the Reference section for the writer's own words.
-- Do not compose the emotional line; mark where it goes.
+- Do not compose the emotional line. Mark where it goes.
 - Keep the rest simple and specific to the person.
 
 ## Reference: the person

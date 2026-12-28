@@ -33,7 +33,9 @@ reviewed_on:
 ## What inter se pugnantia is
 <!-- type: concept -->
 
-Inter se pugnantia, Latin for "fighting among themselves," addresses someone directly before an audience and points out the contradictions in their character, usually between what they say and what they do. Silva's example is from Romans: "Thou that preachest a man should not steal, dost thou steal?"
+Inter se pugnantia is Latin for "fighting among themselves," which is also its English name.
+
+It addresses someone directly before an audience and points out the contradictions in their character, usually between what they say and what they do. Silva's example is from Romans: "Thou that preachest a man should not steal, dost thou steal?"
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,12 +51,14 @@ Inter se pugnantia, Latin for "fighting among themselves," addresses someone dir
 | Related | [Apostrophe](apostrophe.md), [epiplexis](epiplexis.md), [anticategoria](../figures-of-refutation/anticategoria.md) |
 
 > [!note] For Lance
-> Inter se pugnantia keeps its Latin name; Silva gives no Greek equivalent.
+> Inter se pugnantia keeps its Latin name. Silva gives no Greek equivalent.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Exposing a contradiction is persuasive because the audience does not need to accept the speaker's values, only the target's own. It is also one of the most damaging moves to use in public, and it invites the same treatment in return.
+Exposing a contradiction is persuasive because the audience does not need to accept the speaker's values, only the target's own. It is also one of the most damaging moves to use in public, and it invites the same treatment in return. It misfires when the contradiction turns out to have an explanation the speaker never looked for.
+
+At work, the safer form points to a gap between a stated policy and actual practice, not to a flaw in someone's character. Raise it in private first, and put it in writing only when the gap affects others who need to know.
 
 ## Example: setting words against acts
 <!-- type: example -->

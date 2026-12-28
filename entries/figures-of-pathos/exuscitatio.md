@@ -34,7 +34,9 @@ reviewed_on:
 ## What exuscitatio is
 <!-- type: concept -->
 
-Exuscitatio, from the Latin for "to rouse," stirs others by displaying the speaker's own strong feeling. It often uses rhetorical questions ([erotema](../figures-of-refutation/erotema.md)) and often aims at anger: "Can I stand by and let this continue? Can any of us?" Silva also lists it with the figures of ethos and amplification.
+Exuscitatio comes from the Latin for "to rouse." In English it is stirring or rousing.
+
+It stirs others by displaying the speaker's own strong feeling. It often uses rhetorical questions ([erotema](../figures-of-refutation/erotema.md)) and often aims at anger: "Can I stand by and let this continue? Can any of us?" Silva also lists it with the [figures of ethos](../figures-of-ethos/figures-of-ethos.md) and [amplification](../figures-of-amplification/figures-of-amplification.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,12 +50,14 @@ Exuscitatio, from the Latin for "to rouse," stirs others by displaying the speak
 | Related | [Pathopoeia](pathopoeia.md), [erotema](../figures-of-refutation/erotema.md), [egersis](../figures-of-refutation/egersis.md) |
 
 > [!note] For Lance
-> Exuscitatio keeps its Latin name; Silva gives no Greek equivalent. It is distinct from egersis (excitatio), which rouses an inattentive audience rather than an angry one.
+> Exuscitatio keeps its Latin name. Silva gives no Greek equivalent. It is distinct from egersis (excitatio), which rouses an inattentive audience rather than an angry one.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Shared feeling builds solidarity, and anger is the easiest feeling to share. That is why exuscitatio is powerful and why it can push an audience past what the facts support.
+Shared feeling builds solidarity, and anger is the easiest feeling to share. That is why exuscitatio is powerful and why it can push an audience past what the facts support. The feeling on display also has to look earned. A speaker who seems to be performing anger loses the room.
+
+In workplace writing, exuscitatio belongs in the few messages that must move a group to act, such as a call to fix a safety problem. Pair the feeling with the facts that justify it, and stop where the facts stop.
 
 ## Example: frustration that invites the reader's
 <!-- type: example -->

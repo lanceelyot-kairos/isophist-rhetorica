@@ -40,7 +40,9 @@ reviewed_on:
 ## What apostrophe is
 <!-- type: concept -->
 
-Apostrophe, from the Greek for "turning away," turns the speech from the present audience to someone or something else: an absent person, the dead, an abstraction, an object. Puttenham called it "the turne tale." Silva's example is Antony addressing Caesar's body: "O, pardon me, thou bleeding piece of earth." Because it usually carries strong feeling, it overlaps with exclamation.
+Apostrophe comes from the Greek for "turning away." Its other Greek name is *prosphonesis* and its Latin name is *aversio*. Puttenham called it "the turne tale," and in English it is also called turning aside.
+
+It turns the speech from the present audience to someone or something else: an absent person, the dead, an abstraction, an object. Silva's example is Antony addressing Caesar's body: "O, pardon me, thou bleeding piece of earth." Because it usually carries strong feeling, it overlaps with exclamation.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -56,7 +58,9 @@ Apostrophe, from the Greek for "turning away," turns the speech from the present
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Turning away lets the audience overhear rather than be addressed, and overheard feeling often seems more sincere. In practical writing apostrophe is rare, and when it appears it marks a ceremonial moment: a eulogy, a dedication, a farewell.
+Turning away lets the audience overhear rather than be addressed, and overheard feeling often seems more sincere. It misfires when the occasion has not earned the feeling. An address to an absent person or an abstraction then sounds staged, and the real audience feels shut out.
+
+In practical writing apostrophe is rare, and when it appears it marks a ceremonial moment: a eulogy, a dedication, a farewell. A retirement note that speaks to the retiree for a line or two and then turns back to the team uses it well.
 
 ## Example: turning to an absent listener
 <!-- type: example -->
@@ -68,7 +72,7 @@ The turn away from the present audience lets the speaker say something to the re
 ## Machine rhetorics: register shifts
 <!-- type: machine-rhetorics -->
 
-Models handle apostrophe well in ceremonial genres and can misplace it in practical ones. Asked for a farewell speech, a model may address the retiree directly throughout; asked for a project summary in an elevated tone, it may address "the future" or "our users" in a way that reads as odd in a business document.
+Models handle apostrophe well in ceremonial genres and can misplace it in practical ones. Asked for a farewell speech, a model may address the retiree directly throughout. Asked for a project summary in an elevated tone, it may address "the future" or "our users" in a way that reads as odd in a business document.
 
 **Claim:** Models handle apostrophe well in ceremonial genres and can misplace it in practical ones.
 

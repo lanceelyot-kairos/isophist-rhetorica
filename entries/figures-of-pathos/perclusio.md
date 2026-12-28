@@ -33,7 +33,9 @@ reviewed_on:
 ## What perclusio is
 <!-- type: concept -->
 
-Perclusio is a threat against someone or something: "You can walk on over here, but you won't be walking back." Silva lists it beside [cataplexis](cataplexis.md), which ties the threat to a past offense.
+Perclusio is the figure's Latin name. In English it is simply a threat.
+
+It is a threat against someone or something: "You can walk on over here, but you won't be walking back." Silva lists it beside [cataplexis](cataplexis.md), which ties the threat to a past offense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,12 +49,14 @@ Perclusio is a threat against someone or something: "You can walk on over here, 
 | Related | [Cataplexis](cataplexis.md), [ominatio](ominatio.md) |
 
 > [!note] For Lance
-> Perclusio keeps its Latin name; Silva gives no Greek equivalent.
+> Perclusio keeps its Latin name. Silva gives no Greek equivalent.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A threat can stop an action in the moment and costs trust afterward. It has little place in professional writing, where the same work is done by stating consequences and leaving the menace out.
+A threat can stop an action in the moment and costs trust afterward. Once made, it also has to be carried out, or the next threat counts for nothing.
+
+It has little place in professional writing, where the same work is done by stating consequences and leaving the menace out. A policy notice that says what happens after a missed deadline does the job without making it personal.
 
 ## Example: recognizing a threat in a thread
 <!-- type: example -->

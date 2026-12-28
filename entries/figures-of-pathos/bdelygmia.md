@@ -33,7 +33,11 @@ reviewed_on:
 ## What bdelygmia is
 <!-- type: concept -->
 
-Bdelygmia, Greek for "nausea, disgust," expresses hatred and abhorrence of a person, word or deed. Silva's example is from Shakespeare's *Troilus and Cressida*: "I do hate a proud man, as I do hate the engend'ring of toads." Where [ara](ara.md) curses, bdelygmia recoils; the speaker's disgust is itself the argument. Silva relates it to [apodioxis](../figures-of-refutation/apodioxis.md), the indignant rejection of an argument as absurd.
+Bdelygmia is Greek for "nausea, disgust." Its Latin name is *abominatio*, and in English it is abomination.
+
+It expresses hatred and abhorrence of a person, word or deed. Silva's example is from Shakespeare's *Troilus and Cressida*: "I do hate a proud man, as I do hate the engend'ring of toads."
+
+Where [ara](ara.md) curses, bdelygmia recoils. The speaker's disgust is itself the argument. Silva relates it to [apodioxis](../figures-of-refutation/apodioxis.md), the indignant rejection of an argument as absurd.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +53,9 @@ Bdelygmia, Greek for "nausea, disgust," expresses hatred and abhorrence of a per
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Disgust spreads. An audience that watches a credible speaker recoil from something tends to recoil with them, which makes bdelygmia powerful and easy to abuse against people rather than acts.
+Disgust spreads. An audience that watches a credible speaker recoil from something tends to recoil with them, which makes bdelygmia powerful and easy to abuse against people rather than acts. It misfires when the disgust looks out of scale with its object, and the audience recoils from the speaker instead.
+
+In professional writing, aim it at a practice and never at a colleague or a customer. Disgust at a habit, such as hiding a breaking change deep in a release note, gives the team something to stop doing. Disgust at a person only gives them a grudge.
 
 ## Example: disgust aimed at a practice
 <!-- type: example -->

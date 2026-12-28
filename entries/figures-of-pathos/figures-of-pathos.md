@@ -28,7 +28,11 @@ reviewed_on:
 ## What the figures of pathos are
 <!-- type: concept -->
 
-The figures of pathos are the stylistic means of the appeal to emotion ([pathos](../persuasive-appeals/pathos.md)). [Pathopoeia](pathopoeia.md) is the general name: speech that moves hearers, often by showing the speaker's own feeling. The rest are particular moves. Some exclaim (joy, indignation, grief). Some turn to address someone else, or break off in silence. Some threaten, warn or plead. Some pile up words until the feeling builds.
+The figures of pathos are also called the figures of emotion.
+
+They are the stylistic means of the appeal to emotion ([pathos](../persuasive-appeals/pathos.md)). [Pathopoeia](pathopoeia.md) is the general name: speech that moves hearers, often by showing the speaker's own feeling. The rest are particular moves.
+
+Some exclaim (joy, indignation, grief). Some turn to address someone else, or break off in silence. Some threaten, warn or plead. Some pile up words until the feeling builds.
 
 Silva's grouping also includes figures filed elsewhere in this collection, which are listed below the table.
 
@@ -60,9 +64,9 @@ Silva's grouping also includes figures filed elsewhere in this collection, which
 | [Perclusio](perclusio.md) | A threat |
 | [Descriptio](descriptio.md) | Stub: description of consequences, filed under enargia |
 
-Silva also lists these figures of pathos, filed in other sets here: [conduplicatio](../figures-of-repetition/conduplicatio.md), [diacope](../figures-of-repetition/diacope.md), [epimone](../figures-of-repetition/epimone.md) and [synonymia](../figures-of-repetition/synonymia.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); [egersis](../figures-of-refutation/egersis.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)); and [enargia](../figures-of-description/enargia.md) ([figures of description](../figures-of-description/figures-of-description.md)).
+Silva also lists these figures of pathos, filed in other sets here. [Conduplicatio](../figures-of-repetition/conduplicatio.md), [diacope](../figures-of-repetition/diacope.md), [epimone](../figures-of-repetition/epimone.md) and [synonymia](../figures-of-repetition/synonymia.md) are in the [figures of repetition](../figures-of-repetition/figures-of-repetition.md). [Egersis](../figures-of-refutation/egersis.md) is in the [figures of refutation](../figures-of-refutation/figures-of-refutation.md), and [enargia](../figures-of-description/enargia.md) is in the [figures of description](../figures-of-description/figures-of-description.md).
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -99,7 +103,7 @@ Each figure in this set moves feeling, and each works because the feeling rests 
 ## Machine rhetorics: manufactured feeling
 <!-- type: machine-rhetorics -->
 
-Generated text tends toward two failures with pathos: flat neutrality where feeling is called for, and stock intensity where it is not. Supplying the specific scene, harm or loss, and naming the figure, gives the model something real to shape.
+Generated text tends toward two failures with [pathos](../persuasive-appeals/pathos.md): flat neutrality where feeling is called for, and stock intensity where it is not. Supplying the specific scene, harm or loss, and naming the figure, gives the model something real to shape.
 
 **Claim:** Generated text tends toward two failures with pathos: flat neutrality where feeling is called for, and stock intensity ("truly heartbreaking," "incredibly exciting") where it is not.
 

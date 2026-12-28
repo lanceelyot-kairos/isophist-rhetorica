@@ -33,7 +33,9 @@ reviewed_on:
 ## What inopinatum is
 <!-- type: concept -->
 
-Inopinatum, Latin for "unexpected," expresses the speaker's inability to believe or conceive of something. Silva calls it a kind of faux wondering and a type of [paradox](../figures-of-semantic-inversion/paradox.md), one that works much like [aporia](../figures-of-dialogue/aporia.md) or a rhetorical question ([erotema](../figures-of-refutation/erotema.md)). Its example: "It is unthinkable that this nation could compromise itself so quickly." Melanchthon gives it the names paradoxum and inopinatum. Silva's page sits at a misspelled address, inopinaturm.
+Inopinatum is Latin for "unexpected." Melanchthon gives it the names *paradoxum* and *inopinatum*, and in English it is the wonderer.
+
+It expresses the speaker's inability to believe or conceive of something. Silva calls it a kind of faux wondering and a type of [paradox](../figures-of-semantic-inversion/paradox.md), one that works much like [aporia](../figures-of-dialogue/aporia.md) or a rhetorical question ([erotema](../figures-of-refutation/erotema.md)). Silva's example: "It is unthinkable that this nation could compromise itself so quickly." Silva's page sits at a misspelled address, inopinaturm.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Inopinatum, Latin for "unexpected," expresses the speaker's inability to believe
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Declaring something unthinkable puts it outside the range of acceptable conduct before anyone has argued that it should be. The figure persuades an audience that shares the speaker's norms and sounds naive or theatrical to one that does not.
+Declaring something unthinkable puts it outside the range of acceptable conduct before anyone has argued that it should be. The figure persuades an audience that shares the speaker's norms and sounds naive or theatrical to one that does not. It also shuts down discussion, which can leave a reader feeling handled rather than persuaded.
+
+In workplace writing, calling an option unthinkable works only where the norm behind it is already written down or widely shared, such as a required security review. Where it is not, state the norm and the reason for it instead.
 
 ## Example: disbelief that sets a standard
 <!-- type: example -->

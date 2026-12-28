@@ -33,7 +33,9 @@ reviewed_on:
 ## What adhortatio is
 <!-- type: concept -->
 
-Adhortatio, Latin for "exhortation," is a command, promise or exhortation designed to move someone's consent or desire. Silva gives the definition without an example and links it to prayer and steadfastness figures. Its opposite number is [apagoresis](apagoresis.md), which tries to stop an action rather than start one.
+Adhortatio is Latin for "exhortation." Its Greek counterpart is protrope, and its English name is exhortation.
+
+It is a command, promise or exhortation designed to move someone's consent or desire. Silva gives the definition without an example and links it to prayer and steadfastness figures. Its opposite number is [apagoresis](apagoresis.md), which tries to stop an action rather than start one.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,12 +49,14 @@ Adhortatio, Latin for "exhortation," is a command, promise or exhortation design
 | Related | [Apagoresis](apagoresis.md), [deliberative oratory](../branches-of-oratory/deliberative.md) |
 
 > [!note] For Lance
-> Adhortatio keeps its Latin name; Silva gives no Greek equivalent.
+> Adhortatio keeps its Latin name. Silva gives no Greek equivalent.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Exhortation persuades when it attaches the action to something the audience already wants, and when the promised result is believable. A call to action with no reason is just a command.
+Exhortation persuades when it attaches the action to something the audience already wants, and when the promised result is believable. A call to action with no reason is just a command. It also misfires when the promise is vague or bigger than anyone can deliver. Once readers doubt the reward, they discount the whole request.
+
+In workplace writing, adhortatio closes newsletters, survey requests and internal announcements. Ask for one small, named action and say plainly what the reader gets back for doing it.
 
 ## Example: an exhortation with a promise
 <!-- type: example -->
@@ -68,7 +72,7 @@ Generated calls to action tend to exhort without promising anything specific: "J
 
 **Claim:** Generated calls to action tend to exhort without promising anything specific.
 
-**Grounds:** Adhortatio in its classical form pairs the command with a promise; without one, it is a slogan.
+**Grounds:** Adhortatio in its classical form pairs the command with a promise. Without one, it is a slogan.
 
 The block below applies adhortatio inside a larger prompt that already states the task.
 

@@ -34,7 +34,9 @@ reviewed_on:
 ## What energia is
 <!-- type: concept -->
 
-Energia, from the Greek *energeia*, "activity," is a general term for the energy or vigor of an expression. Silva warns that it is easily confused with [enargia](../figures-of-description/enargia.md), vivid description: energia need not be visual or descriptive. Aristotle used it for language that sets things in motion, especially metaphors that make inanimate things act.
+Energia comes from the Greek *energeia*, "activity," and is also spelled *energeia*. In English it is vigor or energy of expression.
+
+It is a general term for the energy or vigor of an expression. Silva warns that it is easily confused with [enargia](../figures-of-description/enargia.md), vivid description: energia need not be visual or descriptive. Aristotle used it for language that sets things in motion, especially metaphors that make inanimate things act.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,18 @@ Energia, from the Greek *energeia*, "activity," is a general term for the energy
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Vigor comes mostly from verbs. Sentences where things act, in the active voice and the present moment, carry energia; sentences built on nouns and "there is" lose it.
+Vigor comes mostly from verbs. Sentences where things act, in the active voice and the present moment, carry energia. Sentences built on nouns and "there is" lose it. Vigor misfires when every sentence strains for action and the prose starts to sound breathless.
+
+In professional writing, energia usually means putting a person or team in the subject slot and giving them a verb. A status update that says who did what, and when, reads with more energy than one that reports that progress has been made.
 
 ## Example: verbs in place of nouns
 <!-- type: example -->
 
 A project manager's status update reads: "There was a decision made to postpone the rollout due to the identification of performance issues." The sentence is accurate and lifeless. The revision has energia: "We postponed the rollout because the new build loads pages two seconds slower than the old one."
 
-Energia is the vigor of an expression. Here it comes from three changes: a person as subject ("we"), an active verb ("postponed") and a specific fact in place of an abstraction ("two seconds slower" for "performance issues"). The revision is also shorter. Stakeholders who read the first version asked what the issues were; nobody asked after the second.
+Energia is the vigor of an expression. Here it comes from three changes: a person as subject ("we"), an active verb ("postponed") and a specific fact in place of an abstraction ("two seconds slower" for "performance issues"). The revision is also shorter.
+
+Stakeholders who read the first version asked what the issues were. Nobody asked after the second.
 
 ## Machine rhetorics: nominal style
 <!-- type: machine-rhetorics -->

@@ -28,7 +28,9 @@ reviewed_on:
 ## What the figures of time are
 <!-- type: concept -->
 
-Time and timeliness are a general concern of rhetoric, Silva notes. [Kairos](../encompassing-terms/kairos.md) names the opportune moment, Aristotle tied each of the [branches of oratory](../branches-of-oratory/branches-of-oratory.md) to a time (past, present, future), and several progymnasmata take a time or season as subject. Many figures address time directly. This set files the two that Silva lists only here: speaking of the future as present, and naming something by a name it no longer or does not yet have.
+The figures of time are also called the figures of timing.
+
+Time and timeliness are a general concern of rhetoric. [Kairos](../encompassing-terms/kairos.md) names the opportune moment, Aristotle tied each of the [branches of oratory](../branches-of-oratory/branches-of-oratory.md) to a time (past, present, future), and several [progymnasmata](../progymnasmata/progymnasmata.md) take a time or season as subject. Many figures address time directly. This set files the two that Silva lists only here: speaking of the future as present, and naming something by a name it no longer or does not yet have.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -38,12 +40,14 @@ Time and timeliness are a general concern of rhetoric, Silva notes. [Kairos](../
 | [Prolepsis](prolepsis.md) | Speaks of a future thing as already done |
 | [Ampliatio](ampliatio.md) | Uses a name before it applies or after it has stopped applying |
 
-Silva also lists these, filed in other sets here: [chronographia](../figures-of-description/chronographia.md) and [peristasis](../figures-of-description/peristasis.md) ([figures of description](../figures-of-description/figures-of-description.md)); [hysteron proteron](../figures-of-order/hysteron-proteron.md) ([figures of order](../figures-of-order/figures-of-order.md)); and [enallage](../figures-of-grammar/enallage.md) ([figures of grammar](../figures-of-grammar/figures-of-grammar.md)), which can shift a verb's tense.
+Silva also lists these, filed in other sets here. [Chronographia](../figures-of-description/chronographia.md) and [peristasis](../figures-of-description/peristasis.md) are in the [figures of description](../figures-of-description/figures-of-description.md). [Hysteron proteron](../figures-of-order/hysteron-proteron.md) is in the [figures of order](../figures-of-order/figures-of-order.md), and [enallage](../figures-of-grammar/enallage.md), which can shift a verb's tense, is in the [figures of grammar](../figures-of-grammar/figures-of-grammar.md).
 
 ## Using the set today
 <!-- type: principle -->
 
-Figures of time move the audience's sense of when they are. Bringing the future into the present makes an outcome feel settled; keeping an old name keeps an old identity alive. Both work by changing what feels already true.
+Figures of time move the audience's sense of when they are. Bringing the future into the present makes an outcome feel settled. Keeping an old name keeps an old identity alive. Both work by changing what feels already true.
+
+The figures misfire when readers can no longer tell what is current and what is still planned. In launch memos, roadmaps and product names, a plain marker such as a date or a one-line note tells readers where they stand.
 
 ## Example: tense in a launch memo
 <!-- type: example -->
@@ -59,7 +63,7 @@ Tense choices in generated announcements often state planned work as done: "The 
 
 **Claim:** Tense choices in generated announcements often state planned work as done.
 
-**Grounds:** "The new portal gives users..." for a feature still in development is prolepsis by default rather than by choice. Readers act on tense, so it needs checking.
+**Grounds:** "The new portal gives users..." for a feature still in development is [prolepsis](prolepsis.md) by default rather than by choice. Readers act on tense, so it needs checking.
 
 Each member page carries a prompt block that applies its term inside a larger prompt.
 

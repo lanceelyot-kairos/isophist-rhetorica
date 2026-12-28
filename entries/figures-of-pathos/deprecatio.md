@@ -35,7 +35,9 @@ reviewed_on:
 ## What deprecatio is
 <!-- type: concept -->
 
-Deprecatio, Latin for "a praying against," is a prayer against evil, whether against others or oneself, or a plea for an evil to be removed. Silva's example is Christ in Gethsemane: "O my Father, if it be possible, let this cup pass from me." In Cicero and Quintilian, deprecatio is also a legal plea for pardon, where the accused admits the act and asks for mercy rather than defending it. Silva lists no Greek name; it relates the figure to [euche](../figures-of-ethos/euche.md) and [ara](ara.md).
+Deprecatio is Latin for "a praying against." In English it is deprecation or imprecation.
+
+It is a prayer against evil, whether against others or oneself, or a plea for an evil to be removed. Silva's example is Christ in Gethsemane: "O my Father, if it be possible, let this cup pass from me." In Cicero and Quintilian, deprecatio is also a legal plea for pardon, where the accused admits the act and asks for mercy rather than defending it. Silva lists no Greek name and relates the figure to [euche](../figures-of-ethos/euche.md) and [ara](ara.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ Deprecatio, Latin for "a praying against," is a prayer against evil, whether aga
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A plea for removal admits that the evil is real and outside the speaker's control, which makes the speaker sympathetic. In its legal sense it is a last resort: it concedes the case and stakes everything on the judge's mercy.
+A plea for removal admits that the evil is real and outside the speaker's control, which makes the speaker sympathetic. In its legal sense it is a last resort: it concedes the case and stakes everything on the judge's mercy. Used too early, it gives away a case that could have been defended.
+
+At work, the legal sense survives in the apology that admits an error and asks for patience instead of explaining the error away. It works when the admission is complete and the request is specific, such as time to fix the problem.
 
 ## Example: asking for patience while admitting the cost
 <!-- type: example -->

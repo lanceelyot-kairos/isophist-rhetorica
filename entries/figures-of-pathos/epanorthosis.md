@@ -34,7 +34,9 @@ reviewed_on:
 ## What epanorthosis is
 <!-- type: concept -->
 
-Epanorthosis, from the Greek for "setting straight again," amends what was just said to make it stronger: "I am angry, no, I am furious about the delay." Silva treats it as equivalent to *metanoia* and files it with the figures of interruption as well as pathos, since the correction interrupts the sentence.
+Epanorthosis comes from the Greek for "setting straight again." Its other Greek names are *prodiorthosis* and *metanoia*, its Latin names are *correctio* and *praecedens correctio*, and in English it is correction.
+
+It amends what was just said to make it stronger: "I am angry, no, I am furious about the delay." Silva treats it as equivalent to *metanoia* and files it with the [figures of interruption](../figures-of-interruption/figures-of-interruption.md) as well as the figures of pathos, since the correction interrupts the sentence.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,19 +50,23 @@ Epanorthosis, from the Greek for "setting straight again," amends what was just 
 | Related | [Correctio](../figures-of-amplification/correctio.md), [parenthesis](../figures-of-interruption/parenthesis.md) |
 
 > [!note] For Lance
-> Silva gives correctio and metanoia their own pages; for now they are listed as names here, and may get stubs or entries in a later batch.
+> Silva gives correctio and metanoia their own pages. For now they are listed as names here, and may get stubs or entries in a later batch.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Correcting oneself mid-sentence dramatizes the search for the right word, and the second word lands harder for having been reached. It turns into a mannerism when every claim gets upgraded.
+Correcting oneself mid-sentence dramatizes the search for the right word, and the second word lands harder for having been reached. It turns into a mannerism when every claim gets upgraded. Readers also notice when the first word was planted only to be corrected.
+
+In a status update or a short report, use it once, where the corrected word brings in a fact, such as a vague "faster" replaced by the measured time. A correction that only swaps one adjective for a stronger one adds heat without information.
 
 ## Example: a correction that makes the point stronger
 <!-- type: example -->
 
 A data team writes a client update: "The new pipeline is faster. Actually, 'faster' undersells it: reports that took an hour now take four minutes."
 
-Epanorthosis amends what was just said to make it stronger. The correction makes the improvement memorable because the reader experiences the upgrade from "faster" to the real number. Stating "four minutes" alone would have been informative; the self-correction adds a moment of emphasis that a plain statement lacks. Used once in a short update, it works. Used in every paragraph, it would read as a tic.
+Epanorthosis amends what was just said to make it stronger. The correction makes the improvement memorable because the reader experiences the upgrade from "faster" to the real number. Stating "four minutes" alone would have been informative. The self-correction adds a moment of emphasis that a plain statement lacks.
+
+Used once in a short update, it works. Used in every paragraph, it would read as a tic.
 
 ## Machine rhetorics: the "actually" pivot
 <!-- type: machine-rhetorics -->
@@ -69,7 +75,7 @@ The self-correcting pivot ("Actually, let me rephrase that") appears in generate
 
 **Claim:** The self-correcting pivot appears in generated text as a conversational tic more than as epanorthosis.
 
-**Grounds:** The figure works when the correction strengthens the claim with a fact; a pivot that only rephrases adds nothing.
+**Grounds:** The figure works when the correction strengthens the claim with a fact. A pivot that only rephrases adds nothing.
 
 The block below applies epanorthosis inside a larger prompt that already states the task.
 

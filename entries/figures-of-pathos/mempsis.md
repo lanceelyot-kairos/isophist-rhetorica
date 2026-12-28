@@ -33,7 +33,9 @@ reviewed_on:
 ## What mempsis is
 <!-- type: concept -->
 
-Mempsis, Greek for "blame" or "censure," expresses a complaint and asks for help. Silva gives the definition without an example and links it to epideictic oratory, where blame belongs.
+Mempsis is Greek for "blame" or "censure." In English it is complaint.
+
+It expresses a complaint and asks for help. Silva gives the definition without an example and links it to [epideictic oratory](../branches-of-oratory/epideictic.md), where blame belongs.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Mempsis, Greek for "blame" or "censure," expresses a complaint and asks for help
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A complaint that asks for help gives the listener something to do, which makes it easier to answer than a complaint alone. The request has to be concrete enough to act on.
+A complaint that asks for help gives the listener something to do, which makes it easier to answer than a complaint alone. The request has to be concrete enough to act on. A complaint with a vague request, or one aimed at someone who cannot grant it, reads as venting.
+
+In workplace writing, mempsis is the escalation email or the support ticket that names the problem and asks for one specific thing. Send it to the person who can grant the request, and say when it is needed.
 
 ## Example: a complaint that asks for help
 <!-- type: example -->

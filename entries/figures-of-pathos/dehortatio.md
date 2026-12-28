@@ -33,7 +33,9 @@ reviewed_on:
 ## What dehortatio is
 <!-- type: concept -->
 
-Dehortatio, Latin for "dissuasion," urges an audience not to do something. Silva gives only the one-word definition, relates it to [adhortatio](adhortatio.md) (exhortation) and points to [deliberative oratory](../branches-of-oratory/deliberative.md), the branch that argues for or against a future course of action. Dehortatio is half of the deliberative pair, and it usually works by showing the harm, the dishonor or the impossibility of what is proposed.
+Dehortatio is Latin for "dissuasion," which is also its English name.
+
+It urges an audience not to do something. Silva gives only the one-word definition, relates it to [adhortatio](adhortatio.md) (exhortation) and points to [deliberative oratory](../branches-of-oratory/deliberative.md), the branch that argues for or against a future course of action. Dehortatio is half of the deliberative pair, and it usually works by showing the harm, the dishonor or the impossibility of what is proposed.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Dehortatio, Latin for "dissuasion," urges an audience not to do something. Silva
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Dissuasion has an easier job than exhortation, since doing nothing is usually the safer default. It works best when it offers an alternative, so the audience is not left choosing between a bad plan and none.
+Dissuasion has an easier job than exhortation, since doing nothing is usually the safer default. It works best when it offers an alternative, so the audience is not left choosing between a bad plan and none. It misfires when it piles up objections without weighing them, and readers cannot tell which one matters.
+
+In a design review or a reply to a proposal, lead with the strongest reason against the plan and then offer the alternative. A smaller first step often serves, since it lets the person who proposed the plan keep the goal.
 
 ## Example: dissuasion with one decisive reason
 <!-- type: example -->

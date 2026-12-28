@@ -33,7 +33,9 @@ reviewed_on:
 ## What onedismus is
 <!-- type: concept -->
 
-Onedismus, from the Greek *oneidizo*, "to reproach," reproaches someone for impiety or ingratitude. The Latin name is exprobratio. Silva gives only the definition. The figure names a specific failure, a debt of gratitude or duty left unpaid, which separates it from general rebuke such as [epiplexis](epiplexis.md) or complaint such as [mempsis](mempsis.md).
+Onedismus comes from the Greek *oneidizo*, "to reproach." Its Latin name is *exprobratio*, and in English it is reproach.
+
+It reproaches someone for impiety or ingratitude. Silva gives only the definition. The figure names a specific failure, a debt of gratitude or duty left unpaid, which separates it from general rebuke such as [epiplexis](epiplexis.md) or complaint such as [mempsis](mempsis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,6 +52,8 @@ Onedismus, from the Greek *oneidizo*, "to reproach," reproaches someone for impi
 <!-- type: principle -->
 
 Reproach for ingratitude reminds the audience of what was given, which recasts the target's present conduct as a broken obligation. It persuades when the gift is clear and the audience values the relationship, and it sounds petty when the gift was small or long past.
+
+At work, reminding a team or a partner of what they were given, such as extra budget or more time, can recall an obligation they have let slide. Say it once and tie it to a request. Repeated reminders of past favors turn a colleague into a debtor.
 
 ## Example: a reproach with a ledger
 <!-- type: example -->

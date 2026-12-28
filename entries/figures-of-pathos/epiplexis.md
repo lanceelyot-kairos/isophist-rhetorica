@@ -33,7 +33,9 @@ reviewed_on:
 ## What epiplexis is
 <!-- type: concept -->
 
-Epiplexis, from the Greek for "to strike upon," asks questions in order to chide, to grieve or to inveigh. It is a kind of rhetorical question ([erotema](../figures-of-refutation/erotema.md)) whose purpose is reproach or lament rather than inquiry. Silva's example is Job's "Why died I not from the womb?"
+Epiplexis comes from the Greek for "to strike upon." Its Latin name is *increpatio*, and in English it is rebuke.
+
+It asks questions in order to chide, to grieve or to inveigh. It is a kind of rhetorical question ([erotema](../figures-of-refutation/erotema.md)) whose purpose is reproach or lament rather than inquiry. Silva's example is Job's "Why died I not from the womb?"
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,18 @@ Epiplexis, from the Greek for "to strike upon," asks questions in order to chide
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A reproachful question makes the listener supply the answer, and the answer convicts them. That makes epiplexis sharper than a statement, and harder to receive gracefully.
+A reproachful question makes the listener supply the answer, and the answer convicts them. That makes epiplexis sharper than a statement, and harder to receive gracefully. When the listener cannot answer without losing face, the question hardens them instead of moving them.
+
+In workplace writing, a reproachful question in a review comment or an email usually costs more trust than it gains. State the problem and the fix instead, and keep the question for a letter of protest where the edge is the point.
 
 ## Example: a question that rebukes
 <!-- type: example -->
 
 A code review comment reads: "Did anyone run the tests before merging this?" The question is a rebuke, and the author knows it. Epiplexis asks in order to chide, not to learn.
 
-The comment gets the tests fixed and costs some trust. A teammate suggests the plain statement instead: "The tests fail on this branch; let's fix them before merging. The failing test is in billing_spec, line 42." The statement gives the same information, plus the location, without the edge. Epiplexis has its place, in a speech or a letter of protest, but in a code review it reads as contempt.
+The comment gets the tests fixed and costs some trust. A teammate suggests the plain statement instead: "The tests fail on this branch. Let's fix them before merging. The failing test is in billing_spec, line 42." The statement gives the same information, plus the location, without the edge.
+
+Epiplexis has its place, in a speech or a letter of protest, but in a code review it reads as contempt.
 
 ## Machine rhetorics: flagging rebuking questions
 <!-- type: machine-rhetorics -->

@@ -33,7 +33,9 @@ reviewed_on:
 ## What adynaton is
 <!-- type: concept -->
 
-Adynaton, from the Greek for "powerless," declares something impossible, usually through an exaggerated comparison: Shakespeare's "I will sooner have a beard grow in the palm of my hand." It can also declare that something cannot be expressed: Othello's "I cannot speak enough of this content." In that second sense it is close to [aposiopesis](aposiopesis.md).
+Adynaton comes from the Greek for "powerless." Its Latin name is *impossibilia*, and in English it is called impossibility.
+
+It declares something impossible, usually through an exaggerated comparison: Shakespeare's "I will sooner have a beard grow in the palm of my hand." It can also declare that something cannot be expressed: Othello's "I cannot speak enough of this content." In that second sense it is close to [aposiopesis](aposiopesis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,18 @@ Adynaton, from the Greek for "powerless," declares something impossible, usually
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Adynaton is [hyperbole](../figures-of-amplification/hyperbole.md) aimed at possibility. It works as emphasis among people who share the joke. In a document someone might act on, it can be read literally, or read as a refusal to engage.
+Adynaton is [hyperbole](../figures-of-amplification/hyperbole.md) aimed at possibility. It works as emphasis among people who share the joke, because the impossible image shows how strongly the speaker feels without pretending to measure anything. In a document someone might act on, it can be read literally, or read as a refusal to engage.
+
+At work, adynaton belongs in channels where colleagues already know the speaker's tone. When the same judgment goes to a manager or a client, swap the impossible image for an estimate and the reason behind it.
 
 ## Example: an impossibility among colleagues
 <!-- type: example -->
 
 In the team chat, an engineer writes: "That migration will finish on time when pigs fly." Everyone laughs, because everyone has seen the plan. Adynaton declares something impossible through an exaggerated comparison, and among colleagues it is a quick, shared judgment.
 
-The trouble comes if the judgment needs to travel. In the weekly status report to the director, "when pigs fly" would be useless: it signals doubt without giving a reason or an alternative. The status report converts the adynaton into an estimate: "At current pace the migration finishes in week 14, not week 10. The main risk is the 300 pages that still need manual review." The feeling stays in the chat; the facts go up the chain.
+The trouble comes if the judgment needs to travel. In the weekly status report to the director, "when pigs fly" would be useless: it signals doubt without giving a reason or an alternative.
+
+The status report converts the adynaton into an estimate: "At current pace the migration finishes in week 14, not week 10. The main risk is the 300 pages that still need manual review." The feeling stays in the chat. The facts go up the chain.
 
 ## Machine rhetorics: the inexpressibility topos
 <!-- type: machine-rhetorics -->
@@ -66,7 +72,7 @@ The trouble comes if the judgment needs to travel. In the weekly status report t
 
 **Claim:** "Words cannot express" is a common opener in generated speeches and tributes, which makes the second sense of adynaton a recognizable tell.
 
-**Grounds:** The phrase appears so often that it no longer signals feeling; a specific detail does the work instead.
+**Grounds:** The phrase appears so often that it no longer signals feeling. A specific detail does the work instead.
 
 The block below applies adynaton inside a larger prompt that already states the task.
 

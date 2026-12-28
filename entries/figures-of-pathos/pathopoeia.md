@@ -36,7 +36,9 @@ reviewed_on:
 ## What pathopoeia is
 <!-- type: concept -->
 
-Pathopoeia, from the Greek *pathos*, "feeling," and *poiia*, "making," is the general term for speech that moves hearers. Often the speaker shows their own feeling first, which is [exuscitatio](exuscitatio.md). Melanchthon adds that the effect comes from naming moving circumstances: the time, the person's age or sex, the place. Silva's example is Jeremiah's wish that his eyes were a fountain of tears for the slain.
+Pathopoeia comes from the Greek *pathos*, "feeling," and *poiia*, "making." It is also spelled *pathopeia*. Its Latin names are *adfectus* and *affectus expressio*, and in English it is the description of feelings.
+
+It is the general term for speech that moves hearers. Often the speaker shows their own feeling first, which is [exuscitatio](exuscitatio.md). Melanchthon adds that the effect comes from naming moving circumstances: the time, the person's age or sex, the place. Silva's example is Jeremiah's wish that his eyes were a fountain of tears for the slain.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Pathopoeia, from the Greek *pathos*, "feeling," and *poiia*, "making," is the ge
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Feeling spreads from speaker to audience when it seems earned by the situation. Melanchthon's point about circumstances is the practical one: emotion is moved by specifics (who, when, where), not by announcing that something is sad.
+Feeling spreads from speaker to audience when it seems earned by the situation. Melanchthon's point about circumstances is the practical one: emotion is moved by specifics (who, when, where), not by announcing that something is sad. Pathopoeia misfires when the feeling outruns the facts and the audience starts to resist being moved.
+
+In a fundraising letter, an incident review or a patient letter, give the circumstances and let readers feel their weight. A single named person in a specific place usually does more than a paragraph of adjectives.
 
 ## Example: one scene that moves
 <!-- type: example -->
@@ -68,7 +72,7 @@ Generated appeals tend to announce emotion ("this heartbreaking situation") rath
 
 **Claim:** Generated appeals tend to announce emotion rather than build it from circumstances.
 
-**Grounds:** Melanchthon's advice was to build feeling from circumstances; naming the feeling does not produce it.
+**Grounds:** Melanchthon's advice was to build feeling from circumstances. Naming the feeling does not produce it.
 
 The block below applies pathopoeia inside a larger prompt that already states the task.
 

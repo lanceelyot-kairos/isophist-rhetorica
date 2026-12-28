@@ -33,7 +33,9 @@ reviewed_on:
 ## What paraenesis is
 <!-- type: concept -->
 
-Paraenesis, Greek for "exhortation, recommendation," is a warning of impending evil. Its Latin names are admonitio and sapientia. Silva relates it to [ominatio](ominatio.md), the prophecy of evil, and to the topic of testimony from the supernatural (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Ominatio foretells, while paraenesis warns so that the evil can be avoided; the warning implies a course of action.
+Paraenesis is Greek for "exhortation, recommendation." Its Latin names are *admonitio* and *sapientia*, and in English it is warning or admonition.
+
+It is a warning of impending evil. Silva relates it to [ominatio](ominatio.md), the prophecy of evil, and to the topic of [testimony](../topics-of-invention/topic-testimony.md) from the supernatural (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Ominatio foretells, while paraenesis warns so that the evil can be avoided. The warning implies a course of action.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,12 +51,14 @@ Paraenesis, Greek for "exhortation, recommendation," is a warning of impending e
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A warning persuades in proportion to the audience's trust in the speaker's foresight and the plausibility of the harm. Warnings that never come true wear out the speaker's credit for the next one.
+A warning persuades in proportion to the audience's trust in the speaker's foresight and the plausibility of the harm. Warnings that never come true wear out the speaker's credit for the next one. A warning also works better when it names the step that avoids the harm, since fear with no way out tends to freeze people.
+
+In workplace writing, paraenesis is the security advisory or the deadline notice. State the harm, the date and the fix, in that order, and make the fix as easy to start as you can.
 
 ## Example: a warning that names the harm and the date
 <!-- type: example -->
 
-A security team sends an advisory: "If the certificate is not renewed by Friday, every client app will refuse to connect on Monday. Renewal takes ten minutes; the steps are linked below."
+A security team sends an advisory: "If the certificate is not renewed by Friday, every client app will refuse to connect on Monday. Renewal takes ten minutes. The steps are linked below."
 
 Paraenesis warns of impending evil. This warning names the harm, the date and the fix, and the fix is small, which makes acting on the warning easy. The certificate is renewed Wednesday. A hedged warning, "Expiring certificates may cause connectivity issues," would have sounded routine and been ignored until Monday.
 
