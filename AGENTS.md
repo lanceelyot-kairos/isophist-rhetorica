@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for any AI agent working in this repository. Read this file first, then `HANDOFF.md` and the newest lines of `log.md`.
+Instructions for any AI agent working in this repository. Read this file first, then `STYLE.md`, `HANDOFF.md` and the newest lines of `log.md`.
 
 > **Two warnings before anything else.**
 > 1. **Wait for Lance's say before every next stage.** Propose, show, stop. Finishing one tree is not permission to start the next.
@@ -30,6 +30,7 @@ The repository is public on GitHub only if Lance makes it so. Write every entry 
 | `index.md` | Home page: table of contents plus context | Edit by hand, except the contents block, which `build_index.py` writes |
 | `information-types.md` | Public page explaining how the collection uses information types | Edit by hand; keep in step with `_models/` |
 | `_config.yml` | GitHub Pages settings and exclude list | Add any new agent or tooling file at the root to `exclude` |
+| `STYLE.md` | How entries are written: sentences, openings, paragraphs, names, links, examples, sources | Every entry edit and every review follows it |
 | `TASKS.md` | Open work, in Lance's order | |
 | `HANDOFF.md` | Current state and decisions so far | Update at the end of each session |
 | `log.md` | Append-only, one line per operation | Newest at the bottom |
@@ -103,6 +104,9 @@ Skills Lance uses elsewhere that apply here, when the agent has them:
 **Log each review day in `review-log/`.**
 (Added 2026-12-22, Lance.) `review-log/` holds one file per review day, named `YYYY-MM-DD.md`. Whoever applies a review's changes updates that day's file, including its status line.
 
+**Follow `STYLE.md` on every entry you write or edit.**
+(Added 2026-12-28, Lance: extract the principles behind his review edits and apply them to all entries.) `STYLE.md` collects the rules his edits imply. When a review edit implies a new rule, add it to `STYLE.md` with its date in the same commit.
+
 **Write in Lance's style.**
 (Added 2026-12-16.) Sentence-case headings. Bullets only for short items; use tables for longer comparable items. Vary sentence structure. Avoid AI-tell words (delve, crucial, robust, seamless, tapestry, landscape) and stock phrases ("it's important to note"). AI does not "think"; content "shapes" models rather than "training" them. Let facts carry the weight.
 
@@ -119,12 +123,12 @@ Agents work on a branch or directly on `main` as Lance directs, in small commits
 ## Every session
 
 At the start:
-1. Read this file, `HANDOFF.md`, the newest lines of `log.md` and `TASKS.md`.
+1. Read this file, `STYLE.md`, `HANDOFF.md`, the newest lines of `log.md` and `TASKS.md`.
 2. Check which stage Lance last approved. Work only inside it.
 3. Match the request against the skills table above and load any skill that fits.
 
 When writing or changing entries:
-4. Copy `_templates/term-entry.md`, fill every required field, and type each part with the Decision Guide.
+4. Copy `_templates/term-entry.md`, fill every required field, and type each part with the Decision Guide. Write and edit to `STYLE.md`.
 5. Convert any `[[id]]` body links with `python3 _tools/wikilinks_to_md.py`, then run `python3 _tools/lint.py`. Fix errors; report warnings you leave.
 6. Run `python3 _tools/build_index.py`.
 7. Run `ai-slop-check` on new prose if you have it.

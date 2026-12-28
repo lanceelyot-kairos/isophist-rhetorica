@@ -10,6 +10,7 @@ exclude:
   - CLAUDE.md
   - TASKS.md
   - HANDOFF.md
+  - STYLE.md
   - log.md
   - review-log
   - README.md

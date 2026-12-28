@@ -36,7 +36,7 @@ The **machine rhetorics** part asks how the term bears on writing with and for A
 
 ## Stable and disputed material
 
-Most of what an entry says is settled: the Greek name of an exercise, the order of its steps, the handbook it comes from. That material uses the five types. Where an entry takes a position a reasonable reader could reject, it says so, either with the argument tags above or by opening the sentence with "Our reading." The point is to keep what sources say apart from what this collection makes of them.
+Most of what an entry says is settled: the Greek name of an exercise, the order of its steps, the handbook it comes from. That material uses the five types. Where an entry takes a position a reasonable reader could reject, it says so with the argument tags above. The point is to keep what is settled apart from what a reasonable reader could dispute.
 
 > [!note] For Lance
 > This page is a first draft in a neutral voice. You may want to rewrite it in your own voice, link to your writing on information types, or name the cognitive argument you are developing.

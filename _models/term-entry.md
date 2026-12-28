@@ -55,6 +55,6 @@ Write the heading as a phrase a reader would recognize, specific to the term whe
 
 **Example.** Examples come from professional and digital writing. A classical example from a primary source may be cited by name in the Sources part; it is not reproduced at length.
 
-**Machine rhetorics.** This part says how the term bears on writing with and for AI systems. Statements about how AI systems behave are usually disputed, so they carry bold argument tags (**Claim:**, **Grounds:**, **Qualifier:**). Advice the reader can follow goes in a `> [!principle]` callout; a prompt pattern the reader can run goes in a `> [!task]` callout.
+**Machine rhetorics.** This part says how the term bears on writing with and for AI systems. Statements about how AI systems behave are usually disputed, so they carry bold argument tags (**Claim:**, **Grounds:**, **Qualifier:**). The part gives a worked example of a model's output and a prompt block that applies the term, with `## Principle:` and `## Reference:` sections inside a fenced block. See `STYLE.md`.
 
-**Our reading.** Where the entry offers the collection's own interpretation rather than what a source says, open the sentence with "Our reading:".
+**No labels on our own material.** The collection's own interpretation carries no label ("Our reading" was retired on 2026-12-21). Disputed statements use argument tags. See `STYLE.md`.
