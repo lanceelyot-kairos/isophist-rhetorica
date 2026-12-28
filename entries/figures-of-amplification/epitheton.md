@@ -36,7 +36,9 @@ reviewed_on:
 ## What epitheton is
 <!-- type: concept -->
 
-Epitheton, from the Greek *epithetos*, "placed upon, added," attributes a quality or description to a person or thing, sometimes by a single adjective and sometimes by a descriptive or metaphorical apposition. Silva notes that if the description replaces the name rather than accompanying it, it becomes [antonomasia](../figures-of-substitution/antonomasia.md) or [periphrasis](../figures-of-definition/periphrasis.md). Quintilian says the epithet is stronger when metaphorical, as in "unfettered joy." Oral poetry uses fixed epithets such as "rosy-fingered dawn" and "swift-footed Achilles."
+Epitheton comes from the Greek *epithetos*, "placed upon, added." Its Latin names are *appositum* and *sequens*, and in English it is the epithet, the qualifier or the figure of attribution.
+
+It attributes a quality or description to a person or thing, sometimes by a single adjective and sometimes by a descriptive or metaphorical apposition. If the description replaces the name rather than accompanying it, it becomes [antonomasia](../figures-of-substitution/antonomasia.md) or [periphrasis](../figures-of-definition/periphrasis.md). Quintilian says the epithet is stronger when metaphorical, as in "unfettered joy." Oral poetry uses fixed epithets such as "rosy-fingered dawn" and "swift-footed Achilles."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Epitheton, from the Greek *epithetos*, "placed upon, added," attributes a qualit
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A well-chosen epithet adds an argument to a noun: "unfettered joy" claims something "joy" does not. Too many epithets dilute each other, and fixed epithets become invisible through repetition.
+A well-chosen epithet adds an argument to a noun: "unfettered joy" claims something "joy" does not. Too many epithets dilute each other, and fixed epithets become invisible through repetition. An epithet also misfires when the text never backs the claim it makes.
+
+On a product page, in a proposal or in a review, choose one epithet that makes a checkable claim and put the evidence in the next sentence. Cut the adjectives any competitor could use.
 
 ## Example: an epithet the text can back
 <!-- type: example -->

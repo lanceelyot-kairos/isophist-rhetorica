@@ -33,7 +33,9 @@ reviewed_on:
 ## What epexegesis is
 <!-- type: concept -->
 
-Epexegesis, from the Greek for "explaining in addition," interprets what one has just said, a kind of self-glossing usually signaled by "that is to say." Silva's example coins a phrase ("the bamboo curtain") and immediately explains it.
+Epexegesis comes from the Greek for "explaining in addition." Its English name is explanation.
+
+It interprets what one has just said, a kind of self-glossing usually signaled by "that is to say." Silva's example coins a phrase ("the bamboo curtain") and immediately explains it.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,20 @@ Epexegesis, from the Greek for "explaining in addition," interprets what one has
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Explaining a term on the spot keeps a reader from stalling on it. In technical writing, epexegesis is how jargon gets defined without a glossary. It condescends when the term needed no explanation.
+Explaining a term on the spot keeps a reader from stalling on it. It condescends when the term needed no explanation, and it confuses when the gloss is harder to follow than the term.
+
+In technical writing, epexegesis is how jargon gets defined without a glossary. With mixed readers, gloss a term by what the reader can do or will see, and give specialists their detail in a separate sentence.
 
 ## Example: a gloss for mixed readers
 <!-- type: example -->
 
-A software company's release notes go to both IT administrators and end users. One release adds single sign-on. The draft says: "This release adds SSO via SAML 2.0." Administrators know exactly what that means. Half the end users do not.
+A software company's release notes go to both IT administrators and end users. One release adds single sign-on. The draft says: "This release adds SSO via SAML 2.0."
 
-The writer adds epexegesis: "This release adds SSO, that is, the option to sign in with your company account instead of a separate password. Administrators can enable it under Security (SAML 2.0 supported)." The gloss follows the acronym and says what it means for the user; the technical detail moves to a sentence addressed to the people who need it. Neither reader is slowed down much, and each gets the part that matters to them.
+Administrators know exactly what that means. Half the end users do not.
+
+The writer adds epexegesis: "This release adds SSO, that is, the option to sign in with your company account instead of a separate password. Administrators can enable it under Security (SAML 2.0 supported)."
+
+The gloss follows the acronym and says what it means for the user. The technical detail moves to a sentence addressed to the people who need it. Neither reader is slowed down much, and each gets the part that matters to them.
 
 ## Machine rhetorics: glossing the obvious
 <!-- type: machine-rhetorics -->

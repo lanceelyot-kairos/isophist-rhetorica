@@ -35,7 +35,9 @@ reviewed_on:
 ## What metastasis is
 <!-- type: concept -->
 
-Metastasis, from Greek words meaning "beyond" and "placing," denies an opponent's arguments and turns them back against the opponent. Puttenham called it "the flitting figure" or "the remove." Where [anticategoria](anticategoria.md) turns back a charge, metastasis turns back an argument.
+Metastasis comes from Greek words meaning "beyond" and "placing." Its Latin name is *transmotio*, and Puttenham called it "the flitting figure" or "the remove."
+
+It denies an opponent's arguments and turns them back against the opponent. Where [anticategoria](anticategoria.md) turns back a charge, metastasis turns back an argument.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ Metastasis, from Greek words meaning "beyond" and "placing," denies an opponent'
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Turning an argument around persuades when the same reasoning really does apply to the other side. A forced reversal looks like a debating trick.
+Turning an argument around persuades when the same reasoning really does apply to the other side. A forced reversal looks like a debating trick. The turn holds only when it rests on facts the other side cannot dispute.
+
+In a budget debate or a review of a stalled project, check whether the evidence offered against you points to an earlier cause. If it does, bring the records that show that cause and say what follows from it.
 
 ## Example: turning the argument back
 <!-- type: example -->

@@ -33,7 +33,9 @@ reviewed_on:
 ## What accismus is
 <!-- type: concept -->
 
-Accismus, Greek for "coyness" or "affectation," is a feigned refusal of something one earnestly wants. The refusal performs modesty while leaving room to accept.
+Accismus comes from the Greek for "coyness" or "affectation." In English it is called apparent refusal.
+
+It is a feigned refusal of something one earnestly wants. The refusal performs modesty while leaving room to accept.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Accismus, Greek for "coyness" or "affectation," is a feigned refusal of somethin
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A light accismus can be gracious in social settings. In professional writing it reads as insincere and wastes a round of messages.
+A light accismus can be gracious in social settings. It works only when everyone present knows the refusal is a performance, and it misfires when a listener takes it at face value.
+
+In professional writing it reads as insincere and wastes a round of messages. When you want an assignment, say so, and let the modesty show in how you describe the plan.
 
 ## Example: a refusal that means yes
 <!-- type: example -->

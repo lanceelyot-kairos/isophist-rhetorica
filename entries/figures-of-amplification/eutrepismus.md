@@ -33,7 +33,9 @@ reviewed_on:
 ## What eutrepismus is
 <!-- type: concept -->
 
-Eutrepismus, from the Greek for "well-turning," numbers and orders the parts under consideration: "First, are diplomatic options exhausted? Second, can we isolate the enemy? Third, would a siege work?" Silva files it with the figures of division, order and amplification.
+Eutrepismus comes from the Greek for "well-turning." Its Latin name is *ordinatio*, and in English it is ordering.
+
+It numbers and orders the parts under consideration: "First, are diplomatic options exhausted? Second, can we isolate the enemy? Third, would a siege work?" Silva files it with the [figures of division](../figures-of-division/figures-of-division.md), [order](../figures-of-order/figures-of-order.md) and [amplification](figures-of-amplification.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,16 @@ Eutrepismus, from the Greek for "well-turning," numbers and orders the parts und
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Numbering tells the reader how many parts to expect and where they are, which lowers the effort of following an argument. It is one of the most transferable figures in workplace writing. It misfires when the numbers impose an order the content does not have.
+Numbering tells the reader how many parts to expect and where they are, which lowers the effort of following an argument. It misfires when the numbers impose an order the content does not have, or when they break connected reasoning into fragments.
+
+It is one of the most transferable figures in workplace writing. In a memo or proposal, number only the parts that decide the question, and answer them in the order you announced.
 
 ## Example: a memo with its parts numbered
 <!-- type: example -->
 
-An IT director has to recommend whether to renew a contract with a cloud vendor. The memo's second paragraph reads: "Three questions decide this. First, can the vendor pass our new security review? Second, does the price hold for three years? Third, can we leave without losing our data?" Each later section answers one question in order, with the evidence.
+An IT director has to recommend whether to renew a contract with a cloud vendor. The memo's second paragraph reads: "Three questions decide this. First, can the vendor pass our new security review? Second, does the price hold for three years? Third, can we leave without losing our data?"
 
-The reader knows the shape of the memo from its second sentence, can skip to the question that worries them, and can check at the end whether all three were answered. The numbering works because the parts are truly parallel and countable. Each is a condition for renewal, and failing any one changes the recommendation.
+Each later section answers one question in order, with the evidence. The reader knows the shape of the memo from its second sentence, can skip to the question that worries them, and can check at the end whether all three were answered. The numbering works because the parts are truly parallel and countable. Each is a condition for renewal, and failing any one changes the recommendation.
 
 ## Machine rhetorics: numbered everything
 <!-- type: machine-rhetorics -->

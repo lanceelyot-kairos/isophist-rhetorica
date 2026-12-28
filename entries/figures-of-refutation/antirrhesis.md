@@ -33,7 +33,9 @@ reviewed_on:
 ## What antirrhesis is
 <!-- type: concept -->
 
-Antirrhesis, from Greek words for "against" and "speech," rejects someone's opinion or authority and reproaches it at the same time. It attacks the standing of the source as well as the claim.
+Antirrhesis comes from Greek words for "against" and "speech."
+
+It rejects someone's opinion or authority and reproaches it at the same time. It attacks the standing of the source as well as the claim.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Antirrhesis, from Greek words for "against" and "speech," rejects someone's opin
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Antirrhesis can be justified when a source's authority is the real issue. Used as a substitute for answering the claim, it becomes an ad hominem attack.
+Antirrhesis can be justified when a source's authority is the real issue. Used as a substitute for answering the claim, it becomes an ad hominem attack. It holds up when the objection names something specific about the source, such as who paid for it or how its sample was chosen.
+
+When a vendor report or an outside study is driving a decision, say plainly what limits its authority and then propose a test with your own data. That keeps the reproach tied to evidence.
 
 ## Example: rejecting a source and its authority
 <!-- type: example -->

@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[paradiastole]]", "[[horismus]]"]
+related: ["[[paradiastole]]", "[[horismus]]", "[[topic-notation]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What aphorismus is
 <!-- type: concept -->
 
-Aphorismus, Greek for "a distinction, definition," calls into question the proper use of a word. Silva's example is Richard II, who asks how anyone can call him a king when "I live with bread like you, feel want, taste grief, need friends." Silva relates it to the topic of notation and conjugates, which argues from names and their forms (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Aphorismus refutes by attacking the label rather than the claim.
+Aphorismus comes from the Greek for "a distinction, definition." In English it can be called questioning a word.
+
+It calls into question the proper use of a word. Silva's example is Richard II, who asks how anyone can call him a king when "I live with bread like you, feel want, taste grief, need friends." Silva relates it to the [topic of notation and conjugates](../topics-of-invention/topic-notation.md), which argues from names and their forms (see [topics of invention](../topics-of-invention/topics-of-invention.md)). Aphorismus refutes by attacking the label rather than the claim.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Aphorismus, Greek for "a distinction, definition," calls into question the prope
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Words carry claims inside them. Questioning whether a word fits can undo an argument that depended on the word's connotations without engaging its other premises.
+Words carry claims inside them. Questioning whether a word fits can undo an argument that depended on the word's connotations without engaging its other premises. It misfires when the challenge is a quibble over a word that carries no weight in the argument, which reads as evasion.
+
+In planning meetings and status reports, watch for labels such as "quick," "minor" or "simple" that let a change skip a step. Ask what the word claims and whether the facts support it.
 
 ## Example: questioning the word itself
 <!-- type: example -->

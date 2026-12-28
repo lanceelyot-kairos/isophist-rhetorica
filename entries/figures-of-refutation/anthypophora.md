@@ -38,7 +38,9 @@ reviewed_on:
 ## What anthypophora is
 <!-- type: concept -->
 
-Anthypophora is reasoning aloud: asking a question and answering it at once, or raising an imagined objection and settling it. It can also ask the audience or opponent what could be said, which brings in [anacoenosis](../figures-of-dialogue/anacoenosis.md). Puttenham called it the "figure of responce."
+Anthypophora is also called hypophora or antiphora, and its Latin names are *subjectio*, *rogatio* and *contradictio*. Puttenham called it the "figure of responce."
+
+It is reasoning aloud: asking a question and answering it at once, or raising an imagined objection and settling it. It can also ask the audience or opponent what could be said, which brings in [anacoenosis](../figures-of-dialogue/anacoenosis.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,12 +56,14 @@ Anthypophora is reasoning aloud: asking a question and answering it at once, or 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Anthypophora works when the question is one readers actually have. Invented questions that no reader would ask make the text feel staged.
+Anthypophora works when the question is one readers actually have. Invented questions that no reader would ask make the text feel staged. It also stalls when the answer is slow to arrive or carries no information, so the question only delays the reader.
+
+In help articles, FAQs and proposals, take the questions from support logs, interviews or past objections. Ask each one in the reader's words and answer it in the next sentence, short answer first.
 
 ## Example: the reader's question, asked and answered
 <!-- type: example -->
 
-A help article for a cloud storage service opens a section with anthypophora: "Will I lose my files when I switch plans? No. Your files stay where they are; only your storage limit changes. If you move to a smaller plan and are over the new limit, you can still read and download everything, but you can't upload until you're under it."
+A help article for a cloud storage service opens a section with anthypophora: "Will I lose my files when I switch plans? No. Your files stay where they are. Only your storage limit changes. If you move to a smaller plan and are over the new limit, you can still read and download everything, but you can't upload until you're under it."
 
 The article asks the reader's own question and answers it at once, starting with the one-word answer. It works because the question is real: support logs show it is the most common worry about downgrading. The answer covers the edge case the reader would ask about next.
 

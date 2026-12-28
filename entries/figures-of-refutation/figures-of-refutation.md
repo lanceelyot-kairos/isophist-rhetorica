@@ -28,7 +28,7 @@ reviewed_on:
 ## What the figures of refutation are
 <!-- type: concept -->
 
-The figures of refutation answer an opponent. They belong especially to the [refutatio](../parts-of-an-oration/refutatio.md), the part of an oration that deals with counterarguments, and to the progymnasma of refutation. Some reject an argument outright, some turn it back on its maker, some anticipate it before it is raised, and some admit a charge but excuse it.
+The figures of refutation answer an opponent. They belong especially to the [refutatio](../parts-of-an-oration/refutatio.md), the part of an oration that deals with counterarguments, and to the [progymnasma of refutation](../progymnasmata/progymnasma-refutation.md). Some reject an argument outright, some turn it back on its maker, some anticipate it before it is raised, and some admit a charge but excuse it.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -43,7 +43,7 @@ The figures of refutation answer an opponent. They belong especially to the [ref
 | Questioning and understating | [Erotema](erotema.md), [litotes](litotes.md) |
 | Managing the audience or oneself | [Egersis](egersis.md) (Latin excitatio, see [excitatio](excitatio.md)), [accismus](accismus.md) |
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -55,7 +55,9 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-Refutation persuades onlookers more than opponents. In professional writing the most useful of these figures are procatalepsis and anthypophora, which deal with objections calmly; the ridiculing and counter-accusing figures carry more risk to the writer's ethos.
+Refutation persuades onlookers more than opponents. It works when it answers the objections people actually hold, with evidence, and misfires when it knocks down objections nobody raised.
+
+In professional writing the most useful of these figures are [procatalepsis](procatalepsis.md) and [anthypophora](anthypophora.md), which deal with objections calmly. The ridiculing and counter-accusing figures carry more risk to the writer's [ethos](../persuasive-appeals/ethos.md).
 
 ## Example: answering objections in a proposal
 <!-- type: example -->

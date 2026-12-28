@@ -15,7 +15,7 @@ date_drafted: 2026-12-17
 
 # Excursus
 
-Excursus, Latin for "a running out," is a digression. Silva relates it to digressio and parecbasis and cites Quintilian 4.3.12.
+Excursus, Latin for "a running out," is a digression. Silva relates it to [digressio](digressio.md) and [parecbasis](../figures-of-order/parecbasis.md) and cites Quintilian 4.3.12.
 
 See **[digressio](digressio.md)** for the full entry.
 

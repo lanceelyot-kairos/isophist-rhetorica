@@ -37,7 +37,9 @@ reviewed_on:
 ## What litotes is
 <!-- type: concept -->
 
-Litotes, from Greek for "plain" or "small," is deliberate understatement, often by denying the opposite: "not bad," "no small feat." The *Rhetorica ad Herennium* recommends it for modesty, downplaying one's own achievements to win the audience's goodwill ([ethos](../persuasive-appeals/ethos.md)). Puttenham called it "the moderatour."
+Litotes comes from the Greek for "plain" or "small." It is also called antenantiosis, its Latin names are *diminutio* and *extenuatio*, and Puttenham called it "the moderatour."
+
+It is deliberate understatement, often by denying the opposite: "not bad," "no small feat." The *Rhetorica ad Herennium* recommends it for modesty, downplaying one's own achievements to win the audience's goodwill ([ethos](../persuasive-appeals/ethos.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Litotes, from Greek for "plain" or "small," is deliberate understatement, often 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Litotes signals confidence and restraint. It misfires when readers take the understatement literally, which is a real risk in international or translated contexts.
+Litotes signals confidence and restraint. It misfires when readers take the understatement literally, which is a real risk in international or translated contexts. It also misfires when the understatement is so mild that it reads as faint praise.
+
+In a project update or a recommendation, litotes lets a writer claim a hard result without boasting, as long as the details that follow show how hard it was. For readers working in a second language, or for text that will be translated, state the result directly.
 
 ## Example: understatement that lets the result speak
 <!-- type: example -->

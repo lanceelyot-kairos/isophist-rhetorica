@@ -33,7 +33,9 @@ reviewed_on:
 ## What medela is
 <!-- type: concept -->
 
-Medela, Latin for "healing" or "remedy," applies when a friend's faults can be neither denied nor defended: the speaker seeks to heal them with good words instead. It concedes the fault and changes the subject to repair.
+Medela comes from the Latin for "healing" or "remedy." In English it is called healing.
+
+It applies when a friend's faults can be neither denied nor defended: the speaker seeks to heal them with good words instead. It concedes the fault and changes the subject to repair.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Medela, Latin for "healing" or "remedy," applies when a friend's faults can be n
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Medela works when the audience values the relationship and the fault is real but forgivable. It fails if it looks like covering for someone.
+Medela works when the audience values the relationship and the fault is real but forgivable. It fails if it looks like covering for someone. It also fails when the good words come before the fault is named, since the praise then reads as a way of not saying it.
+
+In a retrospective or a message about a colleague's mistake, state the fault plainly in one sentence. Then turn to the remedy already in place and to the person's standing on the team.
 
 ## Example: healing a colleague's mistake with good words
 <!-- type: example -->

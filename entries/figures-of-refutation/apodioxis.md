@@ -34,7 +34,9 @@ reviewed_on:
 ## What apodioxis is
 <!-- type: concept -->
 
-Apodioxis, Greek for "a chasing away," rejects an argument or proposal as impertinent, needless, absurd, false or wicked. It dismisses rather than engages.
+Apodioxis comes from the Greek for "a chasing away." Its Latin names are *abominatio*, *detestatio* and *rejectio*.
+
+It rejects an argument or proposal as impertinent, needless, absurd, false or wicked. It dismisses rather than engages.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Apodioxis, Greek for "a chasing away," rejects an argument or proposal as impert
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Outright rejection persuades only when the audience already sees the argument as weak. Otherwise it looks like avoidance, and a sentence of reasons does more.
+Outright rejection persuades only when the audience already sees the argument as weak. Otherwise it looks like avoidance, and a sentence of reasons does more. A rejection that gives one reason and an alternative closes the matter without seeming to dodge it.
+
+When declining a feature request, a proposal or a vendor's offer, say no in the first sentence, give the reason in the next and name what you will do instead. A vague "we'll consider it" keeps a dead request alive.
 
 ## Example: rejecting a request with a reason
 <!-- type: example -->

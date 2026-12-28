@@ -34,7 +34,9 @@ reviewed_on:
 ## What emphasis is
 <!-- type: concept -->
 
-Emphasis, from the Greek *phainein*, "to show," gives a quality prominence by treating it as the very substance of the thing that has it. Puttenham calls it "the renforcer." Quintilian's sense is close to implication: the words suggest more than they say, as when a person is called "a man" to mean "a real man." Silva relates it to [hyperbole](hyperbole.md) and [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md). "she is kindness itself" is emphasis, since the quality stands in for the person.
+Emphasis comes from the Greek *phainein*, "to show." Puttenham calls it "the renforcer."
+
+It gives a quality prominence by treating it as the very substance of the thing that has it. Quintilian's sense is close to implication: the words suggest more than they say, as when a person is called "a man" to mean "a real man." It is related to [hyperbole](hyperbole.md) and [sarcasmus](../figures-of-semantic-inversion/sarcasmus.md). "She is kindness itself" is emphasis, since the quality stands in for the person.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Emphasis, from the Greek *phainein*, "to show," gives a quality prominence by tr
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Making a quality into the whole of a person or thing fixes it in the audience's mind. It overstates, and the overstatement is accepted only when the quality is the one that matters here.
+Making a quality into the whole of a person or thing fixes it in the audience's mind. It overstates, and the overstatement is accepted only when the quality is the one that matters here. It misfires when no evidence follows, or when a writer makes several qualities each into the whole person and the reader believes none of them.
+
+In a recommendation letter, a performance review or an award nomination, pick the one quality the reader is deciding on. Then give a specific incident that shows it.
 
 ## Example: one quality standing for the person
 <!-- type: example -->

@@ -37,7 +37,9 @@ reviewed_on:
 ## What metabasis is
 <!-- type: concept -->
 
-Metabasis, from the Greek for "to pass over," is a transition that states what has been said and what will be said: "You have heard how the plan will fail; now consider how an alternative might succeed." John Smith sorted transitions into eight kinds by the relationship they announce between the two parts, among them equal ("wonderful, and no less marvelous to come"), unequal ("grievous, but more grievous to come") and like.
+Metabasis comes from the Greek for "to pass over." Its Latin name is *transitio*, and in English it is called transition.
+
+It states what has been said and what will be said: "You have heard how the plan will fail; now consider how an alternative might succeed." John Smith sorted transitions into eight kinds by the relationship they announce between the two parts, among them equal ("wonderful, and no less marvelous to come"), unequal ("grievous, but more grievous to come") and like.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,6 +56,8 @@ Metabasis, from the Greek for "to pass over," is a transition that states what h
 <!-- type: principle -->
 
 Transitions are where readers get lost or stay oriented. A metabasis that names the relation between sections (more of the same, a contrast, a step up) does more than one that only says "next." Too many make a short piece feel like a lecture.
+
+In a long report or a manual, put a metabasis at the seams between major sections, and say in it whether the next part is a contrast, a consequence or a step up in importance. Readers who skimmed the last section can rejoin the argument there.
 
 ## Example: a transition that names the relation
 <!-- type: example -->

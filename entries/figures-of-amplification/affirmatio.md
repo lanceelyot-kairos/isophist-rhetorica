@@ -33,7 +33,9 @@ reviewed_on:
 ## What affirmatio is
 <!-- type: concept -->
 
-Affirmatio, Latin for "assertion," is a general figure of emphasis: stating something as though it had been disputed or as an answer to a question, when it has not been. Silva also lists the English "affirmation" for [cataphasis](../figures-of-semantic-inversion/cataphasis.md), a different figure. Affirmatio supplies an imagined challenge so that the statement lands as a rebuttal.
+Affirmatio comes from the Latin for "assertion." In English it is called affirmation or assertion.
+
+It is a general figure of emphasis: stating something as though it had been disputed or as an answer to a question, when it has not been. The English "affirmation" also names [cataphasis](../figures-of-semantic-inversion/cataphasis.md), a different figure. Affirmatio supplies an imagined challenge so that the statement lands as a rebuttal.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Affirmatio, Latin for "assertion," is a general figure of emphasis: stating some
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Answering an unasked question gives a claim the force of a reply. It works when the audience half-held the doubt, and seems defensive when no one did.
+Answering an unasked question gives a claim the force of a reply. It works when the audience half-held the doubt, and seems defensive when no one did. It also misfires when the answer comes without evidence, because a bare "yes" only repeats the claim more loudly.
+
+In professional writing affirmatio fits the opening of an incident report, an FAQ or a reply to stakeholders, where readers arrive with a question already in mind. Name the doubt they actually hold, answer it with its evidence in a sentence or two, and then move to the main finding.
 
 ## Example: an incident report that clears the ground
 <!-- type: example -->
@@ -65,7 +69,7 @@ A model drafting the same report opens with "Contrary to some concerns, our team
 
 **Claim:** Generated text often answers objections no one raised.
 
-**Grounds:** Affirmatio helps when the doubt is real for the audience; otherwise it plants a doubt the reader did not have.
+**Grounds:** Affirmatio helps when the doubt is real for the audience. Otherwise it plants a doubt the reader did not have.
 
 **Qualifier:** Ask the writer, not the model, which doubts the audience actually holds.
 

@@ -34,7 +34,9 @@ reviewed_on:
 ## What epitrochasmus is
 <!-- type: concept -->
 
-Epitrochasmus, from the Greek *epitrochazein*, "to run swiftly over," touches rapidly on one point and then another. The Latin name is percursio. Silva notes that it often comes about through [asyndeton](../figures-of-omission/asyndeton.md), the absence of conjunctions, and relates it to [climax](climax.md) and [congeries](../figures-of-pathos/congeries.md). Melanchthon groups it with congeries and synathroesmus.
+Epitrochasmus comes from the Greek *epitrochazein*, "to run swiftly over." Its Latin name is *percursio*, and in English it is the running over.
+
+It touches rapidly on one point and then another. It often comes about through [asyndeton](../figures-of-omission/asyndeton.md), the absence of conjunctions, and it is related to [climax](climax.md) and [congeries](../figures-of-pathos/congeries.md). Melanchthon groups it with congeries and [synathroesmus](../figures-of-summary/synathroesmus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Epitrochasmus, from the Greek *epitrochazein*, "to run swiftly over," touches ra
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A rapid survey shows range without stopping to prove each point, which can overwhelm or impress. It suits matters the audience already accepts, and it fails when any single point needed support.
+A rapid survey shows range without stopping to prove each point, which can overwhelm or impress. It suits matters the audience already accepts, and it fails when any single point needed support. It also misfires when the run is never followed by a stop, so the reader gets range and no point.
+
+In a talk opening, an annual review or a project summary, use a quick run to show the whole, then slow down on the one item the audience needs. Make that item stand out in the run, so readers know where the time will go.
 
 ## Example: a quick run before slowing down
 <!-- type: example -->

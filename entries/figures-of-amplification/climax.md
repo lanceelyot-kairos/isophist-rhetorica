@@ -38,7 +38,9 @@ reviewed_on:
 ## What climax is
 <!-- type: concept -->
 
-Climax, Greek for "ladder," arranges words, phrases or clauses in order of increasing importance, often in parallel structure. In its narrower sense it repeats the last word of one clause at the start of the next, through several clauses, which makes it a chain of [anadiplosis](../figures-of-repetition/anadiplosis.md): "tribulation worketh patience; and patience trial; and trial hope." Puttenham called it "the marching figure." Silva files it with the figures of amplification, balance and parallelism.
+Climax comes from the Greek for "ladder." Its Latin names are *gradatio* and *incrementum*, and in English it is called gradation. Puttenham called it "the marching figure."
+
+It arranges words, phrases or clauses in order of increasing importance, often in parallel structure. In its narrower sense it repeats the last word of one clause at the start of the next, through several clauses, which makes it a chain of [anadiplosis](../figures-of-repetition/anadiplosis.md): "tribulation worketh patience; and patience trial; and trial hope." Silva files it with the [figures of amplification](figures-of-amplification.md), [balance](../figures-of-balance/figures-of-balance.md) and [parallelism](../figures-of-parallelism/figures-of-parallelism.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +56,9 @@ Climax, Greek for "ladder," arranges words, phrases or clauses in order of incre
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The ladder works because the reader can feel each rung. The last item must be the strongest, or the figure collapses into anticlimax, which is sometimes the joke and usually the mistake.
+The ladder works because the reader can feel each rung. The last item must be the strongest, or the figure collapses into anticlimax, which is sometimes the joke and usually the mistake. It also stalls when two rungs carry the same weight, so the reader stops feeling the climb partway up.
+
+In a funding request or business case, climax lets the reader check each step of the arithmetic before reaching the figure the decision depends on. Put that figure last and make each earlier rung lead to it.
 
 ## Example: a pitch that climbs a ladder
 <!-- type: example -->

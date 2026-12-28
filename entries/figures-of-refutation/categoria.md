@@ -33,7 +33,9 @@ reviewed_on:
 ## What categoria is
 <!-- type: concept -->
 
-Categoria, Greek for "accusation, charge," opens an adversary's secret wickedness before their face. The Latin name is accusatio. Silva's example piles up charges: "Will you deny your late night trysts with that man's wife? Shall we discuss your incessant drinking? Your shady business deals?" Silva points to the vituperation exercise in the progymnasmata ([vituperation](../progymnasmata/progymnasma-vituperation.md)).
+Categoria comes from the Greek for "accusation, charge." Its Latin name is *accusatio*, and in English it is accusation.
+
+It opens an adversary's secret wickedness before their face. Silva's example piles up charges: "Will you deny your late night trysts with that man's wife? Shall we discuss your incessant drinking? Your shady business deals?" It connects to the vituperation exercise in the [progymnasmata](../progymnasmata/progymnasmata.md) ([vituperation](../progymnasmata/progymnasma-vituperation.md)).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Categoria, Greek for "accusation, charge," opens an adversary's secret wickednes
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Public exposure works through surprise and the target's reaction; a visible flinch can do more than the charge itself. If the charges cannot be supported, the accuser loses far more than the accused.
+Public exposure works through surprise and the target's reaction. A visible flinch can do more than the charge itself. If the charges cannot be supported, the accuser loses far more than the accused.
+
+In a contract dispute or an audit, raise a hidden problem only with the records in hand, and put them on the table as you ask. In most workplace settings a written finding with its evidence does the same work with less heat.
 
 ## Example: exposing what was assumed hidden
 <!-- type: example -->

@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[maxim]]", "[[sententia]]", "[[progymnasma-proverb]]", "[[progymnasma-chreia]]"]
+related: ["[[maxim]]", "[[sententia]]", "[[progymnasma-proverb]]", "[[progymnasma-chreia]]", "[[apothegm]]", "[[paroemia]]"]
 domain: stable
 status: draft
 sources:
@@ -34,7 +34,9 @@ reviewed_on:
 ## What gnome is
 <!-- type: concept -->
 
-Gnome, from the Greek for "to know," is one of several terms for a short, pithy saying, along with adage, apothegm, [maxim](../figures-of-place/maxim.md), paroemia, proverb and [sententia](../figures-of-place/sententia.md). "A stitch in time saves nine." Puttenham called it "the director," since a saying directs conduct. It connects to the progymnasmata exercises on the [chreia](../progymnasmata/progymnasma-chreia.md) and the [proverb](../progymnasmata/progymnasma-proverb.md).
+Gnome comes from the Greek for "to know." Puttenham called it "the director," since a saying directs conduct.
+
+It is one of several terms for a short, pithy saying, along with adage, [apothegm](../figures-of-place/apothegm.md), [maxim](../figures-of-place/maxim.md), [paroemia](../figures-of-place/paroemia.md), proverb and [sententia](../figures-of-place/sententia.md). "A stitch in time saves nine." It connects to the [progymnasmata](../progymnasmata/progymnasmata.md) exercises on the [chreia](../progymnasmata/progymnasma-chreia.md) and the [proverb](../progymnasmata/progymnasma-proverb.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -43,7 +45,7 @@ Gnome, from the Greek for "to know," is one of several terms for a short, pithy 
 |---|---|
 | Pronunciation | nome |
 | Greek | gnome |
-| Latin | None recorded |
+| Latin | sententia |
 | English | director, maxim, saying |
 | Topic of invention | Testimony: maxims and proverbs, in [topics of invention](../topics-of-invention/topics-of-invention.md) |
 | Related | [Maxim](../figures-of-place/maxim.md), [sententia](../figures-of-place/sententia.md), [proverb](../progymnasmata/progymnasma-proverb.md), [chreia](../progymnasmata/progymnasma-chreia.md) |
@@ -51,7 +53,9 @@ Gnome, from the Greek for "to know," is one of several terms for a short, pithy 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A saying borrows the authority of common wisdom, which is why it amplifies: it suggests the point is not the writer's alone. It persuades when the saying fits exactly and the audience shares it; a forced proverb sounds like filler.
+A saying borrows the authority of common wisdom, which is why it amplifies: it suggests the point is not the writer's alone. It persuades when the saying fits exactly and the audience shares it. A forced proverb sounds like filler. A saying also wears thin when it is so familiar that readers skim it, or when it is misattributed and someone notices.
+
+At a project kickoff or in a policy memo, a saying can make a costly rule sound like common sense. Choose one that fits the case exactly, or draw on the team's own lore, such as an incident everyone remembers.
 
 ## Example: a saying that frames a policy
 <!-- type: example -->

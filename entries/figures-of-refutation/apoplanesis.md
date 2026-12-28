@@ -33,7 +33,9 @@ reviewed_on:
 ## What apoplanesis is
 <!-- type: concept -->
 
-Apoplanesis, Greek for "a leading astray," promises to address an issue and then evades it through a digression. Silva relates it to [parecbasis](../figures-of-order/parecbasis.md), the digression. The evasion is the point. The speaker appears responsive while steering the audience somewhere safer.
+Apoplanesis comes from the Greek for "a leading astray." In English it is called the dodge.
+
+It promises to address an issue and then evades it through a digression. It is related to [parecbasis](../figures-of-order/parecbasis.md), the digression. The evasion is the point. The speaker appears responsive while steering the audience somewhere safer.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Apoplanesis, Greek for "a leading astray," promises to address an issue and then
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A digression that looks like an answer can satisfy an inattentive audience. An attentive one notices that the question was never answered, and the speaker loses credibility for the dodge.
+A digression that looks like an answer can satisfy an inattentive audience. An attentive one notices that the question was never answered, and the speaker loses credibility for the dodge. The cost is usually higher than a plain refusal would have been, because the audience remembers the evasion.
+
+In a press briefing, an incident update or a status meeting, answer the question asked, or say plainly that you cannot answer it yet and when you will. Readers forgive "we don't know yet" more readily than a turn to safer ground.
 
 ## Example: a promised answer that turns away
 <!-- type: example -->

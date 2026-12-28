@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[epitheton]]", "[[epanorthosis]]"]
+related: ["[[epitheton]]", "[[epanorthosis]]", "[[appositio]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What epergesis is
 <!-- type: concept -->
 
-Epergesis interposes an apposition, often to clarify what has just been stated. The Latin name is appositio. Silva's example is Romans 7:18: "I know that in me, that is, in my flesh, dwelleth no good thing." Where [epitheton](epitheton.md) adds a quality, epergesis adds a restatement that narrows or explains.
+Epergesis has the Latin name [appositio](../figures-of-interruption/appositio.md), and in English it is called apposition.
+
+It interposes an apposition, often to clarify what has just been stated. Silva's example is Romans 7:18: "I know that in me, that is, in my flesh, dwelleth no good thing." Where [epitheton](epitheton.md) adds a quality, epergesis adds a restatement that narrows or explains.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Epergesis interposes an apposition, often to clarify what has just been stated. 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A clarifying apposition heads off a misreading at the point where it would happen. Overused, it suggests the writer did not trust the first phrasing.
+A clarifying apposition heads off a misreading at the point where it would happen. Overused, it suggests the writer did not trust the first phrasing. It also misfires when the apposition brings in new information instead of restating, so the reader has to stop and work out which phrase is the point.
+
+In help articles and procedures, put one short apposition at a term's first use, where support tickets show readers getting lost. After that, use the bare term.
 
 ## Example: an apposition at first use
 <!-- type: example -->
@@ -61,11 +65,11 @@ The writer adds one apposition at the point of first use: "Open the workspace, t
 ## Machine rhetorics: glossing every mention
 <!-- type: machine-rhetorics -->
 
-A model drafting the same article defines workspace in an apposition at first use, then again in step four and again in the troubleshooting section. Each apposition is correct; together they add length and suggest the reader has forgotten. One apposition at first use is the practice to ask for.
+A model drafting the same article defines workspace in an apposition at first use, then again in step four and again in the troubleshooting section. Each apposition is correct. Together they add length and suggest the reader has forgotten. One apposition at first use is the practice to ask for.
 
 **Claim:** Generated instructions often define terms in appositions, sometimes repeatedly.
 
-**Grounds:** A single apposition at first use is good practice; repeating it on every mention adds length without clarity.
+**Grounds:** A single apposition at first use is good practice. Repeating it on every mention adds length without clarity.
 
 The block below applies epergesis inside a larger prompt that already states the task.
 

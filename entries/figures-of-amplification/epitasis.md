@@ -33,7 +33,9 @@ reviewed_on:
 ## What epitasis is
 <!-- type: concept -->
 
-Epitasis, Greek for "a stretching," adds a concluding sentence that does nothing but emphasize what was already said: "Clean your bedroom. All of it." Silva files it with the figures of amplification. Its opposite, anesis, adds a closing phrase that lessens what came before.
+Epitasis comes from the Greek for "a stretching." In English it is called intensification.
+
+It adds a concluding sentence that does nothing but emphasize what was already said: "Clean your bedroom. All of it." Silva files it with the [figures of amplification](figures-of-amplification.md). Its opposite, [anesis](anesis.md), adds a closing phrase that lessens what came before.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Epitasis, Greek for "a stretching," adds a concluding sentence that does nothing
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A short emphatic tag closes off excuses and signals that the writer means it. Used often, it becomes nagging.
+A short emphatic tag closes off excuses and signals that the writer means it. Used often, it becomes nagging. It also falls flat when it only restates the first sentence with no misreading to close off, because then it adds volume and nothing else.
+
+In reminders, policies and instructions, add a tag only where readers have already shown the misreading, and aim it at that misreading. Keep it to a few words.
 
 ## Example: a tag that closes a loophole
 <!-- type: example -->

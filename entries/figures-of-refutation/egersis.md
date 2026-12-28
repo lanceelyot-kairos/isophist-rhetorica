@@ -33,7 +33,9 @@ reviewed_on:
 ## What egersis is
 <!-- type: concept -->
 
-Egersis, given by Silva as the Greek name for *excitatio* (from the Latin "to excite"), rouses an audience, especially out of a stupor or boredom. Silva lists several forms: an acclamation, an invocation, a digression that affirms, denies or forbids something, or a plain warning not to fall asleep.
+Egersis is the Greek name Silva gives for *excitatio*, which comes from the Latin for "to excite."
+
+It rouses an audience, especially out of a stupor or boredom. Silva lists several forms: an acclamation, an invocation, a digression that affirms, denies or forbids something, or a plain warning not to fall asleep.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ Egersis, given by Silva as the Greek name for *excitatio* (from the Latin "to ex
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Rousing works when it changes pace or stakes at the moment attention drops. Constant alarm stops working quickly.
+Rousing works when it changes pace or stakes at the moment attention drops. Constant alarm stops working quickly. A jolt that has nothing to do with the subject also fails, because attention comes back and then drifts again.
+
+In a long training session, a webinar or a meeting, place the rousing moment where attention actually drops, often past the midpoint. Tie it to the audience's own work, such as a task with stakes they recognize.
 
 ## Example: rousing a room where attention fades
 <!-- type: example -->

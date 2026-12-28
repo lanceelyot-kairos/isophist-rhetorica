@@ -36,7 +36,9 @@ reviewed_on:
 ## What dicaeologia is
 <!-- type: concept -->
 
-Dicaeologia, Greek for "a plea in defense," admits what is charged but excuses it by necessity. It corresponds to the qualitative [stasis](../canons-of-rhetoric/stasis.md): the act is conceded, and the argument turns to whether it was justified. Puttenham called it the "figure of excuse."
+Dicaeologia comes from the Greek for "a plea in defense." It is also spelled dichologia, and Puttenham called it the "figure of excuse."
+
+It admits what is charged but excuses it by necessity. It corresponds to the qualitative [stasis](../canons-of-rhetoric/stasis.md): the act is conceded, and the argument turns to whether it was justified.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Dicaeologia, Greek for "a plea in defense," admits what is charged but excuses i
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Admitting the act builds credibility; the excuse then has to be real. An excuse that shifts blame without evidence reads as evasion.
+Admitting the act builds credibility. The excuse then has to be real. An excuse that shifts blame without evidence reads as evasion.
+
+In a customer notice about a delay or an incident, concede the act plainly in the first sentence. Then give the necessity behind it in enough detail that readers can judge it for themselves.
 
 ## Example: admitting the delay and defending it
 <!-- type: example -->

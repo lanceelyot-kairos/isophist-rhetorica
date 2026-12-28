@@ -33,7 +33,9 @@ reviewed_on:
 ## What paradiegesis is
 <!-- type: concept -->
 
-Paradiegesis, from the Greek *paradiegeomai*, "to relate by the way," is an introductory narrative, often a digression, used to open a speech. Silva calls it "a bye-leading" and points to the [exordium](../parts-of-an-oration/exordium.md), the [narratio](../parts-of-an-oration/narratio.md) and [parecbasis](../figures-of-order/parecbasis.md). It is the story told on the way to the point, which earns attention before the argument begins, close to the indirect opening of [insinuatio](../figures-of-ethos/insinuatio.md).
+Paradiegesis comes from the Greek *paradiegeomai*, "to relate by the way." Its English name is "a by-leading."
+
+It is an introductory narrative, often a digression, used to open a speech. It relates to the [exordium](../parts-of-an-oration/exordium.md), the [narratio](../parts-of-an-oration/narratio.md) and [parecbasis](../figures-of-order/parecbasis.md). It is the story told on the way to the point, which earns attention before the argument begins, close to the indirect opening of [insinuatio](../figures-of-ethos/insinuatio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,19 +51,21 @@ Paradiegesis, from the Greek *paradiegeomai*, "to relate by the way," is an intr
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An opening story gives the audience something concrete before anything abstract. It works when the story connects to the point and costs attention when the connection never comes.
+An opening story gives the audience something concrete before anything abstract. It works when the story connects to the point and costs attention when the connection never comes. It also misfires when the story is invented and the audience finds out, or when it runs so long that the point arrives as an afterthought.
+
+In a conference talk, a proposal or a training session, open with a short, real story from your own work and then say plainly what it shows. Keep the story to a minute of speech or a short paragraph.
 
 ## Example: a story on the way to the point
 <!-- type: example -->
 
 A content strategist opens a talk on content reuse with a story. Three years ago, while auditing a company's manuals, the strategist found the same paragraph about battery safety in three manuals, with three different charging times, one of them dangerous. The company had copied and edited the paragraph by hand for each product line.
 
-Then the talk turns: "That is the problem reuse solves. Not efficiency first, but consistency." The story earns attention before the argument begins and gives the audience a concrete stake. It works because it happened and because the speaker can describe it precisely. It leads into the exordium proper rather than replacing it.
+Then the talk turns: "That is the problem reuse solves. Not efficiency first, but consistency." The story earns attention before the argument begins and gives the audience a concrete stake. It works because it happened and because the speaker can describe it precisely. It leads into the [exordium](../parts-of-an-oration/exordium.md) proper rather than replacing it.
 
 ## Machine rhetorics: invented anecdotes
 <!-- type: machine-rhetorics -->
 
-Generated talks and posts often open with anecdotes that never happened: "I'll never forget the day a client called me in a panic." When an audience learns the story was invented, the speaker's ethos suffers. Paradiegesis needs a real story the writer supplies, or one clearly framed as hypothetical.
+Generated talks and posts often open with anecdotes that never happened: "I'll never forget the day a client called me in a panic." When an audience learns the story was invented, the speaker's [ethos](../persuasive-appeals/ethos.md) suffers. Paradiegesis needs a real story the writer supplies, or one clearly framed as hypothetical.
 
 **Claim:** Generated talks and posts often open with invented anecdotes.
 

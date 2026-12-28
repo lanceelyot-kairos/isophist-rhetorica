@@ -35,7 +35,11 @@ reviewed_on:
 ## What enumeratio is
 <!-- type: concept -->
 
-Enumeratio, Latin for "a counting out," has three senses in Silva. It can be a synonym for [anacephalaeosis](../figures-of-summary/anacephalaeosis.md), a summary. It can divide a subject into its adjuncts, a cause into its effects, or an antecedent into its consequences. And it can be a synonym for expeditio (here filed under [apophasis](../figures-of-refutation/apophasis.md)). This entry follows the second sense, which is the one that makes it a figure of division and amplification.
+Enumeratio comes from the Latin for "a counting out." In English it is enumeration.
+
+It has three senses in Silva. It can be a synonym for [anacephalaeosis](../figures-of-summary/anacephalaeosis.md), a summary. It can divide a subject into its adjuncts, a cause into its effects, or an antecedent into its consequences. And it can be a synonym for expeditio (here filed under [apophasis](../figures-of-refutation/apophasis.md)).
+
+This entry follows the second sense, which is the one that makes it a figure of [division](../figures-of-division/figures-of-division.md) and [amplification](figures-of-amplification.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,17 +54,21 @@ Enumeratio, Latin for "a counting out," has three senses in Silva. It can be a s
 | Related | [Eutrepismus](eutrepismus.md), [anacephalaeosis](../figures-of-summary/anacephalaeosis.md), [apophasis](../figures-of-refutation/apophasis.md), [distributio](../figures-of-division/distributio.md) |
 
 > [!note] For Lance
-> Enumeratio keeps its Latin name; its first and third senses already have Greek-named entries (anacephalaeosis, apophasis), so this entry covers the second.
+> Enumeratio keeps its Latin name. Its first and third senses already have Greek-named entries (anacephalaeosis, apophasis), so this entry covers the second.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Listing the parts of a thing makes it feel fully examined and lets the reader check that nothing is missing. The list persuades when its parts are distinct and complete.
+Listing the parts of a thing makes it feel fully examined and lets the reader check that nothing is missing. The list persuades when its parts are distinct and complete. It misfires when the parts overlap, or when a typical list stands in for a complete one and the reader trusts a division that leaves something out.
+
+In an impact statement, a risk register or a change notice, divide the consequence by who bears it and give each part one specific fact. Then check the list for the group that only this case has.
 
 ## Example: dividing a consequence by who bears it
 <!-- type: example -->
 
-A bank decides to close a branch that has served a small town for twenty years. The internal impact statement could say "the closure will affect the community." Instead it enumerates: "Closing the branch affects three groups. Six staff must relocate to the county office or take severance. About 1,400 customers, a third of them over 70, lose the nearest location; the next is 23 miles away. The landlord loses a tenant that has paid rent since 2004."
+A bank decides to close a branch that has served a small town for more than twenty years. The internal impact statement could say "the closure will affect the community."
+
+Instead it enumerates: "Closing the branch affects three groups. Six staff must relocate to the county office or take severance. About 1,400 customers, a third of them over 70, lose the nearest location. The next is 23 miles away. The landlord loses a tenant that has paid rent since 2004."
 
 Dividing the consequence by who bears it turns a vague effect into three things the decision-makers can address one at a time. The enumeration also exposes what a general sentence hid: the older customers. That line leads the board to fund a weekly mobile branch, which would not have come up if the statement had stayed general.
 

@@ -37,7 +37,9 @@ reviewed_on:
 ## What procatalepsis is
 <!-- type: concept -->
 
-Procatalepsis, Greek for "anticipation," refutes objections before they are raised. It takes the objection out of the opponent's hands and frames it on the speaker's terms. Puttenham called it "the presumptious" and "the figure of presupposall." It is also known as [prolepsis](../figures-of-time/prolepsis.md).
+Procatalepsis comes from the Greek for "anticipation." It is also known as [prolepsis](../figures-of-time/prolepsis.md), its Latin names are *praesumptio* and *praeoccupatio*, and Puttenham called it "the presumptious" and "the figure of presupposall."
+
+It refutes objections before they are raised. It takes the objection out of the opponent's hands and frames it on the speaker's terms.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -60,7 +62,9 @@ Procatalepsis, Greek for "anticipation," refutes objections before they are rais
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Answering objections early builds trust and keeps readers from stalling on them. Raising objections no one has will plant doubts.
+Answering objections early builds trust and keeps readers from stalling on them. Raising objections no one has will plant doubts. It also misfires when the objection is stated in a weak form the reader does not recognize, which reads as dodging the real one.
+
+On a pricing page, in a proposal or in an FAQ, take the objections from sales calls and support tickets. State the strongest one fairly, answer it briefly with evidence and return to the main argument.
 
 ## Example: answering the objection before it is raised
 <!-- type: example -->

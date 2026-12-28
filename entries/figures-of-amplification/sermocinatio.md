@@ -35,7 +35,9 @@ reviewed_on:
 ## What sermocinatio is
 <!-- type: concept -->
 
-Sermocinatio, Latin for "conversation," speaks in the first person for someone else, giving them words that fit their character and the speaker's purpose. It can extend to a whole dramatized scene with several voices. Silva's example, from the *Rhetorica ad Herennium*, acts out a soldier breaking into a house and the wife pleading with him. In oratory it blended readily with the [narratio](../parts-of-an-oration/narratio.md).
+Sermocinatio comes from the Latin for "conversation." Its Greek name is *dialogismus*, and in English it is called dialogue or imagined speech.
+
+It speaks in the first person for someone else, giving them words that fit their character and the speaker's purpose. It can extend to a whole dramatized scene with several voices. Silva's example, from the *Rhetorica ad Herennium*, acts out a soldier breaking into a house and the wife pleading with him. In oratory it blended readily with the [narratio](../parts-of-an-oration/narratio.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,12 +51,14 @@ Sermocinatio, Latin for "conversation," speaks in the first person for someone e
 | Related | [Ethopoeia](../figures-of-description/ethopoeia.md), [prosopopoeia](../figures-of-comparison/prosopopoeia.md), [narratio](../parts-of-an-oration/narratio.md), [impersonation](../progymnasmata/progymnasma-impersonation.md) |
 
 > [!note] For Lance
-> Sermocinatio keeps its Latin headword because the progymnasmata entries already link it and Silva files the definition here; Day gives dialogismus as a Greek name, and Silva has a separate dialogismus page not yet read. A later batch may merge them under dialogismus with a stub.
+> Sermocinatio keeps its Latin headword because the progymnasmata entries already link it and Silva files the definition here. Day gives dialogismus as a Greek name, and Silva has a separate dialogismus page not yet read. A later batch may merge them under dialogismus with a stub.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Putting words in someone's mouth makes a scene vivid and lets the audience hear a position as its holder would say it. It persuades when the words are plausible for that person, and it damages ethos when it caricatures an opponent.
+Putting words in someone's mouth makes a scene vivid and lets the audience hear a position as its holder would say it. It persuades when the words are plausible for that person, and it damages [ethos](../persuasive-appeals/ethos.md) when it caricatures an opponent. It also misleads when imagined words are taken for a real quotation.
+
+In user stories, personas and case studies, build the voice from what real people said in interviews, and label any invented speech as imagined. Let the details in the voice carry the constraints the team needs to see.
 
 ## Example: a requirement in the user's voice
 <!-- type: example -->

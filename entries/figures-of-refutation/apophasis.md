@@ -38,9 +38,11 @@ reviewed_on:
 ## What apophasis is
 <!-- type: concept -->
 
-Apophasis, Greek for "denial," lists several reasons why something should or should not be done, rejects them and affirms the one that remains. The Latin name is *expeditio*, which Silva describes as more a method of argument than a figure, sometimes called the "method of residues."
+Apophasis comes from the Greek for "denial." Its Latin name is *expeditio*, and in English it is called expedition, quick dispatch or "the speedie dispatcher."
 
-The term apophasis is also widely used today for mentioning something by saying you will not mention it. Silva files that sense under other names; this entry follows Silva's sense.
+It lists several reasons why something should or should not be done, rejects them and affirms the one that remains. Silva describes *expeditio* as more a method of argument than a figure, sometimes called the "method of residues."
+
+The term apophasis is also widely used today for mentioning something by saying you will not mention it. Silva files that sense under other names. This entry follows Silva's sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +56,7 @@ The term apophasis is also widely used today for mentioning something by saying 
 | Related | [Anthypophora](anthypophora.md), [procatalepsis](procatalepsis.md), [enumeratio](../figures-of-amplification/enumeratio.md) |
 
 > [!note] For Lance
-> Expeditio is merged here as the Latin name, following Silva's own cross-reference. The modern sense of apophasis (raising a point by claiming not to) is not covered; it belongs with paralipsis in a later batch.
+> Expeditio is merged here as the Latin name, following Silva's own cross-reference. The modern sense of apophasis (raising a point by claiming not to) is not covered. It belongs with paralipsis in a later batch.
 
 ## How to argue by elimination
 <!-- type: task -->
@@ -66,12 +68,14 @@ The term apophasis is also widely used today for mentioning something by saying 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Elimination persuades only if the list is complete. A missed option undoes the conclusion, so the list must be one the audience accepts as exhaustive.
+Elimination persuades only if the list is complete. A missed option undoes the conclusion, so the list must be one the audience accepts as exhaustive. Each option also needs its own evidence, or the reader sees assertions where there should be tests.
+
+In a root cause analysis or an options memo, list every plausible cause, rule each out with the record that clears it, and invite reviewers to name any you missed. An added line about a forgotten option costs less than a wrong conclusion.
 
 ## Example: eliminating causes to find the one that remains
 <!-- type: example -->
 
-An engineer writes the root cause section of an outage report: "The failure wasn't the database, which stayed healthy throughout; its metrics show no errors. It wasn't the network, which shows no dropped packets. That leaves the deploy at 14:02, which matches the first error to the second and touched the connection pool."
+An engineer writes the root cause section of an outage report: "The failure wasn't the database, which stayed healthy throughout. Its metrics show no errors. It wasn't the network, which shows no dropped packets. That leaves the deploy at 14:02, which matches the first error to the second and touched the connection pool."
 
 Apophasis lists possible reasons, rejects them and affirms the one that remains. The structure makes the diagnosis convincing because the reader sees the alternatives ruled out with evidence. A reviewer asks whether the load balancer was considered, and the engineer adds a line: its logs were clean too.
 

@@ -38,7 +38,9 @@ reviewed_on:
 ## What hyperbole is
 <!-- type: concept -->
 
-Hyperbole, from the Greek for "throwing over," is rhetorical exaggeration, often carried by comparison, simile or metaphor: "I've told you a million times not to exaggerate." Puttenham called it "the over reacher" and "the loud lyer." Its understated opposite is [litotes](../figures-of-refutation/litotes.md).
+Hyperbole comes from the Greek for "throwing over." Its Latin names are *superlatio* and *excessus*. Puttenham called it "the over reacher" and "the loud lyer," and in English it is also called exaggeration.
+
+It is rhetorical exaggeration, often carried by comparison, [simile](../figures-of-comparison/simile.md) or [metaphor](../figures-of-comparison/metaphor.md): "I've told you a million times not to exaggerate." Its understated opposite is [litotes](../figures-of-refutation/litotes.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -63,9 +65,11 @@ Hyperbole, from the Greek for "throwing over," is rhetorical exaggeration, often
 ## Example: hyperbole in speech, numbers in writing
 <!-- type: example -->
 
-At a team retrospective, a new hire says, "Onboarding felt like it took forever." Everyone laughs and nods. The exaggeration is heard as exaggeration; it tells the room how the experience felt, and nobody takes it as a measurement.
+At a team retrospective, a new hire says, "Onboarding felt like it took forever." Everyone laughs and nods. The exaggeration is heard as exaggeration. It tells the room how the experience felt, and nobody takes it as a measurement.
 
-When the retrospective becomes a written report for the department head, the facilitator converts the hyperbole: "Onboarding took six weeks against a planned two. New hires waited an average of nine days for system access." In speech among people who share the context, hyperbole carries feeling efficiently. In writing that goes to someone who was not there, the same words become a claim, and an unsupported one. The facilitator kept the feeling in a quoted line and gave the head the numbers.
+When the retrospective becomes a written report for the department head, the facilitator converts the hyperbole: "Onboarding took six weeks against a planned two. New hires waited an average of nine days for system access."
+
+In speech among people who share the context, hyperbole carries feeling efficiently. In writing that goes to someone who was not there, the same words become a claim, and an unsupported one. The facilitator kept the feeling in a quoted line and gave the head the numbers.
 
 ## Machine rhetorics: superlatives without the wink
 <!-- type: machine-rhetorics -->

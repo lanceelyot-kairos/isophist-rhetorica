@@ -34,7 +34,9 @@ reviewed_on:
 ## What digressio is
 <!-- type: concept -->
 
-Digressio, Latin for "a stepping aside," departs from the logical progression of a speech. Silva's example is Cicero's defense of the poet Archias: in a case about citizenship, Cicero spends a long passage praising literature, which leads the jury back to sympathy for a man who writes it. Swift's *Tale of a Tub* includes a digression in praise of digressions.
+Digressio comes from the Latin for "a stepping aside." Its other Latin name is *excursus*, and in English it is a digression.
+
+It departs from the logical progression of a speech. Silva's example is Cicero's defense of the poet Archias: in a case about citizenship, Cicero spends a long passage praising literature, which leads the jury back to sympathy for a man who writes it. Swift's *Tale of a Tub* includes a digression in praise of digressions.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -48,19 +50,21 @@ Digressio, Latin for "a stepping aside," departs from the logical progression of
 | Related | [Epanodos](../figures-of-repetition/epanodos.md), [metabasis](metabasis.md), [narratio](../parts-of-an-oration/narratio.md) |
 
 > [!note] For Lance
-> Digressio keeps its Latin name for now. Silva lists parecbasis as a related Greek figure on its own page; if parecbasis turns out to be a synonym, the Greek-first rule would make digressio a stub in a later batch.
+> Digressio keeps its Latin name for now. Silva lists parecbasis as a related Greek figure on its own page. If parecbasis turns out to be a synonym, the Greek-first rule would make digressio a stub in a later batch.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
 A good digression earns its detour by returning with something the argument needed, as Cicero's did. A bad one simply loses the reader. The return should be marked, often with [epanodos](../figures-of-repetition/epanodos.md) or a [metabasis](metabasis.md).
 
+In a talk, a long report or a training module, a short planned digression can give readers a picture they carry back into the argument. Say where it leaves, keep it brief, and state the connection plainly when it returns.
+
 ## Example: a digression that comes back
 <!-- type: example -->
 
 A documentation manager gives a talk at a writing conference on code comments. Ten minutes in, the talk steps aside: two minutes on medieval scribes, who wrote notes in the margins of manuscripts for the next copyist, explaining a hard word or warning that a page was damaged. The slides show a real marginal note from a twelfth-century manuscript.
 
-Then the speaker returns: "That is what our code comments should be. Not a restatement of the code, but a note for the next copyist about what is hard, what is fragile and why." The digression changes how the audience hears the rest of the talk. It works because it was planned to return and because the return names the connection; a digression that wandered off and never came back would have cost the speaker the room.
+Then the speaker returns: "That is what our code comments should be. Not a restatement of the code, but a note for the next copyist about what is hard, what is fragile and why." The digression changes how the audience hears the rest of the talk. It works because it was planned to return and because the return names the connection. A digression that wandered off and never came back would have cost the speaker the room.
 
 ## Machine rhetorics: wandering without returning
 <!-- type: machine-rhetorics -->

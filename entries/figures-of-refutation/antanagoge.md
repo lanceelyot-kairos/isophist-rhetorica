@@ -34,7 +34,9 @@ reviewed_on:
 ## What antanagoge is
 <!-- type: concept -->
 
-Antanagoge, from the Greek *ant*, "against," and *anagoge*, "a leading up," puts a positive spin on something that is still acknowledged to be negative or difficult. The Latin name is compensatio; Puttenham calls it "the recompencer." Silva's examples are "Many are the paines and perils to be passed, but great is the gaine and glorie at the last" and "When life gives you lemons, make lemonade." Silva relates it to [meiosis](../figures-of-definition/meiosis.md) and [medela](medela.md).
+Antanagoge comes from the Greek *ant*, "against," and *anagoge*, "a leading up." Its Latin name is *compensatio*, and Puttenham calls it "the recompencer."
+
+It puts a positive spin on something that is still acknowledged to be negative or difficult. Silva's examples are "Many are the paines and perils to be passed, but great is the gaine and glorie at the last" and "When life gives you lemons, make lemonade." It is related to [meiosis](../figures-of-definition/meiosis.md) and [medela](medela.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Antanagoge, from the Greek *ant*, "against," and *anagoge*, "a leading up," puts
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Antanagoge persuades by admitting the cost first, which makes the compensating good believable. Spin that skips the admission is denial.
+Antanagoge persuades by admitting the cost first, which makes the compensating good believable. Spin that skips the admission is denial. The figure also misfires when the compensating good is vague or far off, so the reader weighs a real cost against a promise.
+
+In a change announcement or a customer notice, state the cost plainly with its date, then give the benefit with its specifics. Readers accept a cost they were told about more readily than one they discover.
 
 ## Example: a cost acknowledged, then balanced
 <!-- type: example -->

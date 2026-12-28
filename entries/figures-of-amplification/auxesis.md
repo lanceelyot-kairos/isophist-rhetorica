@@ -15,7 +15,7 @@ follows: []
 opposes: ["[[meiosis]]"]
 prepares_for: []
 employs: []
-related: ["[[climax]]", "[[hyperbole]]", "[[meiosis]]"]
+related: ["[[climax]]", "[[hyperbole]]", "[[meiosis]]", "[[amplification]]"]
 domain: stable
 status: draft
 sources:
@@ -37,7 +37,11 @@ reviewed_on:
 ## What auxesis is
 <!-- type: concept -->
 
-Auxesis, Greek for "increase," has three senses in Silva. It arranges words or clauses in order of increasing force, close to [climax](climax.md) (Latin *incrementum*). It refers to something in terms disproportionately large, a kind of [hyperbole](hyperbole.md), as when someone says of a scratch, "Look at this wound!" And it can name amplification in general. In the second sense it is the opposite of [meiosis](../figures-of-definition/meiosis.md), and Silva files it with the figures of definition as well, since naming something larger is a way of redefining it.
+Auxesis comes from the Greek for "increase." Its Latin name is *incrementum*, and in English it has been called the avancer or amplification.
+
+It has three senses in Silva. It arranges words or clauses in order of increasing force, close to [climax](climax.md). It refers to something in terms disproportionately large, a kind of [hyperbole](hyperbole.md), as when someone says of a scratch, "Look at this wound!" And it can name [amplification](../general-strategies/amplification.md) in general.
+
+In the second sense it is the opposite of [meiosis](../figures-of-definition/meiosis.md), and Silva files it with the [figures of definition](../figures-of-definition/figures-of-definition.md) as well, since naming something larger is a way of redefining it.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,14 +57,18 @@ Auxesis, Greek for "increase," has three senses in Silva. It arranges words or c
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Rising force persuades when each step really is stronger than the last; the reader feels the build. Inflated naming persuades only when the audience already feels the thing is large. Otherwise it reads as alarm or as a joke.
+Rising force persuades when each step really is stronger than the last. The reader feels the build. Inflated naming persuades only when the audience already feels the thing is large. Otherwise it reads as alarm or as a joke.
+
+In an escalation email or a risk summary, order the consequences so each one is a checkable step up from the last, and end on the one with a fixed date or cost. Let the facts carry the size instead of adjectives such as "critical."
 
 ## Example: an escalation that climbs
 <!-- type: example -->
 
 A finance analyst emails the engineering lead about a reporting bug that has been sitting in the queue for two weeks: "The bug first delayed one regional report. Last week it blocked the monthly close. Today it is holding up the external audit, which has a filing deadline of April 15."
 
-Each clause raises the stakes over the one before, so the reader feels the problem growing while learning its history. The order matters. Lead with the audit and the earlier effects look trivial; mention them in random order and the escalation is lost. This is auxesis in its first sense, ordering by increasing force. The email gets the bug moved to the top of the queue the same afternoon, because the last clause names a date nobody can move.
+Each clause raises the stakes over the one before, so the reader feels the problem growing while learning its history. The order matters. Lead with the audit and the earlier effects look trivial. Mention them in random order and the escalation is lost.
+
+This is auxesis in its first sense, ordering by increasing force. The email gets the bug moved to the top of the queue the same afternoon, because the last clause names a date nobody can move.
 
 ## Machine rhetorics: inflation by default
 <!-- type: machine-rhetorics -->

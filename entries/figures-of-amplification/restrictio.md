@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[epanorthosis]]", "[[anesis]]"]
+related: ["[[epanorthosis]]", "[[anesis]]", "[[subtraction]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What restrictio is
 <!-- type: concept -->
 
-Restrictio, from the Latin *restringere*, "to restrain," makes an exception to a statement already made, limiting what was said. Silva's example: "'She's the most beautiful woman in the world, present company excepted,' he said to his wife." Silva relates it to correctio ([epanorthosis](../figures-of-pathos/epanorthosis.md)) and files it under the general strategy of subtraction. Silva gives no Greek name.
+Restrictio comes from the Latin *restringere*, "to restrain." In English it is restriction or the exception.
+
+It makes an exception to a statement already made, limiting what was said. Silva's example: "'She's the most beautiful woman in the world, present company excepted,' he said to his wife." Silva relates it to correctio ([epanorthosis](../figures-of-pathos/epanorthosis.md)) and files it under the general strategy of [subtraction](../general-strategies/subtraction.md). Silva gives no Greek name.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,12 +51,14 @@ Restrictio, from the Latin *restringere*, "to restrain," makes an exception to a
 ## When it works and when it misfires
 <!-- type: principle -->
 
-An exception added after the fact can rescue a claim that was too broad, or, as in Silva's example, rescue the speaker. Placed after a sweeping statement, it shows the speaker knows the limits of their claim.
+An exception added after the fact can rescue a claim that was too broad, or, as in Silva's example, rescue the speaker. Placed after a sweeping statement, it shows the speaker knows the limits of their claim. It misfires when the exception swallows the claim, or when so many exceptions pile up that the reader cannot tell what still holds.
+
+In announcements, policies and release notes, state the broad rule with confidence and then name the one exception and its date. A specific exception reads as care, where a general hedge reads as doubt.
 
 ## Example: an exception that keeps the claim true
 <!-- type: example -->
 
-A web team announces a site migration: "Every page moves to the new site on Monday, except the archived release notes, which stay where they are until June." The broad claim is simple and memorable; the exception keeps it true.
+A web team announces a site migration: "Every page moves to the new site on Monday, except the archived release notes, which stay where they are until June." The broad claim is simple and memorable. The exception keeps it true.
 
 Without the restrictio, customers who bookmarked old release notes would find broken links and conclude the migration failed. With a hedge in place of the exception ("most pages will likely move"), readers would not know what to expect. Restrictio states the claim with full confidence and then names exactly where it does not hold, which is clearer than either overclaiming or blanket hedging.
 

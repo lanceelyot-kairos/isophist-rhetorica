@@ -28,7 +28,7 @@ reviewed_on:
 ## What the figures of amplification are
 <!-- type: concept -->
 
-Amplification is the art of enlarging a subject. The classical handbooks treated it as central to both praise and blame and to the closing of a speech, and Renaissance teachers built whole courses of *copia* (abundance) around it. The figures of amplification are its working methods: building in order of force ([climax](climax.md), [auxesis](auxesis.md)), exaggerating ([hyperbole](hyperbole.md)), listing and ordering parts ([enumeratio](enumeratio.md), [eutrepismus](eutrepismus.md)), explaining what was just said ([epexegesis](epexegesis.md)), stepping aside ([digressio](digressio.md)), bringing in a saying ([gnome](gnome.md)) or a voice ([sermocinatio](sermocinatio.md)).
+[Amplification](../general-strategies/amplification.md) is the art of enlarging a subject. The classical handbooks treated it as central to both praise and blame and to the closing of a speech, and Renaissance teachers built whole courses of [*copia*](../rhetorical-pedagogy/copia.md) (abundance) around it. The figures of amplification are its working methods: building in order of force ([climax](climax.md), [auxesis](auxesis.md)), exaggerating ([hyperbole](hyperbole.md)), listing and ordering parts ([enumeratio](enumeratio.md), [eutrepismus](eutrepismus.md)), explaining what was just said ([epexegesis](epexegesis.md)), stepping aside ([digressio](digressio.md)), bringing in a saying ([gnome](gnome.md)) or a voice ([sermocinatio](sermocinatio.md)).
 
 Silva's grouping is wide, and many of its members are filed with other sets here, as listed below the table.
 
@@ -51,7 +51,7 @@ Silva's grouping is wide, and many of its members are filed with other sets here
 
 Silva also lists these figures of amplification, filed in other sets here: [congeries](../figures-of-pathos/congeries.md), [exuscitatio](../figures-of-pathos/exuscitatio.md) ([figures of pathos](../figures-of-pathos/figures-of-pathos.md)); [synonymia](../figures-of-repetition/synonymia.md), [exergasia](../figures-of-repetition/exergasia.md), [commoratio](../figures-of-repetition/commoratio.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)); [synathroesmus](../figures-of-summary/synathroesmus.md), [epiphonema](../figures-of-summary/epiphonema.md) ([figures of summary](../figures-of-summary/figures-of-summary.md)); [procatalepsis](../figures-of-refutation/procatalepsis.md), [apophasis](../figures-of-refutation/apophasis.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)); [aetiologia](../figures-of-reasoning/aetiologia.md), [enthymeme](../figures-of-reasoning/enthymeme.md), [paromologia](../figures-of-reasoning/paromologia.md), [dirimens copulatio](../figures-of-reasoning/dirimens-copulatio.md) ([figures of reasoning](../figures-of-reasoning/figures-of-reasoning.md)); [peristasis](../figures-of-description/peristasis.md) ([figures of description](../figures-of-description/figures-of-description.md)); and [correctio](correctio.md), a stub for [epanorthosis](../figures-of-pathos/epanorthosis.md).
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -68,12 +68,16 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-Amplification has a bad name in professional writing, where it is often mistaken for padding. The difference is whether the enlargement serves the reader's judgment. A climax that ends on the consequence that matters most is amplification; three sentences that say the same thing are not. In this set, the figures that order and explain (enumeratio, eutrepismus, metabasis, epexegesis) are some of the most useful in technical and workplace writing.
+Amplification has a bad name in professional writing, where it is often mistaken for padding. The difference is whether the enlargement serves the reader's judgment. A [climax](climax.md) that ends on the consequence that matters most is amplification. Three sentences that say the same thing are not.
+
+In this set, the figures that order and explain ([enumeratio](enumeratio.md), [eutrepismus](eutrepismus.md), [metabasis](metabasis.md), [epexegesis](epexegesis.md)) are some of the most useful in technical and workplace writing.
 
 ## Example: three ways to enlarge one claim
 <!-- type: example -->
 
-A product team wants its release note to make one improvement felt: exports that used to fail on large files now succeed. The writer tries three figures from this set. [Climax](climax.md) climbs from one customer's success to the full set of affected accounts. [Enumeratio](enumeratio.md) divides the effect by who benefits: analysts, finance teams and auditors. [Diaskeue](diaskeue.md) gives one vivid circumstance: the finance lead who no longer stays late on the last day of the quarter splitting files by hand.
+A product team wants its release note to make one improvement felt: exports that used to fail on large files now succeed. The writer tries three figures from this set.
+
+[Climax](climax.md) climbs from one customer's success to the full set of affected accounts. [Enumeratio](enumeratio.md) divides the effect by who benefits: analysts, finance teams and auditors. [Diaskeue](diaskeue.md) gives one vivid circumstance: the finance lead who no longer stays late on the last day of the quarter splitting files by hand.
 
 The team uses enumeratio in the release note and diaskeue in the customer newsletter. Each figure enlarges the same claim differently, and the choice depends on the reader.
 

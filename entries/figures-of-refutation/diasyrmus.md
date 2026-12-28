@@ -35,7 +35,9 @@ reviewed_on:
 ## What diasyrmus is
 <!-- type: concept -->
 
-Diasyrmus, Greek for "a tearing in pieces," rejects an argument by comparing it to something ridiculous. The absurd comparison does the work an argument would otherwise do.
+Diasyrmus comes from the Greek for "a tearing in pieces." It is also spelled diasyrmos, and its Latin names are *elevatio*, *irrisio* and *vexatio*.
+
+It rejects an argument by comparing it to something ridiculous. The absurd comparison does the work an argument would otherwise do.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,7 +53,9 @@ Diasyrmus, Greek for "a tearing in pieces," rejects an argument by comparing it 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Ridicule can expose a weak argument quickly, and audiences enjoy it. It costs ethos when the comparison is unfair, and it persuades only those who already agree.
+Ridicule can expose a weak argument quickly, and audiences enjoy it. It costs [ethos](../persuasive-appeals/ethos.md) when the comparison is unfair, and it persuades only those who already agree. It works best as an opening that a real argument follows, not as the whole reply.
+
+In a planning meeting or a design review, a well-aimed comparison can show a weak plan for what it is. Check that it describes the proposal fairly, then follow it at once with a concrete alternative.
 
 ## Example: rejecting a plan with a ridiculous comparison
 <!-- type: example -->

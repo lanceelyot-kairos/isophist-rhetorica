@@ -38,7 +38,9 @@ reviewed_on:
 ## What erotema is
 <!-- type: concept -->
 
-Erotema is the rhetorical question: a point affirmed or denied strongly by being asked. Melanchthon noted that it usually carries emotion, such as wonder, indignation or sarcasm. Puttenham called it "the questioner." Unlike [anthypophora](anthypophora.md), it expects no answer.
+Erotema has the Latin names *interrogatio*, *interrogatum* and *rogatio*. In English it is the rhetorical question, and Puttenham called it "the questioner."
+
+It is a point affirmed or denied strongly by being asked. Melanchthon noted that it usually carries emotion, such as wonder, indignation or sarcasm. Unlike [anthypophora](anthypophora.md), it expects no answer.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +56,9 @@ Erotema is the rhetorical question: a point affirmed or denied strongly by being
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A rhetorical question works when the answer is obvious to the audience and the question makes them supply it. If readers might answer the other way, it backfires.
+A rhetorical question works when the answer is obvious to the audience and the question makes them supply it. If readers might answer the other way, it backfires. Used too often, rhetorical questions turn into decoration, and readers stop answering them.
+
+In a budget meeting or a recommendation memo, ask the question only once the facts are in front of the reader. If the data do not already settle it, state the point instead.
 
 ## Example: a question everyone answers silently
 <!-- type: example -->
