@@ -35,7 +35,9 @@ reviewed_on:
 ## What cacosyntheton is
 <!-- type: concept -->
 
-Cacosyntheton, Greek for "ill put together," is the vice of placing words badly: an adjective that awkwardly follows its noun, or any other unpleasant word order. It is the faulty side of [anastrophe](anastrophe.md), and Silva lists it among the vices.
+Cacosyntheton comes from the Greek for "ill put together." Its Latin name is *male collocatum*.
+
+It is the vice of placing words badly: an adjective that awkwardly follows its noun, or any other unpleasant word order. It is the faulty side of [anastrophe](anastrophe.md), and Silva lists it among the vices.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,12 +53,14 @@ Cacosyntheton, Greek for "ill put together," is the vice of placing words badly:
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The line between anastrophe and cacosyntheton is whether the inversion does work. If moving the word adds no emphasis, it is just awkward.
+The line between anastrophe and cacosyntheton is whether the inversion does work. If moving the word adds no emphasis, it is just awkward. An inversion that stresses the right word is a figure. One that only slows the reader down is a fault, and it usually comes from careless editing, not from a choice.
+
+In workplace writing cacosyntheton shows up after a sentence has been revised in pieces and a moved word lands in the wrong spot. Reading the sentence aloud before sending catches most cases.
 
 ## Example: an adjective in the wrong place
 <!-- type: example -->
 
-An operations manager emails the team: "The report final will be sent Friday." Readers stumble, reread and move on. The writer did not mean anything by the order; it came from editing an earlier sentence.
+An operations manager emails the team: "The report final will be sent Friday." Readers stumble, reread and move on. The writer did not mean anything by the order. It came from editing an earlier sentence.
 
 Cacosyntheton is the vice of placing words badly. The fix is to restore the natural order: "The final report will go out Friday." Nothing was gained by moving the adjective, which is the test for the vice: an inversion is a figure when it buys emphasis or rhythm, and a fault when it buys nothing. Editors catch most of these by reading aloud.
 

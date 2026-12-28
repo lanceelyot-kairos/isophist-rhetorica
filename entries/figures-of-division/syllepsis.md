@@ -37,7 +37,9 @@ reviewed_on:
 ## What syllepsis is
 <!-- type: concept -->
 
-Syllepsis, Greek for "taking together," uses one word to govern or modify two or more others in a different sense for each: "Fix the problem, not the blame," where "fix" means "solve" with the first object and "assign" with the second. Silva describes it as grammatical parallelism combined with semantic incongruity, often for wit. It is a narrower kind of [zeugma](zeugma.md). Silva notes that the term first named a grammatical mismatch, a single verb serving a singular and a plural subject, before it came to mean the shift in sense.
+Syllepsis comes from the Greek for "taking together." Its Latin names are *conceptio* and *conglutinata conceptio*, and in English it has been called double supply or change in concord.
+
+It uses one word to govern or modify two or more others in a different sense for each: "Fix the problem, not the blame," where "fix" means "solve" with the first object and "assign" with the second. Silva describes it as grammatical parallelism combined with semantic incongruity, often for wit. It is a narrower kind of [zeugma](zeugma.md). The term first named a grammatical mismatch, a single verb serving a singular and a plural subject, before it came to mean the shift in sense.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,12 +55,14 @@ Syllepsis, Greek for "taking together," uses one word to govern or modify two or
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Syllepsis surprises because the parallel grammar promises the same meaning and the second object delivers another. That makes it memorable in slogans and risky in instructions, where the reader expects one meaning.
+Syllepsis surprises because the parallel grammar promises the same meaning and the second object delivers another. It misfires when the second sense is a strain, or when readers miss the shift and take both objects the same way.
+
+That makes it memorable in slogans and risky in instructions, where the reader expects one meaning. In workplace writing keep it for a motto or a closing line that states a real rule.
 
 ## Example: a motto that turns on one verb
 <!-- type: example -->
 
-An engineering team adopts an internal motto: "Ship the feature, not the bugs." The verb "ship" governs both objects in a different sense: with "feature" it means release; with "bugs" it means pass along to customers. The shift is what makes the line stick.
+An engineering team adopts an internal motto: "Ship the feature, not the bugs." The verb "ship" governs both objects in a different sense: with "feature" it means release. With "bugs" it means pass along to customers. The shift is what makes the line stick.
 
 The team puts it on the release checklist, and it works because it compresses a real rule, test before release, into a line people repeat. Syllepsis is a figure of wit, and wit is memorable when the double sense says something true about the work. A pun that only shows off cleverness would not have survived a month on the checklist.
 

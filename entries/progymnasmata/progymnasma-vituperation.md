@@ -16,7 +16,7 @@ follows: ["[[progymnasma-encomium]]"]
 opposes: ["[[progymnasma-encomium]]"]
 prepares_for: ["[[epideictic]]", "[[progymnasma-comparison]]"]
 employs: ["[[amplification]]"]
-related: ["[[progymnasma-commonplace]]"]
+related: ["[[progymnasma-commonplace]]", "[[progymnasma-encomium]]"]
 domain: stable
 status: draft
 sources:
@@ -34,7 +34,9 @@ reviewed_on:
 ## What the vituperation exercise is
 <!-- type: concept -->
 
-Vituperation blames a particular person. It follows the encomium's headings exactly, turned to censure: bad origins, poor upbringing, and above all deeds that show vice. Where the [commonplace](progymnasma-commonplace.md) attacked a general vice, vituperation attacks one person who embodies it.
+Vituperation is *psogos* in Greek and *vituperatio* in Priscian's Latin. In English it is also called invective.
+
+It blames a particular person. It follows the [encomium](progymnasma-encomium.md)'s headings exactly, turned to censure: bad origins, poor upbringing, and above all deeds that show vice. Where the [commonplace](progymnasma-commonplace.md) attacked a general vice, vituperation attacks one person who embodies it.
 
 Silva points to famous invectives as the models behind the exercise, such as Demosthenes' speeches against Philip of Macedon and Cicero's against Mark Antony.
 
@@ -73,7 +75,9 @@ The exercise is safest and most useful when aimed at a policy, product, practice
 
 Subject: a quarterly status report the team was required to file.
 
-It began as a one-time request from a manager who has since left (origins). It grew by accretion, gaining a new section each time someone asked a question once (upbringing). It took each lead a full day per quarter, and no one could name a decision it informed (deeds). The weekly stand-up notes carried the same information in a tenth of the time (comparison). Retire it, and give the team its day back (epilogue).
+It began as a one-time request from a manager who has since left (origins). It grew by accretion, gaining a new section each time someone asked a question once (upbringing).
+
+It took each lead a full day per quarter, and no one could name a decision it informed (deeds). The weekly stand-up notes carried the same information in a tenth of the time (comparison). Retire it, and give the team its day back (epilogue).
 
 ## Machine rhetorics: softened critique
 <!-- type: machine-rhetorics -->

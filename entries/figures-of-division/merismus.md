@@ -34,7 +34,9 @@ reviewed_on:
 ## What merismus is
 <!-- type: concept -->
 
-Merismus, Greek for "division," divides a whole into its parts. Puttenham, who called it "the distributor," shows how: "The house was outrageously plucked down" becomes a list of what was done to the foundations, the walls, the floors and the roof. Each part makes the whole more vivid than the summary did.
+Merismus comes from the Greek for "division." Its Latin name is *distributio*, and Puttenham called it "the distributor."
+
+It divides a whole into its parts. Puttenham shows how: "The house was outrageously plucked down" becomes a list of what was done to the foundations, the walls, the floors and the roof. Each part makes the whole more vivid than the summary did.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,6 +54,8 @@ Merismus, Greek for "division," divides a whole into its parts. Puttenham, who c
 <!-- type: principle -->
 
 Naming the parts is one of the oldest ways to amplify. It slows the reader down and makes the extent of a thing concrete. It turns into padding when the parts add nothing the reader would not assume.
+
+In workplace writing merismus turns a vague summary into a list the reader can act on, as in a notice that names exactly what was affected. Name only parts you can confirm, and say what was left out when that matters too.
 
 ## Example: listing the parts honestly
 <!-- type: example -->

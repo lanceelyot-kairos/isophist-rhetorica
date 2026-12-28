@@ -35,7 +35,9 @@ reviewed_on:
 ## What dialysis is
 <!-- type: concept -->
 
-Dialysis, from the Greek for "loosening apart," spells out alternatives, often as either-or arguments that both lead to the speaker's conclusion: "If you remember it, I have said enough; if not, my words will not move you." Puttenham called it "the dismemberer." Silva notes a second sense, a synonym for [asyndeton](../figures-of-omission/asyndeton.md), from Rutilius Lupus.
+Dialysis comes from the Greek for "loosening apart." Its Latin name is *divisio*, and Puttenham called it "the dismemberer."
+
+It spells out alternatives, often as either-or arguments that both lead to the speaker's conclusion: "If you remember it, I have said enough; if not, my words will not move you." The term has a second sense, a synonym for [asyndeton](../figures-of-omission/asyndeton.md), from Rutilius Lupus.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,14 +54,16 @@ Dialysis, from the Greek for "loosening apart," spells out alternatives, often a
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Laying out the alternatives can show that every road leads to the same place, which is persuasive when the alternatives really are exhaustive. When they are not, dialysis becomes a false choice.
+Laying out the alternatives can show that every road leads to the same place, which is persuasive when the alternatives really are exhaustive. When they are not, dialysis becomes a false choice. It works because the reader no longer has to settle which branch is true before acting.
+
+In workplace writing dialysis suits support replies and decision memos where every case leads to one action. Name the case that does not fit, if there is one, so the either-or does not hide it.
 
 ## Example: two branches, one instruction
 <!-- type: example -->
 
 A support agent answers a customer who is unsure whether an update installed: "If the update installed, restart and the issue should clear. If it didn't, the restart will trigger the install again. Either way, restart, then check Settings > About for version 5.2."
 
-Dialysis spells out alternatives that both lead to the speaker's conclusion. The customer does not need to diagnose anything; both branches end at the same action. The reply is shorter and more useful than a troubleshooting tree, and it ends with a check that confirms which branch the customer was on.
+Dialysis spells out alternatives that both lead to the speaker's conclusion. The customer does not need to diagnose anything. Both branches end at the same action. The reply is shorter and more useful than a troubleshooting tree, and it ends with a check that confirms which branch the customer was on.
 
 ## Machine rhetorics: the missing third branch
 <!-- type: machine-rhetorics -->

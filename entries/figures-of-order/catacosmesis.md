@@ -33,7 +33,9 @@ reviewed_on:
 ## What catacosmesis is
 <!-- type: concept -->
 
-Catacosmesis, from the Greek for "setting in order," arranges words from greatest to least in dignity, or in their proper order of time: "sun and moon," "life and death," "First he planned the murder; then he carried it out." Silva names [climax](../figures-of-amplification/climax.md), which moves from least to greatest, as its opposite.
+Catacosmesis comes from the Greek for "setting in order." Its Latin name is *ordo*, and in English it is simply order.
+
+It arranges words from greatest to least in dignity, or in their proper order of time: "sun and moon," "life and death," "First he planned the murder; then he carried it out." Silva names [climax](../figures-of-amplification/climax.md), which moves from least to greatest, as its opposite.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,7 +51,9 @@ Catacosmesis, from the Greek for "setting in order," arranges words from greates
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Fixed pairs such as "sun and moon" and "president and vice president" follow catacosmesis, and reversing them sounds wrong. In documents, it governs the order of names, ranks and steps; a reader notices when it is broken.
+Fixed pairs such as "sun and moon" and "president and vice president" follow catacosmesis, and reversing them sounds wrong. The conventional order works because readers expect it and read past it. Breaking it misfires when the writer meant nothing by the change, since readers will look for a message anyway.
+
+In documents, catacosmesis governs the order of names, ranks and steps. A reader notices when it is broken, so change the order only when the new order says something you intend.
 
 ## Example: order by rank
 <!-- type: example -->

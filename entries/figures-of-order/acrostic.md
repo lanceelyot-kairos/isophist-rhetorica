@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[alliteration]]", "[[anaphora]]"]
+related: ["[[alliteration]]", "[[anaphora]]", "[[abecedarian]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What acrostic is
 <!-- type: concept -->
 
-An acrostic, from the Greek for "end of a row," arranges the first letters of successive lines so they spell a word or run through the alphabet (an abecedarian). Silva's three-line example spells "YES." It relates the figure to [alliteration](../figures-of-repetition/alliteration.md) and [anaphora](../figures-of-repetition/anaphora.md), which also work at the start of words or lines.
+Acrostic comes from the Greek for "end of a row." Its Greek names are *acrostichis* and *parastichis*.
+
+It arranges the first letters of successive lines so they spell a word or run through the alphabet (an [abecedarian](abecedarian.md)). Silva's three-line example spells "YES." The figure is related to [alliteration](../figures-of-repetition/alliteration.md) and [anaphora](../figures-of-repetition/anaphora.md), which also work at the start of words or lines.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,16 @@ An acrostic, from the Greek for "end of a row," arranges the first letters of su
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Acrostics are a memory device as much as an ornament. Professional writing uses them as acronyms for procedures and checklists, where the spelled word helps people recall the steps.
+Acrostics are a memory device as much as an ornament. The spelled word gives readers one cue that brings back the whole sequence. The figure misfires when the word comes first and the content is bent to fit it, so a step gets added, dropped or reworded for the sake of a letter.
+
+Professional writing uses acrostics as acronyms for procedures and checklists, where the spelled word helps people recall the steps. Keep one only if every step is real and in the right order without it.
 
 ## Example: a word down the margin
 <!-- type: example -->
 
 A support team writes its escalation procedure so the first letters spell SAFE: Stop and read the full ticket. Assess the customer's impact. Fix what you can in the first reply. Escalate anything you cannot fix within an hour.
 
-The acrostic gives new staff a word to remember, and the word itself fits the purpose of the procedure. It works because each step is real and in the right order; the team rewrote the procedure first and found the word second. An earlier attempt to make the steps spell HELP forced in a step ("Listen empathetically") that no one could define.
+The acrostic gives new staff a word to remember, and the word itself fits the purpose of the procedure. It works because each step is real and in the right order. The team rewrote the procedure first and found the word second. An earlier attempt to make the steps spell HELP forced in a step ("Listen empathetically") that no one could define.
 
 ## Machine rhetorics: forced acronyms
 <!-- type: machine-rhetorics -->

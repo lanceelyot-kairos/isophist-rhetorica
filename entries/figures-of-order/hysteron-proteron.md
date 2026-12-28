@@ -37,7 +37,9 @@ reviewed_on:
 ## What hysteron proteron is
 <!-- type: concept -->
 
-Hysteron proteron, Greek for "the later first," puts first what should come later in time. Silva's homely example is "Put on your shoes and socks." It is a kind of [hyperbaton](hyperbaton.md). Puttenham called it "the preposterous," the English word's literal sense: "before-behind." Sherry used [hysterologia](../figures-of-interruption/hysterologia.md) for the same figure.
+Hysteron proteron comes from the Greek for "the later first." Its Latin names are *praeposteratio* and *prepostera loquutio*. Puttenham called it "the preposterous," the English word's literal sense: "before-behind." Sherry used [hysterologia](../figures-of-interruption/hysterologia.md) for the same figure.
+
+It puts first what should come later in time. Silva's homely example is "Put on your shoes and socks." It is a kind of [hyperbaton](hyperbaton.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,14 +55,18 @@ Hysteron proteron, Greek for "the later first," puts first what should come late
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Mentioning the later thing first can stress it, since it is what the speaker cares about most. In procedures it is a defect: a step listed after the step that depends on it.
+Mentioning the later thing first can stress it, since it is what the speaker cares about most. The figure misfires when the reader takes the order literally and acts on it, or when the reversal only blurs the sequence.
+
+In procedures it is a defect: a step listed after the step that depends on it. Workplace instructions should list steps in the order the reader performs them and keep "after" and "before" clauses out of single steps.
 
 ## Example: steps in the order they happen
 <!-- type: example -->
 
 A help article for a scheduling tool says: "Click Save after entering your changes." Users click Save first, then enter changes, and lose them. The instruction puts the later step first.
 
-Hysteron proteron puts first what should come later in time. In a story or a poem, the reversal can create emphasis. In instructions, it is a defect, because readers act on each phrase as they read it. The fix is to write the steps in the order they happen: "Enter your changes. Click Save." Support tickets about lost changes drop within a month.
+Hysteron proteron puts first what should come later in time. In a story or a poem, the reversal can create emphasis. In instructions, it is a defect, because readers act on each phrase as they read it.
+
+The fix is to write the steps in the order they happen: "Enter your changes. Click Save." Support tickets about lost changes drop within a month.
 
 ## Machine rhetorics: sequence checks
 <!-- type: machine-rhetorics -->

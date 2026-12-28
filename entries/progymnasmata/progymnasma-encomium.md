@@ -16,7 +16,7 @@ follows: ["[[progymnasma-commonplace]]"]
 opposes: ["[[progymnasma-vituperation]]"]
 prepares_for: ["[[epideictic]]", "[[progymnasma-comparison]]"]
 employs: ["[[amplification]]"]
-related: ["[[special-topics-epideictic]]", "[[progymnasma-commonplace]]"]
+related: ["[[special-topics-epideictic]]", "[[progymnasma-commonplace]]", "[[epideictic]]", "[[amplification]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,9 @@ reviewed_on:
 ## What the encomium exercise is
 <!-- type: concept -->
 
-An encomium praises a particular person, and sometimes a thing, place or animal. Where the [commonplace](progymnasma-commonplace.md) amplified a general quality, the encomium applies amplification to one subject. It is the classroom form of epideictic rhetoric, the speech of praise and blame given at funerals, festivals and ceremonies.
+Encomium is *enkomion* in Greek and *laus* in Priscian's Latin.
+
+It praises a particular person, and sometimes a thing, place or animal. Where the [commonplace](progymnasma-commonplace.md) amplified a general quality, the encomium applies [amplification](../general-strategies/amplification.md) to one subject. It is the classroom form of [epideictic rhetoric](../branches-of-oratory/epideictic.md), the speech of praise and blame given at funerals, festivals and ceremonies.
 
 The handbooks gave a fixed order of headings, from where the subject came from to what they did. Following the order taught students where praise can come from and which sources carry the most weight.
 
@@ -64,16 +66,18 @@ The handbooks gave a fixed order of headings, from where the subject came from t
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The handbooks put deeds at the center, and the order matters. Origins and fortune are things the subject did not choose; deeds show character. An encomium that dwells on background and skims the deeds praises luck.
+The handbooks put deeds at the center, and the order matters. Origins and fortune are things the subject did not choose. Deeds show character. An encomium that dwells on background and skims the deeds praises luck.
 
-Praise also needs specifics. Adjectives tell the audience what to feel; a described action lets them reach the feeling themselves.
+Praise also needs specifics. Adjectives tell the audience what to feel. A described action lets them reach the feeling themselves.
 
 ## Example: a retirement tribute
 <!-- type: example -->
 
 Subject: Robin, a technical editor retiring after many years.
 
-Robin came to editing from lab science and kept a scientist's patience with evidence (origins). Robin learned the trade on a print manual that went through nine editions (upbringing). Robin rewrote the team's style guide so that a new hire could use it on day one, and answered every question in the review queue with an example, not a rule (deeds). Other editors corrected sentences; Robin taught writers to correct their own (comparison). If any of us leaves a page clearer than we found it, that is Robin's work continuing (epilogue).
+Robin came to editing from lab science and kept a scientist's patience with evidence (origins). Robin learned the trade on a print manual that went through nine editions (upbringing).
+
+Robin rewrote the team's style guide so that a new hire could use it on day one, and answered every question in the review queue with an example, not a rule (deeds). Other editors corrected sentences. Robin taught writers to correct their own (comparison). If any of us leaves a page clearer than we found it, that is Robin's work continuing (epilogue).
 
 ## Machine rhetorics: praise and sycophancy
 <!-- type: machine-rhetorics -->

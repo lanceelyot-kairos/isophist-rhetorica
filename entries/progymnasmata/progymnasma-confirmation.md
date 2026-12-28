@@ -35,9 +35,11 @@ reviewed_on:
 ## What the confirmation exercise is
 <!-- type: concept -->
 
-Confirmation defends a story or claim. It uses the same structure as refutation with every criterion reversed: where refutation calls an account obscure, confirmation shows it is clear; where refutation calls it impossible, confirmation shows it could happen.
+Confirmation is *kataskeue* in Greek and *confirmatio* in Priscian's Latin.
 
-Because the two exercises share one structure, a student can confirm the same story they have just refuted. Doing so shows that a claim's strength depends on the case made for it, and it prepares the student to anticipate the other side. Silva reserves full two-sided argument for the [thesis](progymnasma-thesis.md).
+It defends a story or claim. It uses the same structure as [refutation](progymnasma-refutation.md) with every criterion reversed. Where refutation calls an account obscure, confirmation shows it is clear. Where refutation calls it impossible, confirmation shows it could happen.
+
+Because the two exercises share one structure, a student can confirm the same story they have just refuted. Doing so shows that a claim's strength depends on the case made for it, and it prepares the student to anticipate the other side. Full two-sided argument comes later, in the [thesis](progymnasma-thesis.md).
 
 ## Names and place in the sequence
 <!-- type: reference; part: names -->
@@ -75,7 +77,9 @@ The paired criteria also make the limits of each exercise visible. A writer who 
 
 Claim to confirm: the vendor case study from [refutation](progymnasma-refutation.md).
 
-The study names the team and the measurement period (manifest). Teams that stop drafting from scratch do report large time savings on first drafts (probable). The figure applies to drafting alone, where an 80 percent cut is possible (possible). The study's method matches its claim once the scope is read as drafting (logical). A vendor is well placed to measure use of its own tool (fitting). And a documented saving gives other teams a baseline to test against (profitable).
+The study names the team and the measurement period (manifest). Teams that stop drafting from scratch do report large time savings on first drafts (probable). The figure applies to drafting alone, where an 80 percent cut is possible (possible).
+
+The study's method matches its claim once the scope is read as drafting (logical). A vendor is well placed to measure use of its own tool (fitting). And a documented saving gives other teams a baseline to test against (profitable).
 
 Set beside the refutation, the example shows that the dispute turns on one question: what the figure measures.
 

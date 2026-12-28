@@ -16,7 +16,7 @@ follows: ["[[progymnasma-thesis]]"]
 opposes: []
 prepares_for: ["[[deliberative]]", "[[declamation]]"]
 employs: []
-related: ["[[progymnasma-thesis]]", "[[topics-of-invention]]"]
+related: ["[[progymnasma-thesis]]", "[[topics-of-invention]]", "[[deliberative]]"]
 domain: stable
 status: draft
 sources:
@@ -35,9 +35,11 @@ reviewed_on:
 ## What the law exercise is
 <!-- type: concept -->
 
-The last exercise asks the student to defend or attack a specific law, which might be real, historical or invented. It keeps the two-sided argument of the [thesis](progymnasma-thesis.md) but applies it to a particular measure, so it stands between the general thesis and the specific cases of [declamation](../rhetorical-pedagogy/declamation.md). Silva describes it as closer to declamation than to the other exercises.
+The law exercise is *nomou eisphora* in Greek and *legis latio* in Priscian's Latin.
 
-Arguing a law is deliberative rhetoric, the rhetoric of assemblies deciding what to do. With it the sequence ends where public life begins.
+As the last exercise, it asks the student to defend or attack a specific law, which might be real, historical or invented. It keeps the two-sided argument of the [thesis](progymnasma-thesis.md) but applies it to a particular measure, so it stands between the general thesis and the specific cases of [declamation](../rhetorical-pedagogy/declamation.md). Silva describes it as closer to declamation than to the other exercises.
+
+Arguing a law is [deliberative rhetoric](../branches-of-oratory/deliberative.md), the rhetoric of assemblies deciding what to do. With it the sequence ends where public life begins.
 
 ## Names and place in the sequence
 <!-- type: reference; part: names -->
@@ -76,7 +78,9 @@ The six headings also guard against a common weakness in policy argument: restin
 
 Policy: "Students may use AI tools for brainstorming and feedback but must not submit AI-generated text as their own."
 
-It is consistent with the university's existing academic integrity code (legality). It treats students who use tools openly the same as those who do not (justice). It lets students learn current tools while protecting the writing practice the course exists for (expediency). The line between feedback and generated text is hard to police (practicability). It asks for honesty rather than prohibition (decency). Students may hide uses near the line rather than ask about them, which argues for a disclosure note (consequences).
+It is consistent with the university's existing academic integrity code (legality). It treats students who use tools openly the same as those who do not (justice). It lets students learn current tools while protecting the writing practice the course exists for (expediency).
+
+The line between feedback and generated text is hard to police (practicability). It asks for honesty rather than prohibition (decency). Students may hide uses near the line rather than ask about them, which argues for a disclosure note (consequences).
 
 ## Machine rhetorics: headings for an AI policy
 <!-- type: machine-rhetorics -->

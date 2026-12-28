@@ -50,9 +50,11 @@ reviewed_on:
 ## What the progymnasmata are
 <!-- type: concept -->
 
-The progymnasmata ("exercises before the exercises") were a fixed series of short compositions that prepared students for declamation, the practice speech that capped a rhetorical education. Each exercise taught one move, such as retelling a story, expanding a saying, praising a person or arguing a general question, and each one reused the moves practised before it. A student who reached the last exercise had already written, in miniature, most of the parts of a full speech.
+Progymnasmata is Greek for "exercises before the exercises." Their Latin name is *praeexercitamina*, and in English they are the preliminary exercises or composition exercises.
 
-The sequence took shape in Greek schools of the Hellenistic and Roman periods. Theon's handbook is the oldest that survives; the version by Aphthonius became the standard and was taught, translated and adapted for more than a thousand years. Richard Rainolde's English adaptation of 1563 brought it into Tudor grammar schools.
+They were a fixed series of short compositions that prepared students for [declamation](../rhetorical-pedagogy/declamation.md), the practice speech that capped a rhetorical education. Each exercise taught one move, such as retelling a story, expanding a saying, praising a person or arguing a general question, and each one reused the moves practised before it. A student who reached the last exercise had already written, in miniature, most of the parts of a full speech.
+
+The sequence took shape in Greek schools of the Hellenistic and Roman periods. Theon's handbook is the oldest that survives. The version by Aphthonius became the standard and was taught, translated and adapted for more than a thousand years. Richard Rainolde's English adaptation of 1563 brought it into Tudor grammar schools.
 
 The progymnasmata work like a library of composition patterns. Each exercise has a name, a purpose, a fixed set of headings and a model example, which is close to what a content strategist would call a content model.
 
@@ -93,21 +95,23 @@ The fourteen exercises fall into six groups, and each group leans on the one bef
 | Voice and vividness | Impersonation, description | Fitting speech to a character; making a scene visible |
 | Full argument | Thesis, law | Arguing both sides of a question, using the headings above |
 
-Several exercises line up with the parts of a classical speech: the narrative with the [narratio](../parts-of-an-oration/narratio.md), refutation and confirmation with the [refutatio](../parts-of-an-oration/refutatio.md) and [confirmatio](../parts-of-an-oration/confirmatio.md). Declamation then joins the parts into one speech on a specific case.
+Several exercises line up with the parts of a classical speech: the narrative with the [narratio](../parts-of-an-oration/narratio.md), refutation and confirmation with the [refutatio](../parts-of-an-oration/refutatio.md) and [confirmatio](../parts-of-an-oration/confirmatio.md). [Declamation](../rhetorical-pedagogy/declamation.md) then joins the parts into one speech on a specific case.
 
 ## Using the set today
 <!-- type: principle -->
 
-Keep the order, at least loosely. Later exercises assume the earlier ones: the comparison is two encomia written together, and the thesis borrows the headings of the commonplace.
+Keep the order, at least loosely. Later exercises assume the earlier ones: the [comparison](progymnasma-comparison.md) is two [encomia](progymnasma-encomium.md) written together, and the [thesis](progymnasma-thesis.md) borrows the headings of the [commonplace](progymnasma-commonplace.md).
 
-Practise one move at a time. Each exercise isolates a skill so it can be repeated until it becomes habit; combining several in one assignment hides which one went wrong.
+Practise one move at a time. Each exercise isolates a skill so it can be repeated until it becomes habit. Combining several in one assignment hides which one went wrong.
 
 Treat the headings as a checklist, not a script. A heading that adds nothing for this audience can be dropped or moved.
 
 ## Example: one subject through several exercises
 <!-- type: example -->
 
-A writing teacher assigns one subject, the move to remote work, through several exercises. [Narrative](progymnasma-narrative.md): retell what happened at the student's workplace. [Commonplace](progymnasma-commonplace.md): amplify a fault, such as meetings that should have been emails. [Comparison](progymnasma-comparison.md): office and remote work under the same headings. [Thesis](progymnasma-thesis.md): should employers require office days? [Law](progymnasma-law.md): defend or attack a specific company policy.
+A writing teacher assigns one subject, the move to remote work, through several exercises. [Narrative](progymnasma-narrative.md): retell what happened at the student's workplace. [Commonplace](progymnasma-commonplace.md): amplify a fault, such as meetings that should have been emails.
+
+[Comparison](progymnasma-comparison.md): office and remote work under the same headings. [Thesis](progymnasma-thesis.md): should employers require office days? [Law](progymnasma-law.md): defend or attack a specific company policy.
 
 The sequence moves from telling to arguing, and each exercise builds on the last. Students who finish it can handle the subject in any genre their jobs will ask for.
 

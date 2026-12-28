@@ -16,7 +16,7 @@ follows: ["[[progymnasma-comparison]]"]
 opposes: []
 prepares_for: ["[[declamation]]"]
 employs: ["[[ethopoeia]]", "[[prosopopoeia]]", "[[sermocinatio]]"]
-related: ["[[ethos]]", "[[pathos]]", "[[imitation]]"]
+related: ["[[ethos]]", "[[pathos]]", "[[imitation]]", "[[ethopoeia]]", "[[prosopopoeia]]", "[[decorum]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,9 @@ reviewed_on:
 ## What the impersonation exercise is
 <!-- type: concept -->
 
-Impersonation asks the student to write what a particular person would say in a particular situation. The name ethopoeia means making character: the speech has to sound like the speaker. Silva compares it to the modern dramatic monologue. The speaker might be historical, legendary or invented, living or dead.
+Impersonation is [*ethopoeia*](../figures-of-description/ethopoeia.md) in Greek, a name that means making character, and *adlocutio* in Priscian's Latin. By some accounts it is called [*prosopopoeia*](../figures-of-comparison/prosopopoeia.md) when the speech is given to the dead, objects or abstractions.
+
+It asks the student to write what a particular person would say in a particular situation. The speech has to sound like the speaker. Silva compares it to the modern dramatic monologue. The speaker might be historical, legendary or invented, living or dead.
 
 This is the first exercise that is dramatic in form. Until now the student spoke as themselves about a subject. Here they speak as someone else, so they have to judge what that person knows, wants and feels at that moment.
 
@@ -69,7 +71,7 @@ This is the first exercise that is dramatic in form. Until now the student spoke
 
 Impersonation works when the speech could only come from that speaker. If the words would fit anyone in the same situation, the writer has described the situation, not the character.
 
-The style list matters. A plain-spoken character given ornate sentences breaks the illusion, so restraint can be the right choice. The exercise trained judgment about decorum, fitting words to speaker and moment.
+The style list matters. A plain-spoken character given ornate sentences breaks the illusion, so restraint can be the right choice. The exercise trained judgment about [decorum](../encompassing-terms/decorum.md), fitting words to speaker and moment.
 
 ## Example: a support engineer at 2 a.m.
 <!-- type: example -->

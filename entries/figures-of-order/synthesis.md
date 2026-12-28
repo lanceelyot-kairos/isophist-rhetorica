@@ -34,7 +34,9 @@ reviewed_on:
 ## What synthesis is
 <!-- type: concept -->
 
-Synthesis, Greek for "composition" (Latin *compositio*), is the apt arrangement of a composition, especially in how adjoining syllables and words sound together. Silva's page is brief. It is the positive counterpart of [cacosyntheton](cacosyntheton.md), the vice of badly placed words.
+Synthesis comes from the Greek for "composition." Its Latin name is *compositio*, and in English it is composition.
+
+It is the apt arrangement of a composition, especially in how adjoining syllables and words sound together. Silva's page is brief. It is the positive counterpart of [cacosyntheton](cacosyntheton.md), the vice of badly placed words.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +52,9 @@ Synthesis, Greek for "composition" (Latin *compositio*), is the apt arrangement 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Good arrangement is mostly invisible: sentences that flow, stresses that fall where the meaning does. Reading aloud is the oldest test for it.
+Good arrangement is mostly invisible: sentences that flow, stresses that fall where the meaning does. Reading aloud is the oldest test for it. Polish can also go too far. Prose tuned for sound can lose its plain sense, and a sentence that flows can still say little.
+
+In workplace writing synthesis shows in reports and summaries that read smoothly on the first pass. Strings of "of the" phrases and stacked nouns are the usual faults, and reading aloud finds them.
 
 ## Example: a sentence that sounds right
 <!-- type: example -->
@@ -62,11 +66,11 @@ Synthesis is the apt arrangement of words, especially in how adjoining sounds an
 ## Machine rhetorics: fluency is not arrangement
 <!-- type: machine-rhetorics -->
 
-Generated prose is fluent at the sentence level, which can pass for synthesis. Fluency is local; synthesis also covers how sentences sit together across a paragraph. A model can be asked to read a paragraph for rhythm and repeated sounds as a separate pass.
+Generated prose is fluent at the sentence level, which can pass for synthesis. Fluency is local. Synthesis also covers how sentences sit together across a paragraph. A model can be asked to read a paragraph for rhythm and repeated sounds as a separate pass.
 
 **Claim:** Generated prose is fluent at the sentence level, which can pass for synthesis.
 
-**Grounds:** Fluency is local; synthesis also covers how sentences sit together across a paragraph.
+**Grounds:** Fluency is local. Synthesis also covers how sentences sit together across a paragraph.
 
 The block below applies synthesis inside a larger prompt that already states the task.
 

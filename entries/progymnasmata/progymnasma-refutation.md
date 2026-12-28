@@ -36,9 +36,11 @@ reviewed_on:
 ## What the refutation exercise is
 <!-- type: concept -->
 
-Refutation asks the student to overturn a story or claim that others accept. The classic targets were myths and legends, such as the story of Daphne turning into a laurel to escape Apollo. The student did not simply deny the story. They tested it, point by point, against criteria for what a believable account must be.
+Refutation is *anaskeue* in Greek and *refutatio* in Priscian's Latin.
 
-Refutation and confirmation are paired. Together they rehearse the two halves of the argument that a speaker later combines in the [thesis](progymnasma-thesis.md) and in a full speech.
+It asks the student to overturn a story or claim that others accept. The classic targets were myths and legends, such as the story of Daphne turning into a laurel to escape Apollo. The student did not simply deny the story. They tested it, point by point, against criteria for what a believable account must be.
+
+Refutation and [confirmation](progymnasma-confirmation.md) are paired. Together they rehearse the two halves of the argument that a speaker later combines in the [thesis](progymnasma-thesis.md) and in a full speech.
 
 ## Names and place in the sequence
 <!-- type: reference; part: names -->
@@ -52,7 +54,7 @@ Refutation and confirmation are paired. Together they rehearse the two halves of
 | Paired with | [Confirmation](progymnasma-confirmation.md), which uses the opposite criteria |
 | Criteria (Aphthonius) | obscure, incredible, impossible, illogical, unfitting, unprofitable |
 
-Silva notes that from Hermogenes onward, refutation comes before confirmation in the sequence.
+From Hermogenes onward, refutation comes before confirmation in the sequence.
 
 ## How to refute a story
 <!-- type: task -->
@@ -78,7 +80,9 @@ The first step deserves caution in modern use. Discrediting the teller was stand
 
 Claim to refute: a vendor case study says a team "cut documentation time by 80 percent" after adopting an AI writing tool.
 
-The case study is unclear about what counted as documentation time (obscure). An 80 percent cut with no change in review steps is hard to believe (incredible). The figure would require reviewers to read four times faster (near impossible). The study measured drafting time but reports a saving on the whole cycle (illogical). A vendor-written study is a poor fit for a neutral claim (unfitting). And adopting a process on the strength of one unverified figure helps no one (unprofitable).
+The case study is unclear about what counted as documentation time (obscure). An 80 percent cut with no change in review steps is hard to believe (incredible). The figure would require reviewers to read five times faster (near impossible).
+
+The study measured drafting time but reports a saving on the whole cycle (illogical). A vendor-written study is a poor fit for a neutral claim (unfitting). And adopting a process on the strength of one unverified figure helps no one (unprofitable).
 
 ## Machine rhetorics: a rubric for checking output
 <!-- type: machine-rhetorics -->
@@ -87,7 +91,7 @@ A writer asks a model to summarize a vendor report and gets a confident summary 
 
 **Claim:** The six criteria make a usable checklist for reviewing AI-generated text, which often fails on credibility and internal logic while reading smoothly.
 
-**Grounds:** Fluent output can hide claims that do not follow from each other or figures with no source. Smoothness is not one of the six criteria; the criteria ask about the content.
+**Grounds:** Fluent output can hide claims that do not follow from each other or figures with no source. Smoothness is not one of the six criteria. The criteria ask about the content.
 
 The block below applies refutation inside a larger prompt that already states the task.
 

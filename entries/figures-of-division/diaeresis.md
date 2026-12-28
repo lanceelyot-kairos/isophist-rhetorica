@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[merismus]]", "[[partitio]]", "[[distributio]]"]
+related: ["[[merismus]]", "[[partitio]]", "[[distributio]]", "[[metaplasm]]"]
 domain: stable
 status: draft
 sources:
@@ -36,7 +36,9 @@ reviewed_on:
 ## What diaeresis is
 <!-- type: concept -->
 
-Diaeresis, Greek for "division," has two senses in Silva. The first is logical: dividing a genus into its species, as a classification does. The second is a change in sound, a metaplasm: splitting one syllable into two, as in Silva's example of a professor who pronounced "medieval" as "medi-eval." The figure is related to [partitio](../parts-of-an-oration/partitio.md), the part of an oration that lays out the divisions of a case.
+Diaeresis comes from the Greek for "division." Its Latin names are *divisio* and *partitio*, and in English it is division.
+
+The term has two senses. The first is logical: dividing a genus into its species, as a classification does. The second is a change in sound, a [metaplasm](../metaplasm/metaplasm.md): splitting one syllable into two, as in Silva's example of a professor who pronounced "medieval" as "medi-eval." The figure is related to [partitio](../parts-of-an-oration/partitio.md), the part of an oration that lays out the divisions of a case.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,12 +53,14 @@ Diaeresis, Greek for "division," has two senses in Silva. The first is logical: 
 | Related | [Merismus](merismus.md), [partitio](../parts-of-an-oration/partitio.md), [distributio](distributio.md) |
 
 > [!note] For Lance
-> Silva's page sits at the URL spelling diaresis; the entry uses the standard spelling.
+> Silva's page sits at the URL spelling diaresis. The entry uses the standard spelling.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Dividing a genus into species is the logic behind taxonomies, content models and navigation. A good diaeresis uses one principle of division at a time: sorting documents by audience, then by task, not by both at once.
+Dividing a genus into species is the logic behind taxonomies, content models and navigation. A good diaeresis uses one principle of division at a time. It works when the parts cover the whole and do not overlap. It misfires when principles are mixed, because some items then fit two parts and others fit none.
+
+In workplace writing that means sorting documents by audience, then by task, not by both at once. A content model, a navigation menu or a report's sections can each be tested by naming the one principle behind them.
 
 ## Example: dividing by one principle
 <!-- type: example -->

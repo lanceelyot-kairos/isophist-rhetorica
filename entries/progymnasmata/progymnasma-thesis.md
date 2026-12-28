@@ -35,7 +35,9 @@ reviewed_on:
 ## What the thesis exercise is
 <!-- type: concept -->
 
-A thesis is a general question argued from both sides. The questions were either practical, such as "Should one marry?" or "Should the city be walled?", or speculative, such as "Is the heaven spherical?" Silva calls it the first exercise to argue both sides of a question in full.
+The thesis exercise is *thesis* in Greek and *positio* in Priscian's Latin. In English it is thesis or theme.
+
+A thesis is a general question argued from both sides. The questions were either practical, such as "Should one marry?" or "Should the city be walled?", or speculative, such as "Is the heaven spherical?" It is the first exercise to argue both sides of a question in full.
 
 "General" is the key word. A thesis asks whether one should marry, not whether this person should marry this other person. A question tied to particular people and circumstances is a hypothesis, the material of [declamation](../rhetorical-pedagogy/declamation.md). The thesis borrows its headings from the [commonplace](progymnasma-commonplace.md), which also worked at the level of the general.
 
@@ -78,7 +80,9 @@ It also depends on keeping the question general. Once the writer slips into a pa
 
 Question: should writers disclose when AI tools helped produce a text?
 
-For: readers use authorship to judge reliability, so they have a claim to know how a text was made (justice); many publishers and courses now require it (legality); disclosure is a sentence at the end (practicability). Against the opposing case: the objection that every tool, from spellcheck to search, shapes writing proves too much, because these tools generate content rather than correct it (refutation). Consequences cut both ways, and the conclusion has to weigh them.
+For: readers use authorship to judge reliability, so they have a claim to know how a text was made (justice). Many publishers and courses now require it (legality). Disclosure is a sentence at the end (practicability).
+
+Against the opposing case: the objection that every tool, from spellcheck to search, shapes writing proves too much, because these tools generate content rather than correct it (refutation). Consequences cut both ways, and the conclusion has to weigh them.
 
 The question stays general. Whether one writer should disclose one use in one article would be a hypothesis.
 

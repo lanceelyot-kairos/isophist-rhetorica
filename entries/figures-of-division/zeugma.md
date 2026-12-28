@@ -15,7 +15,7 @@ follows: []
 opposes: ["[[diazeugma]]", "[[hypozeuxis]]"]
 prepares_for: []
 employs: []
-related: ["[[syllepsis]]", "[[prozeugma]]", "[[mesozeugma]]", "[[hypozeugma]]", "[[epizeugma]]", "[[diazeugma]]", "[[hypozeuxis]]", "[[parallelism]]"]
+related: ["[[syllepsis]]", "[[prozeugma]]", "[[mesozeugma]]", "[[hypozeugma]]", "[[epizeugma]]", "[[diazeugma]]", "[[hypozeuxis]]", "[[parallelism]]", "[[ellipsis]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,11 @@ reviewed_on:
 ## What zeugma is
 <!-- type: concept -->
 
-Zeugma, Greek for "a yoking," is the general term for one part of speech, most often the main verb, governing two or more parts of a sentence. Silva's example: "As Virgil guided Dante through Inferno, the Sibyl Aeneas Avernus," where "guided" and "through" are supplied for the second pair. Zeugma figures all use ellipsis and [parallelism](../figures-of-parallelism/parallelism.md). Silva sorts them by the governing verb's position ([prozeugma](prozeugma.md), [mesozeugma](mesozeugma.md), [hypozeugma](hypozeugma.md), [epizeugma](epizeugma.md)) or by a governing noun ([diazeugma](../figures-of-repetition/diazeugma.md), [hypozeuxis](../figures-of-repetition/hypozeuxis.md)). Those two run the other way, with one subject driving several verbs, which is why this collection also records them as zeugma's opposites. Zeugma is sometimes used as a synonym for [syllepsis](syllepsis.md), which Silva treats as a narrower kind.
+Zeugma comes from the Greek for "a yoking." Its Latin names are *adnexio* and *iunctio*, and in English it is single supply or yoking.
+
+It is the general term for one part of speech, most often the main verb, governing two or more parts of a sentence. Silva's example: "As Virgil guided Dante through Inferno, the Sibyl Aeneas Avernus," where "guided" and "through" are supplied for the second pair. Zeugma figures all use [ellipsis](../figures-of-omission/ellipsis.md) and [parallelism](../figures-of-parallelism/parallelism.md).
+
+Silva sorts them by the governing verb's position ([prozeugma](prozeugma.md), [mesozeugma](mesozeugma.md), [hypozeugma](hypozeugma.md), [epizeugma](epizeugma.md)) or by a governing noun ([diazeugma](../figures-of-repetition/diazeugma.md), [hypozeuxis](../figures-of-repetition/hypozeuxis.md)). Those two run the other way, with one subject driving several verbs, which is why this collection also records them as zeugma's opposites. Zeugma is sometimes used as a synonym for [syllepsis](syllepsis.md), which Silva treats as a narrower kind.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -51,14 +55,18 @@ Zeugma, Greek for "a yoking," is the general term for one part of speech, most o
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Zeugma compresses: it lets the reader supply the repeated word, which makes the sentence quicker and ties the parts together. It fails when the reader cannot tell what to supply.
+Zeugma compresses: it lets the reader supply the repeated word, which makes the sentence quicker and ties the parts together. It fails when the reader cannot tell what to supply. It also misfires when the verb fits one clause in a different sense than another, unless that shift is the point, as in [syllepsis](syllepsis.md).
+
+In workplace writing zeugma suits changelogs, status lines and summaries, where several items share one action. Write the full sentences elsewhere and keep the compressed line as the summary.
 
 ## Example: one verb, two clauses
 <!-- type: example -->
 
 A software company's version history reads: "Version 3 adds offline mode; version 4, shared folders; version 5, the API." The verb "adds" governs every clause.
 
-Zeugma compresses the history into one line a reader takes in at a glance, and the pattern makes it easy to see what each version contributed. The figure works because the clauses are parallel and the verb is the same. If version 5 had removed something, the pattern would break, and so would the reader's expectation. The release notes page uses full sentences for each version below; the zeugma is the summary at the top.
+Zeugma compresses the history into one line a reader takes in at a glance, and the pattern makes it easy to see what each version contributed. The figure works because the clauses are parallel and the verb is the same. If version 5 had removed something, the pattern would break, and so would the reader's expectation.
+
+The release notes page uses full sentences for each version below. The zeugma is the summary at the top.
 
 ## Machine rhetorics: compression in revision
 <!-- type: machine-rhetorics -->

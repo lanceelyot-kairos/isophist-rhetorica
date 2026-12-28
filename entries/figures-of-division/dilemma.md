@@ -33,7 +33,9 @@ reviewed_on:
 ## What dilemma is
 <!-- type: concept -->
 
-A dilemma, Greek for "double proposition," offers an opponent a choice between two alternatives that are both unfavorable: "Either your client is guilty of perjury, or of murder." Either answer concedes something.
+Dilemma comes from the Greek for "double proposition," and that phrase is also its English name.
+
+It offers an opponent a choice between two alternatives that are both unfavorable: "Either your client is guilty of perjury, or of murder." Either answer concedes something.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,18 @@ A dilemma, Greek for "double proposition," offers an opponent a choice between t
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A dilemma is answered by finding a third option ("going between the horns") or by showing that one horn is not as bad as claimed. In professional writing, a dilemma posed to a reader is fair only if the options really are the only two.
+A dilemma works because either answer concedes something, so the opponent loses ground whichever way they turn. It is answered by finding a third option ("going between the horns") or by showing that one horn is not as bad as claimed. It misfires when the reader spots the third option first, and then the whole argument looks like a trap.
+
+In professional writing, a dilemma posed to a reader is fair only if the options really are the only two. A decision memo that offers two options should say why no third one exists.
 
 ## Example: an honest dilemma and a false one
 <!-- type: example -->
 
 A product lead writes to the director: "We can delay the launch by a month, or ship on time without the accessibility fixes." Both options are unfavorable, so the memo is a dilemma.
 
-The director replies with one question: is there a third option? There is. The team can launch on time to existing customers, who use the current interface, and hold the public launch until the fixes are done. The memo was honest about the two options the lead had considered; it was false as a description of the choices available. A dilemma is a strong argument when the alternatives truly are exhaustive, and a manipulative one when they are not.
+The director replies with one question: is there a third option? There is. The team can launch on time to existing customers, who use the current interface, and hold the public launch until the fixes are done.
+
+The memo was honest about the two options the lead had considered. It was false as a description of the choices available. A dilemma is a strong argument when the alternatives truly are exhaustive, and a manipulative one when they are not.
 
 ## Machine rhetorics: two options by default
 <!-- type: machine-rhetorics -->

@@ -9,6 +9,7 @@ names:
 description: "Figures that divide a whole into parts, a genus into species, or a choice into alternatives, plus the zeugma figures that let one word govern several parts."
 answers_question: "What are the figures of division?"
 part_of: []
+related: ["[[topic-division]]", "[[amplification]]"]
 members: ["[[merismus]]", "[[diaeresis]]", "[[distributio]]", "[[taxis]]", "[[dialysis]]", "[[dilemma]]", "[[hendiadys]]", "[[zeugma]]", "[[prozeugma]]", "[[mesozeugma]]", "[[hypozeugma]]", "[[epizeugma]]", "[[syllepsis]]", "[[syntheton]]"]
 ordered: false
 domain: stable
@@ -28,9 +29,13 @@ reviewed_on:
 ## What the figures of division are
 <!-- type: concept -->
 
-Silva treats division as general terms applied at many levels of rhetoric, each close to the topic of invention called division and each usable for amplification. Some divide a whole into parts ([merismus](merismus.md)) or a genus into species ([diaeresis](diaeresis.md)). Some put order into a speech, as [eutrepismus](../figures-of-amplification/eutrepismus.md) and [enumeratio](../figures-of-amplification/enumeratio.md) do. Some divide a choice into alternatives ([dialysis](dialysis.md), [dilemma](dilemma.md), [expeditio](../figures-of-refutation/expeditio.md)). The figure pages for [zeugma](zeugma.md) and its relatives also point to this group, because they divide one governing word across several parts of a sentence.
+The figures of division are named for division, which is also a topic of invention, the [topic of division](../topics-of-invention/topic-division.md).
 
-The set has two halves that share a principle. The first half divides ideas; the zeugma half divides grammar.
+Silva treats them as general terms applied at many levels of rhetoric, each close to that topic and each usable for [amplification](../general-strategies/amplification.md).
+
+Some divide a whole into parts ([merismus](merismus.md)) or a genus into species ([diaeresis](diaeresis.md)). Some put order into a speech, as [eutrepismus](../figures-of-amplification/eutrepismus.md) and [enumeratio](../figures-of-amplification/enumeratio.md) do. Some divide a choice into alternatives ([dialysis](dialysis.md), [dilemma](dilemma.md), [expeditio](../figures-of-refutation/expeditio.md)). The figure pages for [zeugma](zeugma.md) and its relatives also point to this group, because they divide one governing word across several parts of a sentence.
+
+The set has two halves that share a principle. The first half divides ideas. The zeugma half divides grammar.
 
 ## The terms in this set
 <!-- type: reference; part: members -->
@@ -53,7 +58,7 @@ The set has two halves that share a principle. The first half divides ideas; the
 
 Silva also lists these figures of division, filed in other sets here: [eutrepismus](../figures-of-amplification/eutrepismus.md) and [enumeratio](../figures-of-amplification/enumeratio.md) ([figures of amplification](../figures-of-amplification/figures-of-amplification.md)); [expeditio](../figures-of-refutation/expeditio.md) ([figures of refutation](../figures-of-refutation/figures-of-refutation.md)); [prosapodosis](../figures-of-reasoning/prosapodosis.md) ([figures of reasoning](../figures-of-reasoning/figures-of-reasoning.md)); [diazeugma](../figures-of-repetition/diazeugma.md) and [hypozeuxis](../figures-of-repetition/hypozeuxis.md) ([figures of repetition](../figures-of-repetition/figures-of-repetition.md)).
 
-Silva does not group these figures; this collection files them here by function:
+Silva does not group these figures. This collection files them here by function:
 
 | Figure | What it does |
 |---|---|
@@ -62,12 +67,16 @@ Silva does not group these figures; this collection files them here by function:
 ## Using the set today
 <!-- type: principle -->
 
-Division is the move behind most document structure: the outline, the breakdown, the options list. A division persuades when its parts are complete and do not overlap, which is the same test an information architect applies to a navigation menu.
+Division is the move behind most document structure: the outline, the breakdown, the options list. A division persuades when its parts are complete and do not overlap. It misfires when a part is missing, which the reader may not notice, or when two parts overlap, which leaves the reader unsure where an item belongs.
+
+That is the same test an information architect applies to a navigation menu. In a status report, a decision memo or a content model, check the parts against the whole before the document goes out.
 
 ## Example: dividing a status report
 <!-- type: example -->
 
-A program manager reports on a migration with three parts: content, links and redirects. [Merismus](merismus.md) divides the whole into those parts with a status each. [Distributio](distributio.md) assigns each part to its owner. [Dilemma](dilemma.md) frames the one hard choice: delay launch or launch without redirects. A reviewer asks whether there is a third option, and there is: launch with redirects for the top 500 pages only.
+A program manager reports on a migration with three parts: content, links and redirects. [Merismus](merismus.md) divides the whole into those parts with a status each. [Distributio](distributio.md) assigns each part to its owner. [Dilemma](dilemma.md) frames the one hard choice: delay launch or launch without redirects.
+
+A reviewer asks whether there is a third option, and there is: launch with redirects for the top 500 pages only.
 
 The figures of division share a test: are the parts complete and do they not overlap? The manager's report passes, and the reviewer's question catches the false dilemma.
 

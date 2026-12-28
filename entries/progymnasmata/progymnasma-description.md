@@ -35,7 +35,9 @@ reviewed_on:
 ## What the description exercise is
 <!-- type: concept -->
 
-Description, ekphrasis in Greek, is writing that brings its subject "clearly before the eyes." The subjects were the same as for the encomium: people, actions, times, places, animals and plants. The goal was vividness, so that a listener seems to see the thing.
+Description is [*ekphrasis*](../figures-of-description/ekphrasis.md) in Greek and *descriptio* in Priscian's Latin.
+
+It is writing that brings its subject "clearly before the eyes." The subjects were the same as for the [encomium](progymnasma-encomium.md): people, actions, times, places, animals and plants. The goal was vividness, so that a listener seems to see the thing.
 
 Later the word ekphrasis narrowed to mean the description of a work of art. In the progymnasmata it covers any subject. A complete description followed a natural order: a person from head to foot, an action from its start to its results.
 
@@ -67,7 +69,7 @@ Later the word ekphrasis narrowed to mean the description of a work of art. In t
 
 Description works when the order is one the reader can follow. A reader building a picture needs to know where they are in it, so an orderly path does most of the work.
 
-It misfires when vividness becomes the goal in itself. A description serves the argument or narrative around it; one that runs on for its own sake loses the reader the handbooks wanted to hold.
+It misfires when vividness becomes the goal in itself. A description serves the argument or narrative around it. One that runs on for its own sake loses the reader the handbooks wanted to hold.
 
 ## Example: an alt-text description
 <!-- type: example -->

@@ -33,7 +33,9 @@ reviewed_on:
 ## What abecedarian is
 <!-- type: concept -->
 
-An abecedarian is an [acrostic](acrostic.md) whose initial letters do not spell a word but follow, more or less, the order of the alphabet. Silva notes that it is not a figure from classical times. Its example: "Adorable, beautiful, charming, delightful, exciting, fantastic: you run the gamut from A to Z." Several Hebrew psalms, including Psalm 119, are alphabetic acrostics.
+Abecedarian is also called an alphabetical acrostic.
+
+It is an [acrostic](acrostic.md) whose initial letters do not spell a word but follow, more or less, the order of the alphabet. It is not a figure from classical times. Silva's example: "Adorable, beautiful, charming, delightful, exciting, fantastic: you run the gamut from A to Z." Several Hebrew psalms, including Psalm 119, are alphabetic acrostics.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,18 @@ An abecedarian is an [acrostic](acrostic.md) whose initial letters do not spell 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Alphabetical order signals completeness and helps memory. It constrains word choice, which can produce invention or strained filler.
+Alphabetical order signals completeness and helps memory. Readers know where the list starts and ends, and a missing letter is easy to spot. It also constrains word choice, which can produce invention or strained filler. The figure misfires when the letters start to dictate the content and an item exists only because a letter needed one.
+
+In professional writing an abecedarian suits a checklist or glossary that people have to recall without looking. It holds up only when each item would earn its place in an ordinary list. Leave a letter out rather than invent an item for it.
 
 ## Example: a checklist that runs through the alphabet
 <!-- type: example -->
 
 A warehouse safety team writes a shift-start checklist that runs from A to Z, one item per letter: Access badge visible, Battery chargers unplugged, Cones placed at loading doors, and so on to Zone locks checked. Trainees memorize it in a week, because the alphabet gives them the order for free.
 
-The team admits that some letters were hard. Q became "Quarantine area clear" and X became "eXits unblocked," which everyone groans at and nobody forgets. The abecedarian works because each item is a real safety step; the constraint helped the team remember a list they would otherwise skip parts of. Where no real step fit a letter, they left the letter out rather than invent one.
+The team admits that some letters were hard. Q became "Quarantine area clear" and X became "eXits unblocked," which everyone groans at and nobody forgets.
+
+The abecedarian works because each item is a real safety step. The constraint helped the team remember a list they would otherwise skip parts of. Where no real step fit a letter, they left the letter out rather than invent one.
 
 ## Machine rhetorics: padding the hard letters
 <!-- type: machine-rhetorics -->

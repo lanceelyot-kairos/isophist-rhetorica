@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[paronomasia]]", "[[hyperbaton]]"]
+related: ["[[paronomasia]]", "[[hyperbaton]]", "[[metaplasm]]"]
 domain: stable
 status: draft
 sources:
@@ -37,7 +37,9 @@ reviewed_on:
 ## What metathesis is
 <!-- type: concept -->
 
-Metathesis, Greek for "transposition," swaps letters within a word. Silva calls it a kind of metaplasm, the general term for changes to a word's spelling, and sometimes a kind of [paronomasia](../figures-of-wordplay/paronomasia.md). Its examples are a joke ("Elvis Lives in Evil Levis," built from transposed letters) and American spelling ("theatre" to "theater," "centre" to "center").
+Metathesis comes from the Greek for "transposition." Its Latin name is *transpositio*, and in English it is also called transposition.
+
+It swaps letters within a word. It is a kind of [metaplasm](../metaplasm/metaplasm.md), the general term for changes to a word's spelling, and sometimes a kind of [paronomasia](../figures-of-wordplay/paronomasia.md). Silva's examples are a joke ("Elvis Lives in Evil Levis," built from transposed letters) and American spelling ("theatre" to "theater," "centre" to "center").
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Metathesis, Greek for "transposition," swaps letters within a word. Silva calls 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-As wordplay, metathesis makes anagrams and spoonerisms. In professional writing, it matters mostly as the difference between regional spellings, which a style guide settles once.
+As wordplay, metathesis makes anagrams and spoonerisms. It works when readers catch the swap and enjoy finding one word inside another. It misfires when the swap reads as a slip, which is how most readers take an accidental one.
+
+In professional writing, metathesis matters mostly as the difference between regional spellings, which a style guide settles once. Mixed spellings on one page look careless even when each form is correct.
 
 ## Example: fixing one direction of a swap
 <!-- type: example -->

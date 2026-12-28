@@ -35,7 +35,9 @@ reviewed_on:
 ## What parecbasis is
 <!-- type: concept -->
 
-Parecbasis, from the Greek for "going aside from the purpose," is a digression. Silva gives it a narrower sense too: a digression that comes after the [narratio](../parts-of-an-oration/narratio.md) and bears on the case, though it looks like a break in the logical order. Puttenham called it "the straggler." Silva points to [digressio](../figures-of-amplification/digressio.md) for examples.
+Parecbasis comes from the Greek for "going aside from the purpose." Its Latin names are *digressio*, *egressus* and *egressio*. Puttenham called it "the straggler," and it is also called the figure of digression.
+
+It is a digression. Silva gives it a narrower sense too: a digression that comes after the [narratio](../parts-of-an-oration/narratio.md) and bears on the case, though it looks like a break in the logical order. Silva points to [digressio](../figures-of-amplification/digressio.md) for examples.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,14 +56,16 @@ Parecbasis, from the Greek for "going aside from the purpose," is a digression. 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A digression placed after the facts can supply context the facts need, such as background, a precedent or a character sketch, without cluttering the narrative itself.
+A digression placed after the facts can supply context the facts need, such as background, a precedent or a character sketch, without cluttering the narrative itself. It works because readers meet it once they already know what happened and can see why the aside matters. It misfires when it wanders from the case, or when it comes before readers have the facts it explains.
+
+In workplace writing parecbasis is the background section placed after a timeline or a findings summary. Give it a plain title and keep it to what the recommendations depend on.
 
 ## Example: a digression placed after the narrative
 <!-- type: example -->
 
 An incident report gives the timeline of an outage in order. After the timeline, a short section titled "Why this service is fragile" explains a design decision from three years earlier: the service was built to handle one region and was extended to four without a redesign.
 
-The section interrupts the sequence on purpose. Parecbasis is a digression that comes after the narratio and bears on the case. Readers need the timeline first, to understand what happened, and the background second, to understand why it will happen again. The recommendations that follow depend on the digression: they propose a redesign, not just a fix.
+The section interrupts the sequence on purpose. Parecbasis is a digression that comes after the [narratio](../parts-of-an-oration/narratio.md) and bears on the case. Readers need the timeline first, to understand what happened, and the background second, to understand why it will happen again. The recommendations that follow depend on the digression: they propose a redesign, not just a fix.
 
 ## Machine rhetorics: placed digressions
 <!-- type: machine-rhetorics -->
@@ -70,7 +74,7 @@ Placed digressions are a structural choice that models make only when asked. A m
 
 **Claim:** Placed digressions are a structural choice that models make only when asked.
 
-**Grounds:** Naming the background section and its place in the outline produces the figure; otherwise background drifts to the start or disappears.
+**Grounds:** Naming the background section and its place in the outline produces the figure. Otherwise background drifts to the start or disappears.
 
 The block below applies parecbasis inside a larger prompt that already states the task.
 

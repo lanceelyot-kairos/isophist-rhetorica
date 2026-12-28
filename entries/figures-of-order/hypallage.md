@@ -36,7 +36,9 @@ reviewed_on:
 ## What hypallage is
 <!-- type: concept -->
 
-Hypallage, Greek for "interchange," shifts the application of words so that they attach to the wrong partners. Angel Day's "darksome wandering by the solitary night" swaps the adjectives of "solitary wandering by the darksome night." Bottom's garbled scripture in *A Midsummer Night's Dream* ("The eye of man hath not heard, the ear of man hath not seen") does the same with senses. Puttenham called it "the changeling." Silva notes Quintilian used the term as a synonym for [metonymy](../figures-of-comparison/metonymy.md), and that it can be a vice.
+Hypallage comes from the Greek for "interchange." Its Latin name is *submutatio*. Puttenham called it "the changeling," and its mild modern form is known as the transferred epithet.
+
+It shifts the application of words so that they attach to the wrong partners. Angel Day's "darksome wandering by the solitary night" swaps the adjectives of "solitary wandering by the darksome night." Bottom's garbled scripture in *A Midsummer Night's Dream* ("The eye of man hath not heard, the ear of man hath not seen") does the same with senses. Quintilian used the term as a synonym for [metonymy](../figures-of-comparison/metonymy.md), and it can be a vice.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +54,9 @@ Hypallage, Greek for "interchange," shifts the application of words so that they
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The modern "transferred epithet" ("a sleepless night," "a nervous cigarette") is a mild, accepted hypallage: the adjective belongs to a person but lands on a thing. It compresses a feeling into an object. Stronger swaps are comic, as Bottom's are.
+The modern "transferred epithet" ("a sleepless night," "a nervous cigarette") is a mild, accepted hypallage: the adjective belongs to a person but lands on a thing. It compresses a feeling into an object. Stronger swaps are comic, as Bottom's are. The figure misfires when the swap is so worn that it no longer carries a feeling, or so strained that the reader cannot tell whose feeling it is.
+
+In professional writing hypallage belongs in a customer's quoted words, a speech or a feature story, where a feeling needs a concrete hook. In reports and instructions, attach adjectives to the things they describe.
 
 ## Example: an adjective that belongs to someone else
 <!-- type: example -->
@@ -68,7 +72,7 @@ Generated prose uses a stock set of transferred epithets: "a quiet confidence," 
 
 **Claim:** Generated prose uses a stock set of transferred epithets.
 
-**Grounds:** The familiar ones no longer register as figures; a fresh one attaches the feeling to its cause.
+**Grounds:** The familiar ones no longer register as figures. A fresh one attaches the feeling to its cause.
 
 The block below applies hypallage inside a larger prompt that already states the task.
 

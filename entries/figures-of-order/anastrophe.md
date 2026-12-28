@@ -33,7 +33,9 @@ reviewed_on:
 ## What anastrophe is
 <!-- type: concept -->
 
-Anastrophe, Greek for "turning back," departs from normal word order for emphasis. Silva says it is usually a synonym for [hyperbaton](hyperbaton.md) but is sometimes the narrower case of moving a single word. Its examples cover the common moves: verb before subject ("Glistens the dew upon the morning grass"), adjective after noun ("the sky dark and menacing"), object before verb ("Troubles, everybody's got"), and preposition after its object (Shakespeare's "Our lives upon").
+Anastrophe comes from the Greek for "turning back." Its other Greek names are *parallage* and *syncategorema*. In Latin it is *inversio*, *reversio* or *trajectio*, and in English reversal.
+
+It departs from normal word order for emphasis. Silva says it is usually a synonym for [hyperbaton](hyperbaton.md) but is sometimes the narrower case of moving a single word. Silva's examples cover the common moves: verb before subject ("Glistens the dew upon the morning grass"), adjective after noun ("the sky dark and menacing"), object before verb ("Troubles, everybody's got"), and preposition after its object (Shakespeare's "Our lives upon").
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +51,16 @@ Anastrophe, Greek for "turning back," departs from normal word order for emphasi
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Each kind of anastrophe stresses the word that moved. Fronting the object ("Troubles, everybody's got") sounds conversational; moving an adjective after its noun sounds literary.
+Each kind of anastrophe stresses the word that moved. Fronting the object ("Troubles, everybody's got") sounds conversational. Moving an adjective after its noun sounds literary. The figure misfires when the inversion draws attention to itself and not to the moved word, or when inversions pile up until the prose sounds archaic.
+
+In workplace writing one inversion in a tagline, a heading or a closing line can give a claim its stress. Keep the surrounding text in normal order so the one departure registers.
 
 ## Example: fronting the words that matter
 <!-- type: example -->
 
 A software company's pricing page has a short tagline for its premium plan: "Fast it is. Cheap it isn't. Worth it, every month." Fronting the adjectives puts the claims where the reader looks first.
 
-Anastrophe departs from normal word order for emphasis, and the inversion makes the tagline sound spoken and a little playful. It works because the rest of the page is plain: prices, limits and a comparison table. One inverted line stands out; a page of them would read like a parody.
+Anastrophe departs from normal word order for emphasis, and the inversion makes the tagline sound spoken and a little playful. It works because the rest of the page is plain: prices, limits and a comparison table. One inverted line stands out. A page of them would read like a parody.
 
 ## Machine rhetorics: one inversion
 <!-- type: machine-rhetorics -->

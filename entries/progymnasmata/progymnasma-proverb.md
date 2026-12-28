@@ -16,7 +16,7 @@ follows: ["[[progymnasma-chreia]]"]
 opposes: []
 prepares_for: ["[[progymnasma-commonplace]]"]
 employs: ["[[maxim]]", "[[sententia]]"]
-related: ["[[progymnasma-chreia]]", "[[amplification]]"]
+related: ["[[progymnasma-chreia]]", "[[amplification]]", "[[gnome]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,9 @@ reviewed_on:
 ## What the proverb exercise is
 <!-- type: concept -->
 
-The proverb exercise takes a general statement that recommends or warns against something and expands it into a short essay. It follows the chreia closely and uses nearly the same headings. The difference is the source: a chreia belongs to a named person, while a proverb or maxim circulates without an author, as common wisdom.
+The proverb exercise is [*gnome*](../figures-of-amplification/gnome.md) in Greek and *sententia* in Priscian's Latin. In English it is a proverb or maxim, and older English called it a "sentence."
+
+It takes a general statement that recommends or warns against something and expands it into a short essay. It follows the [chreia](progymnasma-chreia.md) closely and uses nearly the same headings. The difference is the source: a chreia belongs to a named person, while a proverb or maxim circulates without an author, as common wisdom.
 
 That difference changes the first heading. With no speaker to praise, the writer praises the saying, and the essay has to earn its authority from reasons and examples, not from a famous name.
 
@@ -75,7 +77,9 @@ The exercise also corrects a common habit. Writers often end a piece with a maxi
 
 Maxim: write for the reader who skims.
 
-A sketch through the headings: the advice is old in journalism and still underused in documentation (praise). Most readers scan for the part they need (paraphrase), because they arrive with a task, not an afternoon (cause). A page written for the reader who reads every word fails the many who do not (contrast). A good page works like a hardware store aisle, with labels you can read from the end (comparison). A setup guide rebuilt with task headings and one-line summaries cuts support tickets (example). Nielsen Norman Group's eye-tracking studies of web reading point the same way (testimony). Write the headings first, then the paragraphs (epilogue).
+A sketch through the headings: the advice is old in journalism and still underused in documentation (praise). Most readers scan for the part they need (paraphrase), because they arrive with a task, not an afternoon (cause). A page written for the reader who reads every word fails the many who do not (contrast).
+
+A good page works like a hardware store aisle, with labels you can read from the end (comparison). A setup guide rebuilt with task headings and one-line summaries cuts support tickets (example). Nielsen Norman Group's eye-tracking studies of web reading point the same way (testimony). Write the headings first, then the paragraphs (epilogue).
 
 ## Machine rhetorics: the unearned maxim
 <!-- type: machine-rhetorics -->

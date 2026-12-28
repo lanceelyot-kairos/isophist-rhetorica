@@ -15,7 +15,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[distributio]]", "[[enumeratio]]", "[[merismus]]"]
+related: ["[[distributio]]", "[[enumeratio]]", "[[merismus]]", "[[topic-division]]", "[[arrangement]]"]
 domain: stable
 status: draft
 sources:
@@ -33,7 +33,9 @@ reviewed_on:
 ## What taxis is
 <!-- type: concept -->
 
-Taxis, Greek for "arrangement" or "order," divides a subject into its components or attributes. Silva connects it to the topic of subject and adjuncts and to arrangement, the canon. Its page is brief and gives no example or sources.
+Taxis comes from the Greek for "arrangement" or "order," which are also its English names.
+
+It divides a subject into its components or attributes. Silva connects it to the topic of [subject and adjuncts](../topics-of-invention/topic-division.md) and to [arrangement](../canons-of-rhetoric/arrangement.md), the canon. Silva's page is brief and gives no example or sources.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,14 +52,16 @@ Taxis, Greek for "arrangement" or "order," divides a subject into its components
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Before a writer can arrange a subject, the subject has to be divided into parts that can be put in order. Taxis names that first move.
+Before a writer can arrange a subject, the subject has to be divided into parts that can be put in order. Taxis names that first move. It works when the parts match what the reader needs to know or decide. It misfires when the writer divides the subject by habit, using the attributes everyone mentions instead of the ones that matter here.
+
+In workplace writing taxis shapes product pages, specification sheets and comparison tables. Choose the attributes by the reader's decision and order them by importance to it.
 
 ## Example: dividing a product by the reader's decision
 <!-- type: example -->
 
 An electronics retailer's product page for a laptop once opened with a paragraph of marketing copy. The revision uses taxis, dividing the subject into its attributes: weight, battery life, screen, ports, price. Each gets its own row, with the number first and a one-line explanation after.
 
-The order follows what buyers in this category decide on most, according to the retailer's search data: weight and battery life for this ultralight model. A reader comparing three laptops can find the one attribute they care about without reading anything else. Taxis here is both division and arrangement, which is why Silva connects it to the canon.
+The order follows what buyers in this category decide on most, according to the retailer's search data: weight and battery life for this ultralight model. A reader comparing three laptops can find the one attribute they care about without reading anything else. Taxis here is both division and [arrangement](../canons-of-rhetoric/arrangement.md), which is why Silva connects it to the canon.
 
 ## Machine rhetorics: the most-discussed attributes
 <!-- type: machine-rhetorics -->

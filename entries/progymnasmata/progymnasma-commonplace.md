@@ -16,7 +16,7 @@ follows: ["[[progymnasma-confirmation]]"]
 opposes: []
 prepares_for: ["[[progymnasma-encomium]]", "[[progymnasma-vituperation]]"]
 employs: ["[[amplification]]", "[[maxim]]"]
-related: ["[[topics-of-invention]]", "[[progymnasma-proverb]]", "[[sententia]]"]
+related: ["[[topics-of-invention]]", "[[progymnasma-proverb]]", "[[sententia]]", "[[amplification]]"]
 domain: stable
 status: draft
 sources:
@@ -35,7 +35,9 @@ reviewed_on:
 ## What the commonplace exercise is
 <!-- type: concept -->
 
-The commonplace amplifies a fault that belongs to no one person: theft, gambling, tyranny, or the faults of a type such as the tyrant or the traitor. It was first described as amplifying either a virtue or a vice, but in practice students mostly attacked vices.
+The commonplace is *koinos topos* in Greek and, in Priscian's Latin, *communis locus*.
+
+It amplifies a fault that belongs to no one person: theft, gambling, tyranny, or the faults of a type such as the tyrant or the traitor. It was first described as amplifying either a virtue or a vice, but in practice students mostly attacked vices.
 
 The exercise sits just before [encomium](progymnasma-encomium.md) and [vituperation](progymnasma-vituperation.md), which praise or blame one person. The commonplace practices the same moves at the level of the general type, so the student learns to build intensity before applying it to a named target.
 
@@ -67,7 +69,7 @@ The word causes confusion. "Commonplace" also names the [topics of invention](..
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The commonplace teaches amplification, and amplification needs a target the audience already agrees is bad. Its strength in a classroom, safe practice at intensity, is its weakness elsewhere: a commonplace persuades the already persuaded.
+The commonplace teaches [amplification](../general-strategies/amplification.md), and amplification needs a target the audience already agrees is bad. Its strength in a classroom, safe practice at intensity, is its weakness elsewhere: a commonplace persuades the already persuaded.
 
 Step four, the speculation about the wrongdoer's past, fit a classroom game. In professional writing, guessing at motives or history without evidence damages the writer's credibility, so the step belongs to the history of the exercise more than to its modern use.
 
@@ -76,7 +78,9 @@ Step four, the speculation about the wrongdoer's past, fit a classroom game. In 
 
 Vice: replying to all when one person needed the answer.
 
-Brevity is a courtesy to people's time; the reply-all spends it freely (contrary). A direct reply reaches the one person who asked, quickly and without noise (comparison). The proverb "silence is golden" was never truer than in a forty-person thread (proverb). Ask whether any company policy encourages it (legality), whether it is fair to the thirty-nine people who did not ask (justice), whether it moves the work forward (expediency), whether a direct reply is easy (practicability), whether it respects colleagues (decency), and what follows when everyone does it (consequences).
+Brevity is a courtesy to people's time. The reply-all spends it freely (contrary). A direct reply reaches the one person who asked, quickly and without noise (comparison). The proverb "silence is golden" was never truer than in a forty-person thread (proverb).
+
+Ask whether any company policy encourages it (legality), whether it is fair to the thirty-nine people who did not ask (justice), whether it moves the work forward (expediency), whether a direct reply is easy (practicability), whether it respects colleagues (decency), and what follows when everyone does it (consequences).
 
 ## Machine rhetorics: pulling the general back to the case
 <!-- type: machine-rhetorics -->

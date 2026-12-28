@@ -36,7 +36,9 @@ reviewed_on:
 ## What the fable exercise is
 <!-- type: concept -->
 
-The fable exercise opened the sequence. A teacher gave students a short fable, usually one of Aesop's, and asked for two versions: one expanded, one cut down to its bones. Some teachers also had students write a fresh fable in Aesop's manner. Handbooks advised turning reported speech into direct speech, so that the animals talk instead of being talked about.
+The fable exercise is *mythos* in Greek and *fabula* in Priscian's Latin.
+
+It opened the sequence. A teacher gave students a short fable, usually one of Aesop's, and asked for two versions: one expanded, one cut down to its bones. Some teachers also had students write a fresh fable in Aesop's manner. Handbooks advised turning reported speech into direct speech, so that the animals talk instead of being talked about.
 
 The fable came first for practical reasons. The material is short and familiar, the moral is already given, and the student's whole attention can go to the telling.
 
@@ -64,7 +66,7 @@ The fable came first for practical reasons. The material is short and familiar, 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The exercise works when the moral stays visible in both versions. Each speech or detail added in the long version should push toward that moral; if a reader could delete it without loss, it is padding.
+The exercise works when the moral stays visible in both versions. Each speech or detail added in the long version should push toward that moral. If a reader could delete it without loss, it is padding.
 
 It misfires in two familiar ways. Expansion turns into decoration, with adjectives piled where action should be. Or the moral is announced at the end without the story having earned it. Hold the short version to a strict standard: anything it keeps, the moral must need.
 
@@ -82,7 +84,7 @@ The expanded version gives the editor a line of direct speech and an image (the 
 ## Machine rhetorics: expanding and condensing on request
 <!-- type: machine-rhetorics -->
 
-A writer asks a model to "make this paragraph shorter," then later to "make it longer." The shorter version drops the one fact that mattered; the longer one adds adjectives. The fable exercise trains the skill behind both requests: keep the moral and the plot's turning point in every version, and change only the detail around them.
+A writer asks a model to "make this paragraph shorter," then later to "make it longer." The shorter version drops the one fact that mattered. The longer one adds adjectives. The fable exercise trains the skill behind both requests: keep the moral and the plot's turning point in every version, and change only the detail around them.
 
 **Claim:** Expanding and condensing are among the edits writers most often ask an AI system to make, and the fable exercise trains the judgment both edits need.
 

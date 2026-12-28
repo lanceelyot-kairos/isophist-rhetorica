@@ -33,7 +33,9 @@ reviewed_on:
 ## What chiasmus is
 <!-- type: concept -->
 
-Chiasmus, from the Greek letter chi (X), repeats ideas or grammatical structures in inverted order, an ABBA pattern. Silva's example from *Othello*, "Who dotes, yet doubts; suspects, yet strong loves," moves from love to doubt and back again. Silva separates it from [antimetabole](antimetabole.md), which repeats the same words in reverse; chiasmus reverses ideas or structures, usually with different words.
+Chiasmus takes its name from the Greek letter chi (X). In English it is called a diagonal arrangement or the ABBA pattern.
+
+It repeats ideas or grammatical structures in inverted order, an ABBA pattern. Silva's example from *Othello*, "Who dotes, yet doubts; suspects, yet strong loves," moves from love to doubt and back again. Silva separates it from [antimetabole](antimetabole.md), which repeats the same words in reverse. Chiasmus reverses ideas or structures, usually with different words.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,23 +51,25 @@ Chiasmus, from the Greek letter chi (X), repeats ideas or grammatical structures
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The crossing pattern closes on itself, which makes a sentence feel complete and balanced. It is a strong ending for a section and a weak choice for instructions, where readers want sequence, not symmetry.
+The crossing pattern closes on itself, which makes a sentence feel complete and balanced. The figure misfires when the reader has to stop and work out which idea maps to which, or when the symmetry is forced onto ideas that do not really pair.
+
+In workplace writing chiasmus is a strong ending for a section and a weak choice for instructions, where readers want sequence, not symmetry. In a style guide or a statement of principles, a chiastic line can hold two obligations in a form people remember.
 
 ## Example: a principle in ABBA form
 <!-- type: example -->
 
-A content team's writing principles include: "Write for the reader who skims; reward the one who reads closely." The structure is ABBA: write, skimmer; close reader, reward. Reader and behavior trade places across the two halves.
+A content team's writing principles include: "Write for the reader who skims; reward the one who reads closely." The structure is ABBA: write and skimmer, then close reader and reward. Reader and behavior trade places across the two halves.
 
 Chiasmus repeats ideas in inverted order, and here the inversion maps the two kinds of readers to two kinds of obligation. Headings, summaries and bold terms serve the skimmer. Examples, reasons and edge cases serve the close reader. The principle settles arguments about whether to cut detail: keep it, but make sure the skimmer does not have to read it.
 
 ## Machine rhetorics: terms in practice
 <!-- type: machine-rhetorics -->
 
-Many people, and many models, use "chiasmus" for what Silva calls antimetabole, the reversal of the same words. Silva notes that antimetabole is sometimes called chiasmus. When asking a model for chiasmus, specifying "ABBA structure with different words" avoids getting antimetabole instead.
+Many people, and many models, use "chiasmus" for antimetabole, the reversal of the same words. Antimetabole is itself sometimes called chiasmus. When asking a model for chiasmus, specifying "ABBA structure with different words" avoids getting antimetabole instead.
 
-**Claim:** Many people, and many models, use "chiasmus" for what Silva calls antimetabole.
+**Claim:** Many people, and many models, use "chiasmus" for antimetabole.
 
-**Grounds:** Silva notes that antimetabole is sometimes known as chiasmus, and the looser usage dominates in everyday sources.
+**Grounds:** Antimetabole is sometimes known as chiasmus, and the looser usage dominates in everyday sources.
 
 The block below applies chiasmus inside a larger prompt that already states the task.
 

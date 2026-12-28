@@ -33,7 +33,9 @@ reviewed_on:
 ## What distributio is
 <!-- type: concept -->
 
-Distributio, Latin for "apportionment," assigns roles or duties to each member of a list of people, sometimes drawing a conclusion from the division. Silva's example sets out the jobs of prosecutor, defense, witness and judge, then argues that a witness who accuses has taken the prosecutor's job. Silva adds that the term is sometimes simply a synonym for [diaeresis](diaeresis.md) or [merismus](merismus.md).
+Distributio is Latin for "apportionment." Its English names are apportionment and division.
+
+It assigns roles or duties to each member of a list of people, sometimes drawing a conclusion from the division. Silva's example sets out the jobs of prosecutor, defense, witness and judge, then argues that a witness who accuses has taken the prosecutor's job. The term is sometimes simply a synonym for [diaeresis](diaeresis.md) or [merismus](merismus.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Distributio, Latin for "apportionment," assigns roles or duties to each member o
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Saying who does what is the core of process documentation. Distributio persuades because it makes a role violation visible: once each part has its duty, a step out of place stands out.
+Distributio persuades because it makes a role violation visible: once each part has its duty, a step out of place stands out. It misfires when duties overlap or when a duty belongs to no one, because then the division hides the gap it was meant to show.
+
+Saying who does what is the core of process documentation. In a workplace plan, give each duty to exactly one role and say what it looks like when one role takes on another's work.
 
 ## Example: duties that exclude each other
 <!-- type: example -->

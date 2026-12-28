@@ -36,7 +36,9 @@ reviewed_on:
 ## What the chreia exercise is
 <!-- type: concept -->
 
-A chreia is a short, pointed anecdote about a named person, told because it teaches something. The name comes from a Greek word for "useful." The anecdote may report a saying, an action or both. In the exercise, the student took a chreia and expanded it into a short essay by working through a fixed series of headings.
+Chreia comes from a Greek word for "useful." Its Latin name, in Priscian, is *usus*, and in English it is an anecdote.
+
+A chreia is a short, pointed anecdote about a named person, told because it teaches something. The anecdote may report a saying, an action or both. In the exercise, the student took a chreia and expanded it into a short essay by working through a fixed series of headings.
 
 The chreia is the first exercise in which the student argues rather than retells. The headings move from the person to the saying, then to reasons, contrasts, examples and authorities, which is a small version of the movement of a full argument.
 
@@ -77,7 +79,9 @@ Two steps misfire most often. Praise of the person slides into flattery that has
 
 Blaise Pascal ended the sixteenth of his *Provincial Letters* (1656) by apologizing that the letter was long only because he had not had time to make it shorter.
 
-A sketch through the headings: Pascal, a mathematician as well as a writer, knew what compression costs (praise). Short writing takes longer than long writing (paraphrase), because cutting means deciding what matters (cause). A writer who never cuts hands those decisions to the reader (contrast). Editing a draft is like packing a small suitcase (comparison). A two-page proposal that went through four drafts gets read; a ten-page one sent on the first pass does not (example). Style guides from Strunk onward say the same (testimony). So the hour spent cutting is time given back to the reader (epilogue).
+A sketch through the headings: Pascal, a mathematician as well as a writer, knew what compression costs (praise). Short writing takes longer than long writing (paraphrase), because cutting means deciding what matters (cause). A writer who never cuts hands those decisions to the reader (contrast). Editing a draft is like packing a small suitcase (comparison).
+
+A two-page proposal that went through four drafts gets read. A ten-page one sent on the first pass does not (example). Style guides from Strunk onward say the same (testimony). So the hour spent cutting is time given back to the reader (epilogue).
 
 ## Machine rhetorics: a verified saying, then the headings
 <!-- type: machine-rhetorics -->
@@ -88,7 +92,7 @@ A writer asks a model for a LinkedIn post "built on a famous quote about editing
 
 **Grounds:** Misattributed quotations are common in circulation, and a model that has absorbed that circulation can repeat or blend them. A chreia depends on a named source, so the error lands on the part of the piece that carries authority.
 
-**Qualifier:** The headings give the expansion its shape; the writer still checks the source before the post goes out.
+**Qualifier:** The headings give the expansion its shape. The writer still checks the source before the post goes out.
 
 The block below applies chreia inside a larger prompt that already states the task.
 

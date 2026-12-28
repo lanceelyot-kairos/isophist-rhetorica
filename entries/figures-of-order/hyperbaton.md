@@ -39,7 +39,9 @@ reviewed_on:
 ## What hyperbaton is
 <!-- type: concept -->
 
-Hyperbaton, Greek for "stepping over," inverts normal word order. Silva treats it as the general term for the figures of transposition, sometimes synonymous with [anastrophe](anastrophe.md), and gives Adriana's line from *The Comedy of Errors*: "Why should their liberty than ours be more?" Puttenham called it "the trespasser." Silva notes a second sense: adding a word or thought to a sentence that is already complete, to stress the addition.
+Hyperbaton comes from the Greek for "stepping over." Its Latin name is *transgressio*, and Puttenham called it "the trespasser."
+
+It inverts normal word order. Silva treats it as the general term for the [figures of transposition](figures-of-order.md), sometimes synonymous with [anastrophe](anastrophe.md), and gives Adriana's line from *The Comedy of Errors*: "Why should their liberty than ours be more?" The term has a second sense: adding a word or thought to a sentence that is already complete, to stress the addition.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -55,7 +57,9 @@ Hyperbaton, Greek for "stepping over," inverts normal word order. Silva treats i
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Inversion moves a word into a stressed position, usually the start or end of a sentence, so the reader notices it. Used once, it adds emphasis or a formal voice; used often, it reads as archaic or as Yoda.
+Inversion moves a word into a stressed position, usually the start or end of a sentence, so the reader notices it. Used once, it adds emphasis or a formal voice. Used often, it reads as archaic or as Yoda. It also misfires when the moved word is not the one that matters, so the stress lands on the wrong part of the claim.
+
+In professional writing a single hyperbaton suits a spoken close, a keynote line or a slogan, where rhythm helps people remember. Keep it out of instructions, where readers need the normal order to act.
 
 ## Example: inversion in a keynote line
 <!-- type: example -->

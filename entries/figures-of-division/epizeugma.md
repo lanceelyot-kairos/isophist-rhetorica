@@ -33,7 +33,9 @@ reviewed_on:
 ## What epizeugma is
 <!-- type: concept -->
 
-Epizeugma, "yoking upon," places the verb that holds the whole sentence together at its very beginning or very end, with the dependent parts on one side. Silva's paired examples: "Fades beauty with disease or age" and "Either with disease or age beauty fades." The *Rhetorica ad Herennium* calls it *adiunctio*.
+Epizeugma comes from the Greek for "yoking upon." Its other Greek name is *epizeugmenon*. The *Rhetorica ad Herennium* calls it *adiunctio*, also spelled *adjunctio*.
+
+It places the verb that holds the whole sentence together at its very beginning or very end, with the dependent parts on one side. Silva's paired examples: "Fades beauty with disease or age" and "Either with disease or age beauty fades."
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,12 +49,14 @@ Epizeugma, "yoking upon," places the verb that holds the whole sentence together
 | Related | [Zeugma](zeugma.md), [prozeugma](prozeugma.md), [hypozeugma](hypozeugma.md) |
 
 > [!note] For Lance
-> Silva's page lists Figures of Division as a related group but the group page itself does not; the entry follows the figure page.
+> Silva's page lists Figures of Division as a related group but the group page itself does not. The entry follows the figure page.
 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Putting the verb at an extreme makes it the stressed word. English word order allows the end position more easily than the beginning, which tends to sound archaic.
+Putting the verb at an extreme makes it the stressed word. English word order allows the end position more easily than the beginning, which tends to sound archaic. The figure misfires when the stressed word is weak, since the reader either waits for it or starts with it and finds nothing there.
+
+In workplace writing the front position suits a headline or an email subject, where a single word such as "Gone" can carry the news. In body text, normal word order usually reads faster.
 
 ## Example: a verb that governs from the front
 <!-- type: example -->
@@ -64,7 +68,7 @@ Epizeugma at the front creates a moment of suspense, gone what?, that the list r
 ## Machine rhetorics: the colon headline
 <!-- type: machine-rhetorics -->
 
-Generated headlines sometimes use the colon form ("Introducing: our new dashboard"), which is a modern descendant of the figure. It works when the first word carries the news. "Introducing" carries nothing; "Gone" or "Free" does.
+Generated headlines sometimes use the colon form ("Introducing: our new dashboard"), which is a modern descendant of the figure. It works when the first word carries the news. "Introducing" carries nothing. "Gone" or "Free" does.
 
 **Claim:** Epizeugma at the start is a headline device more than a prose one.
 

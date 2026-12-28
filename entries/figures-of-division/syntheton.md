@@ -33,7 +33,11 @@ reviewed_on:
 ## What syntheton is
 <!-- type: concept -->
 
-Syntheton, from the Greek *syn*, "together," and *tithenai*, "to place," joins two words with a conjunction, by convention, for emphasis. Silva's examples: "Bread and wine," "God and man." Silva distinguishes it from [hendiadys](hendiadys.md), where the two joined nouns express a single idea; in syntheton the two remain two. Syntheton names fixed pairs that a culture says together.
+Syntheton comes from the Greek *syn*, "together," and *tithenai*, "to place." Its English name is combination.
+
+It joins two words with a conjunction, by convention, for emphasis. Silva's examples: "Bread and wine," "God and man."
+
+Silva distinguishes it from [hendiadys](hendiadys.md), where the two joined nouns express a single idea. In syntheton the two remain two. Syntheton names fixed pairs that a culture says together.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -49,14 +53,18 @@ Syntheton, from the Greek *syn*, "together," and *tithenai*, "to place," joins t
 ## When it works and when it misfires
 <!-- type: principle -->
 
-A conventional pair carries the weight of everything that pair has meant before. Using one draws on that history; breaking one draws attention.
+A conventional pair carries the weight of everything that pair has meant before. Using one draws on that history. Breaking one draws attention. The pair misfires when it is used out of habit and neither word does its own work.
+
+In workplace writing a conventional pair can state a value in a charter or a tagline. Follow it with what each word commits the team to, or the pair reads as filler.
 
 ## Example: a conventional pair as a value
 <!-- type: example -->
 
 A software team's charter says: "We ship safely and often." The pair is close to a convention among software teams, which is why readers recognize it as a value rather than a schedule.
 
-Syntheton joins two words by convention for emphasis, as "bread and wine" or "safe and sound" do. The charter uses the familiarity on purpose: each word names a commitment the team will be measured on. "Safely" points to the rule that every release passes automated tests; "often" points to the target of at least one release a week. The pair is short because the commitments are written out below it.
+Syntheton joins two words by convention for emphasis, as "bread and wine" or "safe and sound" do. The charter uses the familiarity on purpose: each word names a commitment the team will be measured on.
+
+"Safely" points to the rule that every release passes automated tests. "Often" points to the target of at least one release a week. The pair is short because the commitments are written out below it.
 
 ## Machine rhetorics: conventional pairs as filler
 <!-- type: machine-rhetorics -->

@@ -36,7 +36,9 @@ reviewed_on:
 ## What the comparison exercise is
 <!-- type: concept -->
 
-Comparison combines the two exercises before it. The student either writes a double encomium, praising two subjects, or pairs an encomium with a vituperation, praising one and blaming the other. The headings are the same: origins, upbringing, deeds, epilogue.
+Comparison is *synkrisis* in Greek and *comparatio* in Priscian's Latin.
+
+It combines the two exercises before it. The student either writes a double [encomium](progymnasma-encomium.md), praising two subjects, or pairs an encomium with a [vituperation](progymnasma-vituperation.md), praising one and blaming the other. The headings are the same: origins, upbringing, deeds, epilogue.
 
 The handbooks insisted on one rule above the others. The two subjects are treated together, heading by heading, not one after the other. A comparison written as two separate portraits leaves the reader to do the comparing.
 
@@ -76,12 +78,14 @@ Parallel treatment does the persuasive work. When the reader sees the same quest
 
 Subjects: a long onboarding manual and a short checklist with links.
 
-The manual was written by a committee over several years; the checklist by one writer in a week (origins). The manual grew by adding a chapter for every new tool; the checklist by removing any step that new hires skipped (upbringing). New hires read the first chapter of the manual and then asked colleagues; they finished the checklist on day one and asked better questions (deeds). Keep the manual as reference, and hand people the checklist first (epilogue).
+The manual was written by a committee over several years. The checklist took one writer a week (origins). The manual grew by adding a chapter for every new tool. The checklist grew by removing any step that new hires skipped (upbringing).
+
+New hires read the first chapter of the manual and then asked colleagues. They finished the checklist on day one and asked better questions (deeds). Keep the manual as reference, and hand people the checklist first (epilogue).
 
 ## Machine rhetorics: parallel treatment in a table
 <!-- type: machine-rhetorics -->
 
-Asked to compare two onboarding guides, a model produces a table with ten rows. The manual gets detailed entries; the checklist gets "N/A" in four rows, because the model filled the table from the manual's features. The exercise's rule, treat both subjects under the same headings with equal care, is the check that catches it.
+Asked to compare two onboarding guides, a model produces a table with ten rows. The manual gets detailed entries. The checklist gets "N/A" in four rows, because the model filled the table from the manual's features. The exercise's rule, treat both subjects under the same headings with equal care, is the check that catches it.
 
 **Claim:** The comparison table, a common form in AI-assisted writing, is the synkrisis rule made visual, and it fails in the same way the exercise warned against when the rows do not share headings.
 

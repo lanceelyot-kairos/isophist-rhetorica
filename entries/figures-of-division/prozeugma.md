@@ -36,7 +36,9 @@ reviewed_on:
 ## What prozeugma is
 <!-- type: concept -->
 
-Prozeugma, "yoking before," states the verb in the first of a series of clauses and leaves it implied in the rest. Puttenham, who called it "the ringleader," gives: "Her beauty pierced mine eye, her speech mine woeful heart, her presence all the powers of my discourse." It is the [zeugma](zeugma.md) with the governing verb at the beginning.
+Prozeugma comes from the Greek for "yoking before." It is also called *protozeugma*. Its Latin names are *praeiunctio* and *iniunctum*, and Puttenham called it "the ringleader."
+
+It states the verb in the first of a series of clauses and leaves it implied in the rest. Puttenham gives: "Her beauty pierced mine eye, her speech mine woeful heart, her presence all the powers of my discourse." It is the [zeugma](zeugma.md) with the governing verb at the beginning.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,14 +54,18 @@ Prozeugma, "yoking before," states the verb in the first of a series of clauses 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Stating the verb once and letting it carry through a series speeds the sentence up and emphasizes the objects, which are all that change.
+Stating the verb once and letting it carry through a series speeds the sentence up and emphasizes the objects, which are all that change. It works only when the verb applies to every clause in the same sense. It misfires when one clause needs a different verb or tense, and the reader supplies the wrong one.
+
+In workplace writing prozeugma suits status updates and summaries where several teams did the same kind of thing. If any clause needs its own verb, write that clause in full.
 
 ## Example: one verb carried through a series
 <!-- type: example -->
 
 A project manager writes the weekly status: "Design finished the mockups, engineering the API, and QA the test plan." The verb appears once, in the first clause, and carries through the rest.
 
-Prozeugma shortens a list of parallel clauses without losing anything. The reader understands that engineering finished the API and QA finished the test plan. The status update fits in one line, which matters in a channel where stakeholders skim. It works because the clauses are truly parallel. If engineering had only started the API, the verb could not carry through, and the clause would need its own.
+Prozeugma shortens a list of parallel clauses without losing anything. The reader understands that engineering finished the API and QA finished the test plan. The status update fits in one line, which matters in a channel where stakeholders skim.
+
+It works because the clauses are truly parallel. If engineering had only started the API, the verb could not carry through, and the clause would need its own.
 
 ## Machine rhetorics: easy to add in revision
 <!-- type: machine-rhetorics -->
