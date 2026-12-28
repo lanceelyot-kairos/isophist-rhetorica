@@ -34,7 +34,11 @@ reviewed_on:
 ## What parisosis is
 <!-- type: concept -->
 
-Parisosis, from the Greek *parisos*, "almost equal," is the use of clauses of nearly equal length. Silva pairs it with [isocolon](../figures-of-repetition/isocolon.md) among the Gorgianic figures but gives it no page. Aristotle names parisosis alongside [paromoiosis](../figures-of-repetition/paromoiosis.md), the matching of sounds at the starts or ends of such clauses. Isocolon asks for clauses equal in length and structure, while parisosis is the looser, approximate version, which is how it most often appears in real prose.
+Parisosis comes from the Greek *parisos*, "almost equal." It is also called *parison*.
+
+It is the use of clauses of nearly equal length. Silva pairs it with [isocolon](../figures-of-repetition/isocolon.md) among the Gorgianic figures but gives it no page. Aristotle names parisosis alongside [paromoiosis](../figures-of-repetition/paromoiosis.md), the matching of sounds at the starts or ends of such clauses (*Rhetoric* 3.9.9).
+
+Isocolon asks for clauses equal in length and structure, while parisosis is the looser, approximate version, which is how it most often appears in real prose.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -50,7 +54,9 @@ Parisosis, from the Greek *parisos*, "almost equal," is the use of clauses of ne
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Near-equal clauses set up a rhythm the listener expects to continue, so the last clause lands with extra weight. Approximate balance sounds natural where strict balance can sound engineered.
+Near-equal clauses set up a rhythm the listener expects to continue, so the last clause lands with extra weight. Approximate balance sounds natural where strict balance can sound engineered. The figure misfires when the balance is so close that every sentence falls into the same shape, or when the clauses are balanced but their content is not, so a minor point gets the same weight as the main one.
+
+In professional writing parisosis suits a short list of results in a release note, a summary line or a slide title. Put the item readers care about most in the last clause and let it run a little longer than the others.
 
 ## Example: clauses close in length, not identical
 <!-- type: example -->
