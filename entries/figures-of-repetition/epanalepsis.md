@@ -40,7 +40,9 @@ reviewed_on:
 ## What epanalepsis is
 <!-- type: concept -->
 
-Epanalepsis ends a clause with the words it began with, so the sentence closes in a loop: "Plans change; you should expect your plans to change." In a looser sense, it names any return to a word after intervening matter. Puttenham called it "the echo sound."
+Epanalepsis is called resumptio in Latin and resumption in English. Puttenham called it "the echo sound."
+
+It ends a clause with the words it began with, so the sentence closes in a loop: "Plans change; you should expect your plans to change." In a looser sense, it names any return to a word after intervening matter.
 
 The loop gives a sentence a finished, proverbial feel. Compare [anadiplosis](anadiplosis.md), which repeats the end of one clause at the start of the next.
 
@@ -66,7 +68,9 @@ The loop gives a sentence a finished, proverbial feel. Compare [anadiplosis](ana
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Epanalepsis suits short, quotable statements and closing lines. In longer sentences the reader may lose the opening before the echo arrives, and the effect disappears.
+Epanalepsis suits short, quotable statements and closing lines. In longer sentences the reader may lose the opening before the echo arrives, and the effect disappears. It also misfires when the loop is only verbal, because a sentence that ends where it began without moving the idea forward sounds like a slogan with nothing inside.
+
+At work, epanalepsis fits the one-line takeaway of a retrospective, the closing line of a proposal or a principle at the top of a guideline. Keep the sentence short enough to read in one breath. Check that the middle states a cause or a condition, so the loop carries reasoning.
 
 ## Example: a takeaway that closes in a loop
 <!-- type: example -->
@@ -84,7 +88,7 @@ Restating a key instruction at the start and end of a long prompt applies epanal
 
 **Grounds:** Instructions placed only in the middle of a long prompt are more likely to be missed.
 
-**Qualifier:** This is a practice in prompt writing, not a guarantee; check the output against the instruction.
+**Qualifier:** This is a practice in prompt writing, not a guarantee. Check the output against the instruction.
 
 The block below applies epanalepsis inside a larger prompt that already states the task.
 

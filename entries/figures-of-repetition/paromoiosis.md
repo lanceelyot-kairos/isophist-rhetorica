@@ -34,7 +34,9 @@ reviewed_on:
 ## What paromoiosis is
 <!-- type: concept -->
 
-Paromoiosis joins two figures. Its clauses are equal or nearly equal in length, as in [isocolon](isocolon.md), and their words echo each other in sound, as in [assonance](assonance.md). The result is a pair of phrases that match in shape and in sound.
+Paromoiosis is a Greek name, also spelled paromoeosis.
+
+It joins two figures. Its clauses are equal or nearly equal in length, as in [isocolon](isocolon.md), and their words echo each other in sound, as in [assonance](assonance.md). The result is a pair of phrases that match in shape and in sound.
 
 The figure is common in verse, where line lengths are already fixed, and in slogans, where two short matching halves are easy to remember.
 
@@ -60,12 +62,14 @@ The figure is common in verse, where line lengths are already fixed, and in slog
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Paromoiosis works for short, memorable pairs: a tagline, a slide title, a closing line in a talk. In running prose it draws too much attention to itself. Match the meaning first; sound that matches without forcing is a bonus.
+Paromoiosis works for short, memorable pairs: a tagline, a slide title, a closing line in a talk. In running prose it draws too much attention to itself. Match the meaning first. Sound that matches without forcing is a bonus.
+
+In marketing and presentations, paromoiosis fits a tagline or the line that opens a demo. Count the syllables in each half aloud, not on the page. Make sure the line also states a promise the product can keep, because a neat pair with no claim behind it is soon forgotten.
 
 ## Example: two halves that match in length and sound
 <!-- type: example -->
 
-A content reuse tool's tagline is "Write it once, ship it twice." The two four-syllable halves have matching rhythm, and "once" and "twice" fall in the same position. The tagline is easy to say, and it states the product's promise.
+A content reuse tool's tagline is "Write it once, ship it twice." The two three-syllable halves have matching rhythm, and "once" and "twice" fall in the same position. The tagline is easy to say, and it states the product's promise.
 
 Paromoiosis joins equal clause length with echoing sounds. The match makes the tagline feel complete. It also makes a claim the product can back: one source, two outputs, the web help and the PDF manual. The sales team uses it as the opening line of every demo.
 

@@ -40,7 +40,9 @@ reviewed_on:
 ## What synonymia is
 <!-- type: concept -->
 
-Synonymia puts several synonyms together to amplify or explain a subject. Silva describes it as a kind of repetition that adds either emotional force or intellectual clarity, often in parallel phrases. Puttenham called it "the figure of store."
+Synonymia is called interpretatio or nominis communio in Latin. Puttenham called it "the figure of store," and it has also been called synonymy and the interpreter.
+
+It puts several synonyms together to amplify or explain a subject. It is a kind of repetition that adds either emotional force or intellectual clarity, often in parallel phrases.
 
 The names point to its two uses. The Latin *interpretatio*, "interpretation," suggests explanation: each synonym narrows down what the term means. The related Greek term [congeries](../figures-of-pathos/congeries.md), "heap," suggests feeling: synonyms piled up for force.
 
@@ -68,6 +70,8 @@ The names point to its two uses. The Latin *interpretatio*, "interpretation," su
 
 Synonymia helps when one word may be misread, or when one word is too weak for the moment. Without either reason, the synonyms are [tautologia](tautologia.md). The test is whether each new word adds a shade the others lacked.
 
+In proposals, onboarding material and glossaries, synonymia can explain one term to readers who come at it from different angles. Give each phrase a reader in mind, as the style guide example does. Cut any phrase that could swap places with another without losing anything.
+
 ## Example: synonyms that each add something
 <!-- type: example -->
 
@@ -78,7 +82,7 @@ Synonymia puts several synonyms together to amplify or explain. It works here be
 ## Machine rhetorics: synonym chains
 <!-- type: machine-rhetorics -->
 
-Generated prose often strings synonyms together for sound rather than meaning, producing tautologia instead of synonymia: "clear, concise and easy to understand." The test is whether each synonym adds an angle.
+Generated prose often strings synonyms together for sound rather than meaning, producing [tautologia](tautologia.md) instead of synonymia: "clear, concise and easy to understand." The test is whether each synonym adds an angle.
 
 **Claim:** Generated prose often strings synonyms together for sound rather than meaning, producing tautologia instead of synonymia.
 

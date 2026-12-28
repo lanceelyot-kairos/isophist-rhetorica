@@ -39,9 +39,11 @@ reviewed_on:
 ## What anaphora is
 <!-- type: concept -->
 
-Anaphora repeats the opening of successive clauses, sentences or lines. The repeated words act like a drumbeat, and each new clause adds to a growing pile under the same heading. It is one of the most recognizable figures in speeches, sermons and poetry.
+Anaphora is also called epanaphora, epembasis or epibole in Greek. The Latin rhetoricians called it repetitio, and Puttenham called it "the figure of report."
 
-Anaphora is the mirror of [epistrophe](epistrophe.md), which repeats endings. Combined, the two make [symploce](symploce.md). The Latin rhetoricians called it repetitio; Puttenham called it "the figure of report."
+It repeats the opening of successive clauses, sentences or lines. The repeated words act like a drumbeat, and each new clause adds to a growing pile under the same heading. It is one of the most recognizable figures in speeches, sermons and poetry.
+
+Anaphora is the mirror of [epistrophe](epistrophe.md), which repeats endings. Combined, the two make [symploce](symploce.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -66,6 +68,8 @@ Anaphora is the mirror of [epistrophe](epistrophe.md), which repeats endings. Co
 <!-- type: principle -->
 
 Anaphora suits moments that need weight: a closing paragraph, a call to action, a statement of values. It turns a list into a build. It misfires in ordinary explanation, where readers want information rather than rhythm, and it wears out fast. One anaphoric passage in a document is usually plenty.
+
+In a proposal, a mission statement or the close of a report, anaphora can line up commitments or findings so a reader can count them. Give each repeated clause a fact the reader can check, such as a date or an owner. If the clauses only restate one hope, cut them to a single sentence.
 
 ## Example: a proposal that closes with commitments
 <!-- type: example -->

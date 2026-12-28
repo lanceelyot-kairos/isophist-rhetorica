@@ -36,7 +36,7 @@ reviewed_on:
 
 Consonance repeats consonant sounds while the vowels change. It can work like an inverted [alliteration](alliteration.md), with the repeated consonants at the ends of words instead of the beginnings: "first and last, the best test."
 
-Silva notes that consonance belongs more to modern poetics than to historical rhetoric. It sits beside [assonance](assonance.md), which repeats vowels instead of consonants.
+Consonance belongs more to modern poetics than to historical rhetoric. It sits beside [assonance](assonance.md), which repeats vowels instead of consonants.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -52,7 +52,9 @@ Silva notes that consonance belongs more to modern poetics than to historical rh
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Consonance gives a phrase a clipped, finished feel, which suits short headings and spoken lines. Like assonance, it works best unnoticed. In prose, a cluster of hard repeated endings can sound like a tongue twister.
+Consonance gives a phrase a clipped, finished feel, which suits short headings and spoken lines. Like assonance, it works best unnoticed. In prose, a cluster of hard repeated endings can sound like a tongue twister. In text that people skim silently the effect is mostly lost, so it is rarely worth bending a sentence to get it.
+
+At work, consonance can help a module title, a team slogan or a line in a spoken script. Say the line at normal speed in a meeting voice. If you stumble, the listener will too, so loosen the pattern.
 
 ## Example: a title built on a repeated ending
 <!-- type: example -->

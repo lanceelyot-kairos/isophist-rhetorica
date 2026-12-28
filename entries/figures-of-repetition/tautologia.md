@@ -35,9 +35,11 @@ reviewed_on:
 ## What tautologia is
 <!-- type: concept -->
 
-Tautologia repeats an idea in different words without adding anything, so the repetition becomes tiresome. The name joins Greek words for "the same" and "saying," and early English rhetoric called it the "figure of self saying." Silva lists it among the vices.
+Tautologia joins Greek words for "the same" and "saying." Early English rhetoric called it the "figure of self saying," and its Latin gloss is inutilis repelicio eiusdem.
 
-It is the vice that shadows [synonymia](synonymia.md) and [exergasia](exergasia.md), which also repeat ideas in new words but add force, clarity or a new angle each time. Silva notes that the rhetorical term should not be confused with tautology in logic.
+It repeats an idea in different words without adding anything, so the repetition becomes tiresome. Silva lists it among the [vices](../figures-of-vice/figures-of-vice.md).
+
+It is the vice that shadows [synonymia](synonymia.md) and [exergasia](exergasia.md), which also repeat ideas in new words but add force, clarity or a new angle each time. The rhetorical term should not be confused with tautology in logic.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -54,7 +56,9 @@ It is the vice that shadows [synonymia](synonymia.md) and [exergasia](exergasia.
 ## When it works and when it misfires
 <!-- type: principle -->
 
-The difference between tautologia and its virtuous neighbors lies with the reader: did the restatement help? A restatement that clarifies for one audience can be tautologia for another, so the same sentence may need cutting in one document and keeping in the next.
+The difference between tautologia and its virtuous neighbors lies with the reader: did the restatement help? A restatement that clarifies for one audience can be tautologia for another, so the same sentence may need cutting in one document and keeping in the next. Insistence is a common cause. A writer who says the same thing twice to sound firm often sounds less sure.
+
+In emails, reports and closing paragraphs, check each restatement against the reader. If it adds a fact, a reason or a new angle, keep it. If it only repeats the point in new words, cut it and give the reason instead.
 
 ## Example: an email that says it twice
 <!-- type: example -->

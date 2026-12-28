@@ -39,7 +39,9 @@ reviewed_on:
 ## What polysyndeton is
 <!-- type: concept -->
 
-Polysyndeton repeats conjunctions, usually "and" or "or," between every item in a series: "the forms and the policies and the templates and the training." Each conjunction slows the reader down and gives each item its own weight. Puttenham called it "couple clause."
+Polysyndeton is also called polysyntheton in Greek and acervatio in Latin. Puttenham called it "couple clause."
+
+It repeats conjunctions, usually "and" or "or," between every item in a series: "the forms and the policies and the templates and the training." Each conjunction slows the reader down and gives each item its own weight.
 
 Its opposite is [asyndeton](../figures-of-omission/asyndeton.md), which drops conjunctions altogether. Silva places polysyndeton among the figures of repetition because the repeated word is the conjunction itself.
 
@@ -65,7 +67,9 @@ Its opposite is [asyndeton](../figures-of-omission/asyndeton.md), which drops co
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Polysyndeton suits moments when a list should feel long, overwhelming or relentless, or when each item deserves a pause. In ordinary lists it only slows the reader down. The default for a list in professional writing is commas with a single conjunction.
+Polysyndeton suits moments when a list should feel long, overwhelming or relentless, or when each item deserves a pause. In ordinary lists it only slows the reader down. Used more than once in a short piece, it starts to sound like a performance.
+
+The default for a list in professional writing is commas with a single conjunction. Save polysyndeton for the spoken update or the paragraph where the size of a problem is the point, and follow it with the numbers.
 
 ## Example: a backlog that feels endless
 <!-- type: example -->

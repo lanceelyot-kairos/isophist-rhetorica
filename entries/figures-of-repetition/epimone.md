@@ -36,7 +36,9 @@ reviewed_on:
 ## What epimone is
 <!-- type: concept -->
 
-Epimone repeats a plea or request in nearly the same words, again and again. The name means "a staying on" or "tarrying." Puttenham called it "the love burden," as in the burden, or refrain, of a song.
+Epimone comes from the Greek for "a staying on" or "tarrying." Puttenham called it "the love burden," as in the burden, or refrain, of a song.
+
+It repeats a plea or request in nearly the same words, again and again.
 
 Where [commoratio](commoratio.md) dwells on an argument, epimone dwells on an ask. Its force comes from persistence: the audience hears the request until it cannot be ignored.
 
@@ -55,7 +57,9 @@ Where [commoratio](commoratio.md) dwells on an argument, epimone dwells on an as
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Epimone works in speeches, appeals and campaigns where the request is the whole point and the audience is willing to hear it more than once. It misfires when the audience feels pressured rather than persuaded, which happens quickly in writing that reaches people uninvited.
+Epimone works in speeches, appeals and campaigns where the request is the whole point and the audience is willing to hear it more than once. It misfires when the audience feels pressured rather than persuaded, which happens quickly in writing that reaches people uninvited. Each repetition needs a fresh reason around it. A plea repeated with nothing new tells the audience that the writer has run out of arguments.
+
+In workplace writing epimone suits a recruitment drive, a fundraising appeal or a newsletter that has one request to make. Repeat the same short line at the end of each section, and stop at a number you chose in advance. Reminder emails that repeat the plea on a timer are a different matter, because they arrive whether or not anyone read the last one.
 
 ## Example: a refrain that drives a recruitment appeal
 <!-- type: example -->
@@ -67,7 +71,7 @@ Epimone repeats a plea in nearly the same words. The refrain turns three separat
 ## Machine rhetorics: persistence at scale
 <!-- type: machine-rhetorics -->
 
-Automated messaging makes epimone cheap, and cheap persistence quickly turns into nagging. A plea repeated across three stories in one newsletter persuades; the same plea sent in five automated reminders annoys. The number of repetitions should be chosen.
+Automated messaging makes epimone cheap, and cheap persistence quickly turns into nagging. A plea repeated across three stories in one newsletter persuades. The same plea sent in five automated reminders annoys. The number of repetitions should be chosen.
 
 **Claim:** Automated messaging makes epimone cheap, and cheap persistence quickly turns into nagging.
 

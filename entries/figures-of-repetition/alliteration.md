@@ -34,9 +34,11 @@ reviewed_on:
 ## What alliteration is
 <!-- type: concept -->
 
-Alliteration repeats a sound across nearby words, usually the first consonant: "bigger, bolder, brighter." The ear catches the pattern and groups the words together, which makes a phrase easier to remember.
+Alliteration comes from the Latin *alliteratio*, a term Giovanni Pontano coined in 1519, which makes it younger than most in this collection. Its English name is the figure of like letter.
 
-The term is younger than most in this collection. Silva reports that Giovanni Pontano coined "alliteratio" in 1519. Today the word usually means repeated initial consonants. Pushed to the point where nearly every word shares a sound, alliteration becomes [paroemion](paroemion.md), which older rhetoric treated as a vice.
+It repeats a sound across nearby words, usually the first consonant: "bigger, bolder, brighter." The ear catches the pattern and groups the words together, which makes a phrase easier to remember.
+
+Today the word usually means repeated initial consonants. Pushed to the point where nearly every word shares a sound, alliteration becomes [paroemion](paroemion.md), which older rhetoric treated as a vice.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -60,7 +62,9 @@ The term is younger than most in this collection. Silva reports that Giovanni Po
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Alliteration helps when it binds words that belong together: the parts of a slogan, a section title, a list of three. It hurts when the pattern chooses the words instead of the meaning. If a word is there only because it starts with the right letter, the reader will notice.
+Alliteration helps when it binds words that belong together: the parts of a slogan, a section title, a list of three. It hurts when the pattern chooses the words instead of the meaning. If a word is there only because it starts with the right letter, the reader will notice. A run of alliterating headings also wears thin, because the reader starts to hear a jingle instead of the content.
+
+In workplace writing alliteration belongs in the places readers scan and remember, such as a heading, a slide title or a campaign line. Keep it out of instructions and policy text, where a word picked for its sound can blur what the reader is supposed to do.
 
 ## Example: a changelog heading that groups two fixes
 <!-- type: example -->

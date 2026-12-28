@@ -40,7 +40,9 @@ reviewed_on:
 ## What symploce is
 <!-- type: concept -->
 
-Symploce repeats both the opening and the ending of successive clauses, so only the middle changes: "We test it before launch. We test it after launch. We test it whenever the code changes." The name comes from a Greek word for weaving together.
+Symploce comes from a Greek word for weaving together, and is also spelled symploche or symploke. Its Latin name is complexio, and in English it has been called the figure of reply.
+
+It repeats both the opening and the ending of successive clauses, so only the middle changes: "We test it before launch. We test it after launch. We test it whenever the code changes."
 
 It combines [anaphora](anaphora.md) and [epistrophe](epistrophe.md). When whole phrases rather than words frame successive paragraphs, the figure is [coenotes](coenotes.md).
 
@@ -68,6 +70,8 @@ It combines [anaphora](anaphora.md) and [epistrophe](epistrophe.md). When whole 
 
 Symploce puts heavy stress on whatever changes, since everything around it is fixed. That makes it forceful in a speech or a manifesto and stiff almost anywhere else. Use it when the varying element is the whole point.
 
+In security reminders, safety notices and checklists, symploce can show one rule applied across several places or cases. Pick the cases from real incidents or questions, so the varying part carries information. Two or three sentences are usually enough before the frame starts to drone.
+
 ## Example: a fixed frame with one changing part
 <!-- type: example -->
 
@@ -78,7 +82,7 @@ Symploce repeats both the opening and the ending of successive clauses. The repe
 ## Machine rhetorics: the structure of a prompt template
 <!-- type: machine-rhetorics -->
 
-A prompt template with a fixed opening and closing and a variable middle has the structure of symploce. The fixed parts set the task and the output format; the middle changes with each request. Seeing the structure helps a writer keep the fixed parts consistent.
+A prompt template with a fixed opening and closing and a variable middle has the structure of symploce. The fixed parts set the task and the output format. The middle changes with each request. Seeing the structure helps a writer keep the fixed parts consistent.
 
 **Claim:** A prompt template with a fixed opening and closing and a variable middle has the structure of symploce.
 

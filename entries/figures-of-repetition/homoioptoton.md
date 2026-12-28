@@ -38,9 +38,11 @@ reviewed_on:
 ## What homoioptoton is
 <!-- type: concept -->
 
-Homoioptoton means "like cases." In an inflected language such as Latin or Greek, words in the same grammatical case often share an ending, and a writer can line them up so the endings chime. The figure depends on grammar as much as on sound.
+Homoioptoton comes from the Greek for "like cases," and is also spelled homeoeptoton. Its Latin name is similiter cadens, and in English it has been called like inflections.
 
-English has few case endings, so the figure barely exists in it. Silva notes that it has often been folded into [homoioteleuton](homoioteleuton.md), and in English it tends to mean simple rhyme.
+In an inflected language such as Latin or Greek, words in the same grammatical case often share an ending, and a writer can line them up so the endings chime. The figure depends on grammar as much as on sound.
+
+English has few case endings, so the figure barely exists in it. It has often been folded into [homoioteleuton](homoioteleuton.md), and in English it tends to mean simple rhyme.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -57,7 +59,9 @@ English has few case endings, so the figure barely exists in it. Silva notes tha
 ## When it works and when it misfires
 <!-- type: principle -->
 
-In English, the useful lesson of homoioptoton is about parallel form: words doing the same job in parallel positions can share an ending, and the shared ending makes the parallel easy to see. Forced rhyme, the English stand-in, usually costs more than it gives outside verse.
+In English, the useful lesson of homoioptoton is about parallel form: words doing the same job in parallel positions can share an ending, and the shared ending makes the parallel easy to see. Forced rhyme, the English stand-in, usually costs more than it gives outside verse. The pattern misfires when a word that does a different job happens to share the ending, because readers then group it with the others.
+
+In interface text, documentation and forms, shared endings help readers sort items by type. Status labels, menu items and step names that share a verb form read as one set. Give a different kind of item a different form, so the difference shows.
 
 ## Example: matching endings in interface labels
 <!-- type: example -->

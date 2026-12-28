@@ -37,9 +37,11 @@ reviewed_on:
 ## What traductio is
 <!-- type: concept -->
 
-Traductio, Latin for "transference," repeats one word in various places through a sentence or a passage. It is the general case. Silva notes that some authorities narrow it to a word repeated with a different meaning (see [ploce](ploce.md), [antanaclasis](antanaclasis.md) and [diaphora](diaphora.md)) or in a different form (see [polyptoton](polyptoton.md)). If the repeated word falls at the start of parallel clauses it becomes [anaphora](anaphora.md), and at their ends it becomes [epistrophe](epistrophe.md).
+Traductio comes from the Latin for "transference," and is also spelled traduccio. Puttenham called it "the tranlacer."
 
-Puttenham called it "the tranlacer." The *Rhetorica ad Herennium* example repeats "life" three times in one sentence to make a point about what makes a life worth living.
+It repeats one word in various places through a sentence or a passage. It is the general case. Some authorities narrow it to a word repeated with a different meaning (see [ploce](ploce.md), [antanaclasis](antanaclasis.md) and [diaphora](diaphora.md)) or in a different form (see [polyptoton](polyptoton.md)). If the repeated word falls at the start of parallel clauses it becomes [anaphora](anaphora.md), and at their ends it becomes [epistrophe](epistrophe.md).
+
+The *Rhetorica ad Herennium* example repeats "life" three times in one sentence to make a point about what makes a life worth living.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -56,7 +58,9 @@ Puttenham called it "the tranlacer." The *Rhetorica ad Herennium* example repeat
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Traductio is the figure behind consistent terminology: repeating a key term, instead of varying it, tells readers that you mean the same thing each time. Repeating a word carelessly is a vice; repeating a key term on purpose is good technical writing.
+Traductio is the figure behind consistent terminology: repeating a key term, instead of varying it, tells readers that you mean the same thing each time. It misfires when the repeated word is not a key term at all, because then the repetition reads as a tic. Repeating a word carelessly is a vice.
+
+Repeating a key term on purpose is good technical writing. In help articles, specifications and policies, pick one word for each thing the reader has to tell apart and use it every time. If a second word slips in, readers will assume it names a second thing.
 
 ## Example: one term repeated through a passage
 <!-- type: example -->

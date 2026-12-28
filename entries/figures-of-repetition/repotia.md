@@ -34,9 +34,11 @@ reviewed_on:
 ## What repotia is
 <!-- type: concept -->
 
-Repotia repeats a phrase but changes its style, wording or tone: the same point said once formally and once plainly, or once coolly and once warmly. The Latin word means "a second round of drinks," which fits a phrase coming back for another pass.
+Repotia is a Latin word meaning "a second round of drinks," which is also its English name.
 
-Silva also records a second, unrelated sense: a speech celebrating a wedding feast. This entry covers only the figure of repetition. Repotia is close to [exergasia](exergasia.md), which repeats an idea in many forms, but repotia stays with one phrase.
+It repeats a phrase but changes its style, wording or tone: the same point said once formally and once plainly, or once coolly and once warmly. The name fits a phrase coming back for another pass.
+
+The word also has a second, unrelated sense: a speech celebrating a wedding feast. This entry covers only the figure of repetition. Repotia is close to [exergasia](exergasia.md), which repeats an idea in many forms, but repotia stays with one phrase.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,14 +55,16 @@ Silva also records a second, unrelated sense: a speech celebrating a wedding fea
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Repotia helps when an audience is mixed: the formal version satisfies one reader and the plain version reaches the other. It misfires when the two versions drift apart in meaning, so the reader has to wonder which one is the commitment.
+Repotia helps when an audience is mixed: the formal version satisfies one reader and the plain version reaches the other. It misfires when the two versions drift apart in meaning, so the reader has to wonder which one is the commitment. It also wastes space when everyone in the audience reads the same way, since one clear version would do.
+
+In policies, signs and contracts with a summary line, repotia pairs the formal rule with its plain meaning. Write the formal version first, then the plain one, and have someone check that both promise exactly the same thing.
 
 ## Example: a rule said twice in two registers
 <!-- type: example -->
 
 A sign on a server room door reads: "Access is restricted to authorized personnel. In plain terms: if you weren't given a badge for this room, don't go in." The second version repeats the first in a plainer style.
 
-Repotia repeats a phrase with a change of style or tone. The first sentence is the formal rule; the second makes sure everyone understands it, including new staff and contractors who skim past legal language. Since the sign was updated, the facilities team has stopped finding unbadged visitors inside.
+Repotia repeats a phrase with a change of style or tone. The first sentence is the formal rule. The second makes sure everyone understands it, including new staff and contractors who skim past legal language. Since the sign was updated, the facilities team has stopped finding unbadged visitors inside.
 
 ## Machine rhetorics: restating for a new audience
 <!-- type: machine-rhetorics -->

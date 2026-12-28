@@ -53,7 +53,9 @@ Writers often use assonance without planning it. It is one reason a sentence fee
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Assonance helps in writing meant to be heard or remembered: taglines, spoken scripts, short headings. In most prose it works in the background, and it should stay there. A reader who notices the vowels has stopped noticing the point.
+Assonance helps in writing meant to be heard or remembered: taglines, spoken scripts, short headings. In most prose it works in the background, and it should stay there. A reader who notices the vowels has stopped noticing the point. Heavy assonance in a serious message can also sound sing-song, which undercuts a writer who needs to be taken at their word.
+
+In professional work, assonance earns its place in a product name, a podcast tagline or a line a presenter has to say several times. Read the candidate aloud, then read it to someone else. If they repeat it back correctly, it works.
 
 ## Example: a tagline made to be said aloud
 <!-- type: example -->

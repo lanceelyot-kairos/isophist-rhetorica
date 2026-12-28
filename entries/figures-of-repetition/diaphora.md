@@ -53,12 +53,14 @@ The figure is close to [antanaclasis](antanaclasis.md), since the meaning shifts
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Diaphora works for pointed judgments: a title is used once as a label and once as a standard the person has failed or met. It can feel accusatory, so it suits persuasive writing more than reports.
+Diaphora works for pointed judgments: a title is used once as a label and once as a standard the person has failed or met. It can feel accusatory, so it suits persuasive writing more than reports. Aimed at a person, it misfires quickly, because the reader hears an insult before an argument. Aimed at a thing, such as a test, a policy or a plan, it can be sharp without being personal.
+
+In professional writing, use diaphora to hold a document or process to its own name, such as a backup that cannot be restored or a review that approves everything. Say once what the name should guarantee, then show the gap.
 
 ## Example: a name and what it should mean
 <!-- type: example -->
 
-A senior engineer leaves a code review comment: "This test isn't really a test: it never fails." The first "test" names the file; the second names what a test is supposed to do. The comment makes its point in nine words.
+A senior engineer leaves a code review comment: "This test isn't really a test: it never fails." The first "test" names the file. The second names what a test is supposed to do. The comment makes its point in nine words.
 
 Diaphora repeats a name so that it does two jobs. The engineer could have written "This test always passes, which means it isn't checking anything," but the repetition is sharper and the author remembers it. The test is rewritten to check a real condition, and it fails on the first run, catching a bug.
 

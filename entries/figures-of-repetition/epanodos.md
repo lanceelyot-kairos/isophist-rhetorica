@@ -40,7 +40,9 @@ reviewed_on:
 ## What epanodos is
 <!-- type: concept -->
 
-Epanodos is a return. Silva records three related senses: repeating the main terms of an argument while presenting it, coming back to the main theme after a digression, and returning to items mentioned earlier to treat each in more detail, often in parallel order. Puttenham called it "the figure of retire."
+Epanodos is Greek for "a return," also spelled epanodis. Its Latin names are reditus ad propositum and regressio, and Puttenham called it "the figure of retire."
+
+It has three related senses: repeating the main terms of an argument while presenting it, coming back to the main theme after a [digression](../figures-of-amplification/digressio.md), and returning to items mentioned earlier to treat each in more detail, often in parallel order.
 
 The third sense is the most useful in practice: name your points briefly, then take them up one by one in the same order.
 
@@ -68,6 +70,8 @@ The third sense is the most useful in practice: name your points briefly, then t
 
 Epanodos is a gift to readers of long documents. The opening list sets expectations and the returns confirm where they are. It fails when the returns change the terms or the order, because the reader is matching what they read against the list they were promised.
 
+In an audit summary, a proposal or a long specification, name the main areas in the opening and use those exact words as section headings. Readers who own one area can then go straight to it. If a new area turns up while drafting, add it to the opening list too.
+
 ## Example: a report that returns to its opening list
 <!-- type: example -->
 
@@ -78,7 +82,7 @@ Epanodos is a return to items mentioned earlier. The structure tells readers whe
 ## Machine rhetorics: outline first, then return
 <!-- type: machine-rhetorics -->
 
-Epanodos is a sound structure for long generated documents, which tend to drift from their opening promise. A model given the list of areas and asked to return to each by name stays organized; one given only the topic may add areas or skip one.
+Epanodos is a sound structure for long generated documents, which tend to drift from their opening promise. A model given the list of areas and asked to return to each by name stays organized. One given only the topic may add areas or skip one.
 
 **Claim:** Epanodos is a sound structure for long generated documents, which tend to drift from their opening promise.
 

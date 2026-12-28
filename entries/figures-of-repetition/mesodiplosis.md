@@ -34,7 +34,9 @@ reviewed_on:
 ## What mesodiplosis is
 <!-- type: concept -->
 
-Mesodiplosis repeats a word or phrase in the middle of successive clauses while their beginnings and endings change. Often the repeated middle is a hinge such as "but not" or "yet," so each clause turns on the same pivot: "delayed, but not cancelled; reduced, but not removed."
+Mesodiplosis is a Greek name, and the figure is also called mesophonia.
+
+It repeats a word or phrase in the middle of successive clauses while their beginnings and endings change. Often the repeated middle is a hinge such as "but not" or "yet," so each clause turns on the same pivot: "delayed, but not cancelled; reduced, but not removed."
 
 It completes the family of figures named by position: [anaphora](anaphora.md) at the start, [epistrophe](epistrophe.md) at the end, [mesarchia](mesarchia.md) at the start and middle.
 
@@ -53,7 +55,9 @@ It completes the family of figures named by position: [anaphora](anaphora.md) at
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Mesodiplosis is strong when each clause on either side of the hinge carries real information. A run of "not this but that" contrasts quickly becomes a formula, and readers stop believing the contrasts were found rather than manufactured.
+Mesodiplosis is strong when each clause on either side of the hinge carries real information. A run of "not this but that" contrasts quickly becomes a formula, and readers stop believing the contrasts were found rather than manufactured. The hinge also misfires when the second half does not truly answer the first, as when "but not" introduces a reassurance nobody can check.
+
+In status updates and change notices, mesodiplosis can pair a piece of bad news with its limit in one rhythm. Use it once or twice, then give the date, the scope or the number that makes the reassurance true.
 
 ## Example: a hinge repeated in the middle
 <!-- type: example -->

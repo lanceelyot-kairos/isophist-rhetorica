@@ -34,9 +34,11 @@ reviewed_on:
 ## What paregmenon is
 <!-- type: concept -->
 
-Paregmenon names the repetition of a word or words from the same root within a short sentence: "the wisdom of the wise." The name comes from a Greek verb meaning "to lead aside" or "to change."
+Paregmenon comes from a Greek verb meaning "to lead aside" or "to change."
 
-It is a general term. Silva notes that it often, though not always, describes the same thing as [polyptoton](polyptoton.md). Where the repeated words are different grammatical forms of one word, polyptoton is the more exact name.
+It names the repetition of a word or words from the same root within a short sentence: "the wisdom of the wise."
+
+It is a general term. It often, though not always, describes the same thing as [polyptoton](polyptoton.md). Where the repeated words are different grammatical forms of one word, polyptoton is the more exact name.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,14 +55,16 @@ It is a general term. Silva notes that it often, though not always, describes th
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Chosen, cognate repetition ties ideas together and can make a phrase memorable. Unchosen, it is one of the commonest clumsy echoes in drafting: "a helpful article to help you." Read aloud to catch the difference.
+Chosen, cognate repetition ties ideas together and can make a phrase memorable. Unchosen, it is one of the commonest clumsy echoes in drafting: "a helpful article to help you." Read aloud to catch the difference. The unchosen kind also slows readers down, because they stop to check whether the repeated root signals a link that is not there.
+
+In guides, help articles and product copy, scan each sentence for two words from the same root. Keep the echo when it states a relationship the reader should notice, such as designers serving the people who use their designs. Otherwise swap one word for a plain alternative.
 
 ## Example: a chosen echo and an unchosen one
 <!-- type: example -->
 
 A design team's principles include: "Design for the people who will use your designs." The echo of "design" and "designs" makes the point that designers serve users.
 
-The same team's onboarding guide has an unchosen echo: "This guide will guide you through the guidelines." Three words from the same root in one sentence, none adding anything. Paregmenon repeats words from the same root; chosen, it emphasizes a relationship; unchosen, it sounds clumsy. The editor rewrites the second: "This guide walks you through the team's rules."
+The same team's onboarding guide has an unchosen echo: "This guide will guide you through the guidelines." Three words from the same root in one sentence, none adding anything. Paregmenon repeats words from the same root. Chosen, it emphasizes a relationship. Unchosen, it sounds clumsy. The editor rewrites the second: "This guide walks you through the team's rules."
 
 ## Machine rhetorics: accidental cognates
 <!-- type: machine-rhetorics -->

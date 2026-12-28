@@ -34,9 +34,11 @@ reviewed_on:
 ## What coenotes is
 <!-- type: concept -->
 
-Coenotes frames successive paragraphs or passages with two repeated phrases: one at the start of each and another at the end. The name means "sharing in common."
+Coenotes comes from the Greek for "sharing in common." Its English name is combined repetition.
 
-Silva calls it a more specific kind of [symploce](symploce.md): symploce repeats words around clauses, while coenotes repeats whole phrases around larger units. Its best-known instances are liturgical, such as psalms with a repeated refrain.
+It frames successive paragraphs or passages with two repeated phrases: one at the start of each and another at the end.
+
+It is a more specific kind of [symploce](symploce.md): symploce repeats words around clauses, while coenotes repeats whole phrases around larger units. Its best-known instances are liturgical, such as psalms with a repeated refrain.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -53,7 +55,9 @@ Silva calls it a more specific kind of [symploce](symploce.md): symploce repeats
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Coenotes suits writing meant to be recited or heard many times, where a refrain is a comfort, not a delay. In documents read once for information, repeated framing phrases are padding.
+Coenotes suits writing meant to be recited or heard many times, where a refrain is a comfort, not a delay. In documents read once for information, repeated framing phrases are padding. The frame also misfires when it stays fixed while the content between it grows stale, because readers learn to skip the whole block.
+
+In workplace writing a stable frame helps a recurring document such as a weekly update, a standup note or a shift handover. Readers know where each part starts and ends, so they can jump to what changed. For a one-time report, drop the frame and let the headings do that work.
 
 ## Example: a frame that makes a ritual
 <!-- type: example -->
@@ -65,7 +69,7 @@ Coenotes frames successive passages with two repeated phrases. For a familiar we
 ## Machine rhetorics: framing boilerplate
 <!-- type: machine-rhetorics -->
 
-Generated reports often contain accidental coenotes: each section opens and closes with the same stock phrase ("In this section..." and "Overall, this shows..."). A deliberate frame serves a recurring reader; an accidental one is padding.
+Generated reports often contain accidental coenotes: each section opens and closes with the same stock phrase ("In this section..." and "Overall, this shows..."). A deliberate frame serves a recurring reader. An accidental one is padding.
 
 **Claim:** Generated reports often contain accidental coenotes: each section opens and closes with the same stock phrase.
 

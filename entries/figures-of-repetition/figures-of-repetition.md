@@ -68,7 +68,7 @@ Repetition is the largest set in the collection because it does so many jobs: cl
 ## Machine rhetorics: repetition, penalized and overused
 <!-- type: machine-rhetorics -->
 
-Generated text has an uneven relationship with repetition. It avoids repeating key words, which works against ploce and traductio, and overuses a few repetitive structures, which produces anaphora and tricolon by habit. Asking for the key term to stay fixed and the structures to vary addresses both.
+Generated text has an uneven relationship with repetition. It avoids repeating key words, which works against [ploce](ploce.md) and [traductio](traductio.md), and overuses a few repetitive structures, which produces [anaphora](anaphora.md) and [tricolon](../figures-of-parallelism/tricolon.md) by habit. Asking for the key term to stay fixed and the structures to vary addresses both.
 
 **Claim:** AI-generated text has an uneven relationship with repetition. It avoids repeating words but overuses a few repetitive structures.
 

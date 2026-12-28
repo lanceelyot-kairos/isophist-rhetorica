@@ -34,9 +34,11 @@ reviewed_on:
 ## What diazeugma is
 <!-- type: concept -->
 
-In diazeugma a single subject drives a run of verbs or verb phrases, usually in parallel and usually saying related things. The name means "disjoining," and the Latin name is *disjunctio*. Silva's example from the *Rhetorica ad Herennium* has "the Romans" destroy, raze, obliterate and overthrow four cities in turn.
+Diazeugma comes from the Greek for "disjoining." Its Latin name is *disjunctio*, also spelled disiunctio.
 
-It is the opposite of [zeugma](../figures-of-division/zeugma.md), where one verb serves several subjects or objects. Silva also lists it among the figures of division. This collection files the Latin name, disjunctio, under this entry.
+In diazeugma a single subject drives a run of verbs or verb phrases, usually in parallel and usually saying related things. Silva's example from the *Rhetorica ad Herennium* has "the Romans" destroy, raze, obliterate and overthrow four cities in turn.
+
+It is the opposite of [zeugma](../figures-of-division/zeugma.md), where one verb serves several subjects or objects. Silva also lists it among the [figures of division](../figures-of-division/figures-of-division.md). This collection files the Latin name, disjunctio, under this entry.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -60,12 +62,14 @@ It is the opposite of [zeugma](../figures-of-division/zeugma.md), where one verb
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Diazeugma piles action onto one actor, which makes that actor look busy, powerful or relentless. It works when every verb names a different act. When the verbs are near synonyms, the sentence turns into padding.
+Diazeugma piles action onto one actor, which makes that actor look busy, powerful or relentless. It works when every verb names a different act. When the verbs are near synonyms, the sentence turns into padding. A long run can also bury the one act that mattered most, unless the writer puts it last.
+
+In a retrospective, a promotion case or a project summary, diazeugma credits one team or person with several distinct results in a single sentence. Back the strongest verb with a number in the next sentence, so the list reads as a record and not as praise.
 
 ## Example: one subject driving a run of verbs
 <!-- type: example -->
 
-A project retrospective credits the platform team: "The platform team rebuilt the pipeline, cut deploy time in half, retired three legacy services and documented every change." One subject drives four verbs, and each verb names a different accomplishment.
+A project retrospective credits the platform team: "The platform team rebuilt the pipeline, cut deploy time by more than half, retired three legacy services and documented every change." One subject drives four verbs, and each verb names a different accomplishment.
 
 Diazeugma lets a single subject carry a run of verb phrases. The structure is efficient, and the variety of the verbs shows the range of the work. A reader learns four things in one sentence. The retrospective's next sentence gives the most important number, deploy time from forty minutes to eighteen, so the claim is backed.
 

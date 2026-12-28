@@ -35,7 +35,9 @@ reviewed_on:
 ## What diacope is
 <!-- type: concept -->
 
-Diacope repeats a word with a few words in between: "Stop, please, stop." The name comes from a Greek verb meaning "to cut through," since the repetition is split by the words that interrupt it.
+Diacope comes from a Greek verb meaning "to cut through." Its English name is the doubler.
+
+It repeats a word with a few words in between: "Stop, please, stop." The name fits, since the repetition is split by the words that interrupt it.
 
 It differs from [epizeuxis](epizeuxis.md), where the repeated words come back to back. The short gap in diacope gives the repetition a beat of delay, which usually reads as urgency or strong feeling.
 
@@ -54,7 +56,9 @@ It differs from [epizeuxis](epizeuxis.md), where the repeated words come back to
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Diacope belongs to moments of real feeling or real urgency: a warning, a plea, a line of dialogue. Used in calm explanation, it sounds theatrical. One use is usually enough to carry the feeling.
+Diacope belongs to moments of real feeling or real urgency: a warning, a plea, a line of dialogue. Used in calm explanation, it sounds theatrical. One use is usually enough to carry the feeling. A second or third use in the same document teaches readers that the writer's alarm is routine, and the next real warning gets less attention.
+
+In workplace writing diacope fits a deadline notice, a safety warning or the line in an outage message that tells people the one thing to do. Keep the repeated words to the action itself. Put the reasons and dates in the next sentence, where they can be read calmly.
 
 ## Example: a warning that cannot be missed
 <!-- type: example -->

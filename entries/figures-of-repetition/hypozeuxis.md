@@ -37,9 +37,11 @@ reviewed_on:
 ## What hypozeuxis is
 <!-- type: concept -->
 
-Hypozeuxis gives every clause its own verb, where [zeugma](../figures-of-division/zeugma.md) would let one verb serve them all. The name joins Greek words for "slightly" and "yoke," and Puttenham called it "the substitute." A sentence such as "the designers sketched, the engineers estimated and the managers worried" is hypozeuxis: three subjects, three verbs.
+Hypozeuxis joins Greek words for "slightly" and "yoke." Puttenham called it "the substitute."
 
-It sits close to [diazeugma](diazeugma.md), which gives one subject several verbs. Silva also lists hypozeuxis among the figures of division and the grammatical schemes.
+It gives every clause its own verb, where [zeugma](../figures-of-division/zeugma.md) would let one verb serve them all. A sentence such as "the designers sketched, the engineers estimated and the managers worried" is hypozeuxis: three subjects, three verbs.
+
+It sits close to [diazeugma](diazeugma.md), which gives one subject several verbs. Silva also lists hypozeuxis among the [figures of division](../figures-of-division/figures-of-division.md) and the grammatical schemes.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -56,7 +58,9 @@ It sits close to [diazeugma](diazeugma.md), which gives one subject several verb
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Hypozeuxis is clear and fair: each actor gets an action of its own, so nobody is lumped together. Its cost is length. Where the verbs are the same, zeugma is shorter; where they differ, hypozeuxis is the only accurate choice.
+Hypozeuxis is clear and fair: each actor gets an action of its own, so nobody is lumped together. Its cost is length. Where the verbs are the same, zeugma is shorter. Where they differ, hypozeuxis is the only accurate choice.
+
+In meeting summaries, incident reports and project updates, hypozeuxis keeps each group's action on the record. Name the actor, then the verb that says what that actor did. If two groups really did the same thing, one shared verb is fine.
 
 ## Example: every actor gets its own verb
 <!-- type: example -->

@@ -37,7 +37,9 @@ reviewed_on:
 ## What antanaclasis is
 <!-- type: concept -->
 
-Antanaclasis repeats a word but shifts its meaning, so the second use lands differently from the first: "If we don't address the address field, the form will fail." The reader hears the same sound and has to resolve two senses, which is what makes the figure witty or pointed.
+Antanaclasis is also called anaclasis in Greek and refractio in Latin. In English it has been called the rebound or word-clashing.
+
+It repeats a word but shifts its meaning, so the second use lands differently from the first: "If we don't address the address field, the form will fail." The reader hears the same sound and has to resolve two senses, which is what makes the figure witty or pointed.
 
 Antistasis, the repetition of a word in a contrary sense, is often treated as the same figure. Silva says the two are "often, simply synonymous," and this collection covers both here.
 
@@ -63,12 +65,14 @@ Antistasis, the repetition of a word in a contrary sense, is often treated as th
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Antanaclasis works in titles, slogans and closing lines, where a moment of double meaning rewards attention. In instructions and policies it is risky: a reader who misses the shift may apply the wrong meaning.
+Antanaclasis works in titles, slogans and closing lines, where a moment of double meaning rewards attention. In instructions and policies it is risky: a reader who misses the shift may apply the wrong meaning. The figure also misfires when one of the two senses is a stretch, because the reader works to resolve the pun and gets nothing for the effort.
+
+At work, keep antanaclasis for a team motto, a talk title or the last line of a newsletter. In a contract, a procedure or a help article, define each key word once and use it in that sense every time.
 
 ## Example: a motto that shifts one word
 <!-- type: example -->
 
-A small engineering team adopts a motto for its release checklist: "Ship work that works." The first "work" is a noun for what the team produces; the second is a verb for whether it functions. The shift makes a three-word motto carry a whole policy.
+A small engineering team adopts a motto for its release checklist: "Ship work that works." The first "work" is a noun for what the team produces. The second is a verb for whether it functions. The shift makes a three-word motto carry a whole policy.
 
 The team uses it in code review: when a change compiles but fails a user test, someone writes "work that works?" in the comment, and everyone knows what it means. Antanaclasis repeats a word with a shifted meaning, and the reader enjoys catching the shift. It works here because both senses are about the same thing, the team's output.
 

@@ -35,7 +35,9 @@ reviewed_on:
 ## What scesis onomaton is
 <!-- type: concept -->
 
-Silva gives scesis onomaton two senses. The first is a sentence made only of nouns and adjectives, usually in a regular pattern and with no main verb. The second is a series of synonymous expressions in a row. Peacham's example describes a man "faithful in friendship, prudent in counsels" and so on through a long string of noun-and-adjective pairs.
+Scesis onomaton is a Greek name, also spelled schesis onomaton.
+
+It has two senses. The first is a sentence made only of nouns and adjectives, usually in a regular pattern and with no main verb. The second is a series of synonymous expressions in a row. Peacham's example describes a man "faithful in friendship, prudent in counsels" and so on through a long string of noun-and-adjective pairs.
 
 The two senses meet in practice: a verbless run of phrases often says the same kind of thing several times, which is why Silva files it among the figures of repetition.
 
@@ -54,7 +56,9 @@ The two senses meet in practice: a verbless run of phrases often says the same k
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Verbless runs of noun phrases suit taglines, headings, tributes and descriptions, where a reader wants qualities, not actions. They wear out quickly in running prose, because without verbs nothing happens.
+Verbless runs of noun phrases suit taglines, headings, tributes and descriptions, where a reader wants qualities, not actions. They wear out quickly in running prose, because without verbs nothing happens. In the second sense, a row of synonymous phrases misfires when the phrases are vague, since piling up praise does not make any one of them more believable.
+
+In job postings, award citations and product pages, a short verbless line can work as a heading. Follow it with full sentences that say what the person or the product does. Keep the line to qualities the following text can back.
 
 ## Example: a verbless line in a job posting
 <!-- type: example -->

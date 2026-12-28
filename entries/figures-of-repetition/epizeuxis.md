@@ -40,7 +40,9 @@ reviewed_on:
 ## What epizeuxis is
 <!-- type: concept -->
 
-Epizeuxis repeats a word immediately, with nothing between: "Never, never, never." It is the most direct form of repetition and usually signals strong feeling or insistence. Puttenham called it "the underlay" and, more memorably, "the cuckoo-spell."
+Epizeuxis is also called palilogia in Greek and geminatio, iteratio or subjunctio in Latin. Puttenham called it "the underlay" and, more memorably, "the cuckoo-spell."
+
+It repeats a word immediately, with nothing between: "Never, never, never." It is the most direct form of repetition and usually signals strong feeling or insistence.
 
 Palilogia, repetition with none between for vehemence, is a synonym, and this collection covers both here. When words come between the repetitions, the figure is [diacope](diacope.md).
 
@@ -59,7 +61,9 @@ Palilogia, repetition with none between for vehemence, is a synonym, and this co
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Epizeuxis is the loudest of the repetition figures. It suits speech, dialogue and short emphatic lines. In most professional writing, a doubled word reads as shouting, and the same emphasis is better carried by a short sentence.
+Epizeuxis is the loudest of the repetition figures. It suits speech, dialogue and short emphatic lines. It misfires when the feeling behind it is not there, because readers hear the volume and look for the reason.
+
+In most professional writing, a doubled word reads as shouting, and the same emphasis is better carried by a short sentence. On a slide or in a spoken talk, a doubled word can still mark the one rule people should remember.
 
 ## Example: repetition that belongs in speech
 <!-- type: example -->

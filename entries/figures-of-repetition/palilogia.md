@@ -14,7 +14,7 @@ date_drafted: 2026-12-16
 
 # Palilogia
 
-Palilogia, from Greek words for "over again" and "speaking," repeats a word with none between, for vehemence. Silva Rhetoricae calls it a synonym for [epizeuxis](epizeuxis.md), so this collection treats it there.
+Palilogia, from Greek words for "over again" and "speaking," repeats a word with none between, for vehemence. It is a synonym for [epizeuxis](epizeuxis.md), so this collection treats it there.
 
 See **[epizeuxis](epizeuxis.md)** for the full entry.
 

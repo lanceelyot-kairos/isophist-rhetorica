@@ -37,7 +37,9 @@ reviewed_on:
 ## What polyptoton is
 <!-- type: concept -->
 
-Polyptoton repeats a root in different forms: "the writer writes for readers who read in a hurry." The word changes its grammatical job, from noun to verb or from one tense to another, while its core stays the same.
+Polyptoton is sometimes called paregmenon in Greek and traductio or adnominatio in Latin. In English it has been called the translacer or many inflections.
+
+It repeats a root in different forms: "the writer writes for readers who read in a hurry." The word changes its grammatical job, from noun to verb or from one tense to another, while its core stays the same.
 
 Several names overlap here. Adnominatio is used as a synonym when it means repeating a word in a different form, and this collection covers it in this entry. [Paregmenon](paregmenon.md) is a broader term for repeating a word or its cognates, and [traductio](traductio.md) is sometimes used for the same figure.
 
@@ -68,6 +70,8 @@ Several names overlap here. Adnominatio is used as a synonym when it means repea
 
 Polyptoton keeps a concept in view while the sentence moves, which avoids both flat repetition and confusing synonyms. It works well in definitions and slogans. Too many forms in one sentence turn it into a word game.
 
+In definitions, glossaries and help articles, polyptoton lets one root carry the concept, the action and the method. Two or three forms in a sentence are enough. Check that each form does a different grammatical job, or the sentence only repeats itself.
+
 ## Example: one root across word forms
 <!-- type: example -->
 
@@ -84,7 +88,7 @@ Polyptoton suits content meant for search and retrieval, because it keeps one co
 
 **Grounds:** Users search with different forms of the same word, and a passage that uses several forms matches more queries.
 
-**Qualifier:** Use it where it reads naturally; forcing forms in hurts readability.
+**Qualifier:** Use it where it reads naturally. Forcing forms in hurts readability.
 
 The block below applies polyptoton inside a larger prompt that already states the task.
 

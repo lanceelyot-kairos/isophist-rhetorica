@@ -35,7 +35,9 @@ reviewed_on:
 ## What conduplicatio is
 <!-- type: concept -->
 
-Conduplicatio means "doubling." In its broad sense it names any repetition of a word or words. In its narrower sense it is the repetition of a key word in adjacent phrases or clauses, so that the second use picks up the first and presses on it.
+Conduplicatio is a Latin word meaning "doubling," which is also its English name.
+
+In its broad sense it names any repetition of a word or words. In its narrower sense it is the repetition of a key word in adjacent phrases or clauses, so that the second use picks up the first and presses on it.
 
 Because the term is broad, writers have used it for figures with more precise names, especially [ploce](ploce.md) and [epizeuxis](epizeuxis.md). Silva treats it as one of the general terms for repetition. Its classic use is emotional: the repeated word carries the speaker's feeling into the next clause.
 
@@ -63,7 +65,7 @@ Because the term is broad, writers have used it for figures with more precise na
 
 Conduplicatio works when the repeated word is the one the audience must not miss, and when the second clause adds to it. Repetition that adds nothing reads as padding.
 
-Use it sparingly. One doubling in a paragraph lands; three in a page start to sound like a speech.
+Use it sparingly. One doubling in a paragraph lands. Three in a page start to sound like a speech.
 
 ## Example: picking up the key word
 <!-- type: example -->

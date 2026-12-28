@@ -4,7 +4,7 @@ title: Commoratio
 kind: term
 in_set: "[[figures-of-repetition]]"
 names:
-  greek: []
+  greek: [epimone]
   latin: [commoratio]
   english: [figure of abode, dwelling on a point]
 description: "Dwelling on or returning to one's strongest argument, restating it in different ways."
@@ -37,9 +37,11 @@ reviewed_on:
 ## What commoratio is
 <!-- type: concept -->
 
-Commoratio means "delay" or "dwelling." The speaker stays with the strongest argument, or comes back to it, instead of moving on as soon as it has been stated. Puttenham called it "the figure of abode."
+Commoratio comes from the Latin for "delay" or "dwelling." Its Greek equivalent is [epimone](epimone.md), and Puttenham called it "the figure of abode."
 
-Silva describes commoratio as the Latin equivalent of [epimone](epimone.md). The two are close, but Silva's definitions differ: commoratio dwells on an argument, epimone repeats a plea.
+The speaker stays with the strongest argument, or comes back to it, instead of moving on as soon as it has been stated.
+
+The two names are close, but Silva's definitions differ: commoratio dwells on an argument, epimone repeats a plea.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -47,14 +49,14 @@ Silva describes commoratio as the Latin equivalent of [epimone](epimone.md). The
 | | |
 |---|---|
 | Pronunciation | kom-mor-a'-ti-o |
-| Greek | None recorded |
+| Greek | epimone |
 | Latin | commoratio |
 | English | figure of abode, dwelling on a point |
 | Group | Repetition of ideas |
 | Related figures | [Epimone](epimone.md), [exergasia](exergasia.md), [epanodos](epanodos.md) |
 
 > [!note] For Lance
-> Silva calls commoratio the Latin equivalent of epimone but defines the two differently. They are kept as separate entries here; they could be merged like the other synonyms if you prefer.
+> Silva calls commoratio the Latin equivalent of epimone but defines the two differently. They are kept as separate entries here. They could be merged like the other synonyms if you prefer.
 
 ## How to use commoratio
 <!-- type: task -->
@@ -66,7 +68,9 @@ Silva describes commoratio as the Latin equivalent of [epimone](epimone.md). The
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Commoratio works because readers remember what they meet more than once. It misfires when the return adds nothing: a point restated in the same terms reads as filler. Each return should deepen the point.
+Commoratio works because readers remember what they meet more than once. It misfires when the return adds nothing: a point restated in the same terms reads as filler. Each return should deepen the point. It also misfires when the strongest point is not the one the audience cares about, because the writer then dwells on the wrong thing.
+
+In a budget request, a proposal or a performance review, pick the one fact that decides the question and come back to it at the turns of the document. Each return should connect it to something new, such as the cost, the fit or the result. Give the weaker points a sentence each and move on.
 
 ## Example: dwelling on the strongest number
 <!-- type: example -->

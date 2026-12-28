@@ -34,7 +34,9 @@ reviewed_on:
 ## What homiologia is
 <!-- type: concept -->
 
-Homiologia is a vice: repetition that is tedious and empty. The name joins Greek words for "like" and "speech," and Sherry's Latin gloss, *sermo ubique sui similis*, means speech that is everywhere like itself. Silva lists it among the vices.
+Homiologia joins Greek words for "like" and "speech." Sherry's Latin gloss, *sermo ubique sui similis*, means speech that is everywhere like itself.
+
+It is a vice: repetition that is tedious and empty. Silva lists it among the [vices](../figures-of-vice/figures-of-vice.md).
 
 The gloss points to monotony as much as to repeated words. A text can commit homiologia by repeating the same sentence shape, the same move or the same tone from start to finish.
 
@@ -54,6 +56,8 @@ The gloss points to monotony as much as to repeated words. A text can commit hom
 <!-- type: principle -->
 
 Homiologia is the failure case that every other figure of repetition has to avoid. Repetition earns its place when it adds emphasis, structure or rhythm. When it adds none of these, readers notice the sameness and stop reading closely.
+
+In the workplace, homiologia usually comes from templates: a weekly update, a status report or a set of release notes where every item starts and ends the same way. Keep the template for the structure, such as the order of sections, and let each item's wording come from what actually happened. If two items would read the same, merge them.
 
 ## Example: an update that says the same thing every week
 <!-- type: example -->

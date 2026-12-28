@@ -39,9 +39,11 @@ reviewed_on:
 ## What homoioteleuton is
 <!-- type: concept -->
 
-Homoioteleuton means "like endings." It covers any run of adjacent or parallel words that end the same way, whether by suffix, sound or rhyme. Puttenham called it "the like loose."
+Homoioteleuton comes from the Greek for "like endings," and is also spelled homoeoteleuton. Its Latin name is similiter desinens, and Puttenham called it "the like loose."
 
-Silva notes that it is often combined with [isocolon](isocolon.md) and [alliteration](alliteration.md) to sharpen the rhythm of parallel phrases. It differs from [homoioptoton](homoioptoton.md) in that the endings need not come from grammatical case.
+It covers any run of adjacent or parallel words that end the same way, whether by suffix, sound or rhyme.
+
+It is often combined with [isocolon](isocolon.md) and [alliteration](alliteration.md) to sharpen the rhythm of parallel phrases. It differs from [homoioptoton](homoioptoton.md) in that the endings need not come from grammatical case.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -67,6 +69,8 @@ Silva notes that it is often combined with [isocolon](isocolon.md) and [allitera
 
 A short run of matching endings marks a parallel and gives it rhythm. A long run turns into noise, and in English the most common long run is a stack of abstract nouns ending in "-tion" or "-ment," which weighs prose down without anyone choosing it.
 
+In reports, proposals and mission statements, check any sentence where three or more nouns share a suffix. Keep the run if each word names a parallel item the reader needs. Otherwise turn the nouns back into verbs and say who does what.
+
 ## Example: like endings that help and like endings that hurt
 <!-- type: example -->
 
@@ -88,7 +92,7 @@ The block below applies homoioteleuton inside a larger prompt that already state
 ```markdown
 ## Principle: homoioteleuton
 Check the draft for runs of words with the same suffix. Keep them
-where they mark parallel parts; rewrite them where they stack
+where they mark parallel parts. Rewrite them where they stack
 abstractions.
 - Replace -tion nouns with verbs where possible.
 

@@ -14,7 +14,7 @@ date_drafted: 2026-12-16
 
 # Adnominatio
 
-Adnominatio (also spelled agnominatio) is a Latin name. In the figures of repetition it means the same thing as [polyptoton](polyptoton.md): repeating a word in different grammatical forms. Silva Rhetoricae also records it as a synonym for [paronomasia](../figures-of-wordplay/paronomasia.md) and as a name for playing on the literal meaning of a proper name. This collection treats the repetition sense under polyptoton.
+Adnominatio (also spelled agnominatio) is a Latin name. In the figures of repetition it means the same thing as [polyptoton](polyptoton.md): repeating a word in different grammatical forms. It also serves as a synonym for [paronomasia](../figures-of-wordplay/paronomasia.md) and as a name for playing on the literal meaning of a proper name. This collection treats the repetition sense under polyptoton.
 
 See **[polyptoton](polyptoton.md)** for the full entry.
 

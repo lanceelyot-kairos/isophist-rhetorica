@@ -16,7 +16,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[parallelism]]", "[[antithesis]]", "[[tricolon]]", "[[paromoiosis]]", "[[homoioteleuton]]"]
+related: ["[[parallelism]]", "[[antithesis]]", "[[tricolon]]", "[[paromoiosis]]", "[[homoioteleuton]]", "[[alliteration]]"]
 domain: stable
 status: draft
 sources:
@@ -38,9 +38,11 @@ reviewed_on:
 ## What isocolon is
 <!-- type: concept -->
 
-Isocolon is a series of parallel phrases or clauses of equal length. The repeated element is not a word but a shape: each member has the same structure and roughly the same number of syllables. Puttenham called it "the figure of even." Julius Caesar's "Veni, vidi, vici" is the stock example.
+Isocolon is also called parison in Greek and compar in Latin. Puttenham called it "the figure of even."
 
-It is a kind of [parallelism](../figures-of-parallelism/parallelism.md), and it often joins with other figures, such as [homoioteleuton](homoioteleuton.md) and alliteration. When the series has three members, it is also a tricolon.
+It is a series of parallel phrases or clauses of equal length. The repeated element is not a word but a shape: each member has the same structure and roughly the same number of syllables. Julius Caesar's "Veni, vidi, vici" is the stock example.
+
+It is a kind of [parallelism](../figures-of-parallelism/parallelism.md), and it often joins with other figures, such as [homoioteleuton](homoioteleuton.md) and [alliteration](alliteration.md). When the series has three members, it is also a [tricolon](../figures-of-parallelism/tricolon.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -64,7 +66,9 @@ It is a kind of [parallelism](../figures-of-parallelism/parallelism.md), and it 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Isocolon makes ideas feel balanced and complete, which is why it shows up in slogans and closing lines. Its danger is the balance itself: forcing unequal ideas into equal phrases flattens the difference between them, and forcing a list into three members invents or hides an item.
+Isocolon makes ideas feel balanced and complete, which is why it shows up in slogans and closing lines. Its danger is the balance itself: forcing unequal ideas into equal phrases flattens the difference between them, and forcing a list into three members invents or hides an item. Readers also tire of it quickly, since a page of balanced phrases starts to sound rehearsed.
+
+In professional writing isocolon suits a team charter, a slide title or the last line of a proposal. Let the number of phrases match the number of real points, even if that number is two or four. Then back each phrase with a fact the reader can check.
 
 ## Example: a charter with three equal phrases
 <!-- type: example -->
@@ -76,7 +80,7 @@ Isocolon repeats a shape rather than a word. Here the shape carries three rules 
 ## Machine rhetorics: the rule of three
 <!-- type: machine-rhetorics -->
 
-AI-generated prose overuses tricolon isocolon, the balanced list of three. Slop checklists flag it, and readers recognize it. The figure works when there are exactly three things and each has a fact behind it.
+AI-generated prose overuses [tricolon](../figures-of-parallelism/tricolon.md) isocolon, the balanced list of three. Slop checklists flag it, and readers recognize it. The figure works when there are exactly three things and each has a fact behind it.
 
 **Claim:** AI-generated prose overuses tricolon isocolon, the balanced list of three.
 

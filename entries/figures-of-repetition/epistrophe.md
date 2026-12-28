@@ -40,7 +40,9 @@ reviewed_on:
 ## What epistrophe is
 <!-- type: concept -->
 
-Epistrophe repeats the ending of successive lines, clauses or sentences. Because English sentences tend to put their stress near the end, the repeated word becomes the point the reader hears again and again.
+Epistrophe is also called antistrophe or epiphora in Greek and conversio in Latin. In English it has been called the counter turn or conversion.
+
+It repeats the ending of successive lines, clauses or sentences. Because English sentences tend to put their stress near the end, the repeated word becomes the point the reader hears again and again.
 
 It is the opposite of [anaphora](anaphora.md), which repeats openings, and half of [symploce](symploce.md), which repeats both. A familiar English instance is the close of the Gettysburg Address: "of the people, by the people, for the people."
 
@@ -66,7 +68,9 @@ It is the opposite of [anaphora](anaphora.md), which repeats openings, and half 
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Epistrophe keeps one idea in the stressed position, which makes it good for insisting on a single value or outcome. Like anaphora, it is strong medicine and works best once per piece.
+Epistrophe keeps one idea in the stressed position, which makes it good for insisting on a single value or outcome. Like [anaphora](anaphora.md), it is strong medicine and works best once per piece. It misfires when the repeated ending is a weak word, because the stress then falls on nothing. Overused, it makes every sentence land on the same note until readers stop hearing it.
+
+In professional writing epistrophe also works quietly as a naming pattern. Headings, file names or policy titles that share a final word tell readers which items belong together. Keep the shared word for items of one kind, so the pattern stays reliable.
 
 ## Example: a naming pattern that groups sections
 <!-- type: example -->

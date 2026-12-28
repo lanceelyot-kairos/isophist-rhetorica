@@ -36,9 +36,11 @@ reviewed_on:
 ## What paroemion is
 <!-- type: concept -->
 
-Paroemion is [alliteration](alliteration.md) pushed so far that nearly every word in a sentence begins with the same consonant. Sometimes the term simply means alliteration, but its stronger sense names the excess.
+Paroemion is also spelled paromoeon. Its English name is the figure of like letter.
 
-Silva lists it among the stylistic vices. Its effect is comic or showy: the reader watches the pattern and stops following the meaning.
+It is [alliteration](alliteration.md) pushed so far that nearly every word in a sentence begins with the same consonant. Sometimes the term simply means alliteration, but its stronger sense names the excess.
+
+Silva lists it among the [stylistic vices](../figures-of-vice/figures-of-vice.md). Its effect is comic or showy: the reader watches the pattern and stops following the meaning.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -55,7 +57,9 @@ Silva lists it among the stylistic vices. Its effect is comic or showy: the read
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Paroemion has a place in play, such as a tongue twister, a comic headline or a children's book. In professional writing it almost always misfires, because the pattern visibly chose the words.
+Paroemion has a place in play, such as a tongue twister, a comic headline or a children's book. In professional writing it almost always misfires, because the pattern visibly chose the words. Readers notice the effort and start to doubt the claims, since each adjective looks picked for its first letter.
+
+On a product page, in a campaign line or in a slide title, keep alliteration to one pair of words that both carry facts. If a line has three or more words on the same sound, rewrite it around what the product does.
 
 ## Example: alliteration that says less than it should
 <!-- type: example -->

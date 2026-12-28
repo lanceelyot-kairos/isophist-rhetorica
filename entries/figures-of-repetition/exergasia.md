@@ -16,7 +16,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[synonymia]]", "[[repotia]]", "[[commoratio]]", "[[progymnasmata]]"]
+related: ["[[synonymia]]", "[[repotia]]", "[[commoratio]]", "[[progymnasmata]]", "[[amplification]]"]
 domain: stable
 status: draft
 sources:
@@ -37,9 +37,11 @@ reviewed_on:
 ## What exergasia is
 <!-- type: concept -->
 
-Exergasia means "a working out." The writer stays with one idea and restates it several times, changing the words, the delivery or the whole treatment: a plain statement, then a reason, then an example, then a comparison. Silva describes it as a method for amplification, variation and explanation. The Latin name is *expolitio*, "refining."
+Exergasia comes from the Greek for "a working out," and is also called exargasia or epexergasia. Its Latin name is *expolitio*, "refining."
 
-Silva compares exergasia to the [progymnasmata](../progymnasmata/progymnasmata.md), which also train students to treat one subject several ways. The *Rhetorica ad Herennium* even suggests adding dialogue as one way to change the treatment, much as Hermogenes suggested for the fable.
+The writer stays with one idea and restates it several times, changing the words, the delivery or the whole treatment: a plain statement, then a reason, then an example, then a comparison. It serves [amplification](../general-strategies/amplification.md), variation and explanation.
+
+Silva compares exergasia to the [progymnasmata](../progymnasmata/progymnasmata.md), which also train students to treat one subject several ways. The *Rhetorica ad Herennium* even suggests adding dialogue as one way to change the treatment, much as Hermogenes suggested for the [fable](../progymnasmata/progymnasma-fable.md).
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -68,6 +70,8 @@ Silva compares exergasia to the [progymnasmata](../progymnasmata/progymnasmata.m
 <!-- type: principle -->
 
 Exergasia helps when an idea is hard, unfamiliar or easy to dismiss: each new treatment gives a different reader a way in. It fails when the treatments only swap words, which is [tautologia](tautologia.md). The test is whether each restatement shows the idea from a new side.
+
+In a help article, a policy explainer or a training module, exergasia gives different readers different ways into one rule. State the rule first so a reader in a hurry can stop there. Then add the reason, a comparison and a real case, each in its own short paragraph.
 
 ## Example: one rule worked out four ways
 <!-- type: example -->

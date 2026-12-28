@@ -39,7 +39,9 @@ reviewed_on:
 ## What pleonasm is
 <!-- type: concept -->
 
-Pleonasm uses more words than the meaning needs, as in "I saw it with my own eyes," where "saw" already implies the eyes. The Greek word means "superfluous" or "redundant." Silva lists pleonasm among the vices but also calls it rhetorical repetition, which leaves room for deliberate use.
+Pleonasm comes from the Greek pleonasmus, meaning "superfluous" or "redundant." Its Latin names are superabundancia and plus necessarium.
+
+It uses more words than the meaning needs, as in "I saw it with my own eyes," where "saw" already implies the eyes. Silva lists pleonasm among the [vices](../figures-of-vice/figures-of-vice.md) but also calls it rhetorical repetition, which leaves room for deliberate use.
 
 Pleonasm is a vice by default and a figure by choice. Writers keep redundant words when they add emphasis or certainty, and cut them everywhere else.
 
@@ -58,12 +60,14 @@ Pleonasm is a vice by default and a figure by choice. Writers keep redundant wor
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Redundancy can carry feeling or insistence: "with my own eyes" is a claim of certainty, not a description of how sight works. In professional writing, most pleonasm is simply wordiness ("past history," "advance planning," "end result"), and cutting it is one of the quickest edits available.
+Redundancy can carry feeling or insistence: "with my own eyes" is a claim of certainty, not a description of how sight works. It misfires when the extra words carry no feeling at all, because the reader has to process them and gets nothing back.
+
+In professional writing, most pleonasm is simply wordiness ("past history," "advance planning," "end result"), and cutting it is one of the quickest edits available. Keep a redundant phrase only where certainty or emphasis is the point, as in a witness statement or a safety warning.
 
 ## Example: cutting redundant words
 <!-- type: example -->
 
-A project plan says: "We will plan in advance for any unexpected surprises in the final outcome." The editor cuts three redundant words: "in advance" (planning is always in advance), "unexpected" (surprises are always unexpected) and "final" (an outcome is final). The revision: "We will plan for surprises in the outcome."
+A project plan says: "We will plan in advance for any unexpected surprises in the final outcome." The editor cuts three redundant phrases and the filler "any": "in advance" (planning is always in advance), "unexpected" (surprises are always unexpected) and "final" (an outcome is final). The revision: "We will plan for surprises in the outcome."
 
 Pleonasm uses more words than the meaning needs. Occasionally it is a deliberate figure of emphasis, as in "I saw it with my own eyes." In a project plan, it is padding that slows readers and makes the writer seem unsure. The edited plan is a third shorter.
 

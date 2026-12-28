@@ -16,7 +16,7 @@ follows: []
 opposes: []
 prepares_for: []
 employs: []
-related: ["[[epanalepsis]]", "[[symploce]]"]
+related: ["[[epanalepsis]]", "[[symploce]]", "[[climax]]"]
 domain: stable
 status: draft
 sources:
@@ -38,9 +38,11 @@ reviewed_on:
 ## What anadiplosis is
 <!-- type: concept -->
 
-Anadiplosis takes the word or phrase that ends one clause and uses it to begin the next: "The draft needs a reviewer. A reviewer needs a deadline." Puttenham called it "the redouble."
+Anadiplosis is called *reduplicatio* in Latin. Puttenham called it "the redouble."
 
-The figure builds a chain. Each link hands the reader something already known and then adds something new, so the argument moves forward without a gap. Silva notes that it is often combined with climax, where the chain climbs step by step toward a high point.
+It takes the word or phrase that ends one clause and uses it to begin the next: "The draft needs a reviewer. A reviewer needs a deadline."
+
+The figure builds a chain. Each link hands the reader something already known and then adds something new, so the argument moves forward without a gap. It is often combined with [climax](../figures-of-amplification/climax.md), where the chain climbs step by step toward a high point.
 
 ## Names and related figures
 <!-- type: reference; part: names -->
@@ -64,7 +66,9 @@ The figure builds a chain. Each link hands the reader something already known an
 ## When it works and when it misfires
 <!-- type: principle -->
 
-Anadiplosis works when each link moves the argument a step. It is a strong way to show cause and effect or a sequence of consequences. It misfires when the chain becomes a pattern for its own sake: after three or four links, readers start watching the device.
+Anadiplosis works when each link moves the argument a step. It is a strong way to show cause and effect or a sequence of consequences. It misfires when the chain becomes a pattern for its own sake: after three or four links, readers start watching the device. It also misfires when a link is weak, because the repeated word makes a loose connection look like a firm one.
+
+In professional writing the figure fits a business case, an incident summary or a risk section, where the reader needs to follow one consequence to the next. Check each link on its own before you send the document. If one step would not convince a skeptical reader, the chain will not either.
 
 ## Example: a chain of consequences in an accessibility case
 <!-- type: example -->
@@ -76,7 +80,7 @@ Each sentence takes the last idea of the one before and starts from it, so the r
 ## Machine rhetorics: chunks that keep their referent
 <!-- type: machine-rhetorics -->
 
-Opening a sentence or chunk with a repeated noun, as anadiplosis does, keeps text readable when it is split for retrieval. A chunk that starts "Screen readers are how..." still makes sense out of context; one that starts "They are how..." does not.
+Opening a sentence or chunk with a repeated noun, as anadiplosis does, keeps text readable when it is split for retrieval. A chunk that starts "Screen readers are how..." still makes sense out of context. One that starts "They are how..." does not.
 
 **Claim:** Opening a sentence or chunk with a repeated noun, as anadiplosis does, keeps the text readable when chunks are retrieved separately.
 
